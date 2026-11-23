@@ -201,7 +201,7 @@ def screen(r):
     app_hi, app_med = c(conf="high", role="appearance"), c(conf="medium", role="appearance")
     men_hi, men_med = c(conf="high", role="mention"), c(conf="medium", role="mention")
     ambiguous = (app_med + men_med) > 3 * max(1, app_hi + men_hi)    # name hits mostly lack any company term
-    score = 3 * sum(1 for d in agent if d.get("role") in ("appearance", "own_writing")) + 4 * app_hi + (1 if ambiguous else 2) * app_med + 1 * men_hi + 0.3 * men_med + 0.3 * c(("clip",)) + (8 if card["wikipedia_url"] else 0)
+    score = 3 * sum(1 for d in agent if d.get("role") in ("appearance", "own_writing")) + 4 * app_hi + (1 if ambiguous else 2) * app_med + 1 * men_hi + 0.3 * men_med + 0.3 * c(("clip",)) + (8 if card["wikipedia_url"] and card.get("wikipedia_check") == "ok" else 0)
     footprint = round(min(100, 25 * math.log10(1 + score)), 1)
     log(pid, "stage1_screen", items=len(items), footprint=footprint)
     return {"person_id": pid, "name": card["name"], "media_footprint": footprint,

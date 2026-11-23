@@ -59,6 +59,9 @@ if __name__ == "__main__":
     for r in rows:
         if r["person_id"] in alias:
             extra.setdefault(alias[r["person_id"]], []).append(r)
+    import json as _j
+    ov = _j.load(open("research/discovery/identity_overrides.json")) if os.path.exists("research/discovery/identity_overrides.json") else {}
+    wcheck = _j.load(open("research/discovery/wiki_match_check.json")) if os.path.exists("research/discovery/wiki_match_check.json") else {}
     n = 0
     for r in rows:
         p = os.path.join(d, r["person_id"] + ".json")
@@ -66,6 +69,12 @@ if __name__ == "__main__":
         c = card(r)
         c["associates"] = old.get("associates", [])
         c["alias_of"] = alias.get(r["person_id"], "")
+        # Wikipedia links that enrichment matched by name only are unverified until a source confirms them
+        c["wikipedia_check"] = wcheck.get(r["person_id"], "ok" if c["wikipedia_url"] else "")
+        for k, v in ov.get(r["person_id"], {}).items():
+            c[k] = v
+        if r["person_id"] in ov:
+            c["wikipedia_check"] = "overridden"
         c["alias_ids"] = [x["person_id"] for x in extra.get(r["person_id"], [])]
         for x in extra.get(r["person_id"], []):
             c["variants"] = sorted(set(c["variants"]) | set(variants(x)))

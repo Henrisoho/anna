@@ -13,14 +13,16 @@
  ],
  "country": "United States",
  "home_city": "",
- "age": "87",
+ "age": "",
  "education": "Christ's Hospital",
  "current_role": "",
  "source_of_wealth": "Simon Property",
  "industry": "Real Estate",
  "wikidata_url": "http://www.wikidata.org/entity/Q2674039",
- "wikipedia_url": "https://en.wikipedia.org/wiki/David_Simon,_Baron_Simon_of_Highbury",
+ "wikipedia_url": "",
  "associates": [],
  "alias_of": "",
+ "wikipedia_check": "overridden",
+ "note": "Enrichment name-matched this row to Baron Simon of Highbury (BP). The listed person is David E. Simon, chairman and CEO of Simon Property Group (US).",
  "alias_ids": []
 }

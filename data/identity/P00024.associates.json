@@ -1,0 +1,32 @@
+[
+ {
+  "name": "Nita Ambani",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.forbes.com/sites/naazneenkarmali/2016/04/06/meet-nita-ambani-the-first-lady-of-indian-business/"
+ },
+ {
+  "name": "Akash Ambani",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Mukesh_Ambani"
+ },
+ {
+  "name": "Anant Ambani",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Mukesh_Ambani"
+ },
+ {
+  "name": "Isha Ambani",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Mukesh_Ambani"
+ },
+ {
+  "name": "Dhirubhai Ambani",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Mukesh_Ambani"
+ },
+ {
+  "name": "Anil Ambani",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Mukesh_Ambani"
+ }
+]

@@ -1,0 +1,27 @@
+[
+ {
+  "name": "Alok Sama",
+  "relation": "business_partner",
+  "source_url": "https://www.semafor.com/article/09/20/2024/ex-softbank-executive-alok-sama-memoir-money-trap"
+ },
+ {
+  "name": "Masami Ohno",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Masayoshi_Son"
+ },
+ {
+  "name": "Lionel Barber",
+  "relation": "biographer",
+  "source_url": "https://www.penguin.co.uk/books/451627/gambling-man-by-barber-lionel/9780241582725"
+ },
+ {
+  "name": "Jack Ma",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=vPt1PG-Kznk"
+ },
+ {
+  "name": "Jeff Housenbold",
+  "relation": "business_partner",
+  "source_url": "https://podcasts.apple.com/us/podcast/e1035-softbank-managing-partner-jeff-housenbold-on/id315114957?i=1000468011181&uo=4"
+ }
+]

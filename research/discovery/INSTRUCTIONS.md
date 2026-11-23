@@ -56,6 +56,11 @@ poker, guitar, horses, football club, marathon, hunting, skiing), name + "interv
 - A category goes in `categories_empty` only after you searched it and found nothing. Say in `notes` what you tried.
 
 ## Identity first
+The card's `wikipedia_url` may be wrong: earlier enrichment matched many by name only. If `wikipedia_check` is not
+"ok", open the page and confirm it is the same person (same company or role) before using it. If it is a different
+person, ignore it and append {"identity_fix": "wikipedia_wrong", "wrong_url": "<url>", "reason": "<short>"}; if you
+find the right page, add {"identity_fix": "wikipedia_right", "url": "<url>"}. Also flag a wrong age or role this way
+({"identity_fix": "card_wrong", "field": "...", "reason": "..."}).
 Check every source against the identity card: same company, role, city, or education. A wrong person is worse than
 nothing. Common names need an org term or a clearly matching context. If you cannot tell, mark `"low"`.
 
