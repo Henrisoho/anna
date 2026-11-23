@@ -1,17 +1,17 @@
 [
  {
-  "name": "David Ellison",
-  "relation": "family_public_figure",
-  "source_url": "https://en.wikipedia.org/wiki/Larry_Ellison"
+  "name": "Bob Miner",
+  "relation": "cofounder",
+  "source_url": "https://archive.computerhistory.org/resources/access/text/2012/12/102746581-05-01-acc.pdf"
  },
  {
-  "name": "Megan Ellison",
-  "relation": "family_public_figure",
-  "source_url": "https://en.wikipedia.org/wiki/Larry_Ellison"
+  "name": "Ed Oates",
+  "relation": "cofounder",
+  "source_url": "https://www.businessinsider.in/enterprise/mobile/where-are-they-now-look-what-happened-to-the-co-founders-of-oracle/slidelist/42847394.cms"
  },
  {
-  "name": "Russell Coutts",
-  "relation": "business_partner",
-  "source_url": "https://www.nytimes.com/2019/09/20/sports/sailgp.html"
+  "name": "Jolin Zhu",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.scmp.com/news/people-culture/china-personalities/article/3292129/who-jolin-zhu-young-chinese-woman-sixth-wife-80-year-old-billionaire-oracle-founder"
  }
 ]
