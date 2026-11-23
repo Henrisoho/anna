@@ -1,0 +1,12 @@
+[
+ {
+  "name": "Joe Lonsdale",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Peter_Thiel"
+ },
+ {
+  "name": "Nathan Gettings",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Peter_Thiel"
+ }
+]

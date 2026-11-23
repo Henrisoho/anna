@@ -36,3 +36,11 @@
 {"person_id": "P00200", "type": "philanthropy", "url": "https://en.wikipedia.org/wiki/David_Lynch_Foundation", "title": "David Lynch Foundation (Dalio is a named supporter in Wikipedia Ray Dalio article)", "outlet": "Wikipedia", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "medium", "identity_reason": "Wikipedia Ray Dalio article links foundation; TM meditation link", "topics_hint": "meditation", "found_by": "agent"}
 {"person_id": "P00200", "type": "philanthropy", "url": "https://projects.propublica.org/nonprofits/organizations/431965846", "title": "Dalio Foundation Inc (IRS 990 filings, Westport CT)", "outlet": "ProPublica Nonprofit Explorer", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "medium", "identity_reason": "Dalio Foundation Inc, EIN 43-1965846, Westport CT, Dalio-named", "topics_hint": "philanthropy", "found_by": "agent"}
 {"person_id": "P00200", "type": "philanthropy", "url": "https://projects.propublica.org/nonprofits/organizations/831575536", "title": "Dalio Family Fund Inc (IRS 990 filings, Westport CT)", "outlet": "ProPublica Nonprofit Explorer", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "medium", "identity_reason": "Dalio Family Fund Inc, EIN 83-1575536, Westport CT, Dalio-named", "topics_hint": "philanthropy, family giving", "found_by": "agent"}
+{"verify": "https://www.youtube.com/watch?v=ALNpNA93qw8", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=Topa3LKgolw", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=OAN7gQlescA", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=-eskzPuh_5w", "role": "appearance", "identity_confidence": "medium"}
+{"verify": "https://www.youtube.com/watch?v=_hf5tCnJye0", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=0YKTsHr5bDE", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=iRv-7YtO0NE", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=UzehRUSUd30", "role": "appearance", "identity_confidence": "high"}

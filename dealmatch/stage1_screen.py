@@ -172,18 +172,29 @@ def screen(r):
                           "url": fmt.format(v), "title": f"{kind} (Wikidata)", "outlet": kind, "date": "", "length_sec": 0,
                           "language": "", "name_in_title": True, "role": "own_writing", "identity_confidence": "high",
                           "found_by": "wikidata"})
-    with open(os.path.join(path("sources_dir"), pid + ".jsonl"), "w") as f:
-        for it in items:
-            f.write(json.dumps(it, ensure_ascii=False) + "\n")
     # pass 2 (agents): extra sources and corrections to the screen items
     ap = os.path.join(path("sources_dir"), pid + ".agent.jsonl")
-    agent, agent_done = [], False
+    agent, agent_done, fixes = [], False, {}
     if os.path.exists(ap):
         for line in open(ap):
             try: d = json.loads(line)
             except json.JSONDecodeError: continue
             if d.get("done"): agent_done = True
-            elif "verify" not in d and d.get("identity_confidence") in ("high", "medium"): agent.append(d)
+            elif "verify" in d: fixes[d["verify"]] = d
+            elif d.get("identity_confidence") in ("high", "medium"): agent.append(d)
+    # apply agent corrections to screen items: drop wrong-person hits, update role and confidence
+    kept = []
+    for it in items:
+        fx = fixes.get(it["url"])
+        if fx:
+            if fx.get("identity_confidence") in ("wrong_person", "low"):
+                continue
+            it = {**it, "role": fx.get("role", it["role"]), "identity_confidence": fx.get("identity_confidence", it["identity_confidence"]), "verified_by_agent": True}
+        kept.append(it)
+    items = kept
+    with open(os.path.join(path("sources_dir"), pid + ".jsonl"), "w") as f:
+        for it in items:
+            f.write(json.dumps(it, ensure_ascii=False) + "\n")
     def c(types=("podcast_episode", "video"), conf=None, role=None):
         return sum(1 for i in items if i["type"] in types and (conf is None or i["identity_confidence"] == conf)
                    and (role is None or (i["role"] in ("appearance", "own_channel")) == (role == "appearance")))

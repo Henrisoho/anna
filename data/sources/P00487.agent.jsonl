@@ -41,3 +41,20 @@
 {"person_id": "P00487", "type": "earnings_call", "url": "https://www.aol.com/articles/zscaler-zs-q2-2026-earnings-013400148.html", "title": "Zscaler (ZS) Q2 2026 Earnings Call Transcript", "outlet": "Motley Fool via AOL", "date": "2026-02-26", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "high", "identity_reason": "Chairman and CEO on Zscaler call", "topics_hint": "", "found_by": "agent"}
 {"person_id": "P00487", "type": "earnings_call", "url": "https://finance.yahoo.com/markets/stocks/articles/zscaler-zs-q3-2026-earnings-220639189.html", "title": "Zscaler (ZS) Q3 2026 earnings call transcript", "outlet": "Yahoo Finance", "date": "2026-05-26", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "high", "identity_reason": "Chairman and CEO on Zscaler call", "topics_hint": "", "found_by": "agent"}
 {"person_id": "P00487", "type": "earnings_call", "url": "https://www.nasdaq.com/articles/zscaler-q4-earnings-call-highlights", "title": "Zscaler Q4 Earnings Call Highlights (FY2026)", "outlet": "Nasdaq", "date": "2026", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "Zscaler Q4 call highlights; summary, not transcript", "topics_hint": "", "found_by": "agent"}
+{"verify": "https://www.youtube.com/watch?v=qN3j0huZpwQ", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=sxFqeimX90I", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=KyTUCpCpH5o", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=TmuokAC3RuI", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=gY7dzTsNSxQ", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=l19XL-1wH_U", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=Ai-u5vrQbfI", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=K9v1ZaOx1rY", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=qVJYoSxR5SE", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=jy7yKB9FKEM", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=OFfyME0wbDM", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=nyAaLztDyNs", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=WEECV8TvMpA", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=P8KINI8YH0c", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=DYXEeAy8UBc", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=zLmSeA-vLwA", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=rnEQFG_GPYM", "identity_confidence": "wrong_person"}

@@ -1,12 +1,7 @@
 [
  {
-  "name": "John Overdeck",
-  "relation": "cofounder",
-  "source_url": "https://www.youtube.com/watch?v=9iNcJvgVSYw"
- },
- {
-  "name": "Dan Huttenlocher",
-  "relation": "business_partner",
-  "source_url": "https://www.youtube.com/watch?v=0z60xUDo-NI"
+  "name": "Siegel Family Endowment",
+  "relation": "family_office",
+  "source_url": "https://projects.propublica.org/nonprofits/organizations/451742989"
  }
 ]

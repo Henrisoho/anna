@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Margo Catsimatidis (Vondersaar)",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.nytimes.com/1988/10/03/style/john-catsimatidis-wed-to-margo-vondersaar.html"
+ },
+ {
+  "name": "John Catsimatidis Jr.",
+  "relation": "family_public_figure",
+  "source_url": "https://Www.Wikipedia.org/wiki/John_Catsimatidis_Jr."
+ },
+ {
+  "name": "Andrea Catsimatidis",
+  "relation": "family_public_figure",
+  "source_url": "https://www.nytimes.com/2011/06/19/fashion/weddings/andrea-catsimatidis-and-christopher-cox-weddings.html"
+ }
+]

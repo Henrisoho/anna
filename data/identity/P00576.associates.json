@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Meek Mill",
+  "relation": "close_friend",
+  "source_url": "https://www.youtube.com/watch?v=ZcDxKX7k550"
+ },
+ {
+  "name": "Joshua Harris",
+  "relation": "business_partner",
+  "source_url": "https://web.archive.org/web/20131018020218/http://www.nba.com/sixers/stories/group_led_by_joshua_harris_com_2011_10_18.html"
+ },
+ {
+  "name": "Travis Scott",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=XeNH1hP2nj4"
+ }
+]
