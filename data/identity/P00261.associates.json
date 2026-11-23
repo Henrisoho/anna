@@ -1,0 +1,12 @@
+[
+ {
+  "name": "Ricky Lauren",
+  "relation": "spouse_or_partner",
+  "source_url": "https://projects.propublica.org/nonprofits/api/v2/search.json?q=Ralph+Lauren+Foundation"
+ },
+ {
+  "name": "David Lauren",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Ralph_Lauren"
+ }
+]

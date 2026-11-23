@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Ben Horowitz",
+  "relation": "cofounder",
+  "source_url": "https://www.youtube.com/watch?v=Y7dwbJ0AtUA"
+ },
+ {
+  "name": "Laura Arrillaga-Andreessen",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.youtube.com/watch?v=7ENkAPcdAek"
+ },
+ {
+  "name": "Chris Dixon",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=y5Uaz_jg4N0"
+ }
+]

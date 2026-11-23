@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Penny Knight",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.philanthropy.com/article/phil-and-penny-knight-give-stanford-75-million-to-study-the-causes-of-cognitive-decline"
+ },
+ {
+  "name": "Travis Knight",
+  "relation": "family_public_figure",
+  "source_url": "https://www.washingtonpost.com/news/comic-riffs/wp/2016/08/19/the-rise-of-travis-knight-the-son-of-nikes-founder-who-built-an-animation-powerhouse/"
+ },
+ {
+  "name": "Bill Bowerman",
+  "relation": "cofounder",
+  "source_url": "http://nikeinc.com/pages/history-heritage"
+ }
+]

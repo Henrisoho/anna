@@ -1,0 +1,17 @@
+[
+ {
+  "name": "David Ellison",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Larry_Ellison"
+ },
+ {
+  "name": "Megan Ellison",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Larry_Ellison"
+ },
+ {
+  "name": "Russell Coutts",
+  "relation": "business_partner",
+  "source_url": "https://www.nytimes.com/2019/09/20/sports/sailgp.html"
+ }
+]

@@ -22,4 +22,3 @@
 {"verify": "https://www.youtube.com/watch?v=ZoqgAy3h4OM", "role": "appearance", "identity_confidence": "high"}
 {"verify": "https://www.youtube.com/watch?v=CBYhVcO4WgI", "role": "appearance", "identity_confidence": "medium"}
 {"verify": "https://www.youtube.com/watch?v=MxiCTWAOq0g", "role": "appearance", "identity_confidence": "medium"}
-{"done": true, "categories_empty": ["own_writing", "book", "newsletter", "social_account", "ownership", "second_degree", "non_english"], "notes": "Web search budget exhausted for this turn after about 9 searches on this person, so non-English (Chinese) and Cari Tuna second-degree searches were not run; ownership: no sports team or collection signal found. Wikipedia fetch returned empty."}

@@ -36,4 +36,3 @@
 {"person_id": "P00331", "type": "ownership", "url": "https://www.washingtontimes.com/news/2017/jan/29/falcons-owner-arthur-blank-buys-2nd-montana-ranch/", "title": "Falcons owner Arthur Blank buys 2nd Montana ranch", "outlet": "Washington Times (AP)", "date": "2017-01-29", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Atlanta Falcons owner, Home Depot co-founder (identity card)", "topics_hint": "Montana ranch", "found_by": "agent"}
 {"verify": "https://www.youtube.com/watch?v=isGclCiNtDw", "role": "appearance", "identity_confidence": "high"}
 {"verify": "https://www.youtube.com/watch?v=Ypa_nndP51w", "role": "appearance", "identity_confidence": "medium"}
-{"done": true, "categories_empty": ["social_account", "earnings_call"], "notes": "Searched web and YouTube; no verified social account URLs or earnings calls found. Non-English and some second-degree still thin."}
