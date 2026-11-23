@@ -1,0 +1,38 @@
+{
+ "person_id": "P00065",
+ "name": "Andreas von Bechtolsheim",
+ "variants": [
+  "Andreas (Andy) von Bechtolsheim",
+  "Andreas Bechtolsheim",
+  "Andreas von Bechtolsheim",
+  "Andy Bechtolsheim"
+ ],
+ "org_terms": [
+  "google",
+  "arista",
+  "networks",
+  "anet",
+  "tenpercentowner",
+  "development",
+  "architect",
+  "leads",
+  "advanced",
+  "silicon",
+  "optics",
+  "initiatives"
+ ],
+ "country": "Germany",
+ "home_city": "Palo Alto, California",
+ "age": "71",
+ "education": "Carnegie Mellon University (Master of Science)",
+ "current_role": "Founder and Chief Architect, Arista Networks (leads advanced AI, silicon and optics initiatives)",
+ "source_of_wealth": "Google",
+ "industry": "technology",
+ "wikidata_url": "http://www.wikidata.org/entity/Q65344",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Andy_Bechtolsheim",
+ "associates": [],
+ "alias_of": "",
+ "alias_ids": [
+  "P00971"
+ ]
+}

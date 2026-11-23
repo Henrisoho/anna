@@ -1,0 +1,33 @@
+{
+ "person_id": "P16480",
+ "name": "Scott Shenker",
+ "variants": [
+  "Scott Shenker"
+ ],
+ "org_terms": [
+  "aris",
+  "water",
+  "solutions",
+  "other",
+  "professor",
+  "computer",
+  "berkeley",
+  "leader",
+  "extensible",
+  "internet",
+  "icsi",
+  "databricks"
+ ],
+ "country": "",
+ "home_city": "",
+ "age": "70",
+ "education": "Boston University; Brown University; University of Chicago",
+ "current_role": "Professor of Computer Science, UC Berkeley; leader of the Extensible Internet Group at ICSI; co-founder of Databricks (and earlier Nicira)",
+ "source_of_wealth": "Aris Water Solutions, Inc. (ARIS) - Other",
+ "industry": "Data & Analytics",
+ "wikidata_url": "http://www.wikidata.org/entity/Q7437240",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Scott_Shenker",
+ "associates": [],
+ "alias_of": "",
+ "alias_ids": []
+}

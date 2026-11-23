@@ -1,0 +1,27 @@
+{
+ "person_id": "P00282",
+ "name": "Georg Schaeffler",
+ "variants": [
+  "Georg Friedrich Wilhelm Schaeffler",
+  "Georg Schaeffler",
+  "乔治·舍弗勒"
+ ],
+ "org_terms": [
+  "auto",
+  "parts"
+ ],
+ "country": "Germany",
+ "home_city": "Herzogenaurach",
+ "age": "62",
+ "education": "Duke University; University of St. Gallen",
+ "current_role": "",
+ "source_of_wealth": "Auto parts",
+ "industry": "automotive",
+ "wikidata_url": "http://www.wikidata.org/entity/Q17574882",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Georg_F._W._Schaeffler",
+ "associates": [],
+ "alias_of": "",
+ "alias_ids": [
+  "P00342"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "person_id": "P00023",
+ "name": "Michael Bloomberg",
+ "variants": [
+  "Michael Bloomberg",
+  "Michael Rubens Bloomberg",
+  "迈克尔·布隆伯格"
+ ],
+ "org_terms": [
+  "bloomberg",
+  "majority",
+  "owner",
+  "philanthropies",
+  "special",
+  "envoy",
+  "climate",
+  "solutions"
+ ],
+ "country": "United States",
+ "home_city": "New York, New York",
+ "age": "84",
+ "education": "Harvard Business School (Master of Business Administration); Johns Hopkins University (Bachelor of Arts/Science)",
+ "current_role": "Founder and majority owner (~88%) of Bloomberg LP; founder of Bloomberg Philanthropies; UN Special Envoy on Climate Ambition and Solutions",
+ "source_of_wealth": "Bloomberg LP",
+ "industry": "finance & investments",
+ "wikidata_url": "http://www.wikidata.org/entity/Q607",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_Bloomberg",
+ "associates": [],
+ "alias_of": "",
+ "alias_ids": [
+  "P07456"
+ ]
+}

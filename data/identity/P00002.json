@@ -1,0 +1,28 @@
+{
+ "person_id": "P00002",
+ "name": "Larry Page",
+ "variants": [
+  "Larry Page",
+  "拉里·佩奇"
+ ],
+ "org_terms": [
+  "google",
+  "alphabet",
+  "controlling",
+  "shareholder",
+  "startup",
+  "dynatomics"
+ ],
+ "country": "United States",
+ "home_city": "Palo Alto, California",
+ "age": "53",
+ "education": "Stanford University (Master of Science); University of Michigan (Bachelor of Arts/Science)",
+ "current_role": "Co-founder, board member and controlling shareholder, Alphabet Inc.; founder of AI-manufacturing startup Dynatomics",
+ "source_of_wealth": "Google",
+ "industry": "technology",
+ "wikidata_url": "http://www.wikidata.org/entity/Q4934",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Larry_Page",
+ "associates": [],
+ "alias_of": "",
+ "alias_ids": []
+}

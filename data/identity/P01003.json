@@ -1,0 +1,30 @@
+{
+ "person_id": "P01003",
+ "name": "Donald Trump",
+ "variants": [
+  "Donald Trump",
+  "唐纳德·特朗普"
+ ],
+ "org_terms": [
+  "trump",
+  "djt",
+  "tenpercentowner",
+  "grabagun",
+  "digital",
+  "pew",
+  "psq",
+  "psqh"
+ ],
+ "country": "United States",
+ "home_city": "Palm Beach, Florida",
+ "age": "80",
+ "education": "Fordham University; University of Pennsylvania (Bachelor of Arts/Science)",
+ "current_role": "",
+ "source_of_wealth": "Real estate",
+ "industry": "real estate",
+ "wikidata_url": "http://www.wikidata.org/entity/Q22686",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Donald_Trump",
+ "associates": [],
+ "alias_of": "",
+ "alias_ids": []
+}

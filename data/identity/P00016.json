@@ -1,0 +1,38 @@
+{
+ "person_id": "P00016",
+ "name": "Carlos Slim Helu",
+ "variants": [
+  "Carlos Helu",
+  "Carlos Slim",
+  "Carlos Slim Helu",
+  "卡洛斯·斯利姆·埃卢"
+ ],
+ "org_terms": [
+  "honorary",
+  "america",
+  "movil",
+  "controlling",
+  "with",
+  "grupo",
+  "carso",
+  "financiero",
+  "inbursa",
+  "fundacion",
+  "carlos",
+  "slim"
+ ],
+ "country": "Mexico",
+ "home_city": "Mexico City",
+ "age": "86",
+ "education": "Universidad Nacional Autonoma de Mexico (Bachelor of Arts/Science)",
+ "current_role": "Controlling shareholder (with family) of América Móvil, Grupo Carso and Grupo Financiero Inbursa; founder of Fundación Carlos Slim",
+ "source_of_wealth": "Telecom",
+ "industry": "telecom",
+ "wikidata_url": "http://www.wikidata.org/entity/Q170419",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Carlos_Slim",
+ "associates": [],
+ "alias_of": "",
+ "alias_ids": [
+  "P00045"
+ ]
+}

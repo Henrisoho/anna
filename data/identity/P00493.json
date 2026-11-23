@@ -1,0 +1,30 @@
+{
+ "person_id": "P00493",
+ "name": "David Shaw",
+ "variants": [
+  "David E. Shaw",
+  "David Shaw",
+  "大卫·肖"
+ ],
+ "org_terms": [
+  "hedge",
+  "funds",
+  "shaw",
+  "scientist",
+  "research"
+ ],
+ "country": "United States",
+ "home_city": "New York, New York",
+ "age": "75",
+ "education": "Stanford University (Doctorate); University of California, San Diego (Bachelor of Arts/Science)",
+ "current_role": "Chief Scientist, D. E. Shaw Research; founder of D. E. Shaw & Co.",
+ "source_of_wealth": "Hedge funds",
+ "industry": "finance & investments",
+ "wikidata_url": "http://www.wikidata.org/entity/Q5233207",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/David_E._Shaw",
+ "associates": [],
+ "alias_of": "",
+ "alias_ids": [
+  "P01002"
+ ]
+}

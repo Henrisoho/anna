@@ -1,0 +1,28 @@
+{
+ "person_id": "P00210",
+ "name": "Jason Chang",
+ "variants": [
+  "Jason Chang"
+ ],
+ "org_terms": [
+  "semiconductors",
+  "per",
+  "releases",
+  "ase",
+  "twse",
+  "nyse",
+  "asx"
+ ],
+ "country": "Singapore",
+ "home_city": "Taipei",
+ "age": "82",
+ "education": "National Taiwan University (Bachelor of Arts/Science)",
+ "current_role": "Chairman (and CEO per company releases), ASE Technology Holding Co. (TWSE: 3711, NYSE: ASX)",
+ "source_of_wealth": "Semiconductors",
+ "industry": "manufacturing",
+ "wikidata_url": "http://www.wikidata.org/entity/Q19879088",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Jason_Chang",
+ "associates": [],
+ "alias_of": "",
+ "alias_ids": []
+}

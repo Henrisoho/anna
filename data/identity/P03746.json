@@ -1,0 +1,37 @@
+{
+ "person_id": "P03746",
+ "name": "Alan Sugar",
+ "variants": [
+  "Alan Sugar",
+  "Lord Sugar",
+  "艾伦·休格"
+ ],
+ "org_terms": [
+  "amshold",
+  "owner",
+  "amsprop",
+  "property",
+  "amsair",
+  "host",
+  "bbc",
+  "apprentice",
+  "house",
+  "lords",
+  "lord",
+  "sugar"
+ ],
+ "country": "United Kingdom",
+ "home_city": "",
+ "age": "79",
+ "education": "",
+ "current_role": "Owner, Amshold group (Amsprop property, Amsair); host of BBC's The Apprentice; member of the House of Lords (Lord Sugar)",
+ "source_of_wealth": "Amshold",
+ "industry": "Real Estate",
+ "wikidata_url": "http://www.wikidata.org/entity/Q336520",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Alan_Sugar",
+ "associates": [],
+ "alias_of": "",
+ "alias_ids": [
+  "P04837"
+ ]
+}

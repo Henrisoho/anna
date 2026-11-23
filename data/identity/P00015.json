@@ -1,0 +1,36 @@
+{
+ "person_id": "P00015",
+ "name": "Alice Walton",
+ "variants": [
+  "Alice Louise Walton",
+  "Alice Walton",
+  "爱丽丝·沃尔顿"
+ ],
+ "org_terms": [
+  "walmart",
+  "wmt",
+  "tenpercentowner",
+  "crystal",
+  "bridges",
+  "museum",
+  "alice",
+  "walton",
+  "school",
+  "bentonville",
+  "arkansas"
+ ],
+ "country": "United States",
+ "home_city": "Fort Worth, Texas",
+ "age": "77",
+ "education": "Trinity University (Bachelor of Arts/Science)",
+ "current_role": "Founder and board chair, Crystal Bridges Museum of American Art; founder, Alice L. Walton School of Medicine (Bentonville, Arkansas)",
+ "source_of_wealth": "Walmart",
+ "industry": "fashion & retail",
+ "wikidata_url": "http://www.wikidata.org/entity/Q289571",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Alice_Walton",
+ "associates": [],
+ "alias_of": "",
+ "alias_ids": [
+  "P01486"
+ ]
+}

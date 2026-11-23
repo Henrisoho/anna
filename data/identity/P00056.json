@@ -1,0 +1,37 @@
+{
+ "person_id": "P00056",
+ "name": "Stephen Schwarzman",
+ "variants": [
+  "Stephen A. Schwarzman",
+  "Stephen Schwarzman",
+  "史蒂夫·施瓦茨曼"
+ ],
+ "org_terms": [
+  "legence",
+  "lgn",
+  "tenpercentowner",
+  "jersey",
+  "mike",
+  "subs",
+  "jmke",
+  "corebridge",
+  "financial",
+  "crbg",
+  "medline",
+  "mdln"
+ ],
+ "country": "United States",
+ "home_city": "New York, New York",
+ "age": "79",
+ "education": "Harvard Business School (Master of Business Administration); Yale University (Bachelor of Arts/Science)",
+ "current_role": "Chairman and CEO, Blackstone",
+ "source_of_wealth": "Investments",
+ "industry": "finance & investments",
+ "wikidata_url": "http://www.wikidata.org/entity/Q552465",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Stephen_A._Schwarzman",
+ "associates": [],
+ "alias_of": "",
+ "alias_ids": [
+  "P00346"
+ ]
+}

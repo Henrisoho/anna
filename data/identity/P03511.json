@@ -1,0 +1,29 @@
+{
+ "person_id": "P03511",
+ "name": "John Wilson",
+ "variants": [
+  "John Wilson"
+ ],
+ "org_terms": [
+  "retailing",
+  "rollins",
+  "rol",
+  "rpc",
+  "res",
+  "marine",
+  "products",
+  "mpx"
+ ],
+ "country": "Australia",
+ "home_city": "Melbourne",
+ "age": "88",
+ "education": "",
+ "current_role": "",
+ "source_of_wealth": "Retailing",
+ "industry": "fashion & retail",
+ "wikidata_url": "http://www.wikidata.org/entity/Q130707211",
+ "wikipedia_url": "",
+ "associates": [],
+ "alias_of": "",
+ "alias_ids": []
+}

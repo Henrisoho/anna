@@ -1,0 +1,28 @@
+{
+ "person_id": "P00000",
+ "name": "Elon Musk",
+ "variants": [
+  "Elon Musk",
+  "埃隆·马斯克"
+ ],
+ "org_terms": [
+  "tesla",
+  "spacex",
+  "space",
+  "exploration",
+  "spcx",
+  "cto"
+ ],
+ "country": "United States",
+ "home_city": "Austin, Texas",
+ "age": "55",
+ "education": "University of Pennsylvania (Bachelor of Arts/Science)",
+ "current_role": "CEO, Tesla",
+ "source_of_wealth": "Tesla; SpaceX",
+ "industry": "technology",
+ "wikidata_url": "http://www.wikidata.org/entity/Q317521",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Elon_Musk",
+ "associates": [],
+ "alias_of": "",
+ "alias_ids": []
+}

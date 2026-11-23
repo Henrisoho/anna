@@ -1,0 +1,27 @@
+{
+ "person_id": "P00200",
+ "name": "Ray Dalio",
+ "variants": [
+  "Ray Dalio",
+  "雷伊·达里奥"
+ ],
+ "org_terms": [
+  "hedge",
+  "funds",
+  "cio",
+  "bridgewater",
+  "associates"
+ ],
+ "country": "United States",
+ "home_city": "Greenwich, Connecticut",
+ "age": "77",
+ "education": "Harvard Business School (Master of Business Administration); Long Island University (Bachelor of Arts/Science)",
+ "current_role": "Founder & CIO Mentor, Bridgewater Associates",
+ "source_of_wealth": "Hedge funds",
+ "industry": "finance & investments",
+ "wikidata_url": "http://www.wikidata.org/entity/Q7297378",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Ray_Dalio",
+ "associates": [],
+ "alias_of": "",
+ "alias_ids": []
+}

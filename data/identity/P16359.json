@@ -1,0 +1,32 @@
+{
+ "person_id": "P16359",
+ "name": "Bruxelles Lambert Groupe",
+ "variants": [
+  "Bruxelles Groupe",
+  "Bruxelles Lambert Groupe"
+ ],
+ "org_terms": [
+  "concentrix",
+  "cnxc",
+  "tenpercentowner",
+  "entity",
+  "not",
+  "person",
+  "groupe",
+  "gbl",
+  "brussels",
+  "listed"
+ ],
+ "country": "",
+ "home_city": "",
+ "age": "",
+ "education": "",
+ "current_role": "Entity, not a person: Groupe Bruxelles Lambert (GBL), Brussels-listed investment holding company",
+ "source_of_wealth": "Concentrix Corp (CNXC) - TenPercentOwner",
+ "industry": "",
+ "wikidata_url": "",
+ "wikipedia_url": "",
+ "associates": [],
+ "alias_of": "",
+ "alias_ids": []
+}

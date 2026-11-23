@@ -1,0 +1,27 @@
+{
+ "person_id": "P05766",
+ "name": "Will Wei Cheng",
+ "variants": [
+  "Will Cheng",
+  "Will Wei Cheng"
+ ],
+ "org_terms": [
+  "ride",
+  "hailing",
+  "service",
+  "didi",
+  "chuxing"
+ ],
+ "country": "China",
+ "home_city": "Beijing",
+ "age": "43",
+ "education": "Beijing University of Chemical Technology (Bachelor of Business Administration)",
+ "current_role": "Founder and CEO, Didi Chuxing",
+ "source_of_wealth": "ride-hailing service",
+ "industry": "service",
+ "wikidata_url": "http://www.wikidata.org/entity/Q27244453",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Cheng_Wei",
+ "associates": [],
+ "alias_of": "P05427",
+ "alias_ids": []
+}

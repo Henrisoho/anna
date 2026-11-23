@@ -1,0 +1,32 @@
+{
+ "person_id": "P00009",
+ "name": "Larry Ellison",
+ "variants": [
+  "Larry Ellison",
+  "Lawrence Ellison",
+  "Lawrence J. Ellison",
+  "Lawrence Joseph Ellison",
+  "拉里·埃里森"
+ ],
+ "org_terms": [
+  "oracle",
+  "orcl",
+  "cto"
+ ],
+ "country": "United States",
+ "home_city": "Manalapan, Florida",
+ "age": "82",
+ "education": "University of Chicago (Drop Out); University of Illinois, Urbana-Champaign (Drop Out)",
+ "current_role": "Executive Chairman and Chief Technology Officer, Oracle Corporation",
+ "source_of_wealth": "Oracle",
+ "industry": "technology",
+ "wikidata_url": "http://www.wikidata.org/entity/Q92759",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Larry_Ellison",
+ "associates": [],
+ "alias_of": "",
+ "alias_ids": [
+  "P00046",
+  "P00167",
+  "P00879"
+ ]
+}

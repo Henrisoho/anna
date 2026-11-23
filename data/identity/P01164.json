@@ -1,0 +1,23 @@
+{
+ "person_id": "P01164",
+ "name": "Willy Michel",
+ "variants": [
+  "Willy Michel"
+ ],
+ "org_terms": [
+  "medical",
+  "devices"
+ ],
+ "country": "Switzerland",
+ "home_city": "Burgdorf",
+ "age": "79",
+ "education": "",
+ "current_role": "",
+ "source_of_wealth": "Medical devices",
+ "industry": "healthcare",
+ "wikidata_url": "http://www.wikidata.org/entity/Q2582068",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Willy_Michel",
+ "associates": [],
+ "alias_of": "",
+ "alias_ids": []
+}

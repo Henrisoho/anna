@@ -1,0 +1,27 @@
+{
+ "person_id": "P00014",
+ "name": "Jensen Huang",
+ "variants": [
+  "Jen-Hsun Huang",
+  "Jensen Huang",
+  "黄仁勋"
+ ],
+ "org_terms": [
+  "nvidia",
+  "nvda"
+ ],
+ "country": "United States",
+ "home_city": "Los Altos, California",
+ "age": "63",
+ "education": "Oregon State University (Bachelor of Science in Engineering); Stanford University (Master of Science in Engineering)",
+ "current_role": "Co-founder, President and CEO, NVIDIA",
+ "source_of_wealth": "Nvidia",
+ "industry": "technology",
+ "wikidata_url": "http://www.wikidata.org/entity/Q305177",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Jensen_Huang",
+ "associates": [],
+ "alias_of": "",
+ "alias_ids": [
+  "P00007"
+ ]
+}

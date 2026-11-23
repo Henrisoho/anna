@@ -1,0 +1,30 @@
+{
+ "person_id": "P00148",
+ "name": "Jerry Jones",
+ "variants": [
+  "Jerry Jones",
+  "杰里·琼斯"
+ ],
+ "org_terms": [
+  "dallas",
+  "cowboys",
+  "general",
+  "manager",
+  "owner",
+  "controlling",
+  "shareholder",
+  "comstock"
+ ],
+ "country": "United States",
+ "home_city": "Dallas, Texas",
+ "age": "84",
+ "education": "University of Arkansas (Bachelor of Arts/Science); University of Arkansas (Master of Arts)",
+ "current_role": "Owner, President & General Manager, Dallas Cowboys; controlling shareholder of Comstock Resources",
+ "source_of_wealth": "Dallas Cowboys",
+ "industry": "sports",
+ "wikidata_url": "http://www.wikidata.org/entity/Q1280022",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Jerry_Jones",
+ "associates": [],
+ "alias_of": "",
+ "alias_ids": []
+}

@@ -1,0 +1,29 @@
+{
+ "person_id": "P00125",
+ "name": "David Sun",
+ "variants": [
+  "David Sun",
+  "孙大卫"
+ ],
+ "org_terms": [
+  "computer",
+  "hardware",
+  "coo",
+  "kingston",
+  "fountain",
+  "valley",
+  "california"
+ ],
+ "country": "United States",
+ "home_city": "Irvine, California",
+ "age": "75",
+ "education": "Tatung University (Bachelor of Engineering)",
+ "current_role": "Co-founder and COO, Kingston Technology (Fountain Valley, California)",
+ "source_of_wealth": "Computer hardware",
+ "industry": "technology",
+ "wikidata_url": "http://www.wikidata.org/entity/Q19662627",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/David_Sun_(businessman)",
+ "associates": [],
+ "alias_of": "",
+ "alias_ids": []
+}

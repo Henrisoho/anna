@@ -1,0 +1,31 @@
+{
+ "person_id": "P00384",
+ "name": "Pamela Mars",
+ "variants": [
+  "Pamela Mars",
+  "Pamela Mars-Wright",
+  "帕梅拉·玛斯·赖特"
+ ],
+ "org_terms": [
+  "candy",
+  "pet",
+  "mars",
+  "ambassador",
+  "supervisory",
+  "heineken"
+ ],
+ "country": "United States",
+ "home_city": "Alexandria, Virginia",
+ "age": "66",
+ "education": "Vassar College (Bachelor of Arts/Science)",
+ "current_role": "Mars family ambassador to the Mars Petcare division; supervisory board member, Heineken N.V.",
+ "source_of_wealth": "Candy; pet food",
+ "industry": "food & beverage",
+ "wikidata_url": "http://www.wikidata.org/entity/Q51078187",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Pamela_Mars-Wright",
+ "associates": [],
+ "alias_of": "",
+ "alias_ids": [
+  "P00317"
+ ]
+}

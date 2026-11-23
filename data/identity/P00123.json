@@ -1,0 +1,32 @@
+{
+ "person_id": "P00123",
+ "name": "Vladimir Lisin",
+ "variants": [
+  "Vladimir Lisin",
+  "弗拉基米尔·利辛"
+ ],
+ "org_terms": [
+  "steel",
+  "transport",
+  "majority",
+  "shareholder",
+  "nlmk",
+  "novolipetsk",
+  "owner",
+  "port",
+  "one",
+  "ucl"
+ ],
+ "country": "Russian Federation",
+ "home_city": "Moscow",
+ "age": "70",
+ "education": "Russian Academy of Economics (Doctorate); Siberian Metallurgical Institute (Bachelor of Arts/Science)",
+ "current_role": "Chairman and majority shareholder, NLMK Group (Novolipetsk Steel); owner of Port One (UCL Holding)",
+ "source_of_wealth": "Steel; transport",
+ "industry": "metals & mining",
+ "wikidata_url": "http://www.wikidata.org/entity/Q470975",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Vladimir_Lisin",
+ "associates": [],
+ "alias_of": "",
+ "alias_ids": []
+}

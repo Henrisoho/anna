@@ -1,0 +1,27 @@
+{
+ "person_id": "P00017",
+ "name": "Bill Gates",
+ "variants": [
+  "Bill Gates",
+  "比尔·盖茨"
+ ],
+ "org_terms": [
+  "microsoft",
+  "gates",
+  "foundation",
+  "breakthrough",
+  "terrapower"
+ ],
+ "country": "United States",
+ "home_city": "Medina, Washington",
+ "age": "71",
+ "education": "Harvard University (Drop Out)",
+ "current_role": "Chair, Gates Foundation; founder of Breakthrough Energy and TerraPower; Microsoft co-founder",
+ "source_of_wealth": "Microsoft",
+ "industry": "technology",
+ "wikidata_url": "http://www.wikidata.org/entity/Q5284",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Bill_Gates",
+ "associates": [],
+ "alias_of": "",
+ "alias_ids": []
+}

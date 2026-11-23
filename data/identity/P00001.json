@@ -1,0 +1,25 @@
+{
+ "person_id": "P00001",
+ "name": "Jeff Bezos",
+ "variants": [
+  "Jeff Bezos",
+  "杰夫·贝佐斯"
+ ],
+ "org_terms": [
+  "amazon",
+  "com",
+  "amzn"
+ ],
+ "country": "United States",
+ "home_city": "Miami, Florida",
+ "age": "62",
+ "education": "Princeton University (Bachelor of Arts/Science)",
+ "current_role": "Chairman and Founder, Amazon",
+ "source_of_wealth": "Amazon",
+ "industry": "technology",
+ "wikidata_url": "http://www.wikidata.org/entity/Q312556",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Jeff_Bezos",
+ "associates": [],
+ "alias_of": "",
+ "alias_ids": []
+}

@@ -1,0 +1,36 @@
+{
+ "person_id": "P00923",
+ "name": "Tony Zhang",
+ "variants": [
+  "Tony Zhang",
+  "Zhang Zhidong",
+  "张志东"
+ ],
+ "org_terms": [
+  "tencent",
+  "lifetime",
+  "honorary",
+  "adviser",
+  "dean",
+  "lecturer",
+  "academy",
+  "retired",
+  "cto",
+  "online",
+  "games"
+ ],
+ "country": "China",
+ "home_city": "",
+ "age": "55",
+ "education": "Shenzhen University; South China University of Technology",
+ "current_role": "Tencent co-founder; lifetime honorary adviser to Tencent and honorary dean/lecturer of Tencent Academy (retired as CTO and executive director in 2014)",
+ "source_of_wealth": "Tencent",
+ "industry": "IT, Entertainment",
+ "wikidata_url": "http://www.wikidata.org/entity/Q15934341",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Tony_Zhang",
+ "associates": [],
+ "alias_of": "",
+ "alias_ids": [
+  "P00347"
+ ]
+}

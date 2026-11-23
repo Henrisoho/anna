@@ -1,0 +1,29 @@
+{
+ "person_id": "P00004",
+ "name": "Mark Zuckerberg",
+ "variants": [
+  "Mark Zuckerberg",
+  "马克·扎克伯格"
+ ],
+ "org_terms": [
+  "facebook",
+  "meta",
+  "platforms",
+  "cob",
+  "instagram",
+  "whatsapp",
+  "threads"
+ ],
+ "country": "United States",
+ "home_city": "Palo Alto, California",
+ "age": "42",
+ "education": "Harvard University (Drop Out)",
+ "current_role": "Founder, Chairman and CEO, Meta Platforms (Facebook, Instagram, WhatsApp, Threads)",
+ "source_of_wealth": "Facebook",
+ "industry": "technology",
+ "wikidata_url": "http://www.wikidata.org/entity/Q36215",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Mark_Zuckerberg",
+ "associates": [],
+ "alias_of": "",
+ "alias_ids": []
+}

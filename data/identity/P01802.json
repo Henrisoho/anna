@@ -1,0 +1,37 @@
+{
+ "person_id": "P01802",
+ "name": "Arkady Volozh",
+ "variants": [
+  "Arkady Volozh",
+  "Arkady Yurievich Volozh",
+  "阿卡迪·沃洛兹"
+ ],
+ "org_terms": [
+  "search",
+  "engine",
+  "nebius",
+  "nbis",
+  "nasdaq",
+  "amsterdam",
+  "based",
+  "cloud",
+  "neocloud",
+  "yandex",
+  "taxi",
+  "valued"
+ ],
+ "country": "Israel",
+ "home_city": "Tel Aviv",
+ "age": "62",
+ "education": "Gubkin Russian State University of Oil and Gas (Master of Science)",
+ "current_role": "Founder and CEO, Nebius Group N.V. (Nasdaq: NBIS), Amsterdam-based AI cloud/neocloud company",
+ "source_of_wealth": "Search engine",
+ "industry": "technology",
+ "wikidata_url": "http://www.wikidata.org/entity/Q4123823",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Arkady_Volozh",
+ "associates": [],
+ "alias_of": "",
+ "alias_ids": [
+  "P20195"
+ ]
+}

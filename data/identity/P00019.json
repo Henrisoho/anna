@@ -1,0 +1,31 @@
+{
+ "person_id": "P00019",
+ "name": "Bernard Arnault",
+ "variants": [
+  "Bernard Arnault",
+  "伯纳德·阿诺特"
+ ],
+ "org_terms": [
+  "lvmh",
+  "louis",
+  "vuitton",
+  "moet",
+  "hennessy",
+  "christian",
+  "dior",
+  "controls",
+  "agache"
+ ],
+ "country": "France",
+ "home_city": "Paris",
+ "age": "77",
+ "education": "Ecole Polytechnique de Paris (Bachelor of Arts/Science)",
+ "current_role": "Chairman & CEO, LVMH Moët Hennessy Louis Vuitton; chairman, Christian Dior SE; controls holding company Agache",
+ "source_of_wealth": "LVMH",
+ "industry": "fashion & retail",
+ "wikidata_url": "http://www.wikidata.org/entity/Q32055",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Bernard_Arnault",
+ "associates": [],
+ "alias_of": "",
+ "alias_ids": []
+}

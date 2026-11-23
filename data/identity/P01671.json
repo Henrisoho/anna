@@ -1,0 +1,31 @@
+{
+ "person_id": "P01671",
+ "name": "J.B. Pritzker",
+ "variants": [
+  "J.B Pritzker",
+  "J.B. Pritzker",
+  "JB Pritzker"
+ ],
+ "org_terms": [
+  "hotels",
+  "governor",
+  "illinois",
+  "elected",
+  "third",
+  "term"
+ ],
+ "country": "United States",
+ "home_city": "Springfield, Illinois",
+ "age": "61",
+ "education": "Duke University (Bachelor of Arts/Science); Northwestern University (Doctor of Jurisprudence)",
+ "current_role": "Governor of Illinois (re-elected to a third term on Nov 3, 2026)",
+ "source_of_wealth": "Hotels; investments",
+ "industry": "finance & investments",
+ "wikidata_url": "http://www.wikidata.org/entity/Q6103950",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/JB_Pritzker",
+ "associates": [],
+ "alias_of": "",
+ "alias_ids": [
+  "P01843"
+ ]
+}
