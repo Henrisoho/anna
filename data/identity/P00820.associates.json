@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Peter Thomson",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/David_Thomson,_3rd_Baron_Thomson_of_Fleet"
+ },
+ {
+  "name": "Kelly Rowan",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/David_Thomson,_3rd_Baron_Thomson_of_Fleet"
+ },
+ {
+  "name": "Kenneth Thomson",
+  "relation": "family_public_figure",
+  "source_url": "https://www.theglobeandmail.com/life/beloved-matriarch-of-the-thomson-family/article35197589/"
+ }
+]

@@ -1,4 +1,12 @@
 [
- {"name": "Justin Ishbia", "relation": "family_public_figure", "source_url": "https://www.aol.com/justin-ishbia-co-owner-phoenix-191714920.html"},
- {"name": "Kristen Ishbia", "relation": "spouse_or_partner", "source_url": "https://www.aol.com/justin-ishbia-co-owner-phoenix-191714920.html"}
+ {
+  "name": "Justin Ishbia",
+  "relation": "family_public_figure",
+  "source_url": "https://www.aol.com/justin-ishbia-co-owner-phoenix-191714920.html"
+ },
+ {
+  "name": "Emily Ishbia",
+  "relation": "spouse_or_partner",
+  "source_url": "https://web.archive.org/web/20230120193354/https://www.sportskeeda.com/basketball/who-mat-ishbia-s-wife-emily-ishbia-all-need-know"
+ }
 ]
