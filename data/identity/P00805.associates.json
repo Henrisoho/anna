@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Jeff Blau",
+  "relation": "business_partner",
+  "source_url": "https://news.umich.edu/stephen-ross-jeff-blau-give-6m-to-launch-diversity-initiatives-at-michigan-ross"
+ },
+ {
+  "name": "Dan Doctoroff",
+  "relation": "close_friend",
+  "source_url": "https://therealdeal.com/issues_articles/the-closing-8/"
+ },
+ {
+  "name": "Kara Ross",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.youtube.com/watch?v=Y69r5kNzrnQ"
+ }
+]
