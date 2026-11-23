@@ -1,0 +1,12 @@
+[
+ {
+  "name": "Sue Ann Hamm",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.cnbc.com/2013/03/22/will-the-hamms-divorce-pressure-continentals-stock.html"
+ },
+ {
+  "name": "David Boren",
+  "relation": "close_friend",
+  "source_url": "https://www.youtube.com/watch?v=ghVIvYU8Qc0"
+ }
+]

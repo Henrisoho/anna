@@ -1,4 +1,17 @@
 [
-{"name": "Nancy Kinder", "relation": "spouse_or_partner", "source_url": "https://www.givingpledge.org/?p=223"},
-{"name": "Steve Kean", "relation": "business_partner", "source_url": "https://www.youtube.com/watch?v=m5nQivdLGJc"}
+ {
+  "name": "Nancy Kinder",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.givingpledge.org/?p=223"
+ },
+ {
+  "name": "Steve Kean",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=m5nQivdLGJc"
+ },
+ {
+  "name": "Bill Morgan",
+  "relation": "cofounder",
+  "source_url": "https://fortune.com/2014/08/11/rich-kinder-morgan-energy/"
+ }
 ]

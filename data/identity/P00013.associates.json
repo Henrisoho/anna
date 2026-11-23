@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Rob Walton",
+  "relation": "family_public_figure",
+  "source_url": "https://www.youtube.com/watch?v=te9A_AEh-_4"
+ },
+ {
+  "name": "Alice Walton",
+  "relation": "family_public_figure",
+  "source_url": "https://www.Wikipedia.com/wiki/Alice_Walton"
+ },
+ {
+  "name": "Steuart Walton",
+  "relation": "family_public_figure",
+  "source_url": "https://www.youtube.com/watch?v=OTQbF1goL9g"
+ }
+]

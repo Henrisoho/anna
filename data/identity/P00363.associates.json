@@ -1,0 +1,27 @@
+[
+ {
+  "name": "Marjorie Harris",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.bloomberg.com/billionaires/profiles/joshua-j-harris"
+ },
+ {
+  "name": "David Blitzer",
+  "relation": "business_partner",
+  "source_url": "https://www.bloomberg.com/news/articles/2017-09-25/76ers-owners-harris-blitzer-get-ready-to-expand-sports-empire"
+ },
+ {
+  "name": "Steve Parish",
+  "relation": "business_partner",
+  "source_url": "https://www.cityam.com/who-owns-crystal-palace-now-how-much-did-john-textor-josh-harris-and-david-blitzer-and-his-co-owners-pay/"
+ },
+ {
+  "name": "Leon Black",
+  "relation": "cofounder",
+  "source_url": "https://www.Wikipedia.org/wiki/26North"
+ },
+ {
+  "name": "Marc Rowan",
+  "relation": "cofounder",
+  "source_url": "https://www.Wikipedia.org/wiki/26North"
+ }
+]
