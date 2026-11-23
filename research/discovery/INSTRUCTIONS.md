@@ -1,0 +1,75 @@
+# Source discovery lane instructions (Stage 1, pass 2)
+
+You find EVERY public source where a person speaks or is spoken about at length, so a later stage can transcribe
+them and learn what the person personally cares about (sports, games, causes, collections, places, hobbies, side
+bets). You only find and list sources. Do not summarize the person, do not contact anyone.
+
+## Files
+- Your lane: `research/discovery/lanes/lane_<NNN>.txt` (one person_id per line).
+- Per person, read:
+  - `data/identity/<person_id>.json`: identity card (name, variants, org terms, role, city, education)
+  - `data/sources/<person_id>.jsonl`: what the free screen already found (podcast episodes and YouTube). Do not
+    re-list these URLs. Do check whether items marked `"role": "mention"` are really appearances, and record
+    corrections (see `verify` below).
+- Write, per person:
+  - `data/sources/<person_id>.agent.jsonl`: one JSON line per new source (append as you go, so work survives)
+  - `data/identity/<person_id>.associates.json`: known associates (see below)
+- Resumable: if `<person_id>.agent.jsonl` already ends with a `{"done": true}` line, skip that person.
+- Temp files only in `research/tmp/disc_<NNN>/`. Never write anywhere else.
+
+## Tools
+- Web search: load with ToolSearch (`select:WebSearch`), `mode: "standard"`. If it reports a limit, wait 60s, retry
+  once, then continue with the free tools below.
+- YouTube: `python3 -m dealmatch.yt '"<Name>" keynote' '"<Name>" fireside chat' ...` (run from /home/user/anna).
+  Free and unlimited: use it a lot, with many different queries.
+- Pages: `curl -sL --max-time 20 <url>` (strip HTML with python3). WebFetch if available.
+- Foundations: `curl -s "https://projects.propublica.org/nonprofits/api/v2/search.json?q=<name>"` (US 990s).
+- Wikipedia: `https://en.wikipedia.org/w/index.php?title=<Title>&action=raw` for links to interviews, books, teams.
+
+## What to look for (cover every category, note when a category has nothing)
+1. Podcasts where they are a GUEST (search "<name> podcast", "<name> episode", show sites, Spotify and Apple pages)
+2. Video: interviews, panels, fireside chats, conference channels (Code, DealBook, Milken, Davos, SALT, Web Summit,
+   Sun Valley coverage, TED), university and alumni channels, award and commencement speeches, C-SPAN
+3. Written interviews and profiles: magazines, newspapers, trade press, alumni magazines, home-city local press,
+   lifestyle pieces (Q&As about hobbies, "how I spend my weekend", "what I'm reading", "my first car" columns)
+4. Their own writing: books, op-eds, blogs, Substack, newsletters, shareholder letters, foundation letters
+5. Social: their verified X / LinkedIn / Instagram / YouTube / Substack accounts (account URL only, one line each)
+6. Earnings calls and investor days where they speak (one line per call is enough, latest 4)
+7. Philanthropy: foundation 990s, named gifts, museum or school boards, team and club affiliations
+8. Ownership signals: sports teams, vineyards, studios, clubs, collections, race horses, yachts in public reporting
+9. Second-degree: interviews or talks by co-founders, business partners, spouse or partner, public family members,
+   close friends, biographers, WHERE THEY TALK ABOUT THIS PERSON or things they do together
+10. Non-English sources in the person's home language (search in that language and script)
+
+Search with varied angles: name + hobby words (golf, tennis, sailing, fishing, wine, art, cars, racing, chess,
+poker, guitar, horses, football club, marathon, hunting, skiing), name + "interview", + "podcast", + "Q&A",
++ "profile", + "keynote", + "commencement", + "fireside", + "favorite", + "passion", + "weekend", + "collection".
+Budget per person: about 15 web searches plus as many YouTube helper queries as useful. Aim for breadth.
+
+## Identity first
+Check every source against the identity card: same company, role, city, or education. A wrong person is worse than
+nothing. Common names need an org term or a clearly matching context. If you cannot tell, mark `"low"`.
+
+## Output line per source (`<person_id>.agent.jsonl`)
+{"person_id": "...", "type": "podcast_episode|video|talk|article_interview|profile|op_ed|book|newsletter|social_account|
+ earnings_call|filing|philanthropy|ownership|second_degree", "url": "...", "title": "...", "outlet": "...",
+ "date": "YYYY-MM-DD or YYYY or empty", "language": "en|...", "length_sec": 0, "role": "appearance|own_writing|about|
+ second_degree", "speaker": "<who speaks, if second_degree>", "identity_confidence": "high|medium|low",
+ "identity_reason": "<short: which card detail matched>", "topics_hint": "<personal topics visible from title or
+ snippet, e.g. 'tennis, wine'; empty if only business>", "found_by": "agent"}
+
+Corrections to screen items (optional): {"verify": "<url from sources.jsonl>", "role": "appearance|mention",
+"identity_confidence": "high|medium|low|wrong_person"}
+
+When a person is finished append: {"done": true, "categories_empty": ["..."], "notes": "<short>"}
+
+## Associates file (`<person_id>.associates.json`)
+[{"name": "...", "relation": "cofounder|business_partner|spouse_or_partner|family_public_figure|family_office|
+ foundation_head|biographer|close_friend", "source_url": "..."}]
+Only public figures and roles reported in public sources. No children who are not themselves public figures.
+
+## Hard rules
+- Public sources only. No leaked data, people-search sites, data brokers, home addresses, phone numbers.
+- Do not list private social accounts of family members. Second-degree means public interviews and talks.
+- Never make up a URL. Every line must be a URL you saw in a result or fetched.
+- No em dashes in anything you write.

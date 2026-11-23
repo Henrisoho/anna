@@ -1,0 +1,26 @@
+# Interest Profile Builder and Deal Matcher config
+paths:
+  outreach: data/uhnw_outreach.csv
+  identity_dir: data/identity
+  sources_dir: data/sources
+  raw_cache: /home/user/datasets/discover/raw
+  run_log: data/run_log.jsonl
+
+caps:
+  sources_found_per_person: 200      # discovery keeps everything up to this
+  sources_fetched_per_person: 15
+  audio_hours_per_person: 3
+priority_ids: []                      # person_ids that get 3x caps
+
+screen:                               # pass 1, free endpoints, runs on everyone
+  workers: 4
+  itunes_limit: 200
+  min_video_seconds: 180              # shorter clips count as clips, not appearances
+
+skip_if_notes_match: "sanction|deceased|died|identity (doubt|uncertain)|not the same person"
+do_not_use_tags: [health, children, home_location, religion, politics, legal, marital]
+
+models:
+  discovery_agent: haiku              # cheap Claude agent for the deep source sweep
+  extraction: featherless             # needs FEATHERLESS_API_KEY
+  synthesis: claude
