@@ -2,21 +2,6 @@
  {
   "name": "Priscilla Chan",
   "relation": "spouse_or_partner",
-  "source_url": "https://www.youtube.com/watch?v=E-OpiAAjOy0"
- },
- {
-  "name": "Dustin Moskovitz",
-  "relation": "cofounder",
   "source_url": "https://en.wikipedia.org/wiki/Mark_Zuckerberg"
- },
- {
-  "name": "Eduardo Saverin",
-  "relation": "cofounder",
-  "source_url": "https://en.wikipedia.org/wiki/Mark_Zuckerberg"
- },
- {
-  "name": "Yuri Milner",
-  "relation": "business_partner",
-  "source_url": "https://www.newsweek.com/mark-zuckerberg-joins-100-million-initiative-send-tiny-space-probes-explore-447513"
  }
 ]
