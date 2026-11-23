@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Jonathan Kraft",
+  "relation": "family_public_figure",
+  "source_url": "https://www.patriots.com/team/front-office-roster/jonathan-kraft"
+ },
+ {
+  "name": "Myra Kraft",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.insidephilanthropy.com/k-grants/tag/Northeast"
+ },
+ {
+  "name": "Bill Belichick",
+  "relation": "business_partner",
+  "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/robert-kraft-says-his-best-move-as-owner-was-trading-for-bill-belichick"
+ }
+]

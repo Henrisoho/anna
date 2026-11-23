@@ -14,7 +14,9 @@ bets). You only find and list sources. Do not summarize the person, do not conta
 - Write, per person:
   - `data/sources/<person_id>.agent.jsonl`: one JSON line per new source (append as you go, so work survives)
   - `data/identity/<person_id>.associates.json`: known associates (see below)
-- Resumable: if `<person_id>.agent.jsonl` already ends with a `{"done": true}` line, skip that person.
+- Resumable: if `<person_id>.agent.jsonl` has a `{"done": true}` line with an EMPTY `categories_empty` list, skip
+  that person. If its `categories_empty` is not empty, do a TOP-UP pass: search only those categories (do not
+  re-list URLs already in the file), then append a new done line.
 - Temp files only in `research/tmp/disc_<NNN>/`. Never write anywhere else.
 
 ## Tools
@@ -44,7 +46,14 @@ bets). You only find and list sources. Do not summarize the person, do not conta
 Search with varied angles: name + hobby words (golf, tennis, sailing, fishing, wine, art, cars, racing, chess,
 poker, guitar, horses, football club, marathon, hunting, skiing), name + "interview", + "podcast", + "Q&A",
 + "profile", + "keynote", + "commencement", + "fireside", + "favorite", + "passion", + "weekend", + "collection".
-Budget per person: about 15 web searches plus as many YouTube helper queries as useful. Aim for breadth.
+## Minimum work per person (do not skip; depth matters more than speed)
+- At least 15 web searches, one or more per category 1 to 10 above, plus 4 hobby-angle searches.
+- At least 10 YouTube helper queries (one call can take several queries).
+- Fetch the Wikipedia raw page and scan its references and external links for interviews, books, teams, boards.
+- ProPublica search for their foundation (US people), and the foundation's own site.
+- Social: search "<name> X account", "<name> LinkedIn", "<name> Instagram"; list only verified or clearly official ones.
+- Second-degree: for the top 2 associates (spouse, cofounder), search "<associate> interview <person surname>".
+- A category goes in `categories_empty` only after you searched it and found nothing. Say in `notes` what you tried.
 
 ## Identity first
 Check every source against the identity card: same company, role, city, or education. A wrong person is worse than

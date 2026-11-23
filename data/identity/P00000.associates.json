@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Kimbal Musk",
+  "relation": "family_public_figure",
+  "source_url": "https://cleantechnica.com/2014/01/14/hilarious-fascinating-interview-elon-musk-brother-kimbal-musk-video/?amp=1"
+ },
+ {
+  "name": "Grimes",
+  "relation": "spouse_or_partner",
+  "source_url": "https://fortune.com/2023/09/12/elon-musk-biography-video-games-polytopia-life-lessons/"
+ },
+ {
+  "name": "Ashlee Vance",
+  "relation": "biographer",
+  "source_url": "https://fortune.com/2023/09/12/elon-musk-biography-video-games-polytopia-life-lessons/"
+ }
+]

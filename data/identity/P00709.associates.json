@@ -1,0 +1,22 @@
+[
+ {
+  "name": "David S. Pottruck",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Charles_R._Schwab"
+ },
+ {
+  "name": "Carrie Schwab-Pomerantz",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Charles_R._Schwab"
+ },
+ {
+  "name": "Katie Schwab Paige",
+  "relation": "foundation_head",
+  "source_url": "https://projects.propublica.org/nonprofits/organizations/943374170"
+ },
+ {
+  "name": "Christopher Nelson",
+  "relation": "foundation_head",
+  "source_url": "https://projects.propublica.org/nonprofits/organizations/943374170"
+ }
+]

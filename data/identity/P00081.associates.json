@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Wendy Schmidt",
+  "relation": "spouse_or_partner",
+  "source_url": "https://philanthropynewsdigest.org/news/uc-berkeley-receives-12.6-million-from-eric-and-wendy-schmidt"
+ },
+ {
+  "name": "Jared Cohen",
+  "relation": "business_partner",
+  "source_url": "http://www.foreignaffairs.com/articles/66781/eric-schmidt-and-jared-cohen/the-digital-disruption"
+ },
+ {
+  "name": "Henry Kissinger",
+  "relation": "business_partner",
+  "source_url": "https://www.nytimes.com/2021/11/21/books/review/the-age-of-ai-henry-kissinger-eric-schmidt-daniel-huttenlocher.html"
+ },
+ {
+  "name": "Daniel Huttenlocher",
+  "relation": "business_partner",
+  "source_url": "https://www.nytimes.com/2021/11/21/books/review/the-age-of-ai-henry-kissinger-eric-schmidt-daniel-huttenlocher.html"
+ }
+]

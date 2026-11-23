@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Sergey Brin",
+  "relation": "cofounder",
+  "source_url": "https://www.youtube.com/watch?v=x2WDVG0dvnE"
+ },
+ {
+  "name": "Lucinda Southworth",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Larry_Page"
+ },
+ {
+  "name": "Carl Victor Page",
+  "relation": "family_office",
+  "source_url": "https://projects.propublica.org/nonprofits/api/v2/search.json?q=carl%20victor%20page"
+ }
+]

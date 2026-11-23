@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Melani Walton",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Rob_Walton"
+ },
+ {
+  "name": "Carrie Walton Penner",
+  "relation": "family_public_figure",
+  "source_url": "https://www.youtube.com/watch?v=wRxSt3Ob5PQ"
+ },
+ {
+  "name": "Greg Penner",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=LgCSyk5LyLs"
+ },
+ {
+  "name": "Sam Walton",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Rob_Walton"
+ }
+]

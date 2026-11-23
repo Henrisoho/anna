@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Connie Ballmer",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.cbsnews.com/news/how-steve-and-connie-ballmer-give-away-billions-60-minutes"
+ },
+ {
+  "name": "Bill Gates",
+  "relation": "cofounder",
+  "source_url": "https://www.youtube.com/watch?v=ncjM7mY4LvE"
+ },
+ {
+  "name": "Satya Nadella",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=ncjM7mY4LvE"
+ }
+]

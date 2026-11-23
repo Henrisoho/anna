@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Gene Jones",
+  "relation": "spouse_or_partner",
+  "source_url": "https://news.uark.edu/articles/26363/jones-family-makes-1065-million-gift-to-razorback-athletics"
+ },
+ {
+  "name": "Stephen Jones",
+  "relation": "family_public_figure",
+  "source_url": "https://news.uark.edu/articles/26363/jones-family-makes-1065-million-gift-to-razorback-athletics"
+ },
+ {
+  "name": "Jay Allison",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=NvxN-WJrKx4"
+ }
+]

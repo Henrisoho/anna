@@ -13,6 +13,12 @@ from dealmatch.common import CFG, people, path, norm, log, skip_reason
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36",
       "Accept-Language": "en-US,en;q=0.9"}
 S = CFG["screen"]
+try:
+    WD = json.load(open("/home/user/datasets/enrich/wd_props.json"))
+except OSError:
+    WD = {}
+SOCIAL = {"x": "https://x.com/{}", "linkedin": "https://www.linkedin.com/in/{}/", "insta": "https://www.instagram.com/{}/",
+          "fb": "https://www.facebook.com/{}", "website": "{}"}
 
 
 def get(url, tries=4):
@@ -159,6 +165,13 @@ def screen(r):
                           "views": v["views"], "language": "", "name_in_title": bool(judge(card, v["title"])),
                           "role": appearance(card, v["title"], v["snippet"], v["channel"]),
                           "identity_confidence": conf, "found_by": "youtube_search"})
+    qid = (card.get("wikidata_url") or "").rsplit("/", 1)[-1]
+    for kind, fmt in SOCIAL.items():
+        for v in WD.get(qid, {}).get(kind, [])[:2]:
+            items.append({"person_id": pid, "type": "social_account" if kind != "website" else "own_site",
+                          "url": fmt.format(v), "title": f"{kind} (Wikidata)", "outlet": kind, "date": "", "length_sec": 0,
+                          "language": "", "name_in_title": True, "role": "own_writing", "identity_confidence": "high",
+                          "found_by": "wikidata"})
     with open(os.path.join(path("sources_dir"), pid + ".jsonl"), "w") as f:
         for it in items:
             f.write(json.dumps(it, ensure_ascii=False) + "\n")

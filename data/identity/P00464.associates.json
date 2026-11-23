@@ -1,0 +1,27 @@
+[
+ {
+  "name": "Leslie Malone",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.insidephilanthropy.com/glitzy-giving/tag/John+Malone"
+ },
+ {
+  "name": "Evan Malone",
+  "relation": "family_public_figure",
+  "source_url": "https://www.insidephilanthropy.com/glitzy-giving/tag/John+Malone"
+ },
+ {
+  "name": "Greg Maffei",
+  "relation": "business_partner",
+  "source_url": "https://sports.yahoo.com/liberty-braves-spinoff-sets-stage-050100805.html?src=rss"
+ },
+ {
+  "name": "Rupert Murdoch",
+  "relation": "close_friend",
+  "source_url": "https://dc.fortune.com/2025/09/20/john-malone-long-friendship-rupert-murdoch-book-excerpt-born-wired"
+ },
+ {
+  "name": "Bob Magness",
+  "relation": "business_partner",
+  "source_url": "https://landreport.com/john-malone-born-to-be-wired-excerpt"
+ }
+]
