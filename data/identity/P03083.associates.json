@@ -1,0 +1,27 @@
+[
+ {
+  "name": "Peter Guber",
+  "relation": "business_partner",
+  "source_url": "https://www.hollywoodreporter.com/news/warriors-owner-peter-guber-talks-804395"
+ },
+ {
+  "name": "Nicole Curran",
+  "relation": "spouse_or_partner",
+  "source_url": "https://spiritsjournal.klwines.com/klwinescom-spirits-blog/2015/2/17/d2d-interview-nicole-curran.html"
+ },
+ {
+  "name": "Laurie Kraus Lacob",
+  "relation": "spouse_or_partner",
+  "source_url": "https://medicalgiving.stanford.edu/why-giving-matters/timeless-values-selfless-examples.html"
+ },
+ {
+  "name": "Kirk Lacob",
+  "relation": "family_public_figure",
+  "source_url": "https://dubnationhq.com/p/warriors-co-chief-kirk-lacob-talks"
+ },
+ {
+  "name": "Kent Lacob",
+  "relation": "family_public_figure",
+  "source_url": "https://www.youtube.com/watch?v=qcdxbitdj2Q"
+ }
+]
