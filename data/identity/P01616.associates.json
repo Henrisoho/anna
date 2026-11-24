@@ -1,0 +1,27 @@
+[
+ {
+  "name": "Alice Rogoff",
+  "relation": "spouse_or_partner",
+  "source_url": "https://alaskapublic.org/2014/05/13/the-billionaire-behind-alice-rogoff/"
+ },
+ {
+  "name": "William E. Conway Jr.",
+  "relation": "cofounder",
+  "source_url": "https://ir.carlyle.com/board-directors/william-e-conway-jr"
+ },
+ {
+  "name": "Daniel A. D'Aniello",
+  "relation": "cofounder",
+  "source_url": "https://www.bloomberg.com/features/2018-carlyle-group-glenn-youngkin-kewsong-lee-interview/"
+ },
+ {
+  "name": "Harvey Schwartz",
+  "relation": "business_partner",
+  "source_url": "https://www.troweprice.com/en/insights/the-long-view-carlyle"
+ },
+ {
+  "name": "Cal Ripken Jr.",
+  "relation": "business_partner",
+  "source_url": "https://www.bloomberg.com/news/audio/2024-11-14/the-david-rubenstein-show-cal-ripken-jr-podcast"
+ }
+]

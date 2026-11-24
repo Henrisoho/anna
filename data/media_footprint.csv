@@ -1,21 +1,25 @@
 person_id,name,media_footprint,podcast_appearances,video_appearances,appearances_high_conf,podcast_mentions,video_mentions,clips,has_wikipedia,agent_sources,agent_appearances,agent_topic_hints,agent_done,name_ambiguous,skip,podcast_search_done
+P01616,David Rubenstein,70.1,0,30,12,0,1,0,True,206,182,136,True,False,,False
 P00942,Mark Cuban,67.6,0,23,7,0,9,2,True,159,145,88,False,False,,False
 P00081,Eric Schmidt,67.3,33,8,25,50,10,0,True,139,103,91,False,False,,True
+P00131,Jack Ma,65.0,20,9,29,63,28,0,True,109,61,88,True,False,,True
 P00505,Eike Batista,64.8,0,25,16,0,6,2,True,114,99,24,False,False,,False
 P00082,Peter Thiel,64.5,12,16,9,43,16,1,True,100,87,9,False,False,,True
 P00039,Aliko Dangote,62.8,16,8,24,66,16,7,True,62,45,30,True,False,,True
+P00373,Brian Chesky,62.5,0,11,9,0,15,1,True,116,84,26,True,False,,False
+P03439,Mario Gabelli,62.5,0,30,30,0,0,1,True,90,62,58,True,False,,False
 P00006,Michael Dell,62.4,27,11,38,49,15,2,True,41,29,38,True,False,,True
 P00053,Masayoshi Son,60.8,15,7,14,68,9,4,True,71,42,18,False,False,,True
 P00079,Melinda French Gates,60.8,36,19,25,57,8,3,True,33,19,33,True,False,,True
+P04916,Qasar Younis,60.8,0,29,25,0,0,1,True,68,51,57,True,False,,False
+P00208,Marc Andreessen,60.7,0,23,13,0,4,2,True,78,62,39,True,False,,False
 P00592,Jack Dangermond,60.7,0,16,11,0,9,5,True,89,65,67,True,False,,False
 P00808,Ali Ghodsi,60.7,0,14,13,0,6,0,True,80,66,13,True,False,,False
 P00037,Ken Griffin,60.6,22,19,28,62,9,4,True,51,22,51,True,False,,True
 P00119,Phil Knight,60.6,25,9,34,56,11,6,True,47,17,34,True,False,,True
 P00028,Gautam Adani,60.5,10,12,22,67,11,10,True,55,28,26,True,False,,True
-P00131,Jack Ma,60.2,0,9,9,0,28,0,True,109,61,88,True,False,,False
 P00003,Sergey Brin,59.9,15,8,20,72,18,5,True,40,25,38,True,False,,True
-P00373,Brian Chesky,59.7,0,11,9,0,15,1,True,76,60,18,True,False,,False
-P01688,Reed Hastings,59.7,0,22,18,0,4,3,True,90,50,72,False,False,,False
+P01688,Reed Hastings,59.8,0,22,18,0,4,3,True,98,51,79,True,False,,False
 P00020,Changpeng Zhao,59.6,12,5,15,64,20,7,True,37,30,35,True,False,,True
 P00014,Jensen Huang,59.3,8,2,9,88,23,11,True,41,26,37,True,False,,True
 P00017,Bill Gates,58.8,23,0,23,49,0,0,True,34,25,22,True,False,,True
@@ -28,7 +32,6 @@ P00863,Stéphane Bancel,57.5,0,10,8,0,15,2,True,51,49,31,True,False,,False
 P00019,Bernard Arnault,57.4,22,8,17,66,19,2,True,25,11,25,True,False,,True
 P00200,Ray Dalio,57.3,0,20,9,0,10,1,True,50,41,24,True,False,,False
 P00010,Steve Ballmer,57.2,4,4,8,50,4,11,True,39,32,33,True,False,,True
-P00208,Marc Andreessen,57.2,0,23,13,0,4,2,True,40,37,6,False,False,,False
 P00331,Arthur Blank,57.2,0,8,7,0,8,3,True,81,49,78,True,False,,False
 P00455,Hamdi Ulukaya,57.2,0,7,5,0,14,6,True,68,49,20,False,False,,False
 P00027,Zhang Yiming,57.0,9,5,11,36,16,2,True,38,28,32,False,False,,True
@@ -37,6 +40,8 @@ P00731,Paul Tudor Jones II,56.9,0,13,13,0,11,0,True,67,39,64,True,False,,False
 P00464,John C. Malone,56.5,0,17,12,0,5,7,True,88,37,83,True,False,,False
 P00148,Jerry Jones,56.4,0,12,11,0,4,4,True,70,40,49,True,False,,False
 P00001,Jeff Bezos,56.3,6,13,16,50,14,7,True,25,14,17,True,False,,True
+P04581,Jeffrey Gundlach,56.3,0,15,14,0,4,3,True,49,36,31,True,False,,False
+P00195,Harold Hamm,56.0,0,8,8,0,12,10,True,74,39,52,True,False,,False
 P00667,Marc Benioff,56.0,0,16,16,0,7,2,True,65,31,26,True,False,,False
 P00893,Michael Moritz,55.5,0,13,11,0,7,3,True,48,34,38,True,False,,False
 P00798,Jack Dorsey,55.3,0,7,6,0,15,4,True,57,38,27,False,False,,False
@@ -68,14 +73,15 @@ P01248,Ratmir Timashev,53.1,0,13,12,0,5,4,True,54,23,24,True,False,,False
 P00847,Jayshree Ullal,53.0,0,15,14,0,6,0,True,27,21,14,True,False,,False
 P00360,Brad Jacobs,52.8,0,13,11,0,3,5,True,47,23,16,True,False,,False
 P00261,Ralph Lauren,52.6,0,12,12,0,21,5,True,27,16,26,True,False,,False
+P00811,Cliff Obrecht,52.3,0,10,10,0,4,5,True,39,23,21,True,False,,False
 P00484,Tilman J. Fertitta,52.2,0,6,6,0,6,7,True,46,27,46,True,False,,False
 P00665,Dustin Moskovitz,52.0,0,8,6,0,18,3,True,42,23,41,True,False,,False
-P00811,Cliff Obrecht,51.8,0,8,8,0,6,5,True,39,23,21,True,False,,False
 P01035,Hank Meijer,51.6,0,11,11,0,6,8,True,23,18,16,True,False,,False
+P00016,Carlos Slim Helu,51.4,0,3,3,20,12,4,True,84,20,61,True,False,,True
 P00253,Uday Kotak,51.4,0,10,10,0,10,12,True,31,17,31,True,False,,False
 P01209,George Lucas,51.4,0,11,6,0,11,4,True,35,21,32,True,False,,False
 P03548,Michael Ashcroft,51.4,0,6,6,0,0,0,True,48,27,48,True,False,,False
-P00195,Harold Hamm,51.3,0,8,8,0,12,10,True,43,19,43,True,False,,False
+P00356,David Reuben,51.3,0,26,26,0,6,5,False,0,0,0,False,False,,False
 P00012,Rob Walton,51.2,7,4,11,27,5,4,True,18,11,17,True,False,,True
 P00442,Roger Penske,50.8,0,10,10,0,18,7,True,30,13,29,False,False,,False
 P00029,Jeff Yass,50.7,13,6,9,16,5,1,True,26,10,23,True,False,,True
@@ -83,7 +89,7 @@ P00205,Jan Koum,50.6,0,9,9,0,13,5,True,49,16,34,True,False,,False
 P00181,Wang Chuanfu,50.2,0,6,6,0,10,4,True,45,22,45,True,False,,False
 P00783,Rinat Akhmetov,50.1,0,10,6,0,8,8,True,22,17,22,True,False,,False
 P00250,Laurene Powell Jobs,50.0,0,11,9,0,2,6,True,28,16,19,True,False,,False
-P00016,Carlos Slim Helu,49.9,0,3,3,20,12,4,True,50,15,34,True,False,,True
+P00136,Gina Rinehart,49.8,3,5,5,84,19,9,True,0,0,0,False,False,,True
 P00374,Steven A. Cohen,49.8,0,11,10,0,7,5,True,22,13,22,True,False,,False
 P00376,George Kurtz,49.8,0,4,4,0,16,2,True,33,19,33,True,False,,False
 P00015,Alice Walton,49.4,5,1,6,25,14,5,True,17,7,17,True,False,,True
@@ -103,9 +109,6 @@ P01271,Scott Cook,47.1,0,10,8,0,4,4,True,17,9,17,True,False,,False
 P06824,Chamath Palihapitiya,47.0,0,23,8,0,5,1,True,0,0,0,False,False,,False
 P15441,Chandra Shekhar Ghosh,46.9,0,11,11,0,22,3,True,0,0,0,False,False,,False
 P01037,Miguel Krigsner,46.6,0,12,7,0,11,6,True,20,5,14,True,False,,False
-P04916,Qasar Younis,46.6,0,14,11,0,15,1,True,0,0,0,False,False,,False
-P01616,David Rubenstein,46.5,0,24,6,0,7,0,True,0,0,0,False,False,,False
-P03439,Mario Gabelli,46.5,0,11,11,0,19,1,True,0,0,0,False,False,,False
 P05397,Larry Fink,46.4,0,15,10,0,12,4,True,0,0,0,False,False,,False
 P05275,Donald Graham,46.3,0,11,11,0,18,0,True,0,0,0,False,False,,False
 P20332,Glen Tullman,46.3,0,11,11,0,16,7,True,0,0,0,False,False,,False
@@ -127,7 +130,6 @@ P00660,Lorenzo Mendoza,45.2,0,7,3,0,20,9,True,20,8,20,True,False,,False
 P10152,Riccardo Zacconi,45.2,0,11,11,0,13,2,True,0,0,0,False,False,,False
 P19776,Blake Scholl,45.2,0,13,10,0,10,0,True,0,0,0,False,False,,False
 P00864,Paul Singer,45.1,0,8,5,0,10,4,True,12,7,3,True,False,,False
-P04581,Jeffrey Gundlach,45.1,0,13,12,0,6,3,True,0,0,0,False,False,,False
 P04842,Daniel Dines,45.1,0,11,11,0,12,1,True,0,0,0,False,False,,False
 P01975,Howard Schultz,45.0,0,10,10,0,13,3,True,0,0,0,False,False,,False
 P00805,Stephen M. Ross,44.9,0,7,7,0,3,6,True,38,7,38,True,False,,False
@@ -335,6 +337,7 @@ P01996,Ricardo Salinas Pliego,40.4,0,2,2,0,21,11,True,0,0,0,False,False,,False
 P07281,Guido Barilla,40.4,0,5,5,0,8,14,True,0,0,0,False,False,,False
 P13725,Sam Darwish,40.4,0,9,9,0,3,4,True,0,0,0,False,False,,False
 P13817,Ameera Shah,40.4,0,6,2,0,17,5,True,0,0,0,False,False,,False
+P00312,Dario Amodei,40.4,0,8,5,0,14,6,False,0,0,0,False,False,,False
 P00485,Mikhail Prokhorov,40.3,0,6,5,0,9,12,True,0,0,0,False,False,flagged in research_notes,False
 P01649,Tim Sweeney,40.3,0,5,4,0,19,4,True,0,0,0,False,False,,False
 P02757,Jimmy John Liautaud,40.3,0,8,8,0,7,3,True,0,0,0,False,False,,False
@@ -350,6 +353,7 @@ P06874,Mark Rein,40.2,0,6,5,0,17,3,True,0,0,0,False,False,,False
 P07611,Octave Klaba,40.2,0,12,3,0,14,1,True,0,0,0,False,False,,False
 P09355,Miguel McKelvey,40.2,0,6,5,0,9,4,True,0,0,0,False,False,,False
 P16704,Maria Bartiromo,40.2,0,5,1,0,17,13,True,0,0,0,False,False,,False
+P00308,Jared Kaplan,40.2,0,11,3,0,14,1,False,0,0,0,False,False,,False
 P00007,Jen-Hsun Huang,40.1,2,0,1,27,1,0,True,0,0,0,False,False,,True
 P07762,Jeffrey Katzenberg,40.1,0,10,6,0,11,6,True,0,0,0,False,False,,False
 P11449,Terry Smith,40.1,0,11,4,0,19,2,True,0,0,0,False,False,,False
@@ -366,6 +370,7 @@ P16019,Chris Hulls,39.9,0,5,5,0,10,1,True,0,0,0,False,False,,False
 P17946,Jonah Peretti,39.9,0,6,5,0,7,5,True,0,0,0,False,False,,False
 P18505,Julian Teicke,39.9,0,7,5,0,7,3,True,0,0,0,False,False,,False
 P22345,Ashley Olsen,39.9,0,3,0,0,23,7,True,0,0,0,False,False,,False
+P00307,Jack Clark,39.9,0,6,5,0,17,1,False,0,0,0,False,False,,False
 P02382,Leon Cooperman,39.8,0,6,5,0,9,4,True,0,0,0,False,False,,False
 P03154,Noubar Afeyan,39.8,0,9,5,0,19,3,True,0,0,0,False,False,,False
 P03640,Marilyn Carlson Nelson,39.8,0,4,4,0,13,6,True,0,0,0,False,False,,False
@@ -402,6 +407,7 @@ P03523,Joel Glazer,39.4,0,6,6,0,3,5,True,0,0,0,False,False,,False
 P17451,Michele Buck,39.4,0,4,4,0,12,7,True,0,0,0,False,False,,False
 P20109,Lukas Biewald,39.4,0,9,5,0,16,3,True,0,0,0,False,False,,False
 P21213,Arsen Tomsky,39.4,0,6,5,0,7,1,True,0,0,0,False,False,,False
+P00372,David Velez,39.4,0,4,4,0,24,1,False,0,0,0,False,False,,False
 P00124,John Tu,39.3,4,3,5,0,9,3,True,0,0,0,False,False,,True
 P01560,Meg Whitman,39.3,0,7,2,0,14,11,True,0,0,0,False,False,,False
 P05033,Li Ning,39.3,0,0,0,0,27,4,True,0,0,0,False,False,,False
@@ -442,7 +448,6 @@ P04831,Greg Brown,38.9,0,12,2,0,20,1,True,0,0,0,False,True,,False
 P18606,Kenny Dichter,38.9,0,4,4,0,10,3,True,0,0,0,False,False,,False
 P19500,Mike McCue,38.9,0,3,2,0,21,3,True,0,0,0,False,False,,False
 P19766,Michael Suffredini,38.9,0,6,4,0,7,2,True,0,0,0,False,False,,False
-P00136,Gina Rinehart,38.8,0,5,2,0,19,9,True,0,0,0,False,False,,False
 P00377,Henry Kravis,38.8,0,5,4,0,9,4,True,0,0,0,False,False,,False
 P01025,Mohed Altrad,38.8,0,3,3,0,14,2,True,0,0,0,False,False,,False
 P02881,Robert Friedland,38.8,0,10,5,0,7,2,True,0,0,0,False,False,,False
@@ -565,6 +570,7 @@ P07790,Robyn Denholm,37.4,0,4,4,0,12,12,True,0,0,0,False,False,,False
 P14689,Onkar Singh Pahwa,37.4,0,3,3,0,7,11,True,0,0,0,False,False,,False
 P15629,David Moreno,37.4,0,17,0,0,12,6,True,0,0,0,False,True,,False
 P20171,Naval Ravikant,37.4,0,12,2,0,12,0,True,0,0,0,False,True,,False
+P00106,Andy Von Bechtolsheim,37.4,0,8,4,0,10,2,False,0,0,0,False,False,,False
 P02323,Remo Ruffini,37.3,0,3,2,0,13,6,True,0,0,0,False,False,,False
 P04818,Kimbal Musk,37.3,0,11,3,0,4,3,True,0,0,0,False,True,,False
 P05841,J. Christopher Flowers,37.3,0,3,3,0,8,7,True,0,0,0,False,False,,False
@@ -604,6 +610,7 @@ P04868,Niraj Shah,36.8,0,12,0,0,13,2,True,0,0,0,False,True,,False
 P13902,Dominic Ng,36.8,0,5,1,0,10,7,True,0,0,0,False,False,,False
 P20242,Gaston Taratuta,36.8,0,3,2,0,16,3,True,0,0,0,False,False,,False
 P20302,Euan Blair,36.8,0,6,2,0,14,5,True,0,0,0,False,False,,False
+P00318,Sajjan Jindal,36.8,0,4,3,0,15,8,False,0,0,0,False,False,,False
 P00089,Shiv Nadar,36.7,2,0,0,43,13,5,True,0,0,0,False,True,,True
 P00302,J. Christopher Reyes,36.7,0,3,3,0,7,5,True,0,0,0,False,False,,False
 P00579,Low Tuck Kwong,36.7,0,2,2,0,11,14,True,0,0,0,False,False,,False
@@ -658,6 +665,7 @@ P15505,Nicole Kidman,36.3,0,14,0,0,16,2,True,0,0,0,False,True,,False
 P17545,Fabrizio Freda,36.3,0,3,3,0,6,4,True,0,0,0,False,False,,False
 P17757,Ornella Barra,36.3,0,3,1,0,11,6,True,0,0,0,False,False,,False
 P21455,Stefano Buono,36.3,0,5,2,0,17,4,True,0,0,0,False,False,,False
+P00384,Pamela Mars,36.2,0,1,1,0,0,0,True,12,5,6,True,False,,False
 P01291,Luke Nosek,36.2,0,6,1,0,6,6,True,0,0,0,False,False,,False
 P01762,Divyank Turakhia,36.2,0,6,0,0,9,3,True,0,0,0,False,False,,False
 P01843,JB Pritzker,36.2,0,11,0,0,11,16,True,0,0,0,False,True,,False
@@ -728,6 +736,7 @@ P00887,Daryl Katz,35.5,0,2,2,0,6,11,True,0,0,0,False,False,,False
 P08391,Susumu Fujita,35.5,0,5,3,0,12,3,True,0,0,0,False,False,,False
 P18264,Alec Oxenford,35.5,0,5,1,0,8,3,True,0,0,0,False,False,,False
 P18917,Frederic Lalonde,35.5,0,2,2,0,10,0,True,0,0,0,False,False,,False
+P00184,Karl,35.5,0,17,0,0,24,4,False,0,0,0,False,True,,False
 P01034,Doug Meijer,35.4,0,2,2,0,6,10,True,0,0,0,False,False,,False
 P05334,Brendan Blumer,35.4,0,4,2,0,14,7,True,0,0,0,False,True,,False
 P13722,Robert Carter,35.4,0,19,0,0,18,2,True,0,0,0,False,True,,False
@@ -839,6 +848,7 @@ P13306,Dieter Bohlen,34.2,0,6,0,0,27,1,True,0,0,0,False,True,,False
 P13590,Naresh Goyal,34.2,0,0,0,0,9,18,True,0,0,0,False,False,,False
 P14654,Shobhana Bhartia,34.2,0,4,1,0,17,8,True,0,0,0,False,False,,False
 P16061,Dean Phillips,34.2,0,4,1,0,10,10,True,0,0,0,False,True,,False
+P00369,Haji Hassanal Bolkiah,34.2,0,0,0,0,19,11,False,0,0,0,False,False,,False
 P00193,Philip Anschutz,34.1,0,2,2,0,5,4,True,0,0,0,False,False,,False
 P00210,Jason Chang,34.1,0,6,0,0,17,8,True,0,0,0,False,True,flagged in research_notes,False
 P00531,Jeff Greene,34.1,0,7,0,0,9,15,True,0,0,0,False,True,,False
@@ -853,7 +863,7 @@ P07580,Rishi Shah,34.1,0,0,0,0,19,7,True,0,0,0,False,False,,False
 P17860,Alon Cohen,34.1,0,6,3,0,15,4,True,0,0,0,False,True,,False
 P00107,Colin Huang,34.0,0,3,0,13,8,4,True,0,0,0,False,True,,True
 P00125,David Sun,34.0,0,3,3,0,2,0,True,18,0,13,True,False,,True
-P00130,Christy Walton,34.0,0,2,1,0,5,12,True,0,0,0,False,False,,False
+P00130,Christy Walton,34.0,0,2,1,0,5,12,True,0,0,0,False,False,,True
 P00346,Stephen A. Schwarzman,34.0,0,10,0,0,9,4,True,0,0,0,False,True,,False
 P00654,Jeffrey Lurie,34.0,0,0,0,0,11,10,True,0,0,0,False,False,,False
 P01073,Alexander Otto,34.0,0,8,0,0,11,9,True,0,0,0,False,True,,False
@@ -915,7 +925,6 @@ P20687,David Briggs,33.7,0,16,0,0,14,1,True,0,0,0,False,True,flagged in research
 P00093,Vladimir Potanin,33.6,0,5,0,3,11,8,True,0,0,0,False,True,,True
 P00153,Stefan Quandt,33.6,0,2,0,0,10,4,True,0,0,0,False,False,,False
 P00315,Nicolas Puech,33.6,0,1,0,0,12,4,True,0,0,0,False,False,,False
-P00384,Pamela Mars,33.6,0,1,1,0,0,0,True,10,3,6,True,False,,False
 P00584,Daniel Kretinsky,33.6,0,2,0,0,15,1,True,0,0,0,False,False,,False
 P00670,Ken Xie,33.6,0,1,0,0,13,3,True,0,0,0,False,False,,False
 P02475,Lee Bass,33.6,0,1,1,0,6,10,True,0,0,0,False,False,,False
@@ -1016,6 +1025,7 @@ P06503,Azman Hashim,32.7,0,4,1,0,12,10,True,0,0,0,False,False,,False
 P06583,Marc Coucke,32.7,0,3,1,0,12,6,True,0,0,0,False,True,,False
 P07278,Jasminder Singh,32.7,0,5,0,0,19,2,True,0,0,0,False,True,,False
 P21163,Charles Li,32.7,0,2,1,0,9,4,True,0,0,0,False,False,,False
+P00098,Linda Stephens,32.7,0,6,1,0,17,15,False,0,0,0,False,True,,False
 P00265,Philip F. Anschutz,32.6,0,0,0,0,10,4,True,0,0,0,False,False,,False
 P00610,Todd Boehly,32.6,0,4,0,0,18,6,True,0,0,0,False,True,,False
 P01169,Michel Leclercq,32.6,0,6,0,0,13,4,True,0,0,0,False,True,,False
@@ -1036,6 +1046,7 @@ P09639,Mark Shuttleworth,32.5,0,13,0,0,12,8,True,0,0,0,False,True,,False
 P10190,Declan Ganley,32.5,0,13,0,0,11,9,True,0,0,0,False,True,,False
 P12164,Tony Fernandes,32.5,0,3,0,0,12,12,True,0,0,0,False,True,,False
 P18343,Sanjay Sethi,32.5,0,5,2,0,23,1,True,0,0,0,False,True,,False
+P00338,George Guy,32.5,0,13,0,0,17,3,False,0,0,0,False,True,,False
 P00643,Stanley Druckenmiller,32.4,0,8,0,0,7,0,True,0,0,0,False,True,,False
 P01728,Chung Eui-sun,32.4,0,1,1,0,6,7,True,0,0,0,False,False,,False
 P01945,Brunello Cucinelli,32.4,0,13,0,0,15,4,True,0,0,0,False,True,,False
@@ -1163,6 +1174,7 @@ P08513,Rostam Abdulrasul Aziz,31.3,0,2,0,0,14,4,True,0,0,0,False,True,,False
 P11521,Theo Paphitis,31.3,0,12,0,0,12,4,True,0,0,0,False,True,,False
 P11853,Chad Hurley,31.3,0,2,0,0,11,12,True,0,0,0,False,True,,False
 P13431,Simon Dolan,31.3,0,8,0,0,10,15,True,0,0,0,False,True,,False
+P00086,Elaine Marshall,31.3,0,9,0,0,10,14,False,0,0,0,False,True,,False
 P00775,Michael Kadoorie,31.2,0,2,0,0,4,7,True,0,0,0,False,False,,False
 P01244,John Sall,31.2,0,5,0,0,6,4,True,0,0,0,False,True,,False
 P02596,Victor Pinchuk,31.2,0,0,0,0,19,10,True,0,0,0,False,True,,False
@@ -1302,6 +1314,7 @@ P04830,Sanjay Agarwal,30.2,0,5,0,0,20,7,True,0,0,0,False,True,,False
 P04883,Bob Muglia,30.2,0,8,0,0,20,4,True,0,0,0,False,True,,False
 P13013,Martin Mills,30.2,0,4,1,0,18,2,True,0,0,0,False,True,,False
 P13954,Karan Paul,30.2,0,3,0,0,2,12,True,0,0,0,False,True,,False
+P00071,Paolo Ardoino,30.2,0,11,0,0,14,0,False,0,0,0,False,True,,False
 P00164,Stefan Persson,30.1,0,4,0,0,2,8,True,0,0,0,False,True,,False
 P00226,James Ratcliffe,30.1,0,4,0,0,5,5,True,0,0,0,False,True,,False
 P00706,Neil Bluhm,30.1,0,1,1,0,7,3,True,0,0,0,False,True,,False
@@ -1375,12 +1388,15 @@ P05225,Denis Sverdlov,29.7,0,2,0,0,8,2,True,0,0,0,False,True,,False
 P06043,Mokhzani Mahathir,29.7,0,1,0,0,4,6,True,0,0,0,False,False,,False
 P14403,Kevin Wheatcroft,29.7,0,4,0,0,2,6,True,0,0,0,False,True,,False
 P18212,Jack Abraham,29.7,0,5,0,0,16,13,True,0,0,0,False,True,,False
+P00295,Elizabeth Johnson,29.7,0,6,0,0,16,12,False,0,0,0,False,True,,False
 P00236,Jaime Gilinski Bacal,29.6,0,1,1,0,2,1,True,0,0,0,False,False,,False
 P00933,Kjeld Kirk Kristiansen,29.6,0,0,0,0,6,8,True,0,0,0,False,False,,False
 P01629,Renato Soru,29.6,0,5,0,0,20,11,True,0,0,0,False,True,,False
 P04089,Mustafa Kucuk,29.6,0,0,0,0,19,2,True,0,0,0,False,True,,False
 P07410,Philip Falcone,29.6,0,3,0,0,6,5,True,0,0,0,False,True,,False
 P08234,Michelle Xia,29.6,0,2,0,0,5,7,True,0,0,0,False,True,,False
+P00073,Alexey Mordashov,29.6,0,3,1,0,7,7,False,0,0,0,False,False,,False
+P00104,Paul Gardner Allen,29.6,0,5,0,0,9,22,False,0,0,0,False,True,,False
 P00068,Gerard Wertheimer,29.5,0,0,0,0,8,3,True,0,0,0,False,False,,True
 P00357,Simon Reuben,29.5,0,0,0,0,4,7,True,0,0,0,False,False,,False
 P00757,Gianfelice Rocca,29.5,0,6,0,0,6,21,True,0,0,0,False,True,,False
@@ -1419,6 +1435,8 @@ P17389,Hillary Super,29.3,0,1,0,0,3,5,True,0,0,0,False,False,,False
 P17883,Lex Greensill,29.3,0,0,0,0,4,6,True,0,0,0,False,False,,False
 P19751,Thibaud Elziere,29.3,0,0,0,0,16,0,True,0,0,0,False,False,,False
 P20554,Kate O'Neill,29.3,0,7,0,0,19,4,True,0,0,0,False,True,flagged in research_notes,False
+P00203,Rick Cohen,29.3,0,7,0,0,18,5,False,0,0,0,False,True,,False
+P00264,Steven Anthony Ballmer,29.3,0,1,1,0,8,6,False,0,0,0,False,False,,False
 P00882,Rick Caruso,29.2,0,8,0,0,13,6,True,0,0,0,False,True,,False
 P01160,Christopher Chandler,29.2,0,3,0,0,1,8,True,0,0,0,False,True,,False
 P01812,Hubert Burda,29.2,0,0,0,0,12,7,True,0,0,0,False,True,,False
@@ -1438,6 +1456,7 @@ P04705,BR Shetty,29.1,0,1,0,0,8,5,True,0,0,0,False,True,,False
 P07495,Ryan Kavanaugh,29.1,0,3,1,0,6,8,True,0,0,0,False,False,,False
 P15263,Vincent Pilette,29.1,0,2,1,0,7,2,True,0,0,0,False,False,,False
 P20511,David Lee,29.1,0,4,0,0,27,5,True,0,0,0,False,True,,False
+P00095,Robert Pera,29.1,0,2,1,0,9,7,False,0,0,0,False,False,,False
 P00058,Iris Fontbona,29.0,0,1,0,2,8,5,True,0,0,0,False,True,,True
 P00207,Karl Albrecht Jr.,29.0,0,3,0,0,3,5,True,0,0,0,False,True,,False
 P00219,Charlene de Carvalho-Heineken,29.0,0,0,0,0,4,5,True,0,0,0,False,False,,False
@@ -1496,7 +1515,7 @@ P08175,Fred Chang,28.7,0,2,0,0,6,4,True,0,0,0,False,True,,False
 P09522,Andrew Nisbet,28.7,0,1,1,0,1,0,True,0,0,0,False,False,,False
 P17822,Nadiem Makarim,28.7,0,3,0,0,26,3,True,0,0,0,False,True,,False
 P17968,William Shu,28.7,0,2,1,0,9,3,True,0,0,0,False,False,,False
-P00134,Chen Tianshi,28.6,0,0,0,0,6,1,True,0,0,0,False,False,,False
+P00134,Chen Tianshi,28.6,0,0,0,0,6,1,True,0,0,0,False,False,,True
 P00857,James H. Clark,28.6,0,1,0,0,7,6,True,0,0,0,False,True,,False
 P01275,Pyotr Aven,28.6,0,1,1,0,0,3,True,0,0,0,False,False,flagged in research_notes,False
 P01285,Jon Stryker,28.6,0,1,0,0,3,10,True,0,0,0,False,True,,False
@@ -1669,6 +1688,8 @@ P07478,Douglas Fregin,27.2,0,1,0,0,2,0,True,0,0,0,False,False,,False
 P07670,Paul Sykes,27.2,0,4,0,0,17,7,True,0,0,0,False,True,,False
 P07975,Sergey Gordeyev,27.2,0,3,0,0,1,0,True,0,0,0,False,True,,False
 P17330,George A Scangos,27.2,0,1,0,0,5,0,True,0,0,0,False,True,,False
+P00323,Xavier Niel,27.2,0,4,0,0,21,3,False,0,0,0,False,True,,False
+P00337,Lin Xia,27.2,0,7,0,0,12,2,False,0,0,0,False,True,,False
 P00831,Blair Parry-Okeden,27.1,0,1,0,0,3,4,True,0,0,0,False,True,,False
 P01195,S. Curtis Johnson,27.1,0,1,0,0,5,2,True,0,0,0,False,True,,False
 P01290,Joshua Kushner,27.1,0,1,0,0,5,2,True,0,0,0,False,True,,False
@@ -1717,6 +1738,7 @@ P04483,Hoang Kieu,26.7,0,2,0,0,25,4,True,0,0,0,False,True,,False
 P06957,Zhu Min,26.7,0,5,0,0,11,8,True,0,0,0,False,True,,False
 P07331,Jean Burelle,26.7,0,0,0,0,1,8,True,0,0,0,False,False,,False
 P11855,David Clowes,26.7,0,5,1,0,9,0,True,0,0,0,False,True,,False
+P00256,Wang Wei,26.7,0,5,0,0,10,2,False,0,0,0,False,True,,False
 P00288,Jeffery Hildebrand,26.6,0,0,0,0,4,0,True,0,0,0,False,False,,False
 P00342,Georg Friedrich Wilhelm Schaeffler,26.6,0,1,0,0,2,0,True,0,0,0,False,False,,False
 P00718,Sri Prakash Lohia,26.6,0,2,0,0,2,0,True,0,0,0,False,True,,False
@@ -1792,6 +1814,7 @@ P06285,Yang Ying,26.1,0,5,0,0,10,7,True,0,0,0,False,True,,False
 P07342,Hur Young-in,26.1,0,0,0,0,5,2,True,0,0,0,False,True,,False
 P07990,Richard Stephen Sackler,26.1,0,0,0,0,3,4,True,0,0,0,False,False,,False
 P10199,He Qiaonv,26.1,0,0,0,0,0,7,True,0,0,0,False,False,,False
+P00063,Thomas Frist Jr,26.1,0,1,1,0,10,1,False,0,0,0,False,False,,False
 P00426,William Ackman,26.0,0,1,0,0,0,0,True,0,0,0,False,False,,False
 P00454,Douglas Leone,26.0,0,0,0,0,2,0,True,0,0,0,False,False,,False
 P01453,Austen S. Cargill II,26.0,0,0,0,0,2,0,True,0,0,0,False,False,,False
@@ -1824,6 +1847,7 @@ P08005,Diane Goldman Kemper,25.9,0,1,0,0,3,0,True,0,0,0,False,True,,False
 P08041,Bruce McCaw,25.9,0,0,0,0,1,3,True,0,0,0,False,False,,False
 P09341,John Hargreaves,25.9,0,3,0,0,12,11,True,0,0,0,False,True,,False
 P11842,Tony Wilkinson,25.9,0,6,0,0,4,9,True,0,0,0,False,True,,False
+P00069,Pham Nhat Vuong,25.9,0,0,0,0,31,2,False,0,0,0,False,True,,False
 P00838,Ed Roski Jr.,25.8,0,0,0,0,4,2,True,0,0,0,False,True,,False
 P01684,Lam Wai-ying,25.8,0,0,0,0,0,6,True,0,0,0,False,False,,False
 P03565,Oren Zeev,25.8,0,8,0,0,4,2,True,0,0,0,False,True,,False
@@ -1881,6 +1905,7 @@ P08945,Dong Yu,25.3,0,1,0,0,17,6,True,0,0,0,False,True,,False
 P10776,Alfie Best,25.3,0,6,0,0,10,1,True,0,0,0,False,True,,False
 P11244,Tom Singh,25.3,0,2,2,0,1,1,True,0,0,0,False,False,,False
 P11839,Bart Becht,25.3,0,0,0,0,1,1,True,0,0,0,False,False,,False
+P00132,Stuart Hoegner,25.3,0,2,0,0,6,0,False,0,0,0,False,False,,False
 P00333,Igor Bukhman,25.2,0,0,0,0,4,0,True,0,0,0,False,True,,False
 P00568,Lin Bin,25.2,0,0,0,0,4,0,True,0,0,0,False,True,,False
 P01075,Tom Morris,25.2,0,5,0,0,9,5,True,0,0,0,False,True,,False
@@ -1936,6 +1961,7 @@ P14049,Peter Dubens,24.9,0,0,0,0,2,1,True,0,0,0,False,False,,False
 P00269,Sunil Mittal,24.8,0,4,0,0,14,2,True,0,0,0,False,True,,False
 P00340,Terry Gou,24.8,0,1,0,0,5,21,True,0,0,0,False,True,,False
 P00619,Jean-Michel Besnier,24.8,0,4,0,0,12,4,True,0,0,0,False,True,,False
+P00168,Henry Nicholas III,24.8,0,0,0,0,7,6,False,0,0,0,False,False,,False
 P00433,Vikram Lal,24.7,0,3,0,0,8,11,True,0,0,0,False,True,,False
 P01162,Falguni Nayar,24.7,0,3,0,0,18,1,True,0,0,0,False,True,,False
 P04006,Mark Attanasio,24.7,0,3,0,0,17,2,True,0,0,0,False,True,,False
@@ -2037,6 +2063,7 @@ P03816,"Earvin ""Magic"" Johnson",24.1,0,4,0,0,12,2,True,0,0,0,False,True,,False
 P04102,Philippe Ginestet,24.1,0,4,0,0,8,6,True,0,0,0,False,True,,False
 P05247,Mikhail Balakin,24.1,0,4,0,0,0,14,True,0,0,0,False,True,,False
 P07677,Thomas Rutledge,24.1,0,6,0,0,2,3,True,0,0,0,False,True,,False
+P00155,Daniel Gilbert,24.1,0,4,0,0,11,3,False,0,0,0,False,True,,False
 P06252,Suresh Krishna,24.0,0,3,0,0,12,5,True,0,0,0,False,True,,False
 P06780,Alfredo Harp Helu,24.0,0,0,0,0,24,3,True,0,0,0,False,True,,False
 P13207,Lord Alli,24.0,0,0,0,0,6,7,True,0,0,0,False,False,,False
@@ -2135,6 +2162,7 @@ P14609,Elliott Bernerd,23.9,0,0,0,0,0,0,True,0,0,0,False,False,,False
 P14957,Jehangir Nusli Wadia,23.9,0,0,0,0,0,0,True,0,0,0,False,False,,False
 P17282,Ronald Sargent,23.9,0,5,0,0,1,9,True,0,0,0,False,True,,False
 P18650,Huang Xiaoqing,23.9,0,0,0,0,0,0,True,0,0,0,False,False,,False
+P00061,Savitri Jindal,23.9,0,2,0,0,7,13,False,0,0,0,False,True,,False
 P03370,Koo Kwang-mo,23.7,0,1,0,0,4,19,True,0,0,0,False,True,,False
 P04316,Zhou Hongyi,23.7,0,1,0,0,13,10,True,0,0,0,False,True,,False
 P01638,Patrizio Bertelli,23.6,0,2,0,0,8,9,True,0,0,0,False,True,,False
@@ -2158,10 +2186,14 @@ P00202,Nik Storonsky,23.2,0,2,0,0,6,1,True,0,0,0,False,False,,False
 P01012,Hortensia Herrero,23.2,0,0,0,0,14,11,True,0,0,0,False,True,,False
 P02574,Ma Ke,23.2,0,0,0,0,21,4,True,0,0,0,False,True,,False
 P14828,Huang Jianhua,23.2,0,3,0,0,1,14,True,0,0,0,False,True,flagged in research_notes,False
+P00237,Enrique Razon Jr.,23.2,0,0,0,0,7,11,False,0,0,0,False,False,,False
+P00367,Ian Henrick Lundin,23.2,0,1,1,0,2,5,False,0,0,0,False,False,,False
 P08113,Kim Hyung-tae,23.1,0,1,0,0,13,6,True,0,0,0,False,True,,False
+P00185,Raymond,23.1,0,2,0,0,18,0,False,0,0,0,False,True,,False
 P02080,Jaime Gilinski,23.0,0,1,0,0,15,6,True,0,0,0,False,True,,False
 P03090,Yvonne Bauer,23.0,0,1,1,0,3,1,True,0,0,0,False,False,,False
 P13631,Jeremy Peace,23.0,0,3,0,0,5,7,True,0,0,0,False,True,,False
+P00319,Tobias Lutke,23.0,0,0,0,0,7,1,False,0,0,0,False,False,,False
 P01740,Ronald O. Perelman,22.8,0,0,0,0,15,9,True,0,0,0,False,True,,False
 P06053,Carlos Fernández González,22.8,0,1,0,0,4,4,True,0,0,0,False,False,,False
 P13717,Robert Kapito,22.8,0,0,0,0,7,3,True,0,0,0,False,False,,False
@@ -2187,12 +2219,14 @@ P04446,Igor Tulchinsky,22.3,0,2,0,0,12,4,True,0,0,0,False,True,,False
 P04816,Rezwan Razack,22.3,0,5,0,0,6,0,True,0,0,0,False,True,,False
 P07096,Jared Kushner,22.3,0,2,0,0,10,6,True,0,0,0,False,True,,False
 P13246,Lakshmi Narayanan,22.3,0,5,0,0,6,0,True,0,0,0,False,True,,False
+P00362,Robert Pender,22.3,0,4,0,0,6,1,False,0,0,0,False,True,,False
 P00437,Wang Laichun,22.2,0,0,0,0,7,6,True,0,0,0,False,False,,False
 P02074,Huang Guangyu,22.2,0,0,0,0,10,3,True,0,0,0,False,False,,False
 P02202,Ben Navarro,22.2,0,1,0,0,17,2,True,0,0,0,False,True,,False
 P02715,Albert Chao,22.2,0,2,0,0,7,4,True,0,0,0,False,True,,False
 P03375,Solomon Lew,22.2,0,1,0,0,8,11,True,0,0,0,False,True,,False
 P08911,Peter Cruddas,22.2,0,1,0,0,11,8,True,0,0,0,False,True,,False
+P00075,Sultan Hassanal Bolkiah,22.2,0,1,0,0,9,10,False,0,0,0,False,True,,False
 P00862,Zhang Congyuan,22.0,0,2,1,0,2,0,True,0,0,0,False,False,,False
 P05938,Cheah Cheng Hye,22.0,0,0,0,0,17,5,True,0,0,0,False,True,,False
 P01192,H. Fisk Johnson,21.9,0,2,0,0,6,9,True,0,0,0,False,True,,False
@@ -2202,16 +2236,20 @@ P05758,Shin Chang-jae,21.9,0,0,0,0,7,3,True,0,0,0,False,False,,False
 P10028,Gautam Thapar,21.9,0,2,0,0,6,9,True,0,0,0,False,True,,False
 P00657,Georg Stumpf,21.7,0,4,0,0,3,5,True,0,0,0,False,True,,False
 P01703,Wesley Batista,21.7,0,0,0,0,13,6,True,0,0,0,False,True,,False
+P00268,Hinduja family,21.7,0,1,0,0,8,10,False,0,0,0,False,True,,False
 P01028,Wolfgang Herz,21.6,0,0,0,0,19,2,True,0,0,0,False,True,,False
 P01150,M.A. Yusuff Ali,21.6,0,0,0,0,17,4,True,0,0,0,False,True,,False
 P04397,Park Soon-jae,21.6,0,0,0,0,7,0,True,0,0,0,False,False,,False
 P08780,Xu Mingxing,21.6,0,1,0,0,9,4,True,0,0,0,False,True,,False
 P10787,Sudha Murthy,21.6,0,1,0,0,12,1,True,0,0,0,False,True,,False
+P00286,Hinduja brothers,21.6,0,3,0,0,4,7,False,0,0,0,False,True,,False
+P00361,Michael Sabel,21.6,0,0,0,0,6,8,False,0,0,0,False,False,,False
 P00187,Vinod Shantilal Adani,21.4,0,0,0,0,5,4,True,0,0,0,False,False,,False
 P03364,Laurie Tisch,21.4,0,4,0,0,3,2,True,0,0,0,False,True,,False
 P04391,Shigenobu Nagamori,21.4,0,0,0,0,5,4,True,0,0,0,False,False,,False
 P07266,Ina Chan,21.4,0,2,0,0,7,7,True,0,0,0,False,True,,False
 P10020,Chrissie Rucker,21.4,0,5,0,0,2,2,True,0,0,0,False,True,,False
+P00234,Paolo,21.4,0,1,0,0,10,5,False,0,0,0,False,True,,False
 P03179,Edwin Leong,21.3,0,4,0,0,3,4,True,0,0,0,False,True,,False
 P03732,Roger De Haan,21.3,0,1,0,0,4,5,True,0,0,0,False,False,,False
 P07476,Silvio Scaglia,21.3,0,0,0,0,5,13,True,0,0,0,False,True,,False
@@ -2223,6 +2261,8 @@ P00842,Frederik Paulsen,21.0,0,2,0,0,4,9,True,0,0,0,False,True,,False
 P02823,Stephan Crétier,21.0,0,2,0,0,2,2,True,0,0,0,False,False,,False
 P03042,Ron Sim,21.0,0,2,0,0,12,1,True,0,0,0,False,True,,False
 P05933,Li Fei,21.0,0,1,0,0,12,2,True,0,0,0,False,True,,False
+P00109,Stanley Kroenke,21.0,0,2,1,0,3,0,False,0,0,0,False,True,,False
+P00349,The Duke of Westminster,21.0,0,2,0,0,7,6,False,0,0,0,False,True,,False
 P00749,Guy Weston,20.8,0,1,0,0,5,11,True,0,0,0,False,True,,False
 P05270,Mohammed Al Barwani,20.8,0,1,0,0,7,1,True,0,0,0,False,False,,False
 P05584,Margaret Whitman,20.8,0,1,0,0,3,13,True,0,0,0,False,True,,False
@@ -2236,6 +2276,7 @@ P04546,Jahm Najafi,20.7,0,0,0,0,9,10,True,0,0,0,False,True,,False
 P05068,Suh Kyung-bae,20.7,0,0,0,0,4,8,True,0,0,0,False,False,,False
 P05572,Boris Mints,20.7,0,0,0,0,16,3,True,0,0,0,False,True,,False
 P08820,Liu Qiang,20.7,0,3,0,0,6,3,True,0,0,0,False,True,,False
+P00129,Lakshmi N Mittal,20.7,0,3,0,0,6,3,False,0,0,0,False,True,flagged in research_notes,False
 P00197,Tos Chirathivat,20.5,0,1,1,0,1,2,True,0,0,0,False,False,,False
 P00294,Friedhelm Loh,20.3,0,1,0,0,10,5,True,0,0,0,False,True,,False
 P00510,Chris Xu,20.3,0,4,0,0,5,0,True,0,0,0,False,True,,False
@@ -2248,10 +2289,12 @@ P07105,Soichiro Fukutake,20.3,0,1,0,0,9,6,True,0,0,0,False,True,,False
 P11866,Paul Caddick,20.3,0,4,0,0,2,3,True,0,0,0,False,True,,False
 P12564,Song Lin,20.3,0,1,0,0,12,3,True,0,0,0,False,True,,False
 P20812,Jiang Hua,20.3,0,1,0,0,12,3,True,0,0,0,False,True,,False
+P00074,Marilyn Simons,20.3,0,1,0,0,7,0,False,0,0,0,False,False,,False
 P02034,Martin Bouygues,20.2,0,3,0,0,4,4,True,0,0,0,False,True,,False
 P05873,Subhash Chandra,20.2,0,0,0,0,13,5,True,0,0,0,False,True,,False
 P06297,Lee Jay-hyun,20.2,0,0,0,0,6,12,True,0,0,0,False,True,,False
 P10910,Daniel Levy,20.2,0,3,0,0,4,4,True,0,0,0,False,True,flagged in research_notes,False
+P00172,Gopichand Hinduja,20.2,0,0,0,0,3,8,False,0,0,0,False,False,,False
 P02341,Ravi Ruia,20.0,0,0,0,0,5,8,True,0,0,0,False,False,flagged in research_notes,False
 P04653,Eduard Kucera,20.0,0,2,0,0,7,4,True,0,0,0,False,True,,False
 P04837,Lord Sugar,20.0,0,2,0,0,8,3,True,0,0,0,False,True,,False
@@ -2270,11 +2313,14 @@ P02048,Olivier Bouygues,19.6,0,0,0,0,1,16,True,0,0,0,False,False,,False
 P02662,He Yi,19.6,0,0,0,0,8,2,True,0,0,0,False,False,,False
 P13787,Matthew Freud,19.6,0,3,0,0,5,2,True,0,0,0,False,True,,False
 P17575,John Steinmetz,19.6,0,3,0,0,4,3,True,0,0,0,False,True,,False
+P00339,Galen Jr Weston,19.6,0,0,0,0,5,12,False,0,0,0,False,True,,False
 P01206,Balkrishan Goenka,19.5,0,2,0,0,6,4,True,0,0,0,False,True,,False
 P01946,Alejandro Santo Domingo,19.5,0,2,0,0,3,7,True,0,0,0,False,True,,False
 P06340,Bruce Mathieson,19.5,0,2,0,0,5,5,True,0,0,0,False,True,,False
 P13480,Debbie Bestwick,19.5,0,1,0,0,3,0,True,0,0,0,False,False,,False
 P20519,Charles Zuker,19.5,0,2,0,0,10,0,True,0,0,0,False,True,,False
+P00120,Suleiman Kerimov,19.5,0,0,0,0,5,7,False,0,0,0,False,False,flagged in research_notes,False
+P00324,Charles Ergen,19.5,0,1,0,0,9,2,False,0,0,0,False,True,,False
 P00601,Viktor Rashnikov,19.3,0,0,0,0,5,2,True,0,0,0,False,False,flagged in research_notes,False
 P00656,Pang Kang,19.3,0,0,0,0,2,12,True,0,0,0,False,False,,False
 P01078,Lord Bamford,19.3,0,1,0,0,4,9,True,0,0,0,False,True,,False
@@ -2300,12 +2346,14 @@ P00791,Xu Hang,18.9,0,0,0,0,6,5,True,0,0,0,False,False,,False
 P02082,Michael Latifi,18.9,0,2,0,0,2,7,True,0,0,0,False,True,,False
 P05017,Ye Guofu,18.9,0,2,0,0,4,5,True,0,0,0,False,True,,False
 P18532,Li Ke,18.9,0,2,0,0,8,1,True,0,0,0,False,True,,False
+P00313,Lee Ka Kit,18.9,0,0,0,0,3,8,False,0,0,0,False,False,,False
 P00241,Sarath Ratanavadi,18.7,0,0,0,0,4,2,True,0,0,0,False,False,,False
 P02359,Steven Cohen,18.7,0,4,0,0,2,0,True,0,0,0,False,True,,False
 P03039,Steven Witkoff,18.7,0,1,0,0,4,8,True,0,0,0,False,True,,False
 P03481,Karl-Johan Persson,18.7,0,1,0,0,6,6,True,0,0,0,False,True,,False
 P03502,Vadim Yakunin,18.7,0,2,0,0,0,2,True,0,0,0,False,False,,False
 P20215,Anthony Welters,18.7,0,2,0,0,1,1,True,0,0,0,False,False,,False
+P00252,Ka-shing Li,18.7,0,0,0,0,4,2,False,0,0,0,False,False,,False
 P01862,Kwek Leng Beng,18.5,0,0,0,0,8,7,True,0,0,0,False,True,,False
 P10362,Jeremy Hosking,18.5,0,0,0,0,6,9,True,0,0,0,False,True,,False
 P12951,Wang Xiaochuan,18.5,0,3,0,0,1,4,True,0,0,0,False,True,,False
@@ -2338,6 +2386,7 @@ P00948,Yitzhak Tshuva,17.7,0,2,0,0,3,4,True,0,0,0,False,True,,False
 P03602,PJ Hyett,17.7,0,1,0,0,4,4,True,0,0,0,False,True,,False
 P05099,Onkar Kanwar,17.7,0,1,0,0,2,5,True,0,0,0,False,False,,False
 P10108,Wang Zhongjun,17.7,0,0,0,0,6,3,True,0,0,0,False,False,,False
+P00350,the Grosvenor family,17.7,0,1,0,0,8,0,False,0,0,0,False,True,,False
 P01860,Yakir Gabay,17.5,0,2,0,0,0,0,True,0,0,0,False,False,,False
 P03244,Jerry Speyer,17.5,0,1,0,0,4,6,True,0,0,0,False,True,,False
 P03638,Thomas Prinzhorn,17.5,0,1,1,0,0,0,True,0,0,0,False,False,,False
@@ -2400,6 +2449,7 @@ P05337,Mirwais Azizi,15.6,0,2,0,0,3,1,True,0,0,0,False,True,,False
 P07038,Zelimkhan Mutsoev,15.6,0,0,0,0,4,2,True,0,0,0,False,False,flagged in research_notes,False
 P13657,Peter Bond,15.6,0,2,0,0,4,0,True,0,0,0,False,True,,False
 P21541,Fang Bin,15.6,0,1,0,0,1,3,True,0,0,0,False,False,,False
+P00138,Ashok Parmanand Hinduja,15.6,0,0,0,0,2,4,False,0,0,0,False,False,,False
 P02961,Wee Ee Cheong,15.3,0,1,0,0,3,4,True,0,0,0,False,True,,False
 P03935,Peter Sperling,15.3,0,0,0,0,2,6,True,0,0,0,False,False,,False
 P05218,Sergei Kolesnikov,15.3,0,1,0,0,5,2,True,0,0,0,False,True,,False
@@ -2412,6 +2462,8 @@ P01212,Timur Kulibayev,15.1,0,0,0,0,6,4,True,0,0,0,False,True,,False
 P05746,Shin Dong-joo,15.1,0,0,0,0,3,7,True,0,0,0,False,False,,False
 P07502,Nochi Dankner,15.1,0,0,0,0,8,2,True,0,0,0,False,True,,False
 P11946,Edward Atkin,15.1,0,0,0,0,2,8,True,0,0,0,False,False,,False
+P00052,Klaus-Michael Kuehne,15.1,0,0,0,0,9,1,False,0,0,0,False,True,,False
+P00108,Zhao Changpeng,15.1,0,0,0,0,3,0,False,0,0,0,False,False,,False
 P01732,Juan Francisco Beckmann Vidal,14.8,0,1,0,0,1,2,True,0,0,0,False,False,,False
 P01938,Louis Le Duff,14.8,0,1,0,0,0,3,True,0,0,0,False,False,,False
 P02166,Christian Haub,14.8,0,1,0,0,1,2,True,0,0,0,False,False,,False
@@ -2438,9 +2490,12 @@ P02934,Zadik Bino,13.9,0,0,0,0,2,2,True,0,0,0,False,False,,False
 P03434,Zhang Bangxin,13.9,0,0,0,0,4,0,True,0,0,0,False,False,,False
 P08518,Lady de Rothschild,13.9,0,0,0,0,2,2,True,0,0,0,False,False,flagged in research_notes,False
 P11517,Andrew Brownsword,13.9,0,1,0,0,0,2,True,0,0,0,False,False,,False
+P00239,Murali Divi,13.9,0,0,0,0,2,2,False,0,0,0,False,False,,False
+P00278,Charlene Carvalho,13.9,0,1,0,0,0,2,False,0,0,0,False,False,,False
 P00282,Georg Schaeffler,13.6,0,1,0,0,4,1,True,0,0,0,False,True,,False
 P05119,Kenneth Lo,13.6,0,1,0,0,5,0,True,0,0,0,False,True,,False
 P05121,Timothy Headington,13.6,0,0,0,0,1,5,True,0,0,0,False,False,,False
+P00248,Edward Johnson IV,13.6,0,1,0,0,3,2,False,0,0,0,False,True,,False
 P00779,Vyacheslav Kim,13.3,0,0,0,0,4,4,True,0,0,0,False,True,,False
 P05158,Zhang Wenzhong,13.3,0,0,0,0,6,2,True,0,0,0,False,True,,False
 P05357,Vadim Moshkovich,13.3,0,0,0,0,5,3,True,0,0,0,False,True,,False
@@ -2462,6 +2517,7 @@ P03256,Roberto Hernandez Ramirez,12.3,0,0,0,0,4,3,True,0,0,0,False,True,,False
 P03476,John Bloor,12.3,0,0,0,0,5,2,True,0,0,0,False,True,,False
 P04296,Zameer Choudrey,12.3,0,0,0,0,0,7,True,0,0,0,False,False,,False
 P06902,Lee Su-jin,12.3,0,0,0,0,6,1,True,0,0,0,False,True,,False
+P00275,Sheikh Zayed Bin Sultan Al Nahyan,12.3,0,0,0,0,4,3,False,0,0,0,False,True,,False
 P06526,Sathien Setthasit,11.9,0,0,0,0,2,0,True,0,0,0,False,False,,False
 P08748,Zhang Guoxi,11.9,0,0,0,0,2,0,True,0,0,0,False,False,,False
 P01713,Giuliana Benetton,11.6,0,1,0,0,3,0,True,0,0,0,False,True,,False
@@ -2472,6 +2528,7 @@ P02489,Julio Ponce Lerou,11.2,0,0,0,0,3,3,True,0,0,0,False,False,,False
 P03362,Vasily Anisimov,11.2,0,0,0,0,6,0,True,0,0,0,False,True,,False
 P03647,Nadhmi Auchi,11.2,0,0,0,0,3,3,True,0,0,0,False,False,,False
 P14122,Lin Yu,11.2,0,0,0,0,4,2,True,0,0,0,False,True,,False
+P00176,Sri Hinduja,11.2,0,0,0,0,0,6,False,0,0,0,False,False,,False
 P03637,William F. Austin,10.4,0,0,0,0,1,2,True,0,0,0,False,False,,False
 P03777,Jacques Veyrat,10.4,0,0,0,0,3,0,True,0,0,0,False,False,,False
 P08022,Robert Peugeot,10.4,0,0,0,0,1,2,True,0,0,0,False,False,,False
@@ -2482,7 +2539,10 @@ P06379,Zhang Changhong,9.9,0,0,0,0,1,4,True,0,0,0,False,False,,False
 P10541,Li Xiaohong,9.9,0,0,0,0,3,2,True,0,0,0,False,False,,False
 P13773,Michael MacDonald,9.9,0,0,0,0,2,3,True,0,0,0,False,False,,False
 P00036,MacKenzie Bezos,9.9,0,0,0,0,2,3,False,0,0,0,False,False,,False
+P00070,Jean-Louis van der Velde,9.9,0,0,0,0,4,1,False,0,0,0,False,True,,False
+P00233,Jae-Yong Lee,9.9,0,0,0,0,3,2,False,0,0,0,False,False,,False
 P00784,Sofie Kirk Kristiansen,9.0,0,0,0,0,1,1,True,0,0,0,False,False,,False
+P00296,Berthold Albrecht,9.0,0,0,0,0,1,1,False,0,0,0,False,False,,False
 P01164,Willy Michel,8.6,0,0,0,0,2,2,True,0,0,0,False,False,,False
 P01736,Henry Ross Perot,8.6,0,0,0,0,2,2,True,0,0,0,False,False,,False
 P01851,Otto Happel,8.6,0,0,0,0,3,1,True,0,0,0,False,False,,False
@@ -2504,6 +2564,7 @@ P03568,Valentin Kipyatkov,7.5,0,0,0,0,1,0,True,0,0,0,False,False,,False
 P05634,Yin Mingshan,7.5,0,0,0,0,1,0,True,0,0,0,False,False,,False
 P06927,Harry Klagsbrun,7.5,0,0,0,0,1,0,True,0,0,0,False,False,,False
 P21320,Zhang Rujing,7.5,0,0,0,0,1,0,True,0,0,0,False,False,,False
+P00214,Alexander Karp,7.5,0,0,0,0,1,0,False,0,0,0,False,False,,False
 P00972,Giuseppe De'Longhi,7.0,0,0,0,0,2,1,True,0,0,0,False,False,,False
 P01604,Takahisa Takahara,7.0,0,0,0,0,2,1,True,0,0,0,False,False,,False
 P02160,Georg von Opel,7.0,0,0,0,0,2,1,True,0,0,0,False,False,,False
@@ -2518,6 +2579,8 @@ P09516,Sabih Khan,7.0,0,0,0,0,0,3,True,0,0,0,False,False,,False
 P11268,Wang Yongping,7.0,0,0,0,0,2,1,True,0,0,0,False,False,flagged in research_notes,False
 P11440,Firoz Kassam,7.0,0,0,0,0,1,2,True,0,0,0,False,False,,False
 P14472,Hamish Ogston,7.0,0,0,0,0,2,1,True,0,0,0,False,False,,False
+P00177,Gopi Hinduja,7.0,0,0,0,0,3,0,False,0,0,0,False,False,,False
+P00352,Family Hoffman,7.0,0,0,0,0,0,3,False,0,0,0,False,False,flagged in research_notes,False
 P00411,Georgina Rinehart,5.1,0,0,0,0,0,2,True,0,0,0,False,False,,False
 P00620,Marie Besnier Beauvalot,5.1,0,0,0,0,1,1,True,0,0,0,False,False,,False
 P00649,Odd Reitan,5.1,0,0,0,0,2,0,True,0,0,0,False,False,,False
@@ -2544,6 +2607,8 @@ P11742,Li Ruigang,5.1,0,0,0,0,0,2,True,0,0,0,False,False,,False
 P13449,Lord Glendonbrook,5.1,0,0,0,0,2,0,True,0,0,0,False,False,,False
 P17208,Gregory Stephen Smith,5.1,0,0,0,0,0,2,True,0,0,0,False,False,,False
 P18044,William McGlashan,5.1,0,0,0,0,2,0,True,0,0,0,False,False,,False
+P00228,Hoffmann Oeri,5.1,0,0,0,0,0,2,False,0,0,0,False,False,,False
+P00274,Sheikh Jaber Al-ahmed Al-jaber Al-Sabah,5.1,0,0,0,0,1,1,False,0,0,0,False,False,,False
 P00072,Victor Li Tzar Kuoi,2.8,0,0,0,0,1,0,True,0,0,0,False,False,,True
 P00292,Liu Yongxing,2.8,0,0,0,0,0,1,True,0,0,0,False,False,,False
 P00297,Alejandro Baillères Gual,2.8,0,0,0,0,0,1,True,0,0,0,False,False,,False
@@ -2583,6 +2648,10 @@ P08058,Hoi Kin Hong,2.8,0,0,0,0,0,1,True,0,0,0,False,False,,False
 P10350,Terence Mordaunt,2.8,0,0,0,0,1,0,True,0,0,0,False,False,,False
 P11447,Sir Harry Djanogly,2.8,0,0,0,0,0,1,True,0,0,0,False,False,,False
 P13244,Norman Springford,2.8,0,0,0,0,0,1,True,0,0,0,False,False,,False
+P00099,Lyndal Stephens Greth,2.8,0,0,0,0,0,1,False,0,0,0,False,False,,False
+P00217,Sara Mota De Larrea,2.8,0,0,0,0,0,1,False,0,0,0,False,False,,False
+P00276,Warren Buffet,2.8,0,0,0,0,1,0,False,0,0,0,False,False,,False
+P00300,Hoffman Oeri,2.8,0,0,0,0,1,0,False,0,0,0,False,False,,False
 P00621,Laurent Dassault,0.0,0,0,0,0,0,0,True,0,0,0,False,False,,False
 P00628,Mohamed Bin Issa Al Jaber,0.0,0,0,0,0,0,0,True,0,0,0,False,False,,False
 P01277,Sukanto Tanoto,0.0,0,0,0,0,0,0,True,0,0,0,False,False,,False
@@ -2647,3 +2716,16 @@ P16880,Edward P. Decker,0.0,0,0,0,0,0,0,True,0,0,0,False,False,,False
 P17019,William Hornbuckle,0.0,0,0,0,0,0,0,True,0,0,0,False,False,,False
 P19346,Suphachai Chearavanont,0.0,0,0,0,0,0,0,True,0,0,0,False,False,,False
 P00035,William H. III Gates,0.0,0,0,0,0,0,0,False,0,0,0,False,False,,False
+P00135,Prince Alwaleed Bin Talal Alsaud,0.0,0,0,0,0,0,0,False,0,0,0,False,False,,False
+P00151,Warren E. Buffett,0.0,0,0,0,0,0,0,False,0,0,0,False,False,,False
+P00209,William III Gates,0.0,0,0,0,0,0,0,False,0,0,0,False,False,,False
+P00212,LN Mittal,0.0,0,0,0,0,0,0,False,0,0,0,False,False,,False
+P00229,Sacher families,0.0,0,0,0,0,0,0,False,0,0,0,False,False,,False
+P00230,Jose Said Saffie,0.0,0,0,0,0,0,0,False,0,0,0,False,False,,False
+P00245,Peter Mallouk,0.0,0,0,0,0,0,0,False,0,0,0,False,False,,False
+P00258,Bradley S Jacob,0.0,0,0,0,0,0,0,False,0,0,0,False,False,,False
+P00320,Palankoyev Akhmet Magomedovich,0.0,0,0,0,0,0,0,False,0,0,0,False,False,,False
+P00332,Dmitri Bukhman,0.0,0,0,0,0,0,0,False,0,0,0,False,False,,False
+P00335,Jay A. And Robert A. Pritzker,0.0,0,0,0,0,0,0,False,0,0,0,False,False,,False
+P00366,Pao Pui Yung,0.0,0,0,0,0,0,0,False,0,0,0,False,False,,False
+P00368,Bessie Pao Pui Yung,0.0,0,0,0,0,0,0,False,0,0,0,False,False,,False
