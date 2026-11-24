@@ -1,0 +1,40 @@
+{"verify": "https://www.youtube.com/watch?v=6tKnwSHV8_A", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=nu9hWrFg6yQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=W973iT-6N34", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=V7ZWr-WVsjQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=cqUHtQI4OWs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=wiNYTfYHCxM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=CK1nzmjHPAY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=JsOgvRKsKls", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=DdpX7dlW96U", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=7Jr-IPElhQw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Jx6ZsNYndHk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=8irljwUSpis", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=L9DAIVe8xf4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Zrq9mAb8j04", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=u_CepYA-TXs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=w8UujzwafBc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=wTy11cUFF-4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=AnEmBpQqL-c", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=dB1lao8IALQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=0knUXjFj9IY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=nTijYXv4MPs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=uI65GJL0jVU", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=VPxPH5TjtMI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=D2NdiDmwaqM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=sutHmvfp5LI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=DzDcZ4HYBLQ", "role": "appearance", "identity_confidence": "medium"}
+{"verify": "https://www.youtube.com/watch?v=Fgd7yrLrM_w", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ySN7Hacw7jo", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=87u0jzXrtm8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=02SynpUp-Fc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=TzEfvJtLH6A", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=8h9_1E50vsE", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=Iz9Vlhq_xGE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=0ian_I0RR2A", "identity_confidence": "wrong_person"}
+{"person_id": "P16314", "type": "podcast_episode", "url": "https://podcast.app/uncapped-34-mel-williams-from-truebridge-e433029543", "title": "Uncapped #34 | Mel Williams from TrueBridge", "outlet": "Uncapped with Jack Altman", "date": "2025-11-25", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "medium", "identity_reason": "TrueBridge co-founder and GP; card ties to P10 (TenPercentOwner) only via aggregator data", "topics_hint": "venture capital, AI cycle, portfolio concentration", "found_by": "agent"}
+{"person_id": "P16314", "type": "podcast_episode", "url": "https://truebridgecapital.com/how-i-invest-episode-135-how-to-access-top-quartile-venture-capital-funds-with-mel-williams/", "title": "How I Invest Episode 135: How to Access Top Quartile Venture Capital Funds with Mel Williams", "outlet": "TrueBridge Capital Partners", "date": "2025-02-04", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "medium", "identity_reason": "Episode page on TrueBridge site names Mel Williams; TrueBridge co-founder and GP", "topics_hint": "fund of funds, venture capital strategy", "found_by": "agent"}
+{"person_id": "P16314", "type": "podcast_episode", "url": "https://www.youtube.com/watch?v=aGu2W0yqN6g", "title": "Crypto, the Midas List, and democratizing VC with Delian Asparouhov and Mel Williams | E1952", "outlet": "This Week in Startups", "date": "", "language": "en", "length_sec": 4076, "role": "appearance", "speaker": "", "identity_confidence": "medium", "identity_reason": "Guest Mel Williams discussing Midas List (TrueBridge data partner); TrueBridge co-founder", "topics_hint": "venture capital, crypto, Midas List", "found_by": "agent"}
+{"person_id": "P16314", "type": "article_interview", "url": "https://finance.yahoo.com/news/were-going-see-lot-carnage-095102452.html", "title": "'We're going to see a lot of carnage': VC investor says AI boom will create giants - and topple overhyped startups", "outlet": "Yahoo Finance", "date": "", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "medium", "identity_reason": "Article quoting TrueBridge co-founder Mel Williams from Uncapped #34", "topics_hint": "AI venture cycle", "found_by": "agent"}
+{"person_id": "P16314", "type": "video", "url": "https://www.youtube.com/watch?v=97wFlBkaUyU", "title": "Venture Capital Secrets: How TrueBridge Picks Billion-Dollar Winners", "outlet": "How I Invest Podcast", "date": "", "language": "en", "length_sec": 1752, "role": "appearance", "speaker": "", "identity_confidence": "low", "identity_reason": "Episode about TrueBridge; guest not confirmed in snippet", "topics_hint": "venture capital", "found_by": "agent"}
+{"done": true, "categories_empty": ["11 CULTURE (book recommendation, reading and favorite searches: nothing tied to him)", "hobby (golf, spare time, weekend searches: nothing tied to him)", "4 own writing (no byline by him found)", "5 social (no X or LinkedIn account verified)", "6 earnings (P10 call transcripts seen do not name him)", "7 philanthropy (ProPublica no hits; UNC donor page returned not found, not used)", "8 ownership (P10 stake only in aggregator data, not used)", "10 non-English (not searched)"], "notes": "18 web searches, 12 YouTube helper queries, ProPublica no hits. Screen items are mostly a different Mel Williams (a soul singer, pastor and others) and were marked wrong_person or low; only the Uncapped #34 video (DzDcZ4HYBLQ) is the TrueBridge investor. Identity tie to the card (Ridgepost/P10 TenPercentOwner) rests on TrueBridge being part of the P10 platform and an aggregator 11 percent holding, neither confirmed on a primary filing, so identity is medium. Education on TrueBridge bio: BA UNC Chapel Hill, MBA Harvard Business School. Wikipedia: none found for this name. Second-degree: Edwin Poston is co-founder; his public pages were not fetched."}
