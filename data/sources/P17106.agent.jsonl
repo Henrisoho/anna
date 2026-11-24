@@ -1,0 +1,17 @@
+{"person_id": "P17106", "found_by": "agent", "language": "en", "type": "profile", "url": "https://lifestance.com/our-leadership-team/", "title": "Our Leadership Team (Ryan Pardo, Chief Legal Officer)", "outlet": "LifeStance Health", "role": "about", "identity_reason": "card title Chief Legal Officer, LifeStance; bio names Liberty Health Partners, Dorsey & Whitney, Stanford and Harvard Law", "topics_hint": "", "length_sec": 0, "date": "", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=SGdCBP6I0aQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=qteIZ53XWqw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Kumr0uyFB_g", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=N9tEE0tgQrs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Hfy__xte0Pc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=i8IbRE90074", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=DE0xk0sbTkE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=VZaL0Otwzgk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=6CTodhWCKwg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=bqXO6UR87GM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=EumhBKIFQi8", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=BGP1ZZAoVjk", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=-rxD-0RsycQ", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=qFMZGfcepQI", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=yN_ScCbDZDc", "identity_confidence": "low"}
+{"person_id": "P17106", "done": true, "categories_empty": ["podcast_episode", "video", "article_interview", "op_ed", "social_account", "earnings_call", "philanthropy", "ownership", "second_degree", "culture"], "notes": "17 web queries, 12 YouTube queries, ProPublica (no hits). Only verified LifeStance leadership bio found. Screen wrestling, animation and Pulis Files items have no tie to this person (wrong_person); own_channel items low. LifeStance blog author page lists no posts by him. No hobbies found. Non-English not searched."}
