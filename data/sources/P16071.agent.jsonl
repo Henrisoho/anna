@@ -1,0 +1,40 @@
+{"identity_fix": "card_wrong", "field": "name", "reason": "Card says Erica Johnson, but the CNO Financial Group Chief Investment Officer (source_of_wealth) is Eric R. Johnson per cnoinc.com 40|86 staff page; all Erica Johnson screen hits are other people"}
+{"person_id": "P16071", "type": "profile", "url": "https://www.cnoinc.com/4086/Our-Staff/Eric-R-Johnson", "title": "40|86 Management", "outlet": "CNO Financial Group", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "medium", "identity_reason": "Company staff page: Eric R. Johnson, CIO of CNO Financial Group and president of 40|86 Advisors (card role matches; card first name differs)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16071", "type": "article_interview", "url": "https://www.ibj.com/articles/cnos-investment-chief-keep-it-simple-approach-works-best", "title": "Indiana 100: CNO investment chief says keep-it-simple approach works best", "outlet": "Indianapolis Business Journal", "date": "", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "medium", "identity_reason": "Profile of CNO Financial CIO Eric Johnson (card role; card first name differs)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16071", "type": "earnings_call", "url": "https://finviz.com/news/61189/cno-financial-group-to-host-virtual-investor-briefing-on-tuesday-june-10", "title": "cno financial group to host virtual investor briefing on tuesday june 10", "outlet": "Finviz", "date": "2025-06-10", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "medium", "identity_reason": "Investor briefing on investments with interactive Q&A led by CIO Eric Johnson (card role)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16071", "type": "philanthropy", "url": "https://peacelearningcenter.org/about-us/the-board/", "title": "Maria Wiley - Board Chair, Indianapolis Airport Authority", "outlet": "Peace Learning Center", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "medium", "identity_reason": "Board page lists an Eric Johnson affiliated with CNO Financial Group (no middle initial)", "topics_hint": "peace education nonprofit board", "found_by": "agent"}
+{"verify": "https://www.youtube.com/watch?v=Vn6K40l3T5o", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=qF2HuXVi0pA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=QmgtiT2X2dU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Xs6StsG2x_g", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=RWlEWfgeZ0Y", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=za9gM76NtVo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=t-St-eHJXlc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=NgmJrnlC6fc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=MhzFcWjzFsA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=QUx2VaquKG8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=LlGjiovJ5KU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=61MwoWvjGS8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=2TNm6ceVuQU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=0WDwVS01Y_8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=YXdcbcQ3pUc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ZiMvru8ioyo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=kAs3jrms-oc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=kLVWE66yiks", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=kMDQQerq3kQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=SfG48UWsRBE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=a1vO77v1llA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=hOYLXzO3Z04", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=9ijDNvhv1Yc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=e9Xp8TlAedw", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=IF45sQB0ZtM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=5C5CCJ26a9E", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=8BgrNtUwuVA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=DLuUftmbyG0", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=6HMvje-Uo3s", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Pk8ZM9eql3Q", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ZeWtNpjPY_w", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=LRu7QfoKoTI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=mtj_u8I6qVI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=HTuNMgQwdsc", "identity_confidence": "wrong_person"}
+{"done": true, "categories_empty": ["culture (11): searched favorite book, reading list, hobby and podcast angles for Eric R. Johnson; nothing found", "podcast_guest (1): no podcast or fireside appearance found", "social (5): searched X, LinkedIn, Instagram; no verified personal account", "own_writing (4): none found", "second_degree (9): no joint interview with CEO Gary Bhojwani found", "hobbies (hobby angle): golf, sailing, collection searches returned unrelated people"], "notes": "Card name Erica Johnson does not match the CNO CIO (source_of_wealth), who is Eric R. Johnson. Identity anchored on CNO CIO and 40|86 Advisors role. All 34 screen Erica Johnson items are other people (music, pageant, Slovenian writer, CBC, marketing, etc.) and are marked wrong_person except two low. Found: 40|86 staff page, IBJ Indiana 100 profile, June 2025 investor briefing with CIO Q&A, Peace Learning Center board page. ProPublica search for Eric R Johnson Indianapolis returned no organizations. Board seats per CNO bio (FASAC, Progress Committee, Chamber, Peace Learning Center, Harvard Club) were seen only in aggregator pages, so not listed beyond the Peace Learning Center page."}
