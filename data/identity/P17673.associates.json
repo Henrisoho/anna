@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Farris Wilks",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Dan_and_Farris_Wilks"
+ },
+ {
+  "name": "Dan Wilks",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Dan_and_Farris_Wilks"
+ },
+ {
+  "name": "Tim Dunn",
+  "relation": "business_partner",
+  "source_url": "https://www.cnn.com/2022/07/24/politics/texas-far-right-politics-invs/index.html"
+ }
+]

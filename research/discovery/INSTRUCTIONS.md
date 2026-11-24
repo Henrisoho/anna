@@ -42,6 +42,12 @@ bets). You only find and list sources. Do not summarize the person, do not conta
 9. Second-degree: interviews or talks by co-founders, business partners, spouse or partner, public family members,
    close friends, biographers, WHERE THEY TALK ABOUT THIS PERSON or things they do together
 10. Non-English sources in the person's home language (search in that language and script)
+11. CULTURE (required, high value): the exact titles of books, films, TV shows, games, music, characters and
+    thinkers the person cites, recommends, quotes, or says shaped them. Also anything they NAMED after a work
+    (companies, funds, boats, products, pets, buildings), e.g. Peter Thiel's Palantir, Anduril, Mithril, Valar and
+    Lembas are all from Tolkien's The Lord of the Rings. Search "<name> favorite book", "<name> reading list",
+    "<name> favorite movie", "<name> favorite show", "<name> named after", "<name> recommends", "<name> what I'm
+    reading", Desert Island Discs style lists, commencement speeches and shareholder letters (they often quote books).
 
 Search with varied angles: name + hobby words (golf, tennis, sailing, fishing, wine, art, cars, racing, chess,
 poker, guitar, horses, football club, marathon, hunting, skiing), name + "interview", + "podcast", + "Q&A",
@@ -75,7 +81,14 @@ nothing. Common names need an org term or a clearly matching context. If you can
 Corrections to screen items (optional): {"verify": "<url from sources.jsonl>", "role": "appearance|mention",
 "identity_confidence": "high|medium|low|wrong_person"}
 
-When a person is finished append: {"done": true, "categories_empty": ["..."], "notes": "<short>"}
+When a person is finished (categories 1 to 11) append: {"done": true, "categories_empty": ["..."], "notes": "<short>"}
+
+## Culture lines (category 11), one per named work, in `<person_id>.agent.jsonl`
+{"culture_ref": {"work": "<exact title>", "creator": "<author/director if known>", "medium": "book|film|tv|game|
+ music|play|character|thinker|other", "how": "favorite|recommended|quoted|shaped them|named something after it|other",
+ "detail": "<short, e.g. 'named Palantir after the seeing stones'>", "quote": "<their words if available>",
+ "first_person": true, "source_url": "<url you saw>", "identity_confidence": "high|medium|low"}}
+Only list works tied to the person by a source. Never guess a favorite from their industry.
 
 ## Associates file (`<person_id>.associates.json`)
 [{"name": "...", "relation": "cofounder|business_partner|spouse_or_partner|family_public_figure|family_office|
