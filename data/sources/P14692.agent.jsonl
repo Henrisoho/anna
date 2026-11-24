@@ -1,0 +1,41 @@
+{"verify": "https://podcasts.apple.com/us/podcast/download-pdf-review-of-marketing-research-review/id1821811963?i=1000713730715&uo=4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=XtlXw-_rYwI", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=bB6zk_kfj9k", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=GQuFr9-Jhxg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=nN_BTeFMvP4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=O8PSDYrOQa8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=DN77ZcIkGvw", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=Nlhw6-2Hli8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=y0HlAgl9GJ0", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=guSr75x2Kuo", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=zrCZDzNpArc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=06YjnLXMPrA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Pj5bdpOWR1A", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=0clABQzwpG4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=I1Wa6T-_u90", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=3yJ45FwRiRU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=UzNmp8yLxLM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=PhON-ZoyDI4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=8o5k4UHnwSw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=jmKiKKglbzU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=gDk-agWr8CM", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=uennAux0Dm4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=yd1B-2ibnJY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Bbf0kf-GEaI", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=TGsH4DAr8Kg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=IwXTVOo7A68", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=2r1Kx8f2siU", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=aTGpD0CPW1k", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=IOcSUEHv9rc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=lF4Tikgr7-c", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=kYxSq3A3XA8", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=qDsHwXHEdM8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=OciMwoEsges", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=mMe6NZtiSpI", "identity_confidence": "low"}
+{"person_id": "P14692", "type": "video", "url": "https://www.youtube.com/watch?v=KkhPEM_Jq9Y", "title": "Diwali message from Prime Focus Chairman Emeritus Mr. Naresh Malhotra", "outlet": "Prime Focus", "date": "", "language": "en", "length_sec": 79, "role": "appearance", "identity_confidence": "high", "identity_reason": "title names Prime Focus Chairman Emeritus, matches card source_of_wealth", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P14692", "type": "video", "url": "https://www.youtube.com/watch?v=mcnLyWzSldw", "title": "Congratulatory Message to the Chandigarh Team | Naresh Malhotra & Namit Malhotra", "outlet": "Prime Focus", "date": "", "language": "en", "length_sec": 137, "role": "appearance", "identity_confidence": "high", "identity_reason": "Prime Focus Chairman Emeritus message to staff, company channel", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P14692", "type": "filing", "url": "https://www.primefocus.com/wp-content/uploads/2025/08/EOGM-Transcript-July-26-2025.pdf", "title": "EOGM Transcript July 26 2025", "outlet": "Prime Focus Limited", "date": "2025-07-26", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "transcript shows Naresh Malhotra as Chairman presiding over the EOGM", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P14692", "type": "profile", "url": "https://primefocus.com/governance/", "title": "Leadership and Governance", "outlet": "Prime Focus", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "company governance page: Naresh Malhotra, Chairman Emeritus and Whole-time Director", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P14692", "type": "philanthropy", "url": "https://animationxpress.com/?p=210143", "title": "Prime Focus launches CSR arm ‘Naresh Malhotra Foundation’ on 2 October", "outlet": "AnimationXpress", "date": "2014-10-02", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "CSR foundation launched for founder and chairman emeritus Naresh Malhotra's 70th birthday", "topics_hint": "philanthropy, education, healthcare", "found_by": "agent"}
+{"person_id": "P14692", "type": "philanthropy", "url": "https://indiacsr.in/?p=23426", "title": "Prime Focus launches CSR arm ‘Naresh Malhotra Foundation’", "outlet": "India CSR", "date": "2014-10-07", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "CSR arm named after Naresh Malhotra, Prime Focus chairman emeritus", "topics_hint": "philanthropy, education, healthcare", "found_by": "agent"}
+{"done": true, "categories_empty": ["podcast_guest", "earnings_call", "own_writing", "social_account", "ownership", "second_degree", "non_english", "culture"], "notes": "Card: Prime Focus (Mumbai) founder-era leader; company pages list him as Chairman Emeritus and Whole-time Director (chairman 1997 to June 2014). Added company video messages, July 2025 EOGM transcript (he chairs), governance page (fetched), and 2014 CSR foundation coverage. Most screen items are other Naresh Malhotras (classical singer, marketing and economics teachers, doctor, film director, banker) marked wrong_person or low. No Wikipedia page for him found (only a child's article, not used). No Wikipedia URL on card. ProPublica not run (India). Searched podcasts, op-eds and books (none), favourite book/film, hobbies (golf, cricket, horses, art), Hindi name search (nothing), LinkedIn, X and Instagram (none verified), earnings calls (none with him), shareholding (business only). Child's interviews not added. No elected office, minister or official post, or party founding found for him; spouse not identified."}
