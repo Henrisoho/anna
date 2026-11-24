@@ -20,4 +20,3 @@
 {"verify": "https://www.youtube.com/watch?v=AzDeCwDxYVw", "identity_confidence": "wrong_person"}
 {"verify": "https://www.youtube.com/watch?v=tsRLoxsXYcI", "identity_confidence": "wrong_person"}
 {"verify": "https://www.youtube.com/watch?v=xzHNAU4z_rE", "identity_confidence": "wrong_person"}
-{"identity_fix": "card_wrong", "field": "source_of_wealth", "reason": "Screen results for Mark Lee are almost all K-pop singer Mark Lee (NCT, Singapore), not the Forge Global CFO on the card; all 22 screen items marked wrong_person"}
