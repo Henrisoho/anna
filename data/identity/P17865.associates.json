@@ -1,0 +1,12 @@
+[
+ {
+  "name": "Steve Sellers",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/wiki/John_Hanke"
+ },
+ {
+  "name": "Phil Keslin",
+  "relation": "cofounder",
+  "source_url": "https://www.youtube.com/watch?v=SCWa4OtSS4g"
+ }
+]
