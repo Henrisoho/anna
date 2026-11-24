@@ -1,0 +1,45 @@
+{"verify": "https://www.youtube.com/watch?v=-jqyHRbRMmk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=22tVvc3V5PA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=28WU62ab0c8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=2oYBN9vHiaY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=5lv6Mpnce4I", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=5t9yo3xn4hw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=7R49QgnZvEI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=8E7KcdkeWjg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=8moZbdxZkZc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=BDpj3RDZfTA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=EmGt_-0Nj2o", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=I883DgKFM2s", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=J9iHW19gehA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=JVFZzLHLVzs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=KADSryCgBMw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=M58vdJ7kDGw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Mdt-aV5vr68", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=NGMpB7I4qY4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=P9M5UwFCm34", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=RddgK6-peQU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Rfp7trQage4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Up6yDM-Ntg4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=WSpAyA5qCyg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=X0NIfac06x4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=XN6e7lXGLs8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ZVojkrrljqw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=cgVPFRFKzyQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=dg7DkCUAx9I", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=f77VAK9Bw_c", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=kc0jsRnC9P0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=keW5LSKpsDE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=tlHLWXfq2K8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=vfLC6vREZKg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=wRB_jBwZXaQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=xsRul2CAMTE", "identity_confidence": "wrong_person"}
+{"person_id": "P15510", "type": "profile", "url": "https://aercap.com/investors/about-aercap/leadership-team", "title": "Leadership Team :: AerCap Holdings N.V. (AER)", "outlet": "AerCap Holdings N.V.", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "AerCap Chief Financial Officer since April 2017, Dublin", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15510", "type": "video", "url": "https://www.youtube.com/watch?v=YIBdMXBXqRY", "title": "Trade landscape creating uncertainty for aviation industry, says AerCap CFO", "outlet": "CNBC International Live", "date": "", "language": "en", "length_sec": 167, "role": "appearance", "speaker": "", "identity_confidence": "high", "identity_reason": "title names AerCap CFO, Paris Air Show interview", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15510", "type": "article_interview", "url": "https://www.mizuhogroup.com/americas-insights/2022-08-positioning-for-resiliency-and-success", "title": "Positioning for resiliency and success", "outlet": "Mizuho Americas", "date": "2022", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "high", "identity_reason": "Blindspots series: AerCap CFO Peter Juhas with Mizuho MD", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15510", "type": "article_interview", "url": "https://ceointerviews.ai/interview/1104792/", "title": "A Conversation with Peter Juhas, Chief Financial Officer of AerCap", "outlet": "CEO Interviews", "date": "2022", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "high", "identity_reason": "transcript of Mizuho Blindspots conversation with AerCap CFO (page blocked, from search)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15510", "type": "article_interview", "url": "https://www.businesspost.ie/news/aercap-ready-to-take-advantage-of-structural-shift-in-aviation/", "title": "AerCap ready to take advantage of ‘structural shift’ in aviation", "outlet": "Business Post", "date": "2021-03-14", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "high", "identity_reason": "quotes AerCap CFO Peter Juhas", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15510", "type": "earnings_call", "url": "https://www.aercap.com/_assets/_d54acaff658ecd0289af60675c165d76/aercap/db/540/14864/file/AerCap+Bloomberg+Transcript+1Q26.pdf", "title": "AerCap Holdings NV (AER US Equity) Q1 2026 Earnings Call", "outlet": "AerCap", "date": "2026-04-29", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "high", "identity_reason": "transcript lists Peter Juhas, Chief Financial Officer", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15510", "type": "earnings_call", "url": "https://www.aercap.com/_assets/_1d9f70a11f8d9e7401194f13dd6fc88f/aercap/db/540/14904/file/AerCap+Bloomberg+Transcript+2Q26.pdf", "title": "AerCap Holdings NV (AER US Equity) Q2 2026 Earnings Call", "outlet": "AerCap", "date": "2026-07-29", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "high", "identity_reason": "transcript lists Peter Juhas, Chief Financial Officer", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15510", "type": "earnings_call", "url": "https://www.aercap.com/_assets/_921eb7058eff746106fcf362369c4140/aercap/db/540/14609/file/AerCap+Bloomberg+Transcript+4Q25.pdf", "title": "AerCap Holdings NV (AER US Equity) Q4 2025 Earnings Call", "outlet": "AerCap", "date": "2026-02-06", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "high", "identity_reason": "transcript lists Peter Juhas, Chief Financial Officer", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15510", "type": "earnings_call", "url": "https://www.aercap.com/_assets/_07a89b34f1a07b15b5355d974d19a22c/aercap/db/540/14519/file/AerCap+Bloomberg+Transcript+2Q25.pdf", "title": "AerCap Holdings NV (AER US Equity) Q2 2025 Earnings Call", "outlet": "AerCap", "date": "2025-07-30", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "high", "identity_reason": "transcript lists Peter Juhas, Chief Financial Officer", "topics_hint": "", "found_by": "agent"}
+{"done": true, "categories_empty": ["podcast_guest", "social_account", "culture_11", "hobby_angle", "ownership", "philanthropy", "own_writing"], "notes": "Card matches the AerCap CFO Peter Juhas (Harvard, Morgan Stanley, AIG). The Slovak singer Peter Juhas (Voice Ceska Slovensko, music videos) and other Peter Juhas namesakes are a different person, so all screen items except the Mizuho CFO video were marked wrong_person. Searches for golf/marathon, books, wine/cars/sports, LinkedIn, X/Instagram, trustee roles, op-eds found nothing personal. ProPublica search returned none. Associate Aengus Kelly (CEO) appears on the earnings calls. Mizuho and ceointerviews pages used."}
