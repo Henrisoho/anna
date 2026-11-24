@@ -1,0 +1,38 @@
+{"verify": "https://www.youtube.com/watch?v=WOzB8gwnkMg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=e0KxwJ6Qe8M", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=T7KVCpGq6Xg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=MRyvdUxCTJQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=hkckWjLNf4w", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=XvB_v8ToWEk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=RjofIoxNoEg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=KV9ygZpSa8w", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Q2IWOw4mFHo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=MjwjXzJJ0AQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=uB7kyw7J1No", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=aTXSbqbqm6E", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=XKJh5zBVmYs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=DnKJgdG_47U", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=e3Wc2Rt1vlU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=adxycikkd28", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=34fuCIemaKk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=mCmeN6T5cc8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=gK_o0F_ykaA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ppF_iE3MFGk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=W4ooVmt523I", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=buP8F_u914w", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=58srXzmI1R4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=5WS07ARJGMk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=QF5mAgwPxfA", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=-5OHcAZVruQ", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=JXn4NE3aUus", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=WOm_pEhEBzc", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=QKiCMuh1rqY", "identity_confidence": "low"}
+{"person_id": "P16057", "type": "profile", "url": "https://ir.applieddigital.com/news-events/press-releases/detail/143", "title": "Applied Digital Appoints Co-Founder Jason Zhang as President", "outlet": "Applied Digital (GlobeNewswire)", "date": "2026-01-15", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "press release names Jason Zhang, co-founder and CEO-partner at Applied Digital (NASDAQ: APLD)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16057", "type": "profile", "url": "https://ir.applieddigital.com/management-team", "title": "Executive Team", "outlet": "Applied Digital Investor Relations", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "company executive team page, Jason Zhang President and Co-Founder", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16057", "type": "profile", "url": "https://applieddigital.com/leadership", "title": "Leadership - Applied Digital Corporation (APLD)", "outlet": "Applied Digital", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "company leadership page bio: President and Co-Founder of Applied Digital", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16057", "type": "video", "url": "https://www.brighttalk.com/webcast/20621/645115", "title": "Applied Digital's - Architects of Acceleration | What Comes Next", "outlet": "BrightTalk (Structure Research)", "date": "", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "webcast with CEO Wes Cummins and CSO and Co-Founder Jason Zhang of Applied Digital", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16057", "type": "article_interview", "url": "https://www.marketscale.com/industries/engineering-and-construction/reflection-and-whats-ahead-how-applied-digital-built-the-ai-factories-of-tomorrow", "title": "Reflection and What's Ahead: How Applied Digital Built the AI Factories of Tomorrow", "outlet": "MarketScale", "date": "", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "conversation page with Wes Cummins and Jason Zhang, Chief Strategy Officer and Co-Founder of Applied Digital", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16057", "type": "profile", "url": "https://dallasinnovates.com/data-center-builder-operator-applied-digital-names-co-founder-as-president/", "title": "Data Center Builder/Operator Applied Digital Names Co-Founder as President", "outlet": "Dallas Innovates", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "news item on Applied Digital naming co-founder Jason Zhang president", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16057", "type": "filing", "url": "https://www.sec.gov/Archives/edgar/data/1900445/000108514624004848/aplda1_101124.htm", "title": "SC 13D/A 1 aplda1_101124.htm JASON ZHANG aplda1_101124.htm", "outlet": "SEC EDGAR", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Schedule 13D/A filed by Jason Zhang for Applied Digital (CIK 1900445)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16057", "type": "filing", "url": "https://www.sec.gov/Archives/edgar/data/1900445/000114487923000237/zhangschedule13dnovember20.htm", "title": "SC 13D 1 zhangschedule13dnovember20.htm SC 13D Document", "outlet": "SEC EDGAR", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "original Schedule 13D by Jason Zhang on Applied Digital shares", "topics_hint": "", "found_by": "agent"}
+{"done": true, "categories_empty": ["culture", "earnings_call", "philanthropy", "social"], "notes": "Most screen YouTube items are other Jason Zhangs (Chinese singer 张杰, artists, scientists), marked wrong_person. Searched Applied Digital roles, Valuefinder, Sequoia/MSD, Base Electron (no officer source found), Alternity, LinkedIn (no verified profile URL), X, earnings calls (no transcript naming him), philanthropy (none), hobbies (none found), Chinese-language search (press and SEC only). Only company-level Applied Digital interviews with him found (Architects of Acceleration). Possible Applied Digital YouTube episodes not verified (YouTube 429). A UNinvested podcast Jason Zhang (Mesh) is a different person and not listed."}

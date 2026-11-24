@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Woody Harrelson",
+  "relation": "close_friend",
+  "source_url": "https://en.wikipedia.org/wiki/Dean_Phillips"
+ },
+ {
+  "name": "Ben Hertz",
+  "relation": "cofounder",
+  "source_url": "https://www.startribune.com/serial-entrepreneur-ben-hertz-of-penny-s-coffee-talks-about-starting-growing-businesses/488068141"
+ },
+ {
+  "name": "Adam Roozen",
+  "relation": "business_partner",
+  "source_url": "https://www.startribune.com/serial-entrepreneur-ben-hertz-of-penny-s-coffee-talks-about-starting-growing-businesses/488068141"
+ }
+]
