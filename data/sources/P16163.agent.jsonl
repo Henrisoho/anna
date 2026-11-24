@@ -1,0 +1,31 @@
+{"person_id": "P16163", "type": "article_interview", "url": "https://news.publix.org/?p=24553", "title": "David Phillips, Executive Vice President & CFO", "outlet": "Publix News", "date": "2019-11-01", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "high", "identity_reason": "Publix News Meet your company leader Q&A with David Phillips, Executive Vice President & CFO, who began at Publix in 1984", "topics_hint": "exercise, reading", "found_by": "agent"}
+{"person_id": "P16163", "type": "filing", "url": "https://www.sec.gov/Archives/edgar/data/81061/000008106122000014/a2022proxystatement.htm", "title": "PUBLIX SUPER MARKETS INC - Form DEF 14A - FY2022", "outlet": "SEC", "date": "2022", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "proxy lists David Phillips as Executive Vice President, CFO and Treasurer and director since 2016 (seen in search summary; page returned 403 to fetch)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16163", "type": "filing", "url": "https://sec.gov/Archives/edgar/data/81061/000008106124000013/ck0000081061-20240306.htm", "title": "ck0000081061 20240306", "outlet": "SEC", "date": "2024", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "medium", "identity_reason": "search summary says the 2024 filing lists David P. Phillips on the ESOP Committee; not fetched", "topics_hint": "", "found_by": "agent"}
+{"culture_ref": {"work": "Bad Blood", "creator": "John Carreyrou", "medium": "book", "how": "other", "detail": "said he recently read it for pleasure, describing it as a fascinating true story about a blood-testing company that turned out to be a scam", "quote": "recently I read \"Bad Blood\" by John Carreyrou. It's a fascinating book", "first_person": true, "source_url": "https://news.publix.org/?p=24553", "identity_confidence": "high"}}
+{"person_id": "P16163", "type": "second_degree", "url": "https://theshelbyreport.com/2016/01/18/publix-announces-executive-changes-following-crenshawjones-news", "title": "David Phillips and Kevin Murphy", "outlet": "The Shelby Report", "date": "2016-01-18", "language": "en", "length_sec": 0, "role": "second_degree", "speaker": "", "identity_confidence": "medium", "identity_reason": "2016 executive change item naming David Phillips alongside Kevin Murphy; text not fetched", "topics_hint": "", "found_by": "agent"}
+{"verify": "https://www.youtube.com/watch?v=xyVVQHat7_M", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Sh7eTJYGrdo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=dFgUfBJUJGg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Iwpi1Lm6dFo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=0bV2_DHraVA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Rw213X6k-VQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=EZdXcRgsGv8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=31DnmhxxFOg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=4ybxyZdTJfs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=0Md3Q7lp2Tk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=2CtzcSg29KQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=D3DQj2ABLFk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=fMLWMaitU9M", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=wHCNNIDvYHI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Ss_-DvGd-Zo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=EGxS_l4sEEk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=xIMe6CqCCC0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=TAodHRKmW38", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Fs1LOYS7C9I", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=hNvbGbPEBE4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=7WofSl3Lr28", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=lVkfpmEeD2g", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=FiHT92AtdQU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=5F9XsEsz-sk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=XxTxyk6z7L4", "identity_confidence": "wrong_person"}
+{"done": true, "categories_empty": ["podcast", "video", "earnings_call", "philanthropy", "ownership", "social", "own_writing"], "notes": "Most screen items (24 YouTube) are other people named David Phillips (hypnosis, CIA, Nottingham Forest, P&G, TEDx, others) and are marked wrong_person. Identity for the Publix CFO is confirmed by Publix News Q&A and 2022 proxy summary. Searched YouTube helper with 10 Publix queries (only Publix job-interview videos, nothing about him). Searched podcast/interview, keynote/speech, earnings call (none found; Publix Q2 2026 coverage does not quote him), philanthropy (ProPublica finds Publix Super Markets Charities but no personal record; Lakeland board search nothing), social (LinkedIn/X searched, no account found), hobbies (golf, triathlon, running: nothing; Q&A says he exercises daily, recorded as topic), op-ed/own writing (nothing), ownership (nothing). Second-degree: 2016 Shelby Report item only. Culture: Bad Blood from the 2019 Q&A. Not searched: non-English (US company). Pending: Publix 2024 proxy text not fetched (sec.gov returned 403)."}
