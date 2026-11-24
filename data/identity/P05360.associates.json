@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Linda McCartney",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.the-paulmccartney-project.com/interviews/you-gave-me-the-answer-linda-mccartneys-family-kitchen/"
+ },
+ {
+  "name": "Mary McCartney",
+  "relation": "family_public_figure",
+  "source_url": "https://www.yahoo.com/entertainment/mary-mccartney-dishes-her-cooking-215859818.html"
+ },
+ {
+  "name": "Stella McCartney",
+  "relation": "family_public_figure",
+  "source_url": "https://www.theringer.com/podcasts/good-hang-with-amy-poehler/2026/10/13/paul-mccartney-is-music"
+ }
+]
