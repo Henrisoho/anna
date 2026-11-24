@@ -1,0 +1,19 @@
+{"person_id": "P17164", "type": "filing", "url": "https://projects.propublica.org/dollars-for-profs/disclosures/columbia-university-health-sciences-richard-friesner-nih-1635", "title": "Dollars for Profs: Richard Friesner (NIH conflict of interest disclosure, Schrodinger)", "outlet": "ProPublica Dollars for Profs", "date": "2019", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Columbia University Health Sciences, Biochemistry; disclosed Schrodinger equity and board seat", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17164", "type": "filing", "url": "https://www.boardroomalpha.com/sec/sdgr-def-14a-2026-04-28-0001490978-26-000026", "title": "Schrodinger DEF 14A proxy statement, 2026 annual meeting (Class III director nominee Richard A. Friesner)", "outlet": "boardroomalpha (mirror of SEC DEF 14A)", "date": "2026-04-28", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "org term schrodinger on card; director nominee Richard A. Friesner, co-founder and director", "topics_hint": "", "found_by": "agent"}
+{"identity_fix": "wikipedia_right", "url": "https://en.wikipedia.org/wiki/Richard_A._Friesner"}
+{"verify": "https://www.youtube.com/watch?v=kfZgicLrKMA", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=teI3b7eNL64", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=lYvCH75byXg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=GEUH1vxjUwY", "exclude": "private_family"}
+{"verify": "https://www.youtube.com/watch?v=eegclzkLHJI", "exclude": "private_family"}
+{"verify": "https://www.youtube.com/watch?v=3tJoF8XQZzw", "exclude": "private_family"}
+{"verify": "https://www.youtube.com/watch?v=1_grKo8e-Oc", "exclude": "private_family"}
+{"verify": "https://www.youtube.com/watch?v=tDcJa9Seh5I", "exclude": "private_family"}
+{"verify": "https://www.youtube.com/watch?v=mYeNZxhnenY", "exclude": "private_family"}
+{"verify": "https://www.youtube.com/watch?v=TwGnrQL94B0", "exclude": "private_family"}
+{"verify": "https://www.youtube.com/watch?v=zaU0nUPqAH8", "exclude": "private_family"}
+{"verify": "https://www.youtube.com/watch?v=f76NEp48C94", "exclude": "private_family"}
+{"verify": "https://www.youtube.com/watch?v=Imau0Pk8RJ0", "exclude": "private_family"}
+{"verify": "https://www.youtube.com/watch?v=MUwtpKTCwaw", "exclude": "private_family"}
+{"verify": "https://www.youtube.com/watch?v=6n2To1P9jgg", "exclude": "private_family"}
+{"done": true, "categories_empty": ["podcast_episode", "written_interview_profile", "own_writing", "social_account", "earnings_call", "philanthropy", "second_degree", "culture", "non_english"], "notes": "No interviews, podcasts, books, or culture refs found. Only a 2019 NIH disclosure and 2026 proxy as ownership/filings. Wikipedia Richard A. Friesner confirmed as right page. ProPublica foundation search empty. Columbia news and Schrodinger event pages gave no recordings. Scout and Fredericksburg council items dropped or marked wrong_person."}
