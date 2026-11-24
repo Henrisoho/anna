@@ -1,0 +1,21 @@
+{"verify": "https://www.youtube.com/watch?v=_pNB4j30tyc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=GpRzJiw6LPc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=_E2lgEYhFk8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=6buF0u7PbLM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=TOzkzHz36H8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Blp3JUlk3qk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=s3ZZRD2wLWU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=BkELnAT5vOI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=zpQJqxVCwUA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=oUZtsVUOyWo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=EQxY3Cr3J8s", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=P_PEIfGZ2PE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=JFbbYO2zTz0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=FGGiI59gW2s", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=hcG-8DZqvaE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=18xYYludKXo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=-wGS7CBlMOQ", "identity_confidence": "wrong_person"}
+{"person_id": "P17350", "type": "article_interview", "url": "https://www.stcl.edu/news/michael-donaldson-87/", "title": "From Trial Lawyer to Trusted Advisor: Michael Donaldson '87", "outlet": "South Texas College of Law Houston (STCL News)", "date": "2025-07-02", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "EVP, general counsel and corporate secretary of EOG Resources; STCL J.D. 1987; quoted directly", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17350", "type": "profile", "url": "https://www.stcl.edu/news/stcl-houston-new-board-members-may-2024/", "title": "South Texas College of Law Houston Names Four Distinguished New Board Members", "outlet": "South Texas College of Law Houston (STCL News)", "date": "2024-05-07", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Named as EVP, GC and corporate secretary of EOG Resources; STCL '87; chair of Board of Visitors", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17350", "type": "philanthropy", "url": "https://www.stcl.edu/about/leadership/", "title": "South Texas College of Law Houston leadership (Board of Visitors)", "outlet": "South Texas College of Law Houston", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Board of Visitors listing: Michael Donaldson '87, EVP, General Counsel and Corporate Secretary, EOG Resources", "topics_hint": "", "found_by": "agent"}
+{"done": true, "categories_empty": ["1 podcast_guest", "2 video_new", "5 social", "6 earnings_call", "8 ownership", "9 second_degree", "10 non_english", "11 culture"], "notes": "About 20 web searches and 15 YouTube queries. Screen YouTube items (17) are other Michael Donaldsons (filmmaker Michael C. Donaldson, Dr. Michael Donaldson health/Kangen, Barcelona CIO, etc.), all marked wrong_person. Found STCL profile and board pages only. No podcasts, op-eds, social accounts, philanthropy beyond STCL board, or hobby pages found. ProPublica: no nonprofit match. Earnings calls: EOG calls list Ezra Yacob, Ann Janssen, Jeffrey Leitzell, not Donaldson. Wikipedia: no page on card, none found in search. No spouse named publicly. Card associates empty. Hobby searches (golf, hunting, wine, art, charity) found nothing. Home language English, not searched in other languages."}
