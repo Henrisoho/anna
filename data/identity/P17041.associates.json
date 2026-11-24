@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Mark A. Esquivel",
+  "relation": "business_partner",
+  "source_url": "https://www.fool.com/earnings/call-transcripts/2026/05/28/park-aerospace-pke-q4-2026-earnings-transcript/"
+ },
+ {
+  "name": "Jerry Shore",
+  "relation": "family_public_figure",
+  "source_url": "https://pcdandf.com/pcdesign/index.php/editorial/menu-news/fab-news/9333-park-electrochemical-founder-jerry-shore-passes-away"
+ },
+ {
+  "name": "Tony Chiesa",
+  "relation": "cofounder",
+  "source_url": "https://www.wikipedia.org/wiki/Park_Aerospace_Corp"
+ }
+]
