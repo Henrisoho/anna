@@ -1,17 +1,4 @@
 [
- {
-  "name": "Pierre-Yves Roussel",
-  "relation": "spouse_or_partner",
-  "source_url": "https://en.wikipedia.org/wiki/Tory_Burch"
- },
- {
-  "name": "Tiffany Dufu",
-  "relation": "foundation_head",
-  "source_url": "https://metacast.app/podcast/wwd-voices/RvsAQPw8/reshaping-work-culture-for-women/oiWL4Zgx"
- },
- {
-  "name": "Laurie Fabiano",
-  "relation": "foundation_head",
-  "source_url": "https://www.entrepreneur.com/leadership/tory-burch-built-a-brand-around-empowering-women-now-her/430129"
- }
+  {"name": "Pierre-Yves Roussel", "relation": "spouse_or_partner", "source_url": "https://www.nytimes.com/2016/01/05/fashion/tory-burch-and-pierre-yves-roussel-become-fashions-newest-power-couple.html"},
+  {"name": "Chris Burch", "relation": "spouse_or_partner", "source_url": "https://www.glossy.co/?p=37592"}
 ]
