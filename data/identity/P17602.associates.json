@@ -1,0 +1,27 @@
+[
+ {
+  "name": "Jasper B. Sanfilippo Sr.",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Jasper_Sanfilippo"
+ },
+ {
+  "name": "Jasper Sanfilippo Jr.",
+  "relation": "family_public_figure",
+  "source_url": "https://www.just-food.com/newsletters/john-b-sanfilippo-son-new-ceo"
+ },
+ {
+  "name": "Rusty Hernandez-Sanfilippo",
+  "relation": "business_partner",
+  "source_url": "https://ntma.com/?p=6276"
+ },
+ {
+  "name": "Gregory Leifel",
+  "relation": "foundation_head",
+  "source_url": "https://projects.propublica.org/nonprofits/organizations/300141140"
+ },
+ {
+  "name": "John E. Sanfilippo",
+  "relation": "family_office",
+  "source_url": "https://projects.propublica.org/nonprofits/organizations/300141140"
+ }
+]
