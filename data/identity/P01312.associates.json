@@ -1,0 +1,32 @@
+[
+ {
+  "name": "Alex Rodriguez",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Marc_Lore"
+ },
+ {
+  "name": "Vinit Bharara",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Marc_Lore"
+ },
+ {
+  "name": "Nate Faust",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Marc_Lore"
+ },
+ {
+  "name": "Mike Hanrahan",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Marc_Lore"
+ },
+ {
+  "name": "Lev Borodovsky",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Marc_Lore"
+ },
+ {
+  "name": "Dave Portnoy",
+  "relation": "business_partner",
+  "source_url": "https://nypost.com/2021/07/21/a-rod-dave-portnoy-and-marc-lore-back-online-brokerage-tornado/"
+ }
+]
