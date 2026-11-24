@@ -1,0 +1,16 @@
+{"person_id": "P14722", "verify": "https://podcasts.apple.com/us/podcast/episodio-27-7-novias-para-7-hermanos-pel%C3%ADcula-de/id1612719538?i=1000753313916&uo=4", "identity_confidence": "wrong_person"}
+{"person_id": "P14722", "verify": "https://www.youtube.com/watch?v=U_4Hp-mIv8k", "identity_confidence": "wrong_person"}
+{"person_id": "P14722", "verify": "https://www.youtube.com/watch?v=14nAtBMpf5E", "identity_confidence": "wrong_person"}
+{"person_id": "P14722", "verify": "https://www.youtube.com/watch?v=dvO-6Nta5pY", "identity_confidence": "wrong_person"}
+{"person_id": "P14722", "verify": "https://www.youtube.com/watch?v=n_B7Eepi7Bs", "identity_confidence": "wrong_person"}
+{"person_id": "P14722", "verify": "https://www.youtube.com/watch?v=31i2mVScHkc", "identity_confidence": "wrong_person"}
+{"person_id": "P14722", "verify": "https://www.youtube.com/watch?v=7eyUaCKl8kM", "identity_confidence": "wrong_person"}
+{"person_id": "P14722", "verify": "https://www.youtube.com/watch?v=8LBTsRGy4aY", "identity_confidence": "wrong_person"}
+{"person_id": "P14722", "verify": "https://www.youtube.com/watch?v=ens_dSQPLcw", "identity_confidence": "wrong_person"}
+{"person_id": "P14722", "verify": "https://www.youtube.com/watch?v=YE7iTZNUYUk", "identity_confidence": "wrong_person"}
+{"person_id": "P14722", "verify": "https://www.youtube.com/watch?v=vWJ5iAIxH6U", "identity_confidence": "wrong_person"}
+{"person_id": "P14722", "verify": "https://www.youtube.com/watch?v=rmx4ymbYMBg", "identity_confidence": "low"}
+{"person_id": "P14722", "verify": "https://www.youtube.com/watch?v=C1PeRveI_R0", "identity_confidence": "low"}
+{"person_id": "P14722", "verify": "https://www.youtube.com/watch?v=Msyd48d5ols", "identity_confidence": "wrong_person"}
+{"person_id": "P14722", "identity_fix": "card_wrong", "field": "name", "reason": "No UK car-sales Betty Carr found in 16 searches and 10 YouTube queries; every screen item is a different Betty Carr (watercolour painter, actress, academic, honours) and the closest UK car-sales figure found has a different name, so the card name may be garbled"}
+{"person_id": "P14722", "done": true, "categories_empty": ["podcast_episode", "video", "article_interview", "profile", "own_writing", "social", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english", "culture"], "notes": "Card says UK car sales, but no car-sales Betty Carr surfaced in any category: podcasts, video, interviews, profile, own writing, social (LinkedIn, X, Instagram), earnings, philanthropy, ownership (dealership), second-degree, German-language, and culture (book, film, favourite searches). Hobby searches (classic cars and golf, horses, sailing and wine, weekend collection) found nothing for this person. All 14 screen items are other people and were marked wrong_person or low; none listed. Wikipedia search gave only an unrelated actress, so no page was fetched. ProPublica not applicable (UK). No associates found. No elected office or party founding found for this person or spouse."}
