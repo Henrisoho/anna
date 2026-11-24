@@ -93,3 +93,4 @@
 {"verify": "https://www.youtube.com/watch?v=YoYsBNrBpvA", "role": "appearance", "identity_confidence": "high"}
 {"verify": "https://www.youtube.com/watch?v=2AWxD5pIiSs", "role": "appearance", "identity_confidence": "high"}
 {"verify": "https://www.youtube.com/watch?v=gLBSndKHYKg", "role": "appearance", "identity_confidence": "high"}
+{"person_id": "P17928", "type": "article_interview", "url": "https://www.thetimes.com/article/how-the-gene-queen-chose-her-sperm-donor-c8v3lvplc", "title": "Anne Wojcicki interview: how the gene queen chose her sperm donor", "outlet": "The Times", "date": "2020-01-27", "language": "family, personal life", "length_sec": "en", "role": 0, "identity_confidence": "appearance", "identity_reason": "high", "topics_hint": "Anne Wojcicki, 23andMe CEO interview", "found_by": "agent"}

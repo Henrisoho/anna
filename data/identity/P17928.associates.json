@@ -1,0 +1,27 @@
+[
+ {
+  "name": "Sergey Brin",
+  "relation": "spouse_or_partner",
+  "source_url": "https://fortune.com/2021/12/02/23andme-ceo-anne-wojcicki-self-made-billioniare-spac-ex-google-cofounder-sergey-brin/"
+ },
+ {
+  "name": "Linda Avey",
+  "relation": "cofounder",
+  "source_url": "https://www.technologyreview.com/2008/10/20/96227/linda-avey-and-anne-wojcicki/"
+ },
+ {
+  "name": "Esther Wojcicki",
+  "relation": "family_public_figure",
+  "source_url": "https://fortune.com/2026/04/23/esther-wojcicki-mother-youtube-23andme-ceos-secret-future-leaders/"
+ },
+ {
+  "name": "Susan Wojcicki",
+  "relation": "family_public_figure",
+  "source_url": "https://www.cnbc.com/2018/06/18/how-the-wojcickis-parents-raised-23andme-founder-youtube-ceo.html"
+ },
+ {
+  "name": "Paul Cusenza",
+  "relation": "cofounder",
+  "source_url": "https://www.forbes.com/sites/heatherwishartsmith/2024/06/25/23andhim-the-untold-story-of-23andmes-third-co-founder/"
+ }
+]
