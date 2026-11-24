@@ -1,0 +1,27 @@
+[
+ {
+  "name": "Jeff Hull",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Blair_Hull"
+ },
+ {
+  "name": "Petra Bakosova",
+  "relation": "business_partner",
+  "source_url": "https://etfdb.com/news/2025/06/03/hull-tactical-ceo-shares-insights-uncertainty/"
+ },
+ {
+  "name": "Xiao Qiao",
+  "relation": "business_partner",
+  "source_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2609814"
+ },
+ {
+  "name": "Jack D. Schwager",
+  "relation": "biographer",
+  "source_url": "https://archive.org/details/newmarketwizards00jack"
+ },
+ {
+  "name": "Cynthia Cranmer Erb",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Blair_Hull"
+ }
+]

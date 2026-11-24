@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Will Gaybrick",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Emily_Weiss"
+ },
+ {
+  "name": "Kirsten Green",
+  "relation": "business_partner",
+  "source_url": "https://techcrunch.com/video/beauty-and-the-beat"
+ },
+ {
+  "name": "Kyle Leahy",
+  "relation": "business_partner",
+  "source_url": "https://fortune.com/2022/06/22/glossier-new-ceo-kyle-leahy-emily-weiss-brand-business/"
+ },
+ {
+  "name": "Marisa Meltzer",
+  "relation": "biographer",
+  "source_url": "https://www.simonandschuster.ca/books/Glossy/Marisa-Meltzer/9781982190620"
+ }
+]
