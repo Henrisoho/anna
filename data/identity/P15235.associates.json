@@ -1,0 +1,4 @@
+[
+ {"name": "Paul Walker", "relation": "close_friend", "source_url": "https://en.wikipedia.org/wiki/Vin_Diesel"},
+ {"name": "Tyrese Gibson", "relation": "close_friend", "source_url": "https://en.wikipedia.org/wiki/Vin_Diesel"}
+]
