@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Marc Maurer",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=qt2zaPyp-ao"
+ },
+ {
+  "name": "David Allemann",
+  "relation": "business_partner",
+  "source_url": "https://finance.yahoo.com/markets/stocks/articles/longtime-ceo-martin-hoffmann-stepping-095543977.html"
+ },
+ {
+  "name": "Caspar Coppetti",
+  "relation": "business_partner",
+  "source_url": "https://finance.yahoo.com/markets/stocks/articles/longtime-ceo-martin-hoffmann-stepping-095543977.html"
+ }
+]
