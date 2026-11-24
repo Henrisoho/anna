@@ -1,0 +1,17 @@
+[
+ {
+  "name": "John O'Connor",
+  "relation": "foundation_head",
+  "source_url": "https://www.brownfoundation.org/about/"
+ },
+ {
+  "name": "Ann Ziker",
+  "relation": "foundation_head",
+  "source_url": "https://www.brownfoundation.org/about/"
+ },
+ {
+  "name": "Kevin Green",
+  "relation": "business_partner",
+  "source_url": "https://www.corporationwiki.com/Texas/Austin/wellspring-energy-llc/68840200.aspx"
+ }
+]

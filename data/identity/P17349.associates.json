@@ -1,0 +1,27 @@
+[
+ {
+  "name": "Claude Nicolau",
+  "relation": "cofounder",
+  "source_url": "https://de.wikipedia.org/wiki/Andrea_Pfeifer"
+ },
+ {
+  "name": "Ruth Greferath",
+  "relation": "cofounder",
+  "source_url": "https://de.wikipedia.org/wiki/Andrea_Pfeifer"
+ },
+ {
+  "name": "Fred van Leuven",
+  "relation": "cofounder",
+  "source_url": "https://www.letemps.ch/economie/linterview-semaine-andrea-pfeifer-dici-cinq-ans-on-pouvoir-trouver-un-traitement-contre"
+ },
+ {
+  "name": "Martin Velasco",
+  "relation": "business_partner",
+  "source_url": "https://www.letemps.ch/economie/linterview-semaine-andrea-pfeifer-dici-cinq-ans-on-pouvoir-trouver-un-traitement-contre"
+ },
+ {
+  "name": "Dietmar Hopp",
+  "relation": "business_partner",
+  "source_url": "https://de.wikipedia.org/wiki/Andrea_Pfeifer"
+ }
+]
