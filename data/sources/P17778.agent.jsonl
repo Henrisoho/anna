@@ -33,7 +33,7 @@
 {"person_id": "P17778", "type": "filing", "url": "https://lite.aol.com/tech/story/0022/20260318/9674803.htm", "title": "Serina Therapeutics appoints Greg Bailey co-chairman with Simba Gill (press release)", "outlet": "AOL-hosted press release", "date": "2026-03-18", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Greg Bailey, M.D. named Co-Chairman of Serina Therapeutics (card org term serina)", "topics_hint": "", "found_by": "agent"}
 {"person_id": "P17778", "type": "second_degree", "url": "https://knightfrank.com/esg-report/2020-03-03-on-the-quest-for-the-fountain-of-youth-with-jim-mellon", "title": "On the quest for the fountain of youth with Jim Mellon", "outlet": "Knight Frank", "date": "2020-03-03", "language": "en", "length_sec": 0, "role": "second_degree", "speaker": "Jim Mellon", "identity_confidence": "high", "identity_reason": "Mellon, Juvenescence co-founder, says he and Greg Bailey each invested US$15 million", "topics_hint": "investing", "found_by": "agent"}
 {"verify": "https://www.youtube.com/watch?v=xcqp0ld3dxk", "identity_confidence": "wrong_person", "role": "mention"}
-{"verify": "https://www.youtube.com/watch?v=qDtXCtHODq0", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=qDtXCtHODq0", "identity_confidence": "low", "identity_reason": "PiAngofest interview clip for a Gregory Bailey; no Juvenescence or finance tie found"}
 {"verify": "https://www.youtube.com/watch?v=1AEqWYc-JDs", "identity_confidence": "low", "role": "mention"}
 {"verify": "https://www.youtube.com/watch?v=DSw_dRInoec", "identity_confidence": "low", "role": "mention"}
 {"verify": "https://www.youtube.com/watch?v=QPfzTSLrHE4", "identity_confidence": "low", "role": "mention"}
