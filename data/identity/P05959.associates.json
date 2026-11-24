@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Malinda Pennoyer",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Yvon_Chouinard"
+ },
+ {
+  "name": "Tom Frost",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Tom_Frost"
+ },
+ {
+  "name": "David Gelles",
+  "relation": "biographer",
+  "source_url": "https://fortune.com/2025/09/09/patagonia-founder-yvon-chouinard-dirtbag-billionaire-book-excerpt-david-gelles/"
+ },
+ {
+  "name": "Greg Curtis",
+  "relation": "foundation_head",
+  "source_url": "https://www.fastcompany.com/91441278/three-years-in-patagonia-says-its-radical-ownership-model-is-paying-off-for-the-planet"
+ }
+]

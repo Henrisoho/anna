@@ -4,8 +4,9 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 
 | person_id | name | fix | detail |
 |---|---|---|---|
+| P00161 | John Fredriksen | card_wrong | {"field": "age", "reason": "Wikipedia gives birth date 11 May 1944, so age is 82 on 2026-11-24; card says 81"} |
 | P00181 | Wang Chuanfu | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Wang_Chuanfu", "reason": "raw page checked, BYD founder and chairman, matches card", "person_id": "P00181", "found_by": "agent"} |
-| P00227 | Antonio Gracias | wikipedia_check_ok | {"url": "https://en.wikipedia.org/wiki/Antonio_Gracias", "person_id": "P00227", "note": "confirmed same person (Valor, Tesla and SpaceX boards)"} |
+| P00287 | James Dyson | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/James_Dyson"} |
 | P00327 | Daniel Ek | card_wrong | {"field": "current_role", "reason": "card says CEO, Spotify; Ek stepped down as Spotify CEO (YouTube title 'Why Spotify CEO Daniel Ek Is Stepping Down After Nearly Two Decades'); Wikipedia infobox lists him as co-founder and chairman of Neko Health and chairman of Helsing (https://en.wikipedia.org/w |
 | P00356 | David Reuben | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/David_and_Simon_Reuben"} |
 | P00356 | David Reuben | card_wrong | {"field": "home_city", "reason": "Oct 2026 reports (LBC, Fortune) say David Reuben moved from London to Monaco; tax residence disputed"} |
@@ -15,6 +16,8 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 | P00821 | Peter Thomson | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Peter_Thomson_(racing_driver)"} |
 | P00821 | Peter Thomson | card_wrong | {"field": "current_role", "reason": "Thomvest bio and Wikipedia say co-chairman of Woodbridge; Thomson Reuters IR says chairman. Sources disagree, card shows chairman only"} |
 | P00821 | Peter Thomson | card_wrong | {"field": "wikipedia_url", "reason": "Screen YouTube items and earlier enrichment were mostly for other Peter Thomsons (golfer, UN envoy, coaches). Card needs the verified Wikipedia URL above"} |
+| P00896 | David Green | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/David_Green_(entrepreneur)", "reason": "card had no Wikipedia URL; article is the Hobby Lobby founder, born 1941 in Emporia, Kansas, which matches the card age 85"} |
+| P00896 | David Green | card_wrong | {"field": "wikipedia_url", "reason": "card blank; correct page is David_Green_(entrepreneur)"} |
 | P00916 | Rajan Bharti Mittal | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Rajan_Mittal"} |
 | P01541 | Theodore Leonsis | card_wrong | {"field": "age", "reason": "Wikipedia birth date 1957-01-08 gives age 69 on 2026-11-24, card says 70"} |
 | P01541 | Theodore Leonsis | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Ted_Leonsis", "reason": "card URL confirmed: Georgetown BA, Monumental owner, born 1957"} |
@@ -27,29 +30,42 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 | P01961 | Hemant Taneja | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Hemant_Taneja"} |
 | P02008 | Frank Slootman | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Frank_Slootman", "note": "Netherlands-born, Erasmus, Data Domain, Snowflake; card country US is current residence and citizenship"} |
 | P02098 | Sean Parker | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Sean_Parker"} |
+| P02158 | Ryan Smith | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Ryan_Smith_(businessman)"} |
+| P02220 | Nikhil Kamath | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Nikhil_Kamath", "reason": "card has no wikipedia_url; page confirms Zerodha co-founder, True Beacon, Gruhas, WTF podcast"} |
 | P02242 | Jerry Yang | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Jerry_Yang"} |
 | P02261 | Robert Rich | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Robert_E._Rich_Jr.", "reason": "card has no wikipedia_url; page is Rich Products chairman in Buffalo, matches company term"} |
 | P02261 | Robert Rich | card_wrong | {"field": "source_of_wealth", "reason": "'Rich Products Oration' is garbled; company is Rich Products (Buffalo food company)"} |
 | P02288 | John Paul DeJoria | wikipedia_right | {"person_id": "P02288", "url": "https://en.wikipedia.org/wiki/John_Paul_DeJoria", "reason": "Raw page confirms co-founder of Paul Mitchell and Patron, born 13 April 1944 (age 82 matches card)"} |
 | P02546 | Jonathan Tisch | card_wrong | {"field": "current_role", "reason": "HPScast (2026-02-11) calls him former Executive Chairman of Loews Hotels; Giants roster lists him as Treasurer; Wikipedia says he stepped down as Loews Corp Co-Chairman of the Offices of the President on 2024-12-31. Card should say former executive chairman."} |
+| P02559 | David Booth | wikipedia_right | {"person_id": "P02559", "url": "https://en.wikipedia.org/wiki/David_G._Booth", "reason": "card wikipedia_url empty; page is the Dimensional founder (born 1946, Lawrence KS)"} |
+| P02559 | David Booth | card_wrong | {"person_id": "P02559", "field": "age", "reason": "Wikipedia birth date 2 Dec 1946 gives age 79 on 2026-11-24, card says 80"} |
 | P02565 | Glen Taylor | card_wrong | {"field": "education", "reason": "Wikipedia lists Harvard University MBA in addition to Minnesota State (BS)"} |
 | P02565 | Glen Taylor | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Glen_Taylor", "reason": "born 1941, Timberwolves and Taylor Corp match"} |
+| P02872 | Tom Ford | wikipedia_right | {"person_id": "P02872", "url": "https://en.wikipedia.org/wiki/Tom_Ford", "reason": "card wikipedia_url empty; page is the fashion designer and filmmaker (born 1961, Austin TX), matching card role"} |
 | P02974 | Mike Repole | card_wrong | {"field": "age", "reason": "Wikipedia gives birth date January 21, 1969, so age is 57 on 2026-11-24; card says 58"} |
 | P02993 | Sheryl Sandberg | wikipedia_right | {"person_id": "P02993", "url": "https://en.wikipedia.org/wiki/Sheryl_Sandberg"} |
 | P03084 | Steve Case | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Steve_Case", "reason": "card check was no_summary; raw page is the AOL co-founder (Williams 1980, Revolution LLC, Case Foundation)"} |
 | P03148 | David Simon | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/David_Simon_(CEO)"} |
 | P03148 | David Simon | card_wrong | {"field": "education", "reason": "Card lists Christ's Hospital (the BP peer's school). Wikipedia lists North Central High School, Indiana University BS 1983 and Columbia MBA 1985."} |
 | P03148 | David Simon | card_wrong | {"field": "current_role", "reason": "Died March 22, 2026 per Wikipedia and WSJ; Eli Simon succeeded him as CEO and president."} |
+| P03175 | Jyoti Bansal | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Jyoti_Bansal"} |
+| P03246 | Howard Marks | wikipedia_right | {"person_id": "P03246", "url": "https://en.wikipedia.org/wiki/Howard_Marks_(investor)"} |
 | P03548 | Michael Ashcroft | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Michael_Ashcroft", "reason": "born 1946, Belize and pollster match card"} |
+| P03835 | Jim Chanos | wikipedia_right | {"person_id": "P03835", "url": "https://en.wikipedia.org/wiki/Jim_Chanos"} |
 | P03943 | Peter Jackson | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Peter_Jackson", "reason": "Sir Peter Robert Jackson, NZ filmmaker, born 31 Oct 1961 Wellington"} |
 | P03943 | Peter Jackson | card_wrong | {"field": "education", "reason": "Pembroke College appears only on the businessman page; the filmmaker page has no Pembroke mention"} |
 | P04406 | Steve Lansdown | card_wrong | {"person_id": "P04406", "field": "home_city", "reason": "home_city is empty; sources (Channel Eye, Swoffers, Guernsey Press) place him in Guernsey since moving there in 2010"} |
 | P04449 | Thomas Wolf | card_wrong | {"person_id": "P04449", "field": "age", "reason": "78 matches Pennsylvania governor Tom Wolf (b. 1948), not the Hugging Face co-founder"} |
 | P04449 | Thomas Wolf | card_wrong | {"person_id": "P04449", "field": "education", "reason": "Dartmouth, MIT, Hill School are the governor's; co-founder profiles report a physics background in France (Ecole polytechnique, Paris PhD) and patent law"} |
 | P04449 | Thomas Wolf | card_wrong | {"person_id": "P04449", "field": "wikidata_url", "reason": "Q7794795 and the linked social accounts (governortomwolf) belong to the governor, not the Hugging Face co-founder"} |
+| P04535 | Nikesh Arora | wikipedia_right | {"person_id": "P04535", "url": "https://en.wikipedia.org/wiki/Nikesh_Arora"} |
 | P04739 | Charles Cohen | wikipedia_right | {"person_id": "P04739", "url": "https://en.wikipedia.org/wiki/Charles_S._Cohen"} |
+| P04838 | Frank McCourt | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Frank_McCourt_(executive)"} |
 | P04859 | Stewart Butterfield | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Stewart_Butterfield"} |
 | P05089 | Brian Roberts | card_wrong | {"field": "current_role", "reason": "Comcast lists Brian Roberts as Chairman and Co-CEO on 2026 call listings; card says CEO only"} |
+| P05360 | Paul McCartney | card_wrong | {"field": "age", "reason": "Born 18 June 1942 (Wikipedia). Card says 83; he is 84 as of 2026-11-24."} |
+| P05360 | Paul McCartney | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Paul_McCartney"} |
+| P05959 | Yvon Chouinard | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Yvon_Chouinard", "reason": "raw page is the Patagonia climber and founder, born 1938, matches card"} |
 | P07348 | Tory Burch | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Tory_Burch"} |
 | P07371 | Anastasia Soare | card_wrong | {"field": "age", "reason": "Wikipedia gives birth date 28 Dec 1957; as of 2026-11-24 she is 68, card says 69"} |
 | P07820 | Rony Abovitz | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Rony_Abovitz", "reason": "card wikipedia_check was no_summary; article confirms Magic Leap and MAKO founder, born 1971, University of Miami"} |
@@ -73,6 +89,9 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 | P16178 | James Quincey | card_wrong | {"field": "current_role", "reason": "Current role is Executive Chairman, The Coca-Cola Company (since 2026-03-31). Card role blank."} |
 | P18430 | David A. Steinberg | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/David_A._Steinberg", "note": "checked, same person as Zeta Global co-founder and CEO"} |
 | P18487 | Eren Bali | card_wrong | {"field": "age", "reason": "Card says 43, but Wikipedia gives birth year 1984 (Malatya), which implies 42 in 2026", "source_url": "https://en.wikipedia.org/wiki/Eren_Bali"} |
+| P18841 | Peter Smith | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Peter_Smith_(American_businessman)"} |
+| P18841 | Peter Smith | card_wrong | {"field": "age", "reason": "Card age 80 matches the British Savills chairman (born 1946); the Blockchain.com co-founder page gives birth year c. 1989"} |
+| P18841 | Peter Smith | card_wrong | {"field": "education", "reason": "Mill Hill School and Wharton come from the Savills chairman; the Blockchain.com co-founder page lists University of London (graduate study in economics)"} |
 | P19074 | Yat Siu | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Yat_Siu", "reason": "checked raw page: Hong Kong entrepreneur born 1973 in Vienna, co-founder of Animoca Brands; matches card"} |
 | P20332 | Glen Tullman | card_wrong | {"field": "age", "reason": "Wikipedia gives birth year 1959, so age is about 67 in Nov 2026, not 68"} |
 | P21309 | Jack Hidary | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Jack_Hidary", "reason": "card check no_summary; page confirmed as the SandboxAQ CEO"} |

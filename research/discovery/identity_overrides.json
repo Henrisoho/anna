@@ -32,5 +32,11 @@
   "wikipedia_url": "",
   "wikidata_url": "",
   "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Arthur_E._Levine): article describes an education leader (Teachers College, Brandeis president), not the Levine Leichtman co-founder"
+ },
+ "P18841": {
+  "wikipedia_url": "",
+  "wikidata_url": "",
+  "age": "",
+  "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Peter_Smith_(British_businessman)): Article is the former Savills chairman born 1946 (Mill Hill School, Wharton AMP), not the Blockchain.com co-founder"
  }
 }
