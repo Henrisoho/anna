@@ -1,0 +1,17 @@
+[
+ {
+  "name": "B. Thomas Golisano",
+  "relation": "business_partner",
+  "source_url": "https://www.wxxinews.org/local-news/2022-08-24/marty-mucci-to-retire-as-paychex-ceo-will-remain-chairman-john-gibson-to-fill-pres-ceo-role"
+ },
+ {
+  "name": "Darcy Mucci",
+  "relation": "family_public_figure",
+  "source_url": "https://www.sjf.edu/news-and-events/news-archive/summer-2026/philanthropy-expands-mental-health-services/"
+ },
+ {
+  "name": "The Mucci Family Foundation",
+  "relation": "family_office",
+  "source_url": "https://projects.propublica.org/nonprofits/api/v2/search.json?q=Mucci%20foundation"
+ }
+]

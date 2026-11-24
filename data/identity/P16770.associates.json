@@ -1,0 +1,22 @@
+[
+ {
+  "name": "John Warnock",
+  "relation": "cofounder",
+  "source_url": "https://www.sfgate.com/business/ontherecord/article/ADOBE-SYSTEMS-INC-On-the-Record-Bruce-Chizen-2639409.php"
+ },
+ {
+  "name": "Charles Geschke",
+  "relation": "cofounder",
+  "source_url": "https://www.sfgate.com/business/ontherecord/article/ADOBE-SYSTEMS-INC-On-the-Record-Bruce-Chizen-2639409.php"
+ },
+ {
+  "name": "Shantanu Narayen",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Bruce_Chizen"
+ },
+ {
+  "name": "Brian Ruder",
+  "relation": "business_partner",
+  "source_url": "https://gulfnews.com/business/uk-investment-firm-quite-at-home-in-silicon-valley-1.1993737"
+ }
+]
