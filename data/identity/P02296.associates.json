@@ -1,0 +1,27 @@
+[
+ {
+  "name": "Angela Chao",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Jim_Breyer"
+ },
+ {
+  "name": "Susan Z. Breyer",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Jim_Breyer"
+ },
+ {
+  "name": "Elaine Chao",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Jim_Breyer"
+ },
+ {
+  "name": "Jim Swartz",
+  "relation": "business_partner",
+  "source_url": "https://techcrunch.com/2016/10/27/accel-cofounder-jim-swartz-it-hasnt-burst-but-its-a-bubble-all-right"
+ },
+ {
+  "name": "Arthur Patterson",
+  "relation": "business_partner",
+  "source_url": "https://accel.com/team/arthur-patterson"
+ }
+]
