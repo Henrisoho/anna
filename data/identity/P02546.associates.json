@@ -1,0 +1,27 @@
+[
+ {
+  "name": "Steve Tisch",
+  "relation": "family_public_figure",
+  "source_url": "https://www.giants.com/team/front-office-roster/jonathan-tisch"
+ },
+ {
+  "name": "Lizzie Tisch",
+  "relation": "spouse_or_partner",
+  "source_url": "https://now.tufts.edu/2023/05/19/10-million-gift-bolsters-tisch-college-civic-life"
+ },
+ {
+  "name": "Alex Tisch",
+  "relation": "family_public_figure",
+  "source_url": "https://togo.hotelbusiness.com/article/qa-with-alex-tisch-loews-hotels-co/"
+ },
+ {
+  "name": "Lizzie and Jonathan Tisch Family Foundation",
+  "relation": "family_office",
+  "source_url": "https://www.insidephilanthropy.com/find-a-grant-places/new-york-grants/lizzie-and-jonathan-m-tisch-foundation"
+ },
+ {
+  "name": "Preston Robert Tisch",
+  "relation": "family_public_figure",
+  "source_url": "https://EN.wikipedia.com/wiki/Bob_Tisch"
+ }
+]
