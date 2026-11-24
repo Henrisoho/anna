@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Warren Buffett",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Greg_Abel"
+ },
+ {
+  "name": "Sid Abel",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Greg_Abel"
+ },
+ {
+  "name": "Ron Olson",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=6GQZy810rIk"
+ }
+]
