@@ -1,0 +1,12 @@
+[
+ {
+  "name": "Alicia Keys",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Swizz_Beatz"
+ },
+ {
+  "name": "Timbaland",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=rSr0_U-DqHA"
+ }
+]
