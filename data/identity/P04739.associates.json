@@ -1,0 +1,27 @@
+[
+ {
+  "name": "Clo Jacobs",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Charles_S._Cohen"
+ },
+ {
+  "name": "Daniel Battsek",
+  "relation": "business_partner",
+  "source_url": "https://www.thewrap.com/former-miramax-president-daniel-battsek-joins-cohen-media-group-presidnet-68976/"
+ },
+ {
+  "name": "Sherman Cohen",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Charles_S._Cohen"
+ },
+ {
+  "name": "Eddie Cohen",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Charles_S._Cohen"
+ },
+ {
+  "name": "Mortimer Cohen",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Charles_S._Cohen"
+ }
+]

@@ -27,5 +27,10 @@
   "wikidata_url": "",
   "age": "",
   "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Slick_Rick): Slick Rick is the rapper Ricky Martin Lloyd Walters (born 1965, London); the card's business role (Walters Group director, Hirwaun) is a different person"
+ },
+ "P05821": {
+  "wikipedia_url": "",
+  "wikidata_url": "",
+  "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Arthur_E._Levine): article describes an education leader (Teachers College, Brandeis president), not the Levine Leichtman co-founder"
  }
 }

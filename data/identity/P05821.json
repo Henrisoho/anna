@@ -29,6 +29,7 @@
  "wikipedia_url": "",
  "associates": [],
  "alias_of": "",
- "wikipedia_check": "",
+ "wikipedia_check": "overridden",
+ "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Arthur_E._Levine): article describes an education leader (Teachers College, Brandeis president), not the Levine Leichtman co-founder",
  "alias_ids": []
 }
