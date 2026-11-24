@@ -1,0 +1,12 @@
+[
+ {
+  "name": "Larry Baer",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Bill_Neukom"
+ },
+ {
+  "name": "Peter Magowan",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Bill_Neukom"
+ }
+]

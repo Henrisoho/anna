@@ -1,0 +1,33 @@
+{"verify": "https://www.youtube.com/watch?v=XZLcKnyaJ0c", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=dCEIY5879u0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=51wf5QlUvdY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=U9zLFGYzTxo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=aVxJ33Z_ZxQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=DDVeNi4oEuA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=A1LjXC7FpOo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Mw8Bt-1fEXs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=5IX3t25cZUU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=fcajEmroBAs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=MblFujE_IMo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=3qLGfy8IRjQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=NdR9OEic7kU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=YZtlSAw0nJQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=8pvL0BPVb1E", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=VJ1AxBYxQNA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=07cdZwJSQ44", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=tARCczXew0o", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=AcM1EzfukdU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=cXAFhrH_S04", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=lto-Uup96Dw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=lHQhREPAnRc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=92mNTfx7Cv4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=1rq6uZq91lg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=VCjpSveOoqo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=TTm7IwFmKQk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=8QqKJQCbCSM", "identity_confidence": "wrong_person"}
+{"person_id": "P16122", "type": "earnings_call", "url": "https://investor.drhorton.com/~/media/Files/D/D-R-Horton-IR/reports-and-presentations/d-r-horton-3q26-earnings-call-transcript-7-21-2026.pdf", "title": "D.R. Horton Q3 2026 Earnings Call/Webcast", "outlet": "D.R. Horton, Inc.", "date": "2026-07-21", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "Michael Murray, EVP and COO of D.R. Horton (card org terms horton, evp, coo); transcript participant list", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16122", "type": "earnings_call", "url": "https://investor.drhorton.com/~/media/Files/D/D-R-Horton-IR/reports-and-presentations/dhi-q2-fy-2026-earnings-call-transcript.pdf", "title": "D.R. Horton Q2 2026 Earnings Call/Webcast", "outlet": "D.R. Horton, Inc.", "date": "2026-04-21", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "Michael Murray, EVP and COO of D.R. Horton (card org terms horton, evp, coo); transcript participant list", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16122", "type": "earnings_call", "url": "https://investor.drhorton.com/~/media/Files/D/D-R-Horton-IR/reports-and-presentations/dhi-q1-fy-2026-earnings-call-transcript.pdf", "title": "D.R. Horton Q1 2026 Earnings Call/Webcast", "outlet": "D.R. Horton, Inc.", "date": "2026-01-20", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "Michael Murray, EVP and COO of D.R. Horton (card org terms horton, evp, coo); transcript participant list, speaks on lot position", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16122", "type": "earnings_call", "url": "https://www.fool.com/earnings/call-transcripts/2025/10/28/dr-horton-dhi-q4-2025-earnings-call-transcript/", "title": "D.R. Horton (DHI) Q4 2025 Earnings Call Transcript", "outlet": "Motley Fool", "date": "2025-10-28", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "Michael Murray, EVP and COO of D.R. Horton (card org terms horton, evp, coo); transcript names Mike Murray as COO and he gives the quarterly financial update", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16122", "type": "profile", "url": "https://investor.drhorton.com/corporate-governance/executive-officers", "title": "Executive Officers - D.R. Horton", "outlet": "D.R. Horton, Inc. investor relations", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Michael Murray, EVP and COO of D.R. Horton (card org terms horton, evp, coo); company bio: EVP and COO since October 2014", "topics_hint": "", "found_by": "agent"}
+{"done": true, "categories_empty": ["1 podcast", "2 video", "3 written interviews and profiles", "4 own writing", "5 social", "7 philanthropy", "8 ownership", "9 second-degree", "11 culture"], "notes": "Card is D.R. Horton EVP and COO; all 27 screen YouTube hits are other Michael Murrays (marked wrong_person). Found 4 earnings-call transcripts (Q1 FY2026 to Q4 FY2025) and the company exec bio. Podcast search found no episode with him as guest. LinkedIn search found no verified profile; charity/golf search found nothing tied to him; Form 4 filings show a family foundation with no name. Q4 FY2026 call (2026-10-29) seen only in search summaries, not fetched. Category 10 (non-English) not searched: no home-language signal on card. No hobby found. Wikipedia: no person page; card wikipedia_url empty."}
