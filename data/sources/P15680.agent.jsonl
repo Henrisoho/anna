@@ -1,0 +1,37 @@
+{"person_id": "P15680", "type": "filing", "url": "https://www.sec.gov/Archives/edgar/data/1579428/000156459021020383/axsm-def14a_20210423.htm", "title": "Axsome Therapeutics, Inc. - Form DEF 14A - FY2021", "outlet": "SEC EDGAR", "date": "2021", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Axsome Therapeutics director Mark Coleman, M.D. (card org term Axsome); proxy board bio", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15680", "type": "profile", "url": "https://www.biospace.com/enalare-therapeutics-appoints-mark-coleman-m-d-to-its-board-of-directors", "title": "Enalare Therapeutics Appoints Mark Coleman M.D. to Its Board of Directors", "outlet": "BioSpace", "date": "2021-01-20", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Mark Coleman M.D. named to Enalare board; release says he is President of National Spine and Pain Centers, matching the Axsome director profile", "topics_hint": "", "found_by": "agent"}
+{"verify": "https://www.youtube.com/watch?v=f4CKFSnoT0o", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=2JHCPxuBmnA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ZJAV2ywghJc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=SXgYKVpv0VE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=2SCXyo1MLt4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=PFq_xwV6n9M", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=8N9-UTnILsU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=BtmvjKNTQUI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=GQKZ90jX6Hw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=auv8w7vGRYY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Fz-Bq-0rLZo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=MmPSGgrEqdY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=D9DZy43Midc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=wG9wI6-3w5U", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=HCsgg48kfNg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=g2IkW0T7-_o", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=D3AhAbdfF6c", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=COB51L-Eux0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=wo_zZQG4Zew", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=T-FDOgOmo8M", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=DDLWZGQBYIM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=7O0VJiOns8Q", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=GoqS-8-VCW4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=UPyAa7Rujj8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=WZe7NOP9pIM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=PWbA6vNF0SU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Mcc0t1qx6ns", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=8_Uh7h69MfQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=mPytFjf-UQY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=-Ugc_urrsa8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=uUefDINSoME", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=IF-ZNVtaNHo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=HINf0umgsy4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=dto025AImrc", "identity_confidence": "wrong_person"}
+{"done": true, "categories_empty": ["podcast_guest", "video", "written_interview", "own_writing", "social", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english", "culture"], "notes": "Screen was all UFC fighter Mark Coleman (wrong person); all 34 screen items marked wrong_person. Card person is Mark Coleman M.D., Axsome lead director, president of National Spine and Pain Centers, Enalare board. Added SEC DEF 14A FY2021 and Enalare board press release (2021-01-20). Searched: podcast, bio/interview, LinkedIn/X/Instagram, Pergolizzi second-degree, earnings calls, ProPublica (0 results), culture, ownership, ~11 YouTube queries (only fighter results plus unrelated Mark Colemans). treatingpain.com leadership page surfaced in search but is blocked (Cloudflare) and has no slug-free title, so not listed. No Wikipedia page on card or in results. National Spine and Pain Center YouTube video LctW4WkcyiI not verifiable (fetch blocked), not listed."}
