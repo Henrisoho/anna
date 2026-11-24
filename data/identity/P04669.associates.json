@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Sachin Kulkarni",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Neha_Narkhede"
+ },
+ {
+  "name": "Jay Kreps",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Neha_Narkhede"
+ },
+ {
+  "name": "Jun Rao",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Neha_Narkhede"
+ }
+]
