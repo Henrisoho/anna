@@ -1,3 +1,4 @@
 {"verify": "https://www.youtube.com/watch?v=_pP1AFMCjt0", "role": "mention", "identity_confidence": "wrong_person"}
 {"verify": "https://www.youtube.com/watch?v=HM7NIWwlsQw", "role": "mention", "identity_confidence": "wrong_person"}
 {"verify": "https://www.youtube.com/watch?v=6amdTpCclAQ", "role": "mention", "identity_confidence": "low"}
+{"person_id": "P17797", "culture_done": true, "notes": "None found. Searched favorite book and interview angles; hits were Monopar and Northwestern chemistry profiles with no cultural work named. Existing YouTube screen items were already marked wrong_person."}
