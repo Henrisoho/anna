@@ -1,0 +1,29 @@
+{"person_id": "P14500", "verify": "https://www.youtube.com/watch?v=1MVj-uhZSeg", "role": "appearance", "identity_confidence": "high"}
+{"person_id": "P14500", "verify": "https://www.youtube.com/watch?v=5c_r5RWJ5Qc", "role": "appearance", "identity_confidence": "high"}
+{"person_id": "P14500", "verify": "https://www.youtube.com/watch?v=CZ0lOlZ1h7U", "role": "appearance", "identity_confidence": "high"}
+{"person_id": "P14500", "verify": "https://www.youtube.com/watch?v=5m5muKMeJzU", "role": "appearance", "identity_confidence": "high"}
+{"person_id": "P14500", "verify": "https://www.youtube.com/watch?v=H6PWXlgle1A", "role": "appearance", "identity_confidence": "high"}
+{"person_id": "P14500", "verify": "https://www.youtube.com/watch?v=t-cnW_u0ml4", "role": "appearance", "identity_confidence": "high"}
+{"person_id": "P14500", "verify": "https://www.youtube.com/watch?v=_xcIJifgRMk", "identity_confidence": "low"}
+{"person_id": "P14500", "verify": "https://www.youtube.com/watch?v=gUmwj3sJiQQ", "identity_confidence": "low"}
+{"person_id": "P14500", "verify": "https://www.youtube.com/watch?v=CDU5KQcO214", "identity_confidence": "low"}
+{"person_id": "P14500", "verify": "https://www.youtube.com/watch?v=mZkfMSTj3Vc", "identity_confidence": "low"}
+{"person_id": "P14500", "verify": "https://www.youtube.com/watch?v=6VM-X6H-ye0", "identity_confidence": "low"}
+{"person_id": "P14500", "verify": "https://www.youtube.com/watch?v=rJ_BktNjRe8", "identity_confidence": "low"}
+{"person_id": "P14500", "verify": "https://www.youtube.com/watch?v=55wRNdkjgJg", "identity_confidence": "low"}
+{"person_id": "P14500", "verify": "https://www.youtube.com/watch?v=eogEK7wzHk8", "identity_confidence": "low"}
+{"person_id": "P14500", "verify": "https://www.youtube.com/watch?v=3sAvEANJG1Y", "identity_confidence": "low"}
+{"person_id": "P14500", "verify": "https://www.youtube.com/watch?v=KF58ITks1c4", "identity_confidence": "low"}
+{"person_id": "P14500", "verify": "https://www.youtube.com/watch?v=xZ8smse_SgE", "identity_confidence": "low"}
+{"person_id": "P14500", "verify": "https://www.youtube.com/watch?v=CP9KGkmdi0U", "identity_confidence": "low"}
+{"person_id": "P14500", "verify": "https://www.youtube.com/watch?v=gPjgLkaRojE", "identity_confidence": "low"}
+{"person_id": "P14500", "verify": "https://www.youtube.com/watch?v=2CDZQrMjML8", "identity_confidence": "low"}
+{"person_id": "P14500", "verify": "https://www.youtube.com/watch?v=QcS27dFyp1s", "identity_confidence": "low"}
+{"person_id": "P14500", "verify": "https://www.youtube.com/watch?v=qy7uvpCKlnM", "identity_confidence": "low"}
+{"person_id": "P14500", "verify": "https://www.youtube.com/watch?v=twl3irqYKHM", "identity_confidence": "low"}
+{"person_id": "P14500", "verify": "https://www.youtube.com/watch?v=TH9xNmBm4Hk", "identity_confidence": "low"}
+{"person_id": "P14500", "type": "philanthropy", "url": "https://projects.propublica.org/nonprofits/organizations/856148657", "title": "Jeff Sprecher And Kelly Loeffler Foundation - Nonprofit Explorer - ProPublica", "outlet": "ProPublica Nonprofit Explorer", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "foundation named for Kelly Loeffler, listed as trustee", "topics_hint": "philanthropy, private foundation", "found_by": "agent"}
+{"person_id": "P14500", "type": "profile", "url": "https://en.wikipedia.org/wiki/Kelly_Loeffler", "title": "Kelly Loeffler", "outlet": "Wikipedia", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "card wikipedia_url, raw page says former Atlanta Dream co-owner and SBA Administrator", "topics_hint": "basketball, WNBA team ownership", "found_by": "agent"}
+{"person_id": "P14500", "type": "profile", "url": "https://www.ajc.com/sports/risk-hoops-memories-entice-new-dream-owner-loeffler/WDPsGpIV66px3SsHgkA7FP/", "title": "Kelly Loeffler: Risk, hoops memories entice new Atlanta Dream owner", "outlet": "Atlanta Journal-Constitution", "date": "2011-06-04", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "Atlanta Dream co-owner Kelly Loeffler, matches card name", "topics_hint": "basketball, WNBA team ownership", "found_by": "agent"}
+{"person_id": "P14500", "type": "profile", "url": "https://www.sba.gov/person/kelly-loeffler", "title": "Kelly Loeffler - Small Business Administration", "outlet": "U.S. Small Business Administration", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "official SBA Administrator bio for Kelly Loeffler", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P14500", "done": true, "categories_empty": ["culture", "earnings_call", "non_english", "second_degree"], "notes": "Searched 16+ web queries and 10 YouTube queries. Hobby angles (golf, tennis, fitness, favorite book, favorite movie) found no personal interests; only basketball via Atlanta Dream ownership (AJC 2011, Wikipedia). Culture: no book, film or show named. Second-degree: no joint interview with spouse Jeffrey Sprecher or co-owner Mary Brock found. Many screen items are political, campaign, parody or bio-spam; set to low. SBA policy and podcast interviews (Pod Force One, Lonsdale, Lisa Boothe, Tudor Dixon, CPAC) not added as politics-framed. Elected office: yes, former U.S. Senator from Georgia (appointed 2019, lost 2021 runoff). Government post: yes, SBA Administrator (2025 onward). Spouse Jeffrey Sprecher holds no elected office or government post found and did not found a party. No party founded by her found."}

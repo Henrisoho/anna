@@ -20,3 +20,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P14704 | Bob Dhillon | honorary consul general of Belize in Canada; appointed Alberta boards (minor) |
 | P14526 | Sir Damon Buffini | BBC Board deputy chair, Culture Recovery Board chair (public appointments, minor) |
 | P14513 | Rick Perry | former Texas governor, US Energy Secretary (cofounder of Fermi America, data centers) |
+| P14500 | Kelly Loeffler | former US Senator (Georgia), SBA Administrator; ex co-owner Atlanta Dream |
