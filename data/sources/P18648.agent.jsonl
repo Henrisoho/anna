@@ -82,4 +82,16 @@
 {"person_id": "P18648", "type": "article_interview", "url": "https://techcrunch.com/2017/03/17/classpass-ceo-fritz-lanman-payal-kadakia/", "title": "Fritz Lanman takes CEO role at ClassPass as founder Payal Kadakia steps in as Chairman", "outlet": "TechCrunch", "date": "2017-03-17", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "ClassPass founder", "topics_hint": "career", "found_by": "agent"}
 {"person_id": "P18648", "type": "book", "url": "https://www.hachette.co.uk/titles/payal-kadakia/lifepass/9781399706766", "title": "LifePass: Drop Your Limits, Rise to Your Potential", "outlet": "Hachette UK", "date": "2022", "language": "en", "length_sec": 0, "role": "own_writing", "identity_confidence": "high", "identity_reason": "author of LifePass", "topics_hint": "books, goal setting", "found_by": "agent"}
 {"person_id": "P18648", "type": "second_degree", "url": "https://mena.entrepreneur.com/growth-strategies/pivoting-to-success-classpass-ceo-fritz-lanman-on-entering/321934", "title": "Pivoting to Success: ClassPass CEO Fritz Lanman on Entering the UAE Market", "outlet": "Entrepreneur Middle East", "date": "", "language": "en", "length_sec": 0, "role": "second_degree", "identity_confidence": "medium", "identity_reason": "Fritz Lanman (ClassPass CEO, 2017) on partnership with Kadakia", "topics_hint": "business partnership", "found_by": "agent", "speaker": "Fritz Lanman"}
+{"verify": "https://www.youtube.com/watch?v=6ZA9pCkc7Qk", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=kwKURS5uFHI", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=McTu0-eqsM4", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=3oQEKpGc5Wk", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=02dDqAGjcYI", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=tZvcplJzveo", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=u9567iSaX7M", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=LzntbZa2tPs", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=ROFTS_QjqzE", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=A16VSbOvkqk", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=Ca1R5LLpjGo", "role": "appearance", "identity_confidence": "medium"}
+{"verify": "https://www.youtube.com/watch?v=TryxiGL9G_w", "role": "appearance", "identity_confidence": "medium"}
 {"person_id": "P18648", "done": true, "categories_empty": ["earnings_call", "social_account", "philanthropy", "op_ed"], "notes": "Searched X, Instagram, LinkedIn (none verified); ProPublica none for name or Sa Dance Company; no op-ed or contributor column found; no earnings or investor-day remarks (ClassPass private under Mindbody/Playlist). Second Degree: Fritz Lanman. Podcast guest spots and Sa Dance Company performance and interview videos prioritised. Many podcast/YT entries from the screen not re-listed. Spouse not verified in public sources."}
