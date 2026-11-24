@@ -23,5 +23,10 @@
   "name": "Preston Robert Tisch",
   "relation": "family_public_figure",
   "source_url": "https://EN.wikipedia.com/wiki/Bob_Tisch"
+ },
+ {
+  "name": "Laurie Tisch",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Jonathan_Tisch"
  }
 ]
