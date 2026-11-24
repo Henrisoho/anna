@@ -47,3 +47,4 @@
 {"verify": "https://www.youtube.com/watch?v=9gSDso9KIK0", "role": "appearance"}
 {"verify": "https://www.youtube.com/watch?v=E_oUQnhcJ5o", "role": "appearance"}
 {"identity_fix": "wikipedia_right", "url": "https://en.wikipedia.org/wiki/Rony_Abovitz", "reason": "card wikipedia_check was no_summary; article confirms Magic Leap and MAKO founder, born 1971, University of Miami"}
+{"verify": "https://www.youtube.com/watch?v=Esvpjk6J5oM", "role": "appearance", "identity_confidence": "medium"}
