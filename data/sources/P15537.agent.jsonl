@@ -1,0 +1,33 @@
+{"person_id": "P15537", "type": "article_interview", "url": "https://www.cbtnews.com/sonic-automotives-david-smith-discusses-semiconductor-chips-echopark-business/", "title": "Sonic Automotive's David Smith discusses semiconductor chips, EchoPark business", "outlet": "CBT News", "date": "2022-05-09", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "Sonic Automotive Chief Executive Officer David Smith, quoted from Charlotte Business Journal interview; card org term sonic", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15537", "type": "video", "url": "https://www.youtube.com/watch?v=7eaha2mLs34", "title": "Sonic Automotive CEO on Covid-19 impact", "outlet": "CNBC Television", "date": "", "language": "en", "length_sec": 255, "role": "appearance", "identity_confidence": "medium", "identity_reason": "title names Sonic Automotive CEO; David Bruton Smith has been Sonic CEO since 2018 per company IR page", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15537", "type": "ownership", "url": "https://www.speedwaymotorsports.com/leadership", "title": "Speedway Motorsports", "outlet": "Speedway Motorsports", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "leadership page: David Bruton Smith, co-owner and director of Speedway Motorsports, CEO of Sonic Automotive", "topics_hint": "auto racing, motorsports", "found_by": "agent"}
+{"person_id": "P15537", "type": "profile", "url": "https://ir.sonicautomotive.com/company-information/management-team", "title": "Management Team :: Sonic Automotive, Inc. (SAH)", "outlet": "Sonic Automotive, Inc.", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "investor relations bio: David Bruton Smith, Chairman and Chief Executive Officer; card source_of_wealth match", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15537", "type": "earnings_call", "url": "https://www.webull.com/news/15832388806276096", "title": "Sonic Automotive Q3 2026 Earnings Call Transcript", "outlet": "Benzinga via Webull", "date": "2026-10-29", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "transcript opens with David Smith, Chairman and CEO of Sonic Automotive", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15537", "type": "earnings_call", "url": "https://www.fool.com/earnings/call-transcripts/2026/04/30/sonic-sah-q1-2026-earnings-call-transcript/", "title": "Sonic (SAH) Q1 2026 Earnings Call Transcript", "outlet": "The Motley Fool", "date": "2026-04-30", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "call participant list: Chairman and CEO David Smith, speaking on the call", "topics_hint": "", "found_by": "agent"}
+{"verify": "https://www.youtube.com/watch?v=Zk_73iWMAxA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=rSiyhEx6vvw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=i50V9-9t-l8", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=eTE9FjdAtrw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=kFOtHE1BkmA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=WJOFEhwmd38", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=dCe6nlQQ2Bg", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=Rao4ke8N_zM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=3vDQSrSh5gw", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=n3EwgPo6nhk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=nKL_q7CBw70", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=20vzx-0gRqU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=D5bRPaOSHl4", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=x-y7vFt3xCY", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=oI_K0ufYlyM", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=CMDVybQZrLw", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=L8hwoFIgb-s", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=snkYHtBA76E", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=CtafhYlgZP4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=CPhGVGrv_Ks", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=K8Dt58tZoFo", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=_EXzqbqDXys", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=wrU8SYLhJUw", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=fQEie-j_G-8", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=nSG09UCgudQ", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=nuO2bH0EL2E", "identity_confidence": "low"}
+{"done": true, "categories_empty": ["podcast_episode", "own_writing", "social_account", "philanthropy", "second_degree", "culture"], "notes": "Searched 20 web queries plus 14 YouTube helper queries. Card wikipedia_url empty; no Wikipedia page for David Bruton Smith found. Sonic Automotive investor pages and CBT News and earnings transcripts confirm the CEO and chairman roles. Most screen YouTube items are other people named David Smith, marked wrong_person or low. Speedway co-ownership confirmed on the Speedway leadership page. Podcast guest, op-ed, social handle, personal philanthropy, second-degree interview and culture searches found nothing personal. Company-level giving and the EchoPark Speedway naming rights deal are corporate, not listed. Non-English not searched (card has no country)."}

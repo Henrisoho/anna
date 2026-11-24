@@ -1,0 +1,22 @@
+{"person_id": "P15538", "type": "article_interview", "url": "https://www.racecar.com/news/15797/motorsport/daytona-stallings-gurney-and-fogarty", "title": "Daytona - Stallings, Gurney and Fogarty", "outlet": "Racecar", "date": "2007-01-08", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "medium", "identity_reason": "interview with Bob Stallings, owner and driver of GAINSCO/Bob Stallings Racing, a GAINSCO executive per Wikipedia; name matches card Robert W Stallings", "topics_hint": "auto racing, sports car racing", "found_by": "agent"}
+{"person_id": "P15538", "type": "profile", "url": "https://en.wikipedia.org/wiki/GAINSCO/Bob_Stallings_Racing", "title": "GAINSCO/Bob Stallings Racing", "outlet": "Wikipedia", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "medium", "identity_reason": "team founder Bob Stallings described as GAINSCO executive and SCCA Formula Atlantic champion; card name Robert W Stallings", "topics_hint": "auto racing", "found_by": "agent"}
+{"person_id": "P15538", "type": "ownership", "url": "https://www.motorsport.com/sro-america/news/welcome-back-after-a-tough-year-bob-stallings-returns-to-the-track/459792/", "title": "Welcome back: After a tough year, Bob Stallings returns to the track", "outlet": "Motorsport.com", "date": "2014-12-18", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "medium", "identity_reason": "team owner Bob Stallings, GAINSCO/Bob Stallings race team; same GAINSCO link as card name Robert W Stallings", "topics_hint": "auto racing", "found_by": "agent"}
+{"person_id": "P15538", "type": "video", "url": "https://www.youtube.com/watch?v=uP6HXv0KPZM", "title": "Team Profile: GAINSCO/Bob Stallings Racing", "outlet": "GRAND-AMvids", "date": "", "language": "en", "length_sec": 287, "role": "about", "identity_confidence": "medium", "identity_reason": "team profile of GAINSCO/Bob Stallings Racing, owner Bob Stallings", "topics_hint": "auto racing", "found_by": "agent"}
+{"verify": "https://www.youtube.com/watch?v=9ULG_RGrJQE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=4ZrwxnLODGM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=MkTLwoSIKZI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=_6wZODpfItI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=wysB5Mv-oIQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=A0K3NAkrD4U", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ux70HT466U0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=yWlkxdHme5Y", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=KPoyp4tFx-0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=tRhSiqxOloc", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=14njSO0fxLc", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=giIj0NSFFuo", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=Pf6i8rfKh_4", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=WKPwxw9_JBs", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=90b477iWW8I", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=0uoGTOPCAu8", "exclude": "private_family"}
+{"verify": "https://www.youtube.com/watch?v=F-LI6eUx3gk", "exclude": "private_family"}
+{"done": true, "categories_empty": ["podcast_episode", "own_writing", "newsletter", "social_account", "earnings_call", "philanthropy", "second_degree", "culture"], "notes": "Searched 20 web queries plus 14 YouTube helper queries. Card wikipedia_url empty; no Wikipedia page for him found. Texas Capital board page (search hit) returned 404 on fetch, not listed. Most screen YouTube items are a different Robert Stallings (church pastor/other), marked wrong_person. Racing team owner Bob Stallings (GAINSCO executive) is the only verified ownership and interview link; identity medium. Stallings Foundation not tied to him on any fetched page. Earnings searches found Texas Capital calls without him. Hobby searches (golf, yacht, books, art) gave nothing. Non-English not searched (card has no country). Culture: searched favorite book and reading, nothing."}
