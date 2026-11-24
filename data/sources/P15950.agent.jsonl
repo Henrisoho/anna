@@ -1,0 +1,33 @@
+{"verify": "https://www.youtube.com/watch?v=D7TI7K_ccNc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=9mlnroVvbJk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=1QXRodVPZTc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=MJQnkHZT3LM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=b6m_LDs5dyE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=QxWZmv9CdFk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=6-madNZj_40", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=j2cLTvMxRfA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=-0xv8hM53WY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=6tgvXHfsgq8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=beDrBl-hUas", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=nlYPB5St1E0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=2tINwGCN7OE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=YUw-GWc8wYY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=IEDVkEkBblA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=CysZtoevCls", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=V2WrcXGUYm8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=0rDPnYeYIzU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=if8Ndx_sDe4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=0PUNL7V3qR8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=bXV_-BnKi_I", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=fMvnoeBWwxM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=UJ22GwNrVJs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=iVApcJ6KxDM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=f4N-NF0OxgM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=o5YYkQiaYHk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ZZDbEqb5yJg", "identity_confidence": "wrong_person"}
+{"person_id": "P15950", "type": "article_interview", "url": "https://www.dailypolitical.com/?p=10386115", "title": "Cardinal Infrastructure Group Sees 50% Revenue Jump as M&A Fuels Southeast Push", "outlet": "Daily Political", "date": "", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "interview quoting Cardinal COO Benji Wood (Benjamin Wood card) on the ALGC acquisition; CEO Jeremy Spivey also quoted", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15950", "type": "earnings_call", "url": "https://www.marketbeat.com/earnings/reports/2026-5-12-cardinal-infrastructure-group-inc-stock/", "title": "Cardinal Infrastructure Group Q1 2026 Earnings Call Transcript", "outlet": "MarketBeat", "date": "2026-05-12", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "medium", "identity_reason": "Q1 2026 call where CEO introduces Benji Wood as COO; Wood's own remarks not verified on page", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15950", "type": "earnings_call", "url": "https://statementdog.com/analysis/CDNL/earnings_calls/318451", "title": "Cardinal Infrastructure Group Inc (CDNL) 2026 Q2 法說會逐字稿", "outlet": "StatementDog", "date": "2026", "language": "zh", "length_sec": 0, "role": "appearance", "identity_confidence": "medium", "identity_reason": "Q2 2026 call transcript (Chinese); Q2 summaries credit Wood with safety metrics", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15950", "type": "talk", "url": "https://quartr.com/events/cardinal-infrastructure-group-inc-cdnl-46th-annual-william-blair-growth-stock-conference_FRY2Nxa0", "title": "Cardinal Infrastructure Group (CDNL) 46th Annual William Blair Growth Stock Conference summary", "outlet": "Quartr", "date": "2026-06-03", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "COO Benji Wood scheduled to present at William Blair conference on June 3, 2026, with the CEO", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15950", "type": "earnings_call", "url": "https://www.youtube.com/watch?v=FcRNZWrJSEo", "title": "Cardinal Infrastructure Group Conference Call on Acquisition of Hughes Brothers Construction", "outlet": "i101", "date": "", "language": "en", "length_sec": 1092, "role": "appearance", "identity_confidence": "low", "identity_reason": "company management call on Hughes Brothers deal; Wood's participation not verified", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15950", "done": true, "categories_empty": ["podcast", "social", "philanthropy", "own_writing", "culture", "second_degree"], "notes": "Identity: Benji Wood, COO of Cardinal Infrastructure Group (Nasdaq CDNL), matches card role; no Wikipedia page for him. All 27 screen items are about a novelist named Benjamin Wood (Seascraper, The Ecliptic), marked wrong_person. Cardinal Infrastructure LLC (Washington DC, squarespace) is a different company and was excluded. Searched podcasts and webinars (none), social (no verified accounts), philanthropy and ProPublica (no hits), book and charity angle (none), hobby/golf (none), culture (none). Ownership: co-owned ALGC with a brother per the Daily Political interview, already listed. Second-degree: CEO Jeremy Spivey named in interview and investor-conference notice; no separate piece found. Hughes call and Q1/Q2 transcripts are secondary pages; Wood's own speech not verified."}
