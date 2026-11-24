@@ -1,0 +1,43 @@
+{"verify": "https://www.youtube.com/watch?v=vWxeTcViAOA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=S42DcfBLynY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=MaRZxvVTdI8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=8sGIrF9o4vY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=WEveGxUKQJ4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=R9bknCeCuz4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=glvn9JuXxC4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=FBmJS7aCJVk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=jT4tpd2u6aQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=DuyX6AS6_y0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=89Itnrc0BZw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=31myW5knQlI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=7qSRAnHWnmI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=1zcYvkz3SRY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=DCuAEDrQ9NM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=tT-GkJUMw44", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=_16ykWiOwPU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Ur_jeuRkI-I", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ilPpiJCPnEo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=-Fp2P3tniF8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=kMeJAm_JJZI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=vcW8go-yjgg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=fCXYWsZxXXI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Wi2FA17Kh6g", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=0byUPJkvIXE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=wAb3OLfEDdU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=4CfXuybPWks", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=3RXsXV02yeQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=hcKdNftejlA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=0zcyft-Pr8w", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=VRawjeljz6o", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=9Frxx4KcvjI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=7gB1dEoJ7mc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=3_DsuMdqcPo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=r_rM6zm825o", "identity_confidence": "wrong_person"}
+{"person_id": "P16244", "type": "philanthropy", "url": "https://generalamericaninvestors.com/about/team", "title": "Management Team", "outlet": "General American Investors Company", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "company team page: Spencer Davidson, Chairman of the Board, General American Investors (NYSE: GAM); lists trusteeships", "topics_hint": "gardens (trustee, Innisfree Foundation, Millbrook NY)", "found_by": "agent"}
+{"person_id": "P16244", "type": "profile", "url": "https://qccommunity.qc.cuny.edu/pages/poc/spencer-davidson", "title": "Spencer Davidson - Queens College/CUNY", "outlet": "Queens College (CUNY) alumni", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "alumni page: Spencer Davidson '65, GAM Chairman, Brown Brothers Harriman 1966, Columbia MBA", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16244", "type": "talk", "url": "https://qccommunity.qc.cuny.edu/pages/poc/business-leaders-panel", "title": "Business Leaders Panel", "outlet": "Queens College (CUNY)", "date": "", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "high", "identity_reason": "Queens College business leaders panel page lists Spencer Davidson '65 with the GAM bio", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16244", "type": "article_interview", "url": "https://www.kiplinger.com/article/investing/t041-c000-s002-doing-one-thing-well.html", "title": "Doing One Thing Well", "outlet": "Kiplinger", "date": "", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "high", "identity_reason": "Kiplinger conversation with Spencer Davidson, manager of General American Investors (GAM); company site links a Kiplinger interview with him", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16244", "type": "article_interview", "url": "https://valueinvestorinsight.com/Content_Premium/investor-insight-eyes-on-the-prize-june-2008.aspx", "title": "investor insight eyes on the prize june 2008", "outlet": "Value Investor Insight", "date": "2008-06", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "medium", "identity_reason": "premium interview with Davidson and colleagues on GAM, per search summary; paywalled, not fetched", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16244", "type": "profile", "url": "https://wikipedia.com/wiki/General_American_Investors_Company", "title": "General American Investors Company - Wikipedia", "outlet": "Wikipedia", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "medium", "identity_reason": "company article lists Spencer Davidson among key people (President) and chairmen; company page, not a person page", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16244", "type": "filing", "url": "https://generalamericaninvestors.com/documents/reports/2023_GAMAnnualRpt.pdf", "title": "2023 GAMAnnualRpt", "outlet": "General American Investors Company", "date": "2023", "language": "en", "length_sec": 0, "role": "own_writing", "speaker": "", "identity_confidence": "medium", "identity_reason": "fund annual report, which normally carries the chairman's letter; not fetched, text not checked for his letter", "topics_hint": "", "found_by": "agent"}
+{"done": true, "categories_empty": ["social_account", "second_degree", "culture", "hobbies_collections", "earnings_call", "ownership"], "notes": "Identity: card is GAM chairman (Spencer Davidson, Queens College '65, NY closed-end fund). All 35 screen items (MHP wholesaler, Utica sports anchor, Nashville church, AZLAN musician, own_channel real estate and hockey clips) marked wrong_person, none tie to GAM. About 19 web searches (GAM bio, Kiplinger, Value Investor Insight, Queens College, Innisfree/Neuroscience Research Foundation trusteeships, hobbies, favorite book, LinkedIn, Priest second-degree, Bloomberg/Barron's), 14 YouTube helper queries (no GAM-linked video found), ProPublica: Innisfree Foundation Inc (Millbrook NY) found, Neuroscience Research Foundation not matched to him. Kiplinger 2008 archive link on GAM directors page is not resolvable from here (DNS failed), so not listed. No LinkedIn or X account found. No culture titles or hobbies tied to him in sources seen."}
