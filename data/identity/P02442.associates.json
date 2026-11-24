@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Tony Ressler",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Jami_Gertz"
+ },
+ {
+  "name": "Mark Attanasio",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Jami_Gertz"
+ },
+ {
+  "name": "Richard Cabral",
+  "relation": "close_friend",
+  "source_url": "https://www.youtube.com/watch?v=O3c56aN8rSg"
+ },
+ {
+  "name": "Amy Krouse Rosenthal",
+  "relation": "close_friend",
+  "source_url": "https://www.youtube.com/watch?v=QCQVEeD9bCQ"
+ }
+]
