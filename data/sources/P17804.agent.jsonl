@@ -11,3 +11,4 @@
 {"person_id": "P17804", "type": "video", "url": "https://www.youtube.com/watch?v=Yo3NaPqjrWI", "title": "Subway hires former Burger King executive as its new CEO", "outlet": "B.C. Begley", "date": "2025-07", "language": "en", "length_sec": 47, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "Subway CEO hire, former Burger King executive, matches card history", "topics_hint": "", "found_by": "agent"}
 {"verify": "https://www.youtube.com/watch?v=bBCSIClxLwU", "role": "mention", "identity_confidence": "high"}
 {"verify": "https://www.youtube.com/watch?v=dFFmd8YZXc8", "role": "appearance", "identity_confidence": "high"}
+{"culture_done": true, "notes": "Searched favorite book, reading list, podcast and named-after angles. Only unrelated franchise-CEO book lists came up; nothing tied to him."}
