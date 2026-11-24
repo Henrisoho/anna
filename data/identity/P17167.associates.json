@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Mitchell Roth",
+  "relation": "family_public_figure",
+  "source_url": "https://gazette.com/2024/07/08/meet-the-man-behind-colorado-springs-new-luxury-amphitheater-set-to-open-next-month/"
+ },
+ {
+  "name": "Troy Aikman",
+  "relation": "business_partner",
+  "source_url": "https://omny.fm/shows/coach-listens-with-coach-pete/j-w-roth"
+ },
+ {
+  "name": "Niall Horan",
+  "relation": "business_partner",
+  "source_url": "https://venu.live/"
+ },
+ {
+  "name": "Dierks Bentley",
+  "relation": "business_partner",
+  "source_url": "https://venu.live/"
+ }
+]
