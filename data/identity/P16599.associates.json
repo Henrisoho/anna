@@ -7,11 +7,6 @@
  {
   "name": "Beth Williams",
   "relation": "spouse_or_partner",
-  "source_url": "https://www.elon.edu/u/news/2021/09/16/dr-jo-watts-williams-1929-2021/"
- },
- {
-  "name": "Jo Watts Williams",
-  "relation": "family_public_figure",
-  "source_url": "https://www.elon.edu/u/news/2021/09/16/dr-jo-watts-williams-1929-2021/"
+  "source_url": "https://projects.propublica.org/nonprofits/api/v2/search.json?q=Beth%20and%20Lee%20Williams%20Foundation"
  }
 ]
