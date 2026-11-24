@@ -1,0 +1,27 @@
+[
+ {
+  "name": "Roger McNamee",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Glenn_Hutchins"
+ },
+ {
+  "name": "David Roux",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Glenn_Hutchins"
+ },
+ {
+  "name": "James Hutchins",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Glenn_Hutchins"
+ },
+ {
+  "name": "Travis Scher",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Glenn_Hutchins"
+ },
+ {
+  "name": "Debbie Hutchins",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.brookings.edu/people/glenn-hutchins/"
+ }
+]

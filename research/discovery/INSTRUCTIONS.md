@@ -81,9 +81,12 @@ nothing. Common names need an org term or a clearly matching context. If you can
 Corrections to screen items (optional): {"verify": "<url from sources.jsonl>", "role": "appearance|mention",
 "identity_confidence": "high|medium|low|wrong_person"}
 
-Private family content (home videos of their children, family events, recitals, kids' sports, personal
-channels with a handful of views) must not be used. Drop it with: {"verify": "<url>", "exclude": "private_family"}.
-Do not add such items as new sources either.
+Private family content (home videos of their children, family events, recitals, kids' sports, weddings,
+birthdays) must not be used. Drop it with: {"verify": "<url>", "exclude": "private_family"}.
+Do not add such items as new sources either. A personal channel that shows the person's OWN hobby (gaming,
+music, flying, racing) with no family in it is not private_family: keep it only if something ties the channel
+to this person (same name plus a link from a bio, company or social profile), set identity_confidence by that
+tie, and put the hobby in topics_hint. If nothing ties it to them, mark it low.
 
 When a person is finished (categories 1 to 11) append: {"done": true, "categories_empty": ["..."], "notes": "<short>"}
 
