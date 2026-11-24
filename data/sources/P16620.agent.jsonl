@@ -1,0 +1,23 @@
+{"verify": "https://www.youtube.com/watch?v=G7kByMBt6Y8", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=91Ga4Iy-PCs", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=nlQiABaZCP8", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=lp6Lx09yHn0", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=ktoeGPJ5oYY", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=crI7YbeuLgM", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=60o0RC-U0jI", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=R9ue9OB3LGk", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=o7UCDUUR6TM", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=JAYk0amjhME", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=GDU6cqLCPpw", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=L6ncOJ33_S4", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=btre3gcqfTk", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=d91zCdiR7Mo", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=jOJHL04B-hg", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=ghbf72oQOek", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=Umx6v4sgGl8", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=YudFJJPJNWM", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=1d0R1-VLEKY", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=lLN3KFs4sgc", "identity_confidence": "wrong_person"}
+{"person_id": "P16620", "type": "ownership", "url": "https://trg.com.pk/leadership/board-of-directors/john-leone", "title": "Board of Directors", "outlet": "TRG (trg.com.pk)", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "medium", "identity_reason": "TRG board lists John Leone, Managing Director of ForeVest Capital Partners; TRGI is an IBEX shareholder per card ibex tie", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16620", "type": "profile", "url": "https://trg.com.pk/leadership/audit-committee/john-leone", "title": "john leone", "outlet": "TRG (trg.com.pk)", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "medium", "identity_reason": "TRG audit committee page for John Leone, ForeVest; prior PineBridge general counsel", "topics_hint": "", "found_by": "agent"}
+{"done": true, "categories_empty": ["podcast (1)", "article_interview (3)", "own_writing (4)", "social (5)", "earnings_call (6)", "philanthropy (7)", "second_degree (9)", "culture (11)"], "notes": "Card person (IBEX director, ForeVest) is hard to separate from many John Leones (Arlington town moderator and lawyer, Paul Capital healthcare, Daily Utah Chronicle sports editor, actor, NY attorney). Only the TRG board and audit pages tie a John Leone to the card context; all screen YouTube items were verified as low or wrong_person. Searched hobby angles (golf, antiques, sailing, Jets) and culture; nothing tied to the card person. SEC IBEX proxy pages were not readable from this session. Wikipedia: no John Leone page matched the card person. Non-English (10) not searched."}
