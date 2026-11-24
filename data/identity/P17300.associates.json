@@ -1,0 +1,27 @@
+[
+ {
+  "name": "Julie McDermott",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Bill_McDermott"
+ },
+ {
+  "name": "Bono",
+  "relation": "close_friend",
+  "source_url": "https://www.irishtimes.com/business/technology/mcdermott-has-world-domination-in-his-sights-after-near-death-experience-1.3267307"
+ },
+ {
+  "name": "Tony Bennett",
+  "relation": "close_friend",
+  "source_url": "https://www.irishtimes.com/business/technology/mcdermott-has-world-domination-in-his-sights-after-near-death-experience-1.3267307"
+ },
+ {
+  "name": "Joanne Gordon",
+  "relation": "biographer",
+  "source_url": "https://en.wikipedia.org/wiki/Bill_McDermott"
+ },
+ {
+  "name": "Bobby McDermott",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Bill_McDermott"
+ }
+]
