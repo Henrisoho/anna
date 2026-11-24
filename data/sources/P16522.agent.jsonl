@@ -1,0 +1,48 @@
+{"verify": "https://www.youtube.com/watch?v=GKTVWtSuAmc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Phry8P2_ROE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=RIbACr-bWCY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=vQDeU3agwH8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=XuJzKkN1AtI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=mQTFsis_K00", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=TpumQk-l3p4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=rerTMdXIBPI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=b1ihAOq0wYg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=O1Ixk8Iu72w", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=EPso8UYczSc", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=4Irwewbylvc", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=RJArY8HufvU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=yMarf7rsTDE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=BDFjWuSub8M", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=BkhzAgkGs_M", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=uGO02AgYwvI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=7sPlqmZevUc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=rLdpHcSDT0w", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=dzMgKvbqly8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=JOCusMHlryo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=L1BMy22H8js", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=ptYmFyEgDIs", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=GsP1_LlbxCA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=q_WuGhCEEJ0", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=exvpehn-yNs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=WpJdBtWgR4M", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=F2fjRcHguyU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=rJjhejzdXN8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=OhIaU2Lgsds", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=T6Z0QuRE2P8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=jmkv6Ha4Bfs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=YNflY9rrHEY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=9_9rzwSY6W0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=d4QZ-t2AZr0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=1-ltvN4b4XE", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=MQ_gAA3lwH8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=XFSefPEecV8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=dFelVL9WnUU", "identity_confidence": "wrong_person"}
+{"person_id": "P16522", "type": "article_interview", "url": "https://www.brownalumnimagazine.com/articles/2014-03-13/the-disruptor", "title": "The Disruptor", "outlet": "Brown Alumni Magazine", "date": "2014-03-13", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "article on 'Andy Hunt '04' who cofounded Warby Parker with Wharton classmates; quotes him directly", "topics_hint": "venture investing, Oyster Books, eyewear startup", "found_by": "agent"}
+{"person_id": "P16522", "type": "profile", "url": "https://www.fortune.com/2015/03/03/exclusive-warby-parker-co-founder-launching-growth-equity-firm/", "title": "Exclusive: Warby Parker co-founder launching growth equity firm", "outlet": "Fortune", "date": "2015-03-03", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Warby Parker co-founder Andy Hunt leaving Highland Capital with Jeremiah Daly to launch a growth equity firm", "topics_hint": "growth equity, venture investing", "found_by": "agent"}
+{"person_id": "P16522", "type": "filing", "url": "https://sec.gov/Archives/edgar/data/1504776/000110465923051477/tm239494d5_def14a.htm", "title": "Warby Parker proxy statement (DEF 14A), 2023", "outlet": "SEC EDGAR", "date": "2023", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Warby Parker proxy lists Andrew Hunt as co-founder and director (board since 2009)", "topics_hint": "board service, Audit Committee", "found_by": "agent"}
+{"person_id": "P16522", "type": "article_interview", "url": "https://fortune.com/2024/06/27/warby-parkers-co-ceos-partnership", "title": "Warby Parker's co-CEOs partnership", "outlet": "Fortune (Leadership Next)", "date": "2024-06-27", "language": "en", "length_sec": 0, "role": "second_degree", "identity_confidence": "high", "identity_reason": "co-CEOs Neil Blumenthal and Dave Gilboa name Andy Hunt as one of the four co-founders", "topics_hint": "company founding story, co-founder partnership", "found_by": "agent", "speaker": "Neil Blumenthal and Dave Gilboa"}
+{"person_id": "P16522", "type": "podcast_episode", "url": "https://mastersofscale.com/?p=3816", "title": "Brand while you build", "outlet": "Masters of Scale", "date": "", "language": "en", "length_sec": 0, "role": "second_degree", "identity_confidence": "high", "identity_reason": "Blumenthal says the business started with 'our other two co-founders Jeff Raider and Andy Hunt'", "topics_hint": "company building, founding team", "found_by": "agent", "speaker": "Neil Blumenthal and Dave Gilboa"}
+{"person_id": "P16522", "type": "article_interview", "url": "https://fortune.com/2019/05/30/warby-parker-founders/", "title": "Warby Parker founders", "outlet": "Fortune", "date": "2019-05-30", "language": "en", "length_sec": 0, "role": "second_degree", "identity_confidence": "high", "identity_reason": "Gilboa and Blumenthal recall Andy Hunt asking why people did not buy glasses online", "topics_hint": "founding story, buying glasses online", "found_by": "agent", "speaker": "Dave Gilboa and Neil Blumenthal"}
+{"identity_fix": "wikipedia_wrong", "wrong_url": "https://en.wikipedia.org/wiki/Andy_Hunt_(author)", "reason": "Andy Hunt (author) is the Pragmatic Programmer co-author; the card person is the Warby Parker co-founder and director"}
+{"identity_fix": "card_wrong", "field": "age", "reason": "card says 62; 2023 SEC proxy lists age 41 and a 2025-26 profile lists 43"}
+{"done": true, "categories_empty": ["1_podcast_guest", "2_video", "4_own_writing", "5_social", "6_earnings_call", "7_philanthropy", "8_ownership", "10_non_english", "11_culture"], "notes": "18 web searches, 12 YouTube queries. Most screen videos are other people named Andrew Hunt (boxer, artist, author, musician, real estate) and are marked wrong_person. Warby Parker co-founder Andy Hunt (Brown '04) found in Brown Alumni Magazine and co-founder interviews only. No hobbies, books or verified social URLs found. Kerouac naming of Warby Parker was credited to Dave Gilboa's discovery, so not used. Wharton Magazine profile and Fortune 2024 co-CEO piece could not be fetched in full, only listed from search results. ProPublica search returned nothing."}
