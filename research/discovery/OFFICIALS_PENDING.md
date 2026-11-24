@@ -22,3 +22,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P14513 | Rick Perry | former Texas governor, US Energy Secretary (cofounder of Fermi America, data centers) |
 | P14500 | Kelly Loeffler | former US Senator (Georgia), SBA Administrator; ex co-owner Atlanta Dream |
 | P14496 | Richard Benyon (Baron Benyon) | former MP for Newbury, government minister, Lord Chamberlain |
+| P14473 | Maurice Saatchi (Baron Saatchi) | life peer, former Conservative Party joint chairman |
