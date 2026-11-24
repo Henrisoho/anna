@@ -19,3 +19,22 @@
 {"person_id": "P17425", "type": "profile", "url": "https://www.virginiabusiness.com/article/viringia-500-energy-2024-andres-r-gluski/", "title": "Virginia 500 Energy 2024: Andres R. Gluski", "outlet": "Virginia Business", "date": "2024", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "medium", "identity_reason": "URL slug names Andres R. Gluski in energy list; AES CEO (not fetched, host returned 403)", "topics_hint": "", "found_by": "agent"}
 {"person_id": "P17425", "type": "video", "url": "https://tv.nyse.com/ceos-leaders/videos/aes-ceo-on-impact-of-ai-on-renewable-energy-demand-and-role-of-energy-storage", "title": "AES CEO on impact of AI on renewable energy demand and role of energy storage", "outlet": "NYSE TV", "date": "", "length_sec": 0, "language": "en", "role": "appearance", "speaker": "", "identity_confidence": "high", "identity_reason": "NYSE TV page title names AES CEO; AI and storage topic", "topics_hint": "", "found_by": "agent"}
 {"person_id": "P17425", "done": true, "categories_empty": ["culture", "philanthropy", "ownership", "second_degree", "social"], "notes": "Culture: searched favorite book, reading list, favorite movie, recommends, quotes, what I am reading, Spanish reading; only false matches (other Andres). Philanthropy: ProPublica Gluski returned no match, giving search found none personal. Ownership: none. Second degree: spouse/family searched, none public; Davos 2023 Carlos Mota interview found (2 YT). Social: no X, Instagram, or LinkedIn beyond screen LinkedIn; Wikipedia page not found in search (card has no wikipedia_url). Earnings: Q1-Q3 2025 transcripts listed. Hobby searches (golf, sailing, wine, sport in Spanish) found nothing."}
+{"verify": "https://www.youtube.com/watch?v=R2m_RW5ENE8", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=PWWQSfY6ic8", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=vu0lOyvqnxg", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=sA3kvRsVRFo", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=KmkCHU_Sy_8", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=jiSjaRYbJBw", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=o0gkyJX3PL0", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=3V33mHkrKgY", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=S3brmKJisNI", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=AOjZbx5TuzM", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=WKZtK9vfI4U", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=83oX3XXglWM", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=dgkeqt0mZdI", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=EeQA5cXLINg", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=szyxhFpf0HI", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=hkVw1lzfQbI", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=fTwaJKyCFo4", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=1VGo7snZyks", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=PVYEnP9TjeA", "role": "appearance", "identity_confidence": "high"}
