@@ -1,0 +1,30 @@
+{"verify": "https://www.youtube.com/watch?v=lKUss-weOxc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ALCIceWxSpw", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=IF4ZAppnEt0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=sFk3e32ku8o", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=c6ZvNcph2PI", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=cfIGf5GOPLw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=7-rgSVNfrFE", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=oMmFV2zM0wU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=CbSZrv1kk10", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=t0ORXgxt4gQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=FmcIYH045nk", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=mSOV9zezMOA", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=UkjpDNY7x_4", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=y_yxO3bwJPA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=qGUSgUhlB00", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=25-x6L2pFg8", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=fEwSN9Wr_aQ", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=kDFCSjA95Ao", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=2-RIRrBjlRM", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=5HfxJEwGJnU", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=memLaj_LEOw", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=GqNH23Sap2Y", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=nxGZBEDDPYA", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=vgV68tzO-tc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Eb4KM5s_X0A", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=hrvy-jyrAxo", "identity_confidence": "low"}
+{"type": "profile", "url": "https://www.accel-kkr.com/team-member/rob-palumbo/", "title": "Rob Palumbo - Accel-KKR", "outlet": "Accel-KKR", "role": "about", "identity_confidence": "high", "identity_reason": "firm team bio: Co-Managing Partner of Accel-KKR, A.B. Princeton, board participation", "person_id": "P15788", "found_by": "agent", "language": "en", "length_sec": 0, "date": "", "topics_hint": ""}
+{"type": "profile", "url": "https://ir.paymentus.com/governance/board-of-directors", "title": "Board of Directors", "outlet": "Paymentus Investor Relations", "role": "about", "identity_confidence": "high", "identity_reason": "Paymentus board bio: director since 2011, Lead Independent Director, Accel-KKR founding partner, Princeton", "person_id": "P15788", "found_by": "agent", "language": "en", "length_sec": 0, "date": "", "topics_hint": ""}
+{"type": "ownership", "url": "https://www.buffalobills.com/team/limited-partners/rob-palumbo-bio", "title": "Buffalo Bills Limited Partners - Rob Palumbo", "outlet": "Buffalo Bills", "role": "about", "identity_confidence": "high", "identity_reason": "Bills limited partner bio naming Accel-KKR, Paymentus board and Princeton", "topics_hint": "Buffalo Bills ownership group, college lacrosse", "person_id": "P15788", "found_by": "agent", "language": "en", "length_sec": 0, "date": ""}
+{"done": true, "categories_empty": ["podcast", "video", "own_writing", "social", "earnings_call", "philanthropy", "second_degree", "non_english", "culture"], "notes": "Identity: card matches Paymentus director and Accel-KKR Co-Managing Partner (Princeton A.B.), not the sports doctor, backgammon, Yu-Gi-Oh, MMA or beauty namesakes that the screen mostly returned; screen items marked wrong_person or low. Podcast/video: searched interviews, podcasts, keynotes and panels, nothing with him speaking. Social: X search none, LinkedIn not found by name. Philanthropy: ProPublica 'Palumbo Family Foundation' (Tinley Park IL) and 'Sam and Mary Palumbo Family Foundation' (Hillside IL) not tied to him, not listed. Second-degree: Tom Barnds Adams Street conversation is about Barnds, not him. Earnings: Paymentus transcripts searched, no Palumbo remarks. Culture: favorite book/movie searched, nothing (Goodreads hits are other Robs). Chad Palumbo (Princeton lacrosse) is a different person. paymentus.gcs-web.com and ir board pages returned 403 to curl, ir.paymentus.com governance page used from search. Fund-close press quotes not listed (business only)."}
