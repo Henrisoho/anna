@@ -1,0 +1,26 @@
+{"person_id": "P17048", "type": "profile", "url": "https://ir.bankatfidelity.com/governance/officers-directors/default.aspx", "title": "Officers & Directors", "outlet": "Fidelity Bank (ir.bankatfidelity.com)", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "bank leadership page lists Michael J. McDonald as Vice Chairman of the Board; card org term fidelity", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17048", "type": "filing", "url": "https://sec.gov/Archives/edgar/data/1098151/000143774924009504/fdbc20240320_def14a.htm", "title": "Fidelity D & D Bancorp DEF 14A proxy statement (2024)", "outlet": "SEC EDGAR", "date": "2024-03-20", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "FDBC proxy filing; the bank site lists McDonald as a director (card org term fdbc)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17048", "type": "filing", "url": "https://www.sec.gov/Archives/edgar/data/1098151/000143774925014820/0001437749-25-014820-index.html", "title": "Fidelity D & D Bancorp Form 8-K (2025), Class A directors", "outlet": "SEC EDGAR", "date": "2025", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "8-K names Michael J. McDonald as a Class A director of FDBC (card org term fdbc)", "topics_hint": "", "found_by": "agent"}
+{"verify": "https://www.youtube.com/watch?v=dK9nXgrU_LA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=fiBREbbhaSg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=mtp2ODl6AfI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=GAUMkBp-dKg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=pDbTK7TviRI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=FF3YM7hxE5c", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=fQq882VdZe0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ZmdKeHwwjnY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=XLZIbWr1j4I", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=9XRvq9UlUuU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=edmQMJw3PSY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=WFdw0nl2aXo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=0e6d8-vfVaw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ukL5XjIAcoM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=sxQ665YS0S0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=W0qWbZvZTM4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=q5r2bi_KTIQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=4pVj1xhynuA", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=FOFr05OQeSY", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=QW8TLreKLB0", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=vG5YRGb1JEs", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=reQLZqYqRiw", "identity_confidence": "low"}
+{"done": true, "categories_empty": ["1 podcast guest", "2 video", "3 written interview", "4 own writing", "5 social", "6 earnings call", "7 philanthropy", "8 ownership", "9 second-degree", "11 culture"], "notes": "Common name: most screen hits are other Michael J. McDonalds (Nevada GOP chair, singer, Earn Your Leisure CEO, American Crime producer, music channels). Card has no wikipedia_url and none found, not guessed. ProPublica name search returned no McDonald foundation. Searched podcasts, interviews, op-eds, LinkedIn, hobbies (golf, hunting, cars, horses, books, weekend), philanthropy, earnings calls, 10 YouTube queries; only bank and SEC pages tie to him. Ownership: only third-party insider sites, not listed. Category 10 unsearched (no home-country signal on card)."}
