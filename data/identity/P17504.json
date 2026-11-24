@@ -19,6 +19,7 @@
  "wikipedia_url": "",
  "associates": [],
  "alias_of": "",
- "wikipedia_check": "",
+ "wikipedia_check": "overridden",
+ "note": "Wikipedia link was a different person (): no card wikipedia_url; en.wikipedia title Robert_Livingston is a disambiguation page of older Livingston figures, no entry for the Nu CFO",
  "alias_ids": []
 }

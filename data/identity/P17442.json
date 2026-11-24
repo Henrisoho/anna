@@ -27,6 +27,7 @@
  "wikipedia_url": "",
  "associates": [],
  "alias_of": "",
- "wikipedia_check": "",
+ "wikipedia_check": "overridden",
+ "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Jasper_Sanfilippo): article is Jasper B. Sanfilippo Sr. (1931-2020), the father; card is Jasper Brian Sanfilippo Jr. (CEO from Oct 1, 2026). Card has no wikipedia_url, so do not attach this page.",
  "alias_ids": []
 }

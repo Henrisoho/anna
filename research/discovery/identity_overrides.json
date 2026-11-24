@@ -73,5 +73,20 @@
   "wikidata_url": "",
   "age": "",
   "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/John_D._Steinmetz): Title redirects to the Vista Bank (Dallas) company article, not a biography of him; the card link does not point to a person page."
+ },
+ "P17442": {
+  "wikipedia_url": "",
+  "wikidata_url": "",
+  "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Jasper_Sanfilippo): article is Jasper B. Sanfilippo Sr. (1931-2020), the father; card is Jasper Brian Sanfilippo Jr. (CEO from Oct 1, 2026). Card has no wikipedia_url, so do not attach this page."
+ },
+ "P17497": {
+  "wikipedia_url": "",
+  "wikidata_url": "",
+  "note": "Wikipedia link was a different person (): no card wikipedia_url; no Wikipedia article found for Philip or Phil Mazzara"
+ },
+ "P17504": {
+  "wikipedia_url": "",
+  "wikidata_url": "",
+  "note": "Wikipedia link was a different person (): no card wikipedia_url; en.wikipedia title Robert_Livingston is a disambiguation page of older Livingston figures, no entry for the Nu CFO"
  }
 }
