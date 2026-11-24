@@ -1,0 +1,30 @@
+{"verify": "https://www.youtube.com/watch?v=G9oKGVezjyI", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=aLDEYBnvRYs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=CNLKIGD2U0U", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=JD6WCOiSxLk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=jXKzPb4sfr4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=IXaf-AJTQ58", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=5VtUqSeUs0Q", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=xhl1mxxzDM0", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=v_ZBLf6ROwY", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=7PoJTk5Q3Ig", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=WH1N1jfmMsY", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=IBRrd8WMdAo", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=Um7_U-hGcYg", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=gOy4SMkoNDI", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=VdUHQ_2Y0aE", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=1vmkAWA4M3o", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=DnhATKF46w0", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=XkrHaMpl5hg", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=F2oc8qO_m5I", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=SZ8Xzi2P_bI", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=bVEgf-jek5c", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=ScD4LRMIgcw", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=izew6JnMtH4", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=ErFKUTLO4eM", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=xvjFMws-tNo", "identity_confidence": "low"}
+{"person_id": "P15526", "type": "article_interview", "url": "https://ndsufoundation.com/magazine/2022/03/2022-alumni-achievement-award", "title": "Advancing Technologies to Inspire Innovative Medicine", "outlet": "NDSU Foundation Magazine", "date": "2022-03-29", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "NDSU alumni (PhD Pharmaceutical Sciences, 1997) and Aldevron co-founder with Michael Chambers; quoted in feature", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15526", "type": "profile", "url": "https://www.biospace.com/press-releases/john-ballantyne-former-biotechnology-executive-joins-the-glucotrack-board-of-directors", "title": "JOHN BALLANTYNE, FORMER BIOTECHNOLOGY EXECUTIVE, JOINS THE GLUCOTRACK BOARD OF DIRECTORS", "outlet": "BioSpace", "date": "2024-09-03", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Glucotrack appoints John Ballantyne, PhD to its Board; former Aldevron executive", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15526", "type": "ownership", "url": "https://www.biospace.com/biotech-entrepreneurs-launch-agathos-biologics", "title": "Biotech Entrepreneurs Launch Agathos Biologics", "outlet": "BioSpace", "date": "2021-04-21", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "launch release names John Ballantyne as a founder of Agathos Biologics, Fargo", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15526", "type": "video", "url": "https://www.youtube.com/watch?v=aR5XrM0s010", "title": "Agathos The Good Science Company", "outlet": "Agathos Biologics", "date": "", "language": "en", "length_sec": 349, "role": "appearance", "identity_confidence": "high", "identity_reason": "Agathos Biologics video; description names founders Michael Chambers, John Ballantyne and James Brown", "topics_hint": "", "found_by": "agent"}
+{"done": true, "categories_empty": ["culture", "social_account", "second_degree", "earnings_call", "philanthropy", "non_english", "podcast_episode"], "notes": "Culture: searched favorite book/reading and found nothing for the biotech John Ballantyne. Social: CB Insights shows a LinkedIn URL but unverified, not listed; no X or Instagram. Second-degree: Michael Chambers searches found only NDSU article and an unrelated podcast with Chambers that does not name him. Earnings call: Glucotrack transcript searches did not tie him to any call. Philanthropy: ProPublica search found no personal foundation; a Theodore Roosevelt Presidential Library clip headline exists in search but the page returned 404, so not listed. Podcast: biotech podcast search found no episode with him; Born On Purpose items on the screen could not be tied to him, marked low. Many screen YouTube items named John Ballantyne are a different person (Chicago singer-songwriter, Youngstown Playhouse series) and were marked low or wrong_person. Hobby: no hobby found. Non-English search found none."}
