@@ -2,31 +2,16 @@
  {
   "name": "Serena Williams",
   "relation": "spouse_or_partner",
-  "source_url": "https://en.wikipedia.org/wiki/Alexis_Ohanian"
- },
- {
-  "name": "Venus Williams",
-  "relation": "family_public_figure",
-  "source_url": "https://en.wikipedia.org/wiki/Alexis_Ohanian"
- },
- {
-  "name": "Richard Williams",
-  "relation": "family_public_figure",
-  "source_url": "https://en.wikipedia.org/wiki/Alexis_Ohanian"
+  "source_url": "https://www.marieclaire.com/celebrity/a35989673/serena-williams-talks-husband-alexis-ohanian-marriage"
  },
  {
   "name": "Steve Huffman",
   "relation": "cofounder",
-  "source_url": "https://en.wikipedia.org/wiki/Alexis_Ohanian"
+  "source_url": "https://www.npr.org/2017/10/03/545635014/live-episode-reddit-alexis-ohanian-steve-huffman"
  },
  {
-  "name": "Aaron Swartz",
-  "relation": "cofounder",
-  "source_url": "https://en.wikipedia.org/wiki/Alexis_Ohanian"
- },
- {
-  "name": "Natalie Portman",
+  "name": "Venus Williams",
   "relation": "business_partner",
-  "source_url": "https://frontofficesports.com/alexis-ohanian-angel-city-fc-terrible-idea/"
+  "source_url": "https://www.youtube.com/watch?v=frT35Isq4sU"
  }
 ]
