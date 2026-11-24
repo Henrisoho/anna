@@ -1,0 +1,6 @@
+{"person_id": "P17791", "identity_fix": "card_wrong", "field": "current_role", "reason": "Benchmark appointed David Moezidis to succeed Jeff Benck as CEO on retirement; Moezidis became president and CEO on March 31, 2026, so the CEO role on the card is out of date", "source_url": "https://en.wikipedia.org/wiki/Benchmark_Electronics"}
+{"person_id": "P17791", "verify": "https://www.youtube.com/watch?v=O72oTGqKnNg", "role": "mention", "identity_confidence": "high"}
+{"person_id": "P17791", "verify": "https://www.youtube.com/watch?v=P5_iPh5vRy8", "role": "appearance", "identity_confidence": "high"}
+{"person_id": "P17791", "verify": "https://www.youtube.com/watch?v=otum9MOkPGk", "role": "appearance", "identity_confidence": "medium"}
+{"person_id": "P17791", "verify": "https://www.youtube.com/watch?v=sP8Zg_0EL98", "role": "appearance", "identity_confidence": "medium"}
+{"person_id": "P17791", "type": "filing", "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0000863436/000095017025029247/bhe-20241231.htm", "title": "Benchmark Electronics, Form 10-K for fiscal 2024 (filed Feb 2025)", "outlet": "SEC EDGAR", "date": "2025-02-27", "role": "about", "identity_confidence": "high", "identity_reason": "Benchmark CEO signatory period; card org term benchmark/BHE", "topics_hint": "", "found_by": "agent", "language": "en", "length_sec": 0, "speaker": ""}

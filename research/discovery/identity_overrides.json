@@ -61,5 +61,11 @@
   "wikipedia_url": "",
   "wikidata_url": "",
   "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Dheeraj_Pandey): Raw page is only '#REDIRECT Nutanix' (no person article); card wikipedia_check says ok but it points to a company redirect"
+ },
+ "P17787": {
+  "wikipedia_url": "",
+  "wikidata_url": "",
+  "age": "",
+  "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Samantha_Kane): Card page is Samantha Kane, a UK barrister and businesswoman formerly named Charles Kane; the card's MIT Sloan lecturer and Symbotic, Alkami, Progress director is Charles Kane (business executive)"
  }
 }

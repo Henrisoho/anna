@@ -1,2 +1,12 @@
-{"name": "Matthew Rabinowitz", "relation": "cofounder", "source_url": "https://sequoiacap.com/podcast/crucible-moments-natera"}
-{"name": "Solomon Moshkevich", "relation": "business_partner", "source_url": "https://s201.q4cdn.com/354493536/files/doc_news/Natera-Announces-Leadership-Transition-2026.pdf"}
+[
+ {
+  "name": "Matthew Rabinowitz",
+  "relation": "cofounder",
+  "source_url": "https://sequoiacap.com/podcast/crucible-moments-natera"
+ },
+ {
+  "name": "Solomon Moshkevich",
+  "relation": "business_partner",
+  "source_url": "https://s201.q4cdn.com/354493536/files/doc_news/Natera-Announces-Leadership-Transition-2026.pdf"
+ }
+]
