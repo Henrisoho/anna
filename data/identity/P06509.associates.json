@@ -1,0 +1,32 @@
+[
+ {
+  "name": "Jessica Seinfeld",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.aol.com/jerry-jessica-seinfeld-married-decades-143000804.html"
+ },
+ {
+  "name": "Larry David",
+  "relation": "cofounder",
+  "source_url": "https://www.hollywoodreporter.com/tv/tv-news/jerry-seinfeld-curb-your-enthusiasm-final-connection-seinfeld-1235881987/"
+ },
+ {
+  "name": "Tom Papa",
+  "relation": "close_friend",
+  "source_url": "https://www.youtube.com/watch?v=PQWslKu129g"
+ },
+ {
+  "name": "Spike Feresten",
+  "relation": "close_friend",
+  "source_url": "https://www.youtube.com/watch?v=dL8pFOfQQDc"
+ },
+ {
+  "name": "Sam Cabiglio",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=F7gYTGWWym0"
+ },
+ {
+  "name": "David Gooding",
+  "relation": "business_partner",
+  "source_url": "https://www.thedrive.com/vintage/2564/an-interview-with-david-gooding-the-man-who-sold-20m-worth-of-seinfelds-collectibles.md"
+ }
+]

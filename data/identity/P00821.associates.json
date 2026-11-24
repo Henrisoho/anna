@@ -1,0 +1,17 @@
+[
+ {
+  "name": "David Thomson",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Family_tree_of_Thomson_family"
+ },
+ {
+  "name": "Kenneth Thomson",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Peter_Thomson_(racing_driver)"
+ },
+ {
+  "name": "Diana Thomson",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Peter_Thomson_(racing_driver)"
+ }
+]
