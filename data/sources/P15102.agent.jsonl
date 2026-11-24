@@ -1,0 +1,8 @@
+{"verify": "https://www.youtube.com/watch?v=vzFbSikeNo4", "person_id": "P15102", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=fdjiCVM870g", "person_id": "P15102", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=gdSCQf5SS8g", "person_id": "P15102", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=6IArbSo3Rlg", "person_id": "P15102", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=um2VFwH4BeY", "person_id": "P15102", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=wwzVM1O0hrI", "person_id": "P15102", "identity_confidence": "low"}
+{"identity_fix": "card_wrong", "person_id": "P15102", "field": "source_of_wealth", "reason": "No public source found tying NC Jain to Arise India; Arise India leadership in reporting is Avinash Jain (chairman) and Amit Jain (CEO)"}
+{"done": true, "person_id": "P15102", "categories_empty": ["podcast_episode", "video", "written_interview_profile", "own_writing", "social", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english", "culture"], "notes": "Identity unresolved: card name NC Jain not found in any Arise India leadership or company source; Newgen, forest-official, medical and immigration-consultancy NC Jains rejected or marked low. About 20 web searches (identity, interview, podcast, social, filings, hobby, culture, Hindi) and 11 YouTube queries. Wikipedia Arise_India page (company, not the person) fetched via curl; no link to this person. Associates empty. ProPublica not run (non-US). No culture titles found. Not a political office holder as far as found."}
