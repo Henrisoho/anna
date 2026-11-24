@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Christopher Johnson",
+  "relation": "family_public_figure",
+  "source_url": "https://www.sportsbusinessdaily.com/Daily/Issues/2017/09/21/Franchises/Jets.aspx"
+ },
+ {
+  "name": "Suzanne Ircha",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Woody_Johnson"
+ },
+ {
+  "name": "Nick Candy",
+  "relation": "business_partner",
+  "source_url": "https://www.nytimes.com/athletic/4180894/2022/03/24/nick-candy-and-woody-johnson-out-of-race-to-buy-chelsea/"
+ }
+]
