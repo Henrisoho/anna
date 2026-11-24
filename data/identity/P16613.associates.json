@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Sam B. Williams",
+  "relation": "family_public_figure",
+  "source_url": "https://www.flyingmag.com/news-dr-sam-williams-dead-88/"
+ },
+ {
+  "name": "Vinnie Jones",
+  "relation": "business_partner",
+  "source_url": "https://www.screenglobalproduction.com/news/2020/07/13/vinnie-jones-launches-4g-vision-production-outfit-with-100m-backing"
+ },
+ {
+  "name": "Scott Wiper",
+  "relation": "business_partner",
+  "source_url": "https://www.screenglobalproduction.com/news/2020/07/13/vinnie-jones-launches-4g-vision-production-outfit-with-100m-backing"
+ },
+ {
+  "name": "Adam Mendelsohn",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=4gyT0ww_OQU"
+ }
+]

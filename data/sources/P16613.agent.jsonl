@@ -1,0 +1,38 @@
+{"person_id": "P16613", "identity_fix": "card_wrong", "field": "name", "reason": "Vivani Medical director and 10% owner in SEC listings is Gregg G. Williams (chairman of Williams International). Card reads Greg Williams; no Vivani tie found for the other Greg Williams hits."}
+{"person_id": "P16613", "identity_fix": "card_wrong", "field": "industry", "reason": "Card says Adtech; the Vivani Medical board chair Gregg G. Williams runs Williams International, an aviation gas turbine maker, and is a medical device investor."}
+{"verify": "https://www.youtube.com/watch?v=Y7ndPh3nxos", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=7ii32OjmVGA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=94t7hHsWFxs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=vBDPJchlNyY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=XKadGJOMQY4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=PFB2D9L5eic", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=JJFLQQyDzQk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=CmbV0CpLiUc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=eGx-ZM5X8CI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=bXFJyLfHR14", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=VPD7468tu08", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=dRaor0rsLtY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=IXof5E0aPv4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=4wvUnYdjwK8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=HqzCWPGsBYc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=QhzBO5TJXeE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=aCT2hFuRZ1g", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=l8yvg7kZqow", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=cDck6kugya4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=U20ZgLv5M30", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=8k3qjGsIhp4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=xlRnYzdHoaM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=tRy25BklxLk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=3qvfDtyiRU0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=0g6X6oTIiOs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=yAuJytSzTtU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=V1yrrWhNkRM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=FDLoPpx66PA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=kHQ47EVQwC0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Ney6khkuWXc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=n3WmLPD5ktw", "identity_confidence": "wrong_person"}
+{"person_id": "P16613", "type": "profile", "url": "https://livinglegendsofaviation.org/pages/gregg-williams", "title": "Gregg Williams - Living Legends of Aviation", "outlet": "Living Legends of Aviation", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Bio of Gregg G. Williams, owner, chairman, president and CEO of Williams International; names Second Sight and NanoPrecision Medical (Vivani predecessors)", "topics_hint": "aviation, flying (pilot since age 16), gas turbine engines, film production, medical device investments", "found_by": "agent"}
+{"person_id": "P16613", "type": "ownership", "url": "https://www.screenglobalproduction.com/news/2020/07/13/vinnie-jones-launches-4g-vision-production-outfit-with-100m-backing", "title": "Vinnie Jones launches 4G Vision production outfit with $100m backing", "outlet": "Screen Global", "date": "2020-07-13", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "medium", "identity_reason": "Names Michigan-based entrepreneur Gregg Gibson Williams as financier of 4G Vision; ties to Living Legends bio (4G Vision, The Big Ugly)", "topics_hint": "film production, The Big Ugly", "found_by": "agent"}
+{"person_id": "P16613", "type": "article_interview", "url": "https://avweb.com/aviation-news/williams-international-tests-saf-on-fj44/", "title": "Williams International Tests SAF On FJ44", "outlet": "AVweb", "date": "2021", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "Quotes 'Williams International CEO Gregg Williams' on 100% sustainable aviation fuel flight test", "topics_hint": "aviation, sustainable aviation fuel, flight test", "found_by": "agent"}
+{"person_id": "P16613", "type": "video", "url": "https://www.youtube.com/watch?v=y9yUv3uObQ4", "title": "Reviving a Legend: Restoring the Iconic Chrysler Turbine Car", "outlet": "Jay Leno's Garage", "date": "", "language": "en", "length_sec": 1032, "role": "appearance", "identity_confidence": "high", "identity_reason": "Description names Gregg Williams of Williams International restoring Jay Leno's Chrysler turbine car", "topics_hint": "classic cars, turbine engines, restoration", "found_by": "agent"}
+{"person_id": "P16613", "done": true, "categories_empty": ["culture", "social", "podcast", "talk", "philanthropy", "second_degree", "own_writing", "earnings_call"], "notes": "Card name is Greg Williams but the Vivani Medical chairman and 10% owner is Gregg G. Williams; all 31 screen hits (photographer, AFL, musician, negotiator, Wired editor) have no Vivani or Williams International tie and are marked wrong_person, except one Lanserhof clip marked low. Searched Vivani board, podcast, interview, LinkedIn, Gregg Williams favorite book/movie/quote, Vivani earnings (no transcript with him found), ProPublica (no foundation), Big Ugly film, GAMA, ACONE award (announcement only, no report), pilot and test-flight coverage. Culture: none named by him. Williams International leadership change (Jan 2026 company release: Gregg Williams becomes Chairman and Chief Visioneering Officer, John Sordyl President and CEO) is not on the card, whose current_role is blank. Jay Leno garage video and FJ44 test-flight article listed. Sam B. Williams (father) obituary used for associate only."}

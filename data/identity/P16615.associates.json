@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Charles Stanish",
+  "relation": "business_partner",
+  "source_url": "https://projects.propublica.org/nonprofits/api/v2/search.json?q=Escala%20Initiative"
+ },
+ {
+  "name": "Maureen Miskovic",
+  "relation": "business_partner",
+  "source_url": "https://projects.propublica.org/nonprofits/api/v2/search.json?q=Escala%20Initiative"
+ },
+ {
+  "name": "Melik Kaylan",
+  "relation": "business_partner",
+  "source_url": "https://projects.propublica.org/nonprofits/api/v2/search.json?q=Escala%20Initiative"
+ },
+ {
+  "name": "Luis Jaime Castillo",
+  "relation": "business_partner",
+  "source_url": "https://thepenngazette.com/?p=15861"
+ }
+]
