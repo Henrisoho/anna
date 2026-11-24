@@ -18,3 +18,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P14654 | Shobhana Bhartia | nominated Rajya Sabha member 2006-2012 |
 | P15138 | Sridhar Vembu | government advisory board appointment |
 | P14704 | Bob Dhillon | honorary consul general of Belize in Canada; appointed Alberta boards (minor) |
+| P14526 | Sir Damon Buffini | BBC Board deputy chair, Culture Recovery Board chair (public appointments, minor) |
