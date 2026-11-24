@@ -8,6 +8,7 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 | P00327 | Daniel Ek | card_wrong | {"field": "current_role", "reason": "card says CEO, Spotify; Ek stepped down as Spotify CEO (YouTube title 'Why Spotify CEO Daniel Ek Is Stepping Down After Nearly Two Decades'); Wikipedia infobox lists him as co-founder and chairman of Neko Health and chairman of Helsing (https://en.wikipedia.org/w |
 | P00356 | David Reuben | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/David_and_Simon_Reuben"} |
 | P00356 | David Reuben | card_wrong | {"field": "home_city", "reason": "Oct 2026 reports (LBC, Fortune) say David Reuben moved from London to Monaco; tax residence disputed"} |
+| P00363 | Joshua Harris | wikipedia_right | {"person_id": "P00363", "url": "https://en.wikipedia.org/wiki/Josh_Harris_(businessman)", "reason": "born 1964, Apollo co-founder, 76ers and Commanders owner, 26North; matches card"} |
 | P00442 | Roger Penske | card_wrong | {"field": "education", "reason": "Card says Lehigh University (Drop Out). Lehigh News (Class of 1959 member) and Encyclopedia.com (BA 1959) say he graduated; one Chief Executive profile says did not graduate. Needs a check."} |
 | P00536 | Patrick Ryan | wikipedia_right | {"person_id": "P00536", "url": "https://en.wikipedia.org/wiki/Pat_Ryan_(executive)"} |
 | P00821 | Peter Thomson | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Peter_Thomson_(racing_driver)"} |
@@ -43,9 +44,14 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 | P04449 | Thomas Wolf | card_wrong | {"person_id": "P04449", "field": "wikidata_url", "reason": "Q7794795 and the linked social accounts (governortomwolf) belong to the governor, not the Hugging Face co-founder"} |
 | P04859 | Stewart Butterfield | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Stewart_Butterfield"} |
 | P05089 | Brian Roberts | card_wrong | {"field": "current_role", "reason": "Comcast lists Brian Roberts as Chairman and Co-CEO on 2026 call listings; card says CEO only"} |
+| P07371 | Anastasia Soare | card_wrong | {"field": "age", "reason": "Wikipedia gives birth date 28 Dec 1957; as of 2026-11-24 she is 68, card says 69"} |
 | P08030 | Anton Rabie | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Anton_Rabie", "reason": "checked raw page: Canadian co-founder and co-CEO of Spin Master; matches card"} |
+| P09637 | David Pearl | card_wrong | {"field": "age", "reason": "Wikipedia birth 10/1944; at 2026-11-24 he is 82, card says 81"} |
+| P09637 | David Pearl | card_wrong | {"field": "current_role", "reason": "Tottenham Hotspur vice president reported (All Football App, Wikipedia); card has no football role"} |
 | P10152 | Riccardo Zacconi | card_wrong | {"field": "age", "reason": "card says 58; Wikipedia gives birth date 11 May 1967, so 59 as of 2026-11-24"} |
 | P13422 | Geoffrey Kent | card_wrong | {"person_id": "P13422", "field": "education", "reason": "Wikipedia says Kent attended Duke of York School in Nairobi; card says Lenana School. Not verified against a second source."} |
+| P14053 | David Cordani | card_wrong | {"field": "source_of_wealth", "reason": "Card says Chairman and CEO; Cigna announced (2026-03-03) he retires as CEO effective 2026-07-01 and becomes executive chairman; Brian Evanko succeeds as CEO"} |
+| P14053 | David Cordani | card_wrong | {"field": "current_role", "reason": "Current role is executive chairman of The Cigna Group after 2026-07-01 (card field empty)"} |
 | P15968 | Aaron Levie | card_wrong | {"field": "age", "reason": "Wikipedia gives birth date 27 Dec 1984, so age is 41 on 2026-11-24; card says 40", "source_url": "https://en.wikipedia.org/wiki/Aaron_Levie"} |
 | P18487 | Eren Bali | card_wrong | {"field": "age", "reason": "Card says 43, but Wikipedia gives birth year 1984 (Malatya), which implies 42 in 2026", "source_url": "https://en.wikipedia.org/wiki/Eren_Bali"} |
 | P19074 | Yat Siu | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Yat_Siu", "reason": "checked raw page: Hong Kong entrepreneur born 1973 in Vienna, co-founder of Animoca Brands; matches card"} |

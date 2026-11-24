@@ -16,5 +16,10 @@
   "wikidata_url": "",
   "note": "Enrichment linked this row to Peter Jackson (British businessman, Flutter CEO). The listed person is the New Zealand filmmaker (wealth from movies and digital effects).",
   "education": ""
+ },
+ "P00363": {
+  "wikipedia_url": "",
+  "wikidata_url": "",
+  "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Josh_Harris_(entrepreneur)): page is about the internet pioneer who founded Pseudo.com (We Live in Public), not the Apollo co-founder and sports owner"
  }
 }

@@ -23,10 +23,11 @@
  "current_role": "Founder, 26North; Founder & Managing General Partner, Harris Blitzer Sports & Entertainment; Managing Partner, Washington Commanders",
  "source_of_wealth": "Apollo Global Management",
  "industry": "Financial Services",
- "wikidata_url": "http://www.wikidata.org/entity/Q6288962",
- "wikipedia_url": "https://en.wikipedia.org/wiki/Josh_Harris_(entrepreneur)",
+ "wikidata_url": "",
+ "wikipedia_url": "",
  "associates": [],
  "alias_of": "",
- "wikipedia_check": "ok",
+ "wikipedia_check": "overridden",
+ "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Josh_Harris_(entrepreneur)): page is about the internet pioneer who founded Pseudo.com (We Live in Public), not the Apollo co-founder and sports owner",
  "alias_ids": []
 }
