@@ -1,0 +1,30 @@
+{"verify": "https://www.youtube.com/watch?v=tBEoV05Dl84", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=VQ_TXbi2LXs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ZzyNj_3mtbM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=cCqNbsnWumY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ACn_CT_7gtE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=zSU1qtX12JA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=KW1nYjFHUNE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=umgAdoamZe0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=dkiRQb9yDrs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=9lkQOIPNbDU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=3OX7MjlCj08", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=f4FtG1nPmsI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=2VggEmXPnGw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=KrJZu7l-jiI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=zeeMS77bkkY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=09MdtryHAPo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=akivd148HlM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=nTsdi49sMFo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=tk0jabPkP70", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=TobJr7kQUVM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ZkQgyHcVEdQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=a054Leoqypo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=PHnRrzx__kI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=8dMdtMFASLc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=D0xPSpoXACU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=e7gISpzfe3I", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=gnVuVPFGJ3o", "identity_confidence": "wrong_person"}
+{"person_id": "P17078", "type": "video", "url": "https://www.youtube.com/watch?v=LnuKlqaES50", "title": "ARIVE Tenacity Talks Ep. 6 – The Power of Challenge: Building Sustainable Growth with Doug Jones", "outlet": "ARIVE", "date": "", "language": "en", "length_sec": 1715, "role": "appearance", "speaker": "", "identity_confidence": "high", "identity_reason": "card: PennyMac CMBO; video calls him President & Chief Mortgage Banking Officer at Pennymac", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17078", "type": "article_interview", "url": "https://www.scotsmanguide.com/news/q-and-a-doug-jones-president-and-chief-mortgage-banking-officer-pennymac/", "title": "Q&A: Doug Jones, president and chief mortgage banking officer, Pennymac", "outlet": "Scotsman Guide", "date": "2025-06-18", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "high", "identity_reason": "card: PennyMac CMBO; Q&A names him as Pennymac president and chief mortgage banking officer", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17078", "done": true, "categories_empty": ["podcast_episode", "talk", "op_ed", "book", "culture", "social_account", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english", "newsletter"], "notes": "All 27 screen items belong to other Doug Jones people (film actor, Alabama politician, church speaker): marked wrong_person. Two PennyMac sources found (ARIVE video; Scotsman Guide Q&A dated 2025-06-18, fetched). Searched favorite book, what I'm reading, golf, cycling, hobbies, Spanish-language: no personal interests found. Scotsman Guide golf mention is the company's Kurland charity golf event, not a hobby. Not added: PFSI 2025 proxy (filing, surfaced only), Western Secondary Market Conference 2024 speaker listing (search summary only). YouTube blocked by captcha for curl. Card has no Wikipedia title; none used. Retirement noted in search summaries (effective 2027-06-30), not added as a source."}
