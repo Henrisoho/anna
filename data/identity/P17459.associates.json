@@ -3,5 +3,10 @@
   "name": "Jeff Schomburger",
   "relation": "business_partner",
   "source_url": "https://www.sec.gov/Archives/edgar/data/0000100493/000010049326000026/tsn2026presidentceoannounc.htm"
+ },
+ {
+  "name": "Charlotte K. King",
+  "relation": "foundation_head",
+  "source_url": "https://impala.digital/public/profiles/81-5024079/overview"
  }
 ]
