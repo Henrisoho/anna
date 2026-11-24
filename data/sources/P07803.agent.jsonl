@@ -52,5 +52,4 @@
 {"verify": "https://www.youtube.com/watch?v=2IVDwEJ3wDc", "role": "appearance", "identity_confidence": "low", "person_id": "P07803"}
 {"verify": "https://www.youtube.com/watch?v=8XsSHz5-V0w", "role": "appearance", "identity_confidence": "medium", "person_id": "P07803"}
 {"verify": "https://www.youtube.com/watch?v=z-A-9Ox5GLo", "role": "appearance", "identity_confidence": "medium", "person_id": "P07803"}
-{"verify": "https://www.youtube.com/watch?v=4Tttx0B8m5A", "role": "mention", "identity_confidence": "wrong_person", "person_id": "P07803"}
 {"identity_fix": "wikipedia_right", "url": "https://en.wikipedia.org/wiki/Paul_Marshall_(investor)", "person_id": "P07803"}
