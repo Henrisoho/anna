@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Stephanie Lane",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.cmu.edu/cbd/news/2023/carnegie-mellon-trustee-ray-lane-and-stephanie-lane-invest-25-million-in-cmus-computational-biology-department.html"
+ },
+ {
+  "name": "Larry Ellison",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/w/index.php?title=Raymond_J._Lane&action=raw"
+ },
+ {
+  "name": "Jeff Henley",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/w/index.php?title=Raymond_J._Lane&action=raw"
+ },
+ {
+  "name": "Meg Whitman",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/w/index.php?title=Raymond_J._Lane&action=raw"
+ }
+]

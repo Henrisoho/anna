@@ -1,0 +1,22 @@
+[
+ {
+  "name": "George Lucas",
+  "relation": "spouse_or_partner",
+  "source_url": "https://paw.princeton.edu/article/mellody-hobson-91-lessons-financially-precarious-childhood"
+ },
+ {
+  "name": "John W. Rogers Jr.",
+  "relation": "cofounder",
+  "source_url": "https://news.yahoo.com/influencers-transcript-mellody-hobson-120043386.html"
+ },
+ {
+  "name": "Rob Walton",
+  "relation": "business_partner",
+  "source_url": "https://news.yahoo.com/mellody-hobson-among-ownership-group-174245794.html"
+ },
+ {
+  "name": "Condoleezza Rice",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/w/index.php?title=Mellody_Hobson&action=raw"
+ }
+]
