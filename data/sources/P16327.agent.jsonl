@@ -1,0 +1,40 @@
+{"verify": "https://www.youtube.com/watch?v=JGw3yCQQ52s", "identity_confidence": "wrong_person", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=jAhhZxs0DGc", "identity_confidence": "wrong_person", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=v6JJZkq5DX0", "identity_confidence": "wrong_person", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=YWqt8Zr9bH4", "identity_confidence": "wrong_person", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=e0rWyiZihvo", "identity_confidence": "wrong_person", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=4KTluAV23L4", "identity_confidence": "wrong_person", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=h0thFFr6cpQ", "identity_confidence": "wrong_person", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=tp-_XMk8oPs", "identity_confidence": "wrong_person", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=DO5a-GfudlE", "identity_confidence": "wrong_person", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=7qaS0CgI7D0", "identity_confidence": "wrong_person", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=3frx-Ax0BAI", "identity_confidence": "wrong_person", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=V07I7fLevV0", "identity_confidence": "wrong_person", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=_l-a9lMMk-o", "identity_confidence": "wrong_person", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=HxYIsOCHUVM", "identity_confidence": "wrong_person", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=6KpYfdD2fH4", "identity_confidence": "wrong_person", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=JHgvrbL6T2g", "identity_confidence": "wrong_person", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=AjmMlCPlPpg", "identity_confidence": "wrong_person", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=wki_2H6GbgE", "identity_confidence": "wrong_person", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=YGvQNDXCRWg", "identity_confidence": "wrong_person", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=ameJA6jIjKE", "identity_confidence": "wrong_person", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=m2Sao-Rd6fo", "identity_confidence": "wrong_person", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=avEFr6akXv8", "identity_confidence": "wrong_person", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=FluDWNw1cq8", "identity_confidence": "wrong_person", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=Nr6C1X3MBeY", "identity_confidence": "wrong_person", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=n83rAy0uLgA", "identity_confidence": "wrong_person", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=uJxIvnjN8Pc", "identity_confidence": "wrong_person", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=kcHpTraLCTQ", "identity_confidence": "wrong_person", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=3-FNC1XNW2c", "identity_confidence": "wrong_person", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=hEHZ1b78VVU", "identity_confidence": "wrong_person", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=4MWMYrmyT8U", "identity_confidence": "wrong_person", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=pBnUPrvSk7A", "identity_confidence": "low", "person_id": "P16327"}
+{"verify": "https://www.youtube.com/watch?v=NJzsVXq3CYI", "identity_confidence": "low", "person_id": "P16327"}
+{"person_id": "P16327", "type": "video", "url": "https://www.youtube.com/watch?v=jdGzwcuQrNI", "title": "יובל כהן, מנהל שותף בקרן פורטיסימו", "outlet": "Sigal Georgevich", "date": "", "language": "he", "length_sec": 1375, "role": "appearance", "identity_confidence": "high", "identity_reason": "Fortissimo managing partner in title (card org term Radware/Kornit is the same person's board seat)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16327", "type": "video", "url": "https://www.youtube.com/watch?v=9xZ_3z6zELo", "title": "השבחת חברות (גם) ב-ESG. יובל כהן, מייסד ושותף מנהל, קרן פורטיסימו קפיטל", "outlet": "Maala VOD", "date": "", "language": "he", "length_sec": 741, "role": "appearance", "identity_confidence": "high", "identity_reason": "Fortissimo founder and managing partner in title", "topics_hint": "ESG, improving portfolio companies", "found_by": "agent"}
+{"person_id": "P16327", "type": "article_interview", "url": "https://www.calcalistech.com/ctechnews/article/yyrnkpmmj", "title": "\"The business sector continues to succeed because of companies' value proposition\"", "outlet": "Calcalist (CTech)", "date": "2024-05-27", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "Fortissimo managing partner speaking on panel; Calcalist tag page for Yuval Cohen", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16327", "type": "profile", "url": "https://www.calcalist.co.il/market/article/r1cmi37cy", "title": "פורטיסימו שואפת להעיר לחיים את רדוור של משפחת זיסאפל", "outlet": "Calcalist", "date": "2021-12-13", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Fund manager Yuval Cohen appointed to Radware board (card org term radware)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16327", "type": "filing", "url": "https://www.sec.gov/Archives/edgar/data/0001094366/000117891326001923/zk2634899.htm", "title": "RADWARE LTD - Form 20-F - FY2025", "outlet": "SEC EDGAR", "date": "2026", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Radware chairman Yuval Cohen in filing (card org term radware)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16327", "type": "profile", "url": "https://ir.kornit.com/board-member/yuval-cohen", "title": "Yuval Cohen (Kornit Digital board member biography)", "outlet": "Kornit Digital investor relations", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Kornit Digital chairman; card org term kornit", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16327", "type": "article_interview", "url": "https://finance.walla.co.il/item/1272906", "title": "יובל כהן: \"אנחנו לא קרן שמשקיעה 5 מיליון דולר בשני ילדים עם ק", "outlet": "Walla Finance", "date": "2008-04-29", "language": "he", "length_sec": 0, "role": "appearance", "identity_confidence": "low", "identity_reason": "Hebrew quote by a fund manager named Yuval Cohen, 2008; not confirmed as the Fortissimo founder", "topics_hint": "startup investing", "found_by": "agent"}
+{"done": true, "categories_empty": ["podcast", "own_writing", "social", "philanthropy", "culture", "earnings_call", "ownership"], "notes": "Searched 18 web queries (English and Hebrew), about 20 YouTube queries, Kornit and Radware filings and IR pages, Calcalist tag page. Card company roles confirmed (Radware chairman since Nov 2023 per 20-F, board since Dec 2021; Kornit chairman since Aug 2011 per IR; Fortissimo Capital founder and managing partner). Most screen items are other people named Yuval Cohen (jazz pianist, Corbus Pharmaceuticals CEO, ServiceNow CISO, StageOne Ventures co-founder, EL AL pilot, makeup, finance channels) and are marked wrong_person. Kornit earnings calls and Radware calls checked: Cohen not heard. No hobby, book or film named in any fetched page. ProPublica not applicable (Israeli). Second-degree: Globes piece quoting Kornit CEO on Cohen not fetched (host not resolvable), not added. Calcalist 2023 Cellcom and Priority deal coverage mentions him only briefly, not added. Associates left empty: no co-founder or partner named in a fetched source."}
