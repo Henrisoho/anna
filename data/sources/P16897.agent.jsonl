@@ -1,0 +1,30 @@
+{"verify": "https://www.youtube.com/watch?v=eXCFqDOUAaw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=uoITvbsbwZE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=-Ryd5Kq6CCc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=og1ex1gBBNQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=aqPo6bUOiX4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=rSUpmFNywlM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=UcT4HSvbVEI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=_-PnSbVd9sI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Cy9sH_aDoag", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=clxeyV1-cZI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Bdv7AsfdERo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=KKx_cXhPCjo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=EcmzJHRWWWg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=HuCVmqlIfnE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=N7AembSy2nA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=US8R2ZF6EQI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=TYYgmUT10ww", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=gmugocShm-w", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=YS4Aqgg_YwA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=1UUPN9-Lwsk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=yU4G7blU5a4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=B5AN0Ljs4KQ", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=CabEzHTWMdw", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=YSaKPFTC25Y", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=mjKZt4c6jhE", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=rfxs-IKdaA4", "identity_confidence": "wrong_person"}
+{"person_id": "P16897", "type": "talk", "url": "https://gmic2013.sched.org/event/17Sv0To/panel-death-of-paid-games-the-changing-monetization-methods-of-mobile-games", "title": "panel death of paid games the changing monetization methods of mobile games", "outlet": "GMIC 2013", "date": "2013", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "medium", "identity_reason": "session bio lists Carvalho as Kabam COO, matches card history; seen in search result only, page not fetchable", "topics_hint": "mobile games monetization", "found_by": "agent"}
+{"person_id": "P16897", "type": "article_interview", "url": "https://gamesbeat.com/former-kabam-coo-chris-carvalho-carves-a-niche-as-a-game-startup-adviser", "title": "Former Kabam COO Chris Carvalho carves a niche as a game startup adviser", "outlet": "GamesBeat", "date": "", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "high", "identity_reason": "former Kabam COO Chris Carvalho, board member of Roblox per card; page not fetchable, seen in search result", "topics_hint": "game startup advising, angel investing, Roblox", "found_by": "agent"}
+{"person_id": "P16897", "type": "filing", "url": "https://www.sec.gov/Archives/edgar/data/1315098/000120677422000986/rblx3963461-def14a.htm", "title": "Roblox Corp - Form DEF 14A - FY2022", "outlet": "SEC EDGAR", "date": "2022", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "Roblox proxy with director biography for Christopher Carvalho, matches card Roblox director; seen in search result", "topics_hint": "", "found_by": "agent"}
+{"done": true, "categories_empty": ["podcast_episode", "video", "culture", "ownership", "philanthropy", "earnings_call", "second_degree", "social_account"], "notes": "Identity: the 26 screen items (Tomas George / Unlock Your Sound / Zero to Music Hero, plus a personal channel) are a music-business educator with brands list (TuneCore, DistroKid, LANDR) and no Roblox or Kabam tie, so marked wrong_person; four personal-channel items marked low (no tie seen). Card person is ex-Kabam COO and Roblox director. Video: BITKRAFT Summit 2024 video NdEcyfBgESw lists Chris Carvalho (Board Member) in search snippet, but YouTube returned 429 so skipped. Culture: searched favorite book/game/movie, hobbies, weekend, passion: none; 'I'm on Roblox' is his board company, excluded. Social: LinkedIn, X, Instagram searches found no verified account. Podcast: GamesBeat interview only, no podcast found. Earnings calls: Roblox shareholder letters and transcripts found but no Carvalho speaking. Philanthropy: none found. ProPublica not run (no US foundation seen). Wikipedia: no page in card. Some hosts (gamesbeat, sec.gov, gmic) returned 403 to curl and WebFetch failed on gamesbeat; sources listed from search results. Angel investments (PitchBook, CB Insights) seen but not listed as ownership. Possible Roblox channel 'Chris Carvalho' with Roblox_ titles not tied to him, not listed."}
