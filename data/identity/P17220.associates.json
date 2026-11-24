@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Jim Hart",
+  "relation": "business_partner",
+  "source_url": "https://whlaw.com/lawyers/john-eddie-williams/"
+ },
+ {
+  "name": "John Boundas",
+  "relation": "business_partner",
+  "source_url": "https://whlaw.com/lawyers/john-eddie-williams/"
+ },
+ {
+  "name": "Sheridan Williams",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/John_Eddie_Williams"
+ }
+]
