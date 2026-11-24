@@ -9,6 +9,10 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 | P00356 | David Reuben | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/David_and_Simon_Reuben"} |
 | P00356 | David Reuben | card_wrong | {"field": "home_city", "reason": "Oct 2026 reports (LBC, Fortune) say David Reuben moved from London to Monaco; tax residence disputed"} |
 | P00442 | Roger Penske | card_wrong | {"field": "education", "reason": "Card says Lehigh University (Drop Out). Lehigh News (Class of 1959 member) and Encyclopedia.com (BA 1959) say he graduated; one Chief Executive profile says did not graduate. Needs a check."} |
+| P00536 | Patrick Ryan | wikipedia_right | {"person_id": "P00536", "url": "https://en.wikipedia.org/wiki/Pat_Ryan_(executive)"} |
+| P00821 | Peter Thomson | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Peter_Thomson_(racing_driver)"} |
+| P00821 | Peter Thomson | card_wrong | {"field": "current_role", "reason": "Thomvest bio and Wikipedia say co-chairman of Woodbridge; Thomson Reuters IR says chairman. Sources disagree, card shows chairman only"} |
+| P00821 | Peter Thomson | card_wrong | {"field": "wikipedia_url", "reason": "Screen YouTube items and earlier enrichment were mostly for other Peter Thomsons (golfer, UN envoy, coaches). Card needs the verified Wikipedia URL above"} |
 | P01541 | Theodore Leonsis | card_wrong | {"field": "age", "reason": "Wikipedia birth date 1957-01-08 gives age 69 on 2026-11-24, card says 70"} |
 | P01541 | Theodore Leonsis | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Ted_Leonsis", "reason": "card URL confirmed: Georgetown BA, Monumental owner, born 1957"} |
 | P01608 | Gil Shwed | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Gil_Shwed", "reason": "raw page confirms Check Point co-founder and executive chairman"} |
@@ -26,6 +30,7 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 | P02565 | Glen Taylor | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Glen_Taylor", "reason": "born 1941, Timberwolves and Taylor Corp match"} |
 | P02974 | Mike Repole | card_wrong | {"field": "age", "reason": "Wikipedia gives birth date January 21, 1969, so age is 57 on 2026-11-24; card says 58"} |
 | P02993 | Sheryl Sandberg | wikipedia_right | {"person_id": "P02993", "url": "https://en.wikipedia.org/wiki/Sheryl_Sandberg"} |
+| P03084 | Steve Case | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Steve_Case", "reason": "card check was no_summary; raw page is the AOL co-founder (Williams 1980, Revolution LLC, Case Foundation)"} |
 | P03148 | David Simon | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/David_Simon_(CEO)"} |
 | P03148 | David Simon | card_wrong | {"field": "education", "reason": "Card lists Christ's Hospital (the BP peer's school). Wikipedia lists North Central High School, Indiana University BS 1983 and Columbia MBA 1985."} |
 | P03148 | David Simon | card_wrong | {"field": "current_role", "reason": "Died March 22, 2026 per Wikipedia and WSJ; Eli Simon succeeded him as CEO and president."} |
@@ -37,3 +42,12 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 | P04449 | Thomas Wolf | card_wrong | {"person_id": "P04449", "field": "education", "reason": "Dartmouth, MIT, Hill School are the governor's; co-founder profiles report a physics background in France (Ecole polytechnique, Paris PhD) and patent law"} |
 | P04449 | Thomas Wolf | card_wrong | {"person_id": "P04449", "field": "wikidata_url", "reason": "Q7794795 and the linked social accounts (governortomwolf) belong to the governor, not the Hugging Face co-founder"} |
 | P04859 | Stewart Butterfield | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Stewart_Butterfield"} |
+| P05089 | Brian Roberts | card_wrong | {"field": "current_role", "reason": "Comcast lists Brian Roberts as Chairman and Co-CEO on 2026 call listings; card says CEO only"} |
+| P08030 | Anton Rabie | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Anton_Rabie", "reason": "checked raw page: Canadian co-founder and co-CEO of Spin Master; matches card"} |
+| P10152 | Riccardo Zacconi | card_wrong | {"field": "age", "reason": "card says 58; Wikipedia gives birth date 11 May 1967, so 59 as of 2026-11-24"} |
+| P13422 | Geoffrey Kent | card_wrong | {"person_id": "P13422", "field": "education", "reason": "Wikipedia says Kent attended Duke of York School in Nairobi; card says Lenana School. Not verified against a second source."} |
+| P15968 | Aaron Levie | card_wrong | {"field": "age", "reason": "Wikipedia gives birth date 27 Dec 1984, so age is 41 on 2026-11-24; card says 40", "source_url": "https://en.wikipedia.org/wiki/Aaron_Levie"} |
+| P18487 | Eren Bali | card_wrong | {"field": "age", "reason": "Card says 43, but Wikipedia gives birth year 1984 (Malatya), which implies 42 in 2026", "source_url": "https://en.wikipedia.org/wiki/Eren_Bali"} |
+| P19074 | Yat Siu | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Yat_Siu", "reason": "checked raw page: Hong Kong entrepreneur born 1973 in Vienna, co-founder of Animoca Brands; matches card"} |
+| P20332 | Glen Tullman | card_wrong | {"field": "age", "reason": "Wikipedia gives birth year 1959, so age is about 67 in Nov 2026, not 68"} |
+| P21309 | Jack Hidary | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Jack_Hidary", "reason": "card check no_summary; page confirmed as the SandboxAQ CEO"} |
