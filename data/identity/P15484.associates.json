@@ -5,13 +5,13 @@
   "source_url": "https://en.wikipedia.org/wiki/Rami_Ranger,_Baron_Ranger"
  },
  {
-  "name": "Harmeet \"Sunny\" Ahuja",
-  "relation": "business_partner",
-  "source_url": "https://www.easterneye.biz/?lists_2022=lord-rami-ranger"
- },
- {
   "name": "Reena Ranger",
   "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Rami_Ranger,_Baron_Ranger"
+ },
+ {
+  "name": "Harmeet \"Sunny\" Ahuja",
+  "relation": "business_partner",
   "source_url": "https://en.wikipedia.org/wiki/Rami_Ranger,_Baron_Ranger"
  }
 ]
