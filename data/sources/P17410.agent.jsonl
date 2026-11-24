@@ -1,0 +1,34 @@
+{"verify": "https://www.youtube.com/watch?v=q260GpCO0_c", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=pdZfEhuW3gU", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=uD2RAnT76fI", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=57WssIssDjY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=XTRX3zhcoK0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=NEuJ7zY73a4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=YllHkfCGKfk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=4fQ8u07Frwo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Oi6Mfvw8iLQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=bPfQTFeus90", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=G51kNCBgsdY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=fZ84Yp8mX1Y", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=zKthXonc_Jo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=PprhkSom6fA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ZYteO4YyWp4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=-hmwrMApvfo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=jDQWZBC565s", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=TWKs1K2-JLI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=mpwmt5sHZzk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=NsdcuN0hIl0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=-SfJ7MD-NDI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Of5PjVd9yes", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Ox9pUZkUDHY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=mow9JsfgY_A", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ioJuJkDRrEg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ilKTqrGvWDk", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=A-kfErO2IbY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=1SJECISPcI0", "identity_confidence": "wrong_person"}
+{"person_id": "P17410", "type": "profile", "url": "https://www.amneal.com/about/leadership/board-of-directors/", "title": "Amneal Pharmaceuticals Board of Directors: Gautam Patel (Director bio)", "outlet": "Amneal Pharmaceuticals", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Amneal director (card org term); bio: Managing Director of Tarsadia Investments since 2012, Lazard 2008-2012", "topics_hint": "investing: life sciences, financial services, technology (business only)", "found_by": "agent"}
+{"person_id": "P17410", "type": "profile", "url": "https://investor.spectrumbrands.com/board-member/gautam-patel", "title": "Spectrum Brands investor relations board member bio: Gautam Patel", "outlet": "Spectrum Brands Holdings", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Spectrum Brands director (card org term); Tarsadia Investments Managing Director", "topics_hint": "philanthropy (Casita Maria Center for Arts and Education board)", "found_by": "agent"}
+{"person_id": "P17410", "type": "philanthropy", "url": "https://projects.propublica.org/nonprofits/organizations/330879062", "title": "Tarsadia Foundation, Form 990-PF (Nonprofit Explorer, EIN 33-0879062): Gautam Patel listed as ex-director", "outlet": "ProPublica Nonprofit Explorer", "date": "2020", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Tarsadia Foundation board; Amneal bio lists Tarsadia Foundation board seat", "topics_hint": "family foundation philanthropy, Newport Beach", "found_by": "agent"}
+{"person_id": "P17410", "type": "filing", "url": "https://www.sec.gov/Archives/edgar/data/109177/000010917726000003/spb-20250930.htm", "title": "Spectrum Brands Holdings Form 10-K/A FY2025 (board and committee disclosure)", "outlet": "SEC EDGAR", "date": "2025", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Gautam Patel, independent director and Audit chair (card org term Spectrum Brands)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17410", "type": "filing", "url": "https://www.sec.gov/Archives/edgar/data/1723128/000130817926000143/armx_courtesy-pdf.pdf", "title": "Amneal Pharmaceuticals Form DEF 14A FY2026 (proxy statement, director nominees)", "outlet": "SEC EDGAR", "date": "2026", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Gautam Patel listed as Amneal director (card org term Amneal)", "topics_hint": "", "found_by": "agent"}
+{"done": true, "categories_empty": ["1_podcast", "2_video", "3_written_interview", "4_own_writing", "5_social", "6_earnings_call", "8_ownership", "9_second_degree", "10_non_english", "11_culture"], "notes": "IDENTITY: the card (Amneal and Spectrum Brands director, Managing Director of Tarsadia Investments since 2012, Lazard 1999-2012) is a US investor. All 28 screen YouTube items are other people named Gautam Patel: mainly Justice Gautam Shirish Patel (retired Bombay High Court judge, born Mumbai 1962, Distinguished Professor at DM Harish School of Law), plus a Gujarati Sanskrit scholar, a singer, a Kingfisher ad and a Mangalam career clip. Marked wrong_person. Card kept as the Amneal/Spectrum director because SEC proxies and company bios agree. Card education and age are empty; company bio lists Claremont McKenna BA, Harvey Mudd BS, LSE MSc, Chicago MBA; not added to card. Searched 20 web queries (incl. Gujarati script), 10 YouTube queries (no card-person video found; Ep. 40 Rich Equation podcast Gautam Patel not linked to this person, skipped). Holdings and net worth aggregators not used. Tarsadia Foundation 990-PF lists him as ex-director (2020 filing). No Wikipedia page found for this person. No interview, social account or hobby verified."}
