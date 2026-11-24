@@ -1,0 +1,32 @@
+[
+ {
+  "name": "Serena Williams",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Alexis_Ohanian"
+ },
+ {
+  "name": "Venus Williams",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Alexis_Ohanian"
+ },
+ {
+  "name": "Richard Williams",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Alexis_Ohanian"
+ },
+ {
+  "name": "Steve Huffman",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Alexis_Ohanian"
+ },
+ {
+  "name": "Aaron Swartz",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Alexis_Ohanian"
+ },
+ {
+  "name": "Natalie Portman",
+  "relation": "business_partner",
+  "source_url": "https://frontofficesports.com/alexis-ohanian-angel-city-fc-terrible-idea/"
+ }
+]
