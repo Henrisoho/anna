@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Murray Hidary",
+  "relation": "family_public_figure",
+  "source_url": "https://www.Wikipedia.org/wiki/Murray_Hidary"
+ },
+ {
+  "name": "Nova Spivack",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Jack_Hidary"
+ },
+ {
+  "name": "Eric Schmidt",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Jack_Hidary"
+ },
+ {
+  "name": "Esther Hidary",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.youtube.com/watch?v=1QA-rLCWMcs"
+ }
+]

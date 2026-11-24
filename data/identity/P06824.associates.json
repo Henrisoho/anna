@@ -1,0 +1,37 @@
+[
+ {
+  "name": "Brigette Lau",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Chamath_Palihapitiya"
+ },
+ {
+  "name": "Nathalie Dompe",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.youtube.com/watch?v=MG4LWSJ_Xiw"
+ },
+ {
+  "name": "Mamoon Hamid",
+  "relation": "cofounder",
+  "source_url": "https://wikiwand.com/en/Social_Capital_(venture_capital)"
+ },
+ {
+  "name": "Ted Maidenberg",
+  "relation": "cofounder",
+  "source_url": "https://wikiwand.com/en/Social_Capital_(venture_capital)"
+ },
+ {
+  "name": "Jason Calacanis",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=G5w7EyF-aFQ"
+ },
+ {
+  "name": "David Sacks",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=G5w7EyF-aFQ"
+ },
+ {
+  "name": "David Friedberg",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=G5w7EyF-aFQ"
+ }
+]
