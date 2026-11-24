@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Ashley Smith",
+  "relation": "spouse_or_partner",
+  "source_url": "https://studio5.ksl.com/?p=62731"
+ },
+ {
+  "name": "David Blitzer",
+  "relation": "business_partner",
+  "source_url": "https://www.rsl.com/news/david-blitzer-smith-entertainment-group-to-purchase-real-salt-lake"
+ },
+ {
+  "name": "Jared Smith",
+  "relation": "cofounder",
+  "source_url": "https://startupgrind.com/blog/dont-email-the-fire-department-how-unicorn-ceo-jared-smith-runs-qualtrics-and-still-sleeps-8-hours"
+ }
+]
