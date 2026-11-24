@@ -1,0 +1,32 @@
+{"identity_fix": "card_wrong", "field": "source_of_wealth", "reason": "no source found tying Anju Jain to Arise India Ltd; MCA record for Arise India lists other directors; the name is shared by many unrelated people (cricketer with Wikipedia page, poets, professors, jewellery co-founder)"}
+{"person_id": "P15420", "type": "profile", "url": "https://www.wef.org.in/?p=89668", "title": "Anju Jain - WEF", "outlet": "Women Economic Forum (WEF) India", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "low", "identity_reason": "name-only match; Delhi homemaker profile mentions a family business without naming it; no Arise India link", "topics_hint": "painting", "found_by": "agent"}
+{"verify": "https://www.youtube.com/watch?v=8nDmRTcIKss", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=vt8q7eyg_iM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=tgEe5JxoM8I", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=LwUkEM-Z2Wk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=QAkj3LMV6t4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=JYKcnhJfSco", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Vzj-Eq9hCTY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=G-wJKHzwKuk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=gr7VHBQMat4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=yySkG5iZKrE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=pmCx0dQe4m8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=5vKq0uWf-G0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=PM3i7q1K90Y", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=bg374uJ33cg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=kepoA-AdT6w", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=XXY-ZgLnI6Y", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=RPhagh04uEM", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=oOaArFybhLM", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=OGZBnN51ya0", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=8OcP7_Gf_Ko", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=c8jms6alrXo", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=2LSFv5n03aA", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=uUB_UVm9c_g", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=t9UZAreygkk", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=EGEnPGIWjTU", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=jBeN_zGvi4c", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=js6xteXAY_0", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=_Qr9CN9j8ZE", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=9SEdP_asRSA", "identity_confidence": "low"}
+{"done": true, "categories_empty": ["podcast", "culture", "social", "philanthropy", "op_ed", "second_degree", "ownership", "earnings_call", "non_english"], "notes": "Card ties Anju Jain to Arise India Ltd, but no source found linking this person to that company (its MCA directors are other people), so the card link is unverified. Name is shared by many people (a cricketer with a Wikipedia page, poets, professors, a jewellery co-founder). Searched podcast, interview, books, hobby, painting, jewellery, Junior Chambers, Instagram, LinkedIn, Wikipedia, Hindi; only one low-confidence WEF profile kept. Screen items marked wrong_person or low. No ProPublica (India)."}
