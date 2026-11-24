@@ -1,0 +1,27 @@
+[
+ {
+  "name": "Woodie Flowers",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Dean_Kamen"
+ },
+ {
+  "name": "McCoy Mathies",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Dean_Kamen"
+ },
+ {
+  "name": "Jack Kamen",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Dean_Kamen"
+ },
+ {
+  "name": "Laurie Leshin",
+  "relation": "foundation_head",
+  "source_url": "https://projects.propublica.org/nonprofits/organizations/222990908"
+ },
+ {
+  "name": "Steve Kemper",
+  "relation": "biographer",
+  "source_url": "https://en.wikipedia.org/wiki/Dean_Kamen"
+ }
+]

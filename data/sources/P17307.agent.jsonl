@@ -1,0 +1,41 @@
+{"identity_fix": "card_wrong", "field": "education", "reason": "No public source ties a Michael S. Brown to Cornell and UC Santa Barbara. Nobel laureate Michael S. Brown has Penn degrees; Battery Ventures GP Michael M. Brown lists Georgetown."}
+{"identity_fix": "card_wrong", "field": "source_of_wealth", "reason": "Travel + Leisure CEO is Michael D. Brown, not Michael S. Brown; the 10% owner filings for Braze and Sprinklr are Michael M. Brown of Battery Ventures. Card appears to merge several people; identity unresolved."}
+{"verify": "https://www.youtube.com/watch?v=WNQ4CswstZ4", "role": "appearance", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=XnRE2pac4eY", "role": "mention", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=Qh5wab2mI98", "role": "appearance", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=1wfB6p99NrA", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=hXhj0IYYTfM", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=Hf5gNi2CVSE", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=nrMEl5MD94c", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=GJdkoav7dJk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=9_1Bi1sp-dA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=EwsxQzjRVpk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Yyjlley93uo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=J6XHYYJqlVI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=u0zFCqINK3Y", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=tEZd3CAbtRE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=po8kwWS_nLU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=_i627rWss9Q", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=fscmFjwV0fc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=T7-P9EpInPY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=-rrKsoP5F4A", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=doOdfvR-L8U", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=KgAGQhE81ys", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=FsqX8oth1X0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=552XDmtQbtA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=NuXkeZwhprY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=V_ck0rOAkTg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=YkH5iy_tsnE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=tTCy4ZAaKv8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=W89LDcrK3gw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=iVp4_5Q-yJI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=rso0A1sZlZQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=WPPtLsD6guA", "identity_confidence": "wrong_person"}
+{"person_id": "P17307", "type": "article_interview", "url": "https://www.nobelprize.org/nobel_prizes/medicine/laureates/1985/brown-interview.html", "title": "Michael S. Brown - Nobel Prize interview", "outlet": "NobelPrize.org", "date": "2007", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "low", "identity_reason": "Nobel laureate Michael S. Brown; name and life sciences match card, but card education (Cornell, UCSB) does not match Penn", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17307", "type": "article_interview", "url": "https://utsouthwestern.edu/ctplus/stories/2018/brown-goldstein-questions.html", "title": "Brown and Goldstein - good chemistry", "outlet": "UT Southwestern CT Plus", "date": "2018", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "low", "identity_reason": "Joint Q&A with Joseph Goldstein; Nobel laureate Michael S. Brown at UT Southwestern; education mismatch with card", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17307", "type": "talk", "url": "https://www.youtube.com/watch?v=sz36B1zDJT8", "title": "CHC Biomedical Seminar, Michael S. Brown, M.D., Nobel Laureate - Why Hearts Attack", "outlet": "Chestnut Hill College", "date": "", "language": "en", "length_sec": 6512, "role": "appearance", "speaker": "", "identity_confidence": "low", "identity_reason": "Nobel laureate Michael S. Brown lecture; identity not confirmed against card education", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17307", "type": "talk", "url": "https://www.youtube.com/watch?v=MdarocitY6k", "title": "How to win a Nobel Prize -- 9 simple steps | Dr. Michael Brown | TEDxUTA", "outlet": "TEDxUTA", "date": "", "language": "en", "length_sec": 1529, "role": "appearance", "speaker": "", "identity_confidence": "low", "identity_reason": "Dr. Michael Brown, Nobel laureate (TEDx talk title); identity not confirmed against card", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17307", "type": "talk", "url": "https://www.youtube.com/watch?v=E6eYPO45XAk", "title": "Why Science Prizes? - Michael Brown - 12th Annual APSA Meeting Lasker-APSA Lecture", "outlet": "American Physician Scientist Association", "date": "", "language": "en", "length_sec": 1417, "role": "appearance", "speaker": "", "identity_confidence": "low", "identity_reason": "Michael Brown Lasker-APSA lecture; Nobel-level scientist, identity not confirmed against card", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17307", "type": "profile", "url": "https://investors.servicetitan.com/board-member/michael-brown", "title": "Michael Brown - ServiceTitan board member", "outlet": "ServiceTitan Investor Relations", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "low", "identity_reason": "ServiceTitan director since 2018 (card org term servicetitan); Battery Ventures GP, education on card does not match", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17307", "type": "profile", "url": "https://battery.com/people/michael-brown", "title": "Michael Brown, General Partner - Battery Ventures", "outlet": "Battery Ventures", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "low", "identity_reason": "Battery GP holding 10% owner filings for Braze and Sprinklr (card org terms); name variant Michael M. Brown, education mismatch", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17307", "type": "op_ed", "url": "https://de.battery.com/blog/servicetitan-the-operating-system-that-powers-the-trades-2", "title": "The Operating System that Powers the Trades: Our Investment in ServiceTitan", "outlet": "Battery Ventures blog", "date": "2024-12", "language": "en", "length_sec": 0, "role": "own_writing", "speaker": "", "identity_confidence": "low", "identity_reason": "Co-authored by Michael Brown (Battery GP) and Roland Anderson; identity not confirmed against card", "topics_hint": "", "found_by": "agent"}
