@@ -15,3 +15,4 @@
 {"verify": "https://www.youtube.com/watch?v=zIFZpGRbXd8", "identity_confidence": "wrong_person"}
 {"verify": "https://www.youtube.com/watch?v=0km9EEQgWb4", "identity_confidence": "wrong_person"}
 {"verify": "https://www.youtube.com/watch?v=ZSisC0PO3eE", "identity_confidence": "wrong_person"}
+{"done": true, "categories_empty": ["4 own writing", "5 social", "7 philanthropy", "8 ownership", "11 culture"], "notes": "Searched podcast, interview, reading and favorite book, golf and hobby angles, LinkedIn/X, philanthropy, spouse, Wikipedia (none found for him), Varun Krishna second-degree. Three screen YouTube items (zIFZpGRbXd8, 0km9EEQgWb4, ZSisC0PO3eE) are a different Brian Brown and were marked wrong_person. Rocket leadership page returns 403 to curl and was not fetched. Category 10 not searched (US executive, English-only coverage). RPX Rocket Pro panel listed at low confidence."}
