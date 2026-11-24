@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Margaret Adams",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.mcgill.ca/sassi/about-sassi/about-sylvan-adams"
+ },
+ {
+  "name": "Marcel Adams",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Sylvan_Adams"
+ },
+ {
+  "name": "Gil Troy",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Gil_Troy"
+ }
+]
