@@ -1,0 +1,27 @@
+[
+ {
+  "name": "Patti Hansen",
+  "relation": "spouse_or_partner",
+  "source_url": "https://americansongwriter.com/keith-richards-discusses-his-marriage-patti-hansen-how-his-children-inspired-him-write-wild-horses-angie"
+ },
+ {
+  "name": "Mick Jagger",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Keith_Richards"
+ },
+ {
+  "name": "Anita Pallenberg",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Keith_Richards"
+ },
+ {
+  "name": "James Fox",
+  "relation": "biographer",
+  "source_url": "https://wikipedia.com/wiki/Life_(Richards_book)"
+ },
+ {
+  "name": "Christopher Sandford",
+  "relation": "biographer",
+  "source_url": "https://spectator.com/article/sympathy-for-the-vicar/"
+ }
+]

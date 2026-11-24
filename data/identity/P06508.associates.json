@@ -1,0 +1,52 @@
+[
+ {
+  "name": "Suzy Amis Cameron",
+  "relation": "spouse_or_partner",
+  "source_url": "https://newsletter.oscars.org/news/post/avatar-the-way-of-wayer-suzy-amis-cameron-interview"
+ },
+ {
+  "name": "Kathryn Bigelow",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/James_Cameron"
+ },
+ {
+  "name": "Linda Hamilton",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.telegraph.co.uk/culture/film/film-news/7345843/Linda-Hamilton-life-with-James-Cameron-was-terrible-on-every-level.html"
+ },
+ {
+  "name": "Jon Landau",
+  "relation": "business_partner",
+  "source_url": "https://www.awn.com/animationworld/awn-professional-spotlight-fmx-2014-jon-landau"
+ },
+ {
+  "name": "Lawrence Kasanoff",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/James_Cameron"
+ },
+ {
+  "name": "Gale Anne Hurd",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/wiki/James_Cameron"
+ },
+ {
+  "name": "Joe MacInnis",
+  "relation": "close_friend",
+  "source_url": "https://canadiangeographic.ca/?p=28471"
+ },
+ {
+  "name": "Ray Dalio",
+  "relation": "business_partner",
+  "source_url": "https://fortune.com/2022/12/12/ray-dalio-james-cameron-invest-submarines-for-ultrawealthy/"
+ },
+ {
+  "name": "Patrick Lahey",
+  "relation": "cofounder",
+  "source_url": "https://fortune.com/2022/12/12/ray-dalio-james-cameron-invest-submarines-for-ultrawealthy/"
+ },
+ {
+  "name": "Paul Zukowsky",
+  "relation": "foundation_head",
+  "source_url": "https://www.grantable.co/search/funders/profile/avatar-alliance-foundation-us-foundation-274287118"
+ }
+]
