@@ -1,0 +1,15 @@
+{"verify": "https://www.youtube.com/watch?v=Iypgb33Af7g", "role": "mention", "identity_confidence": "wrong_person", "reason": "game developer James Whitehead (Boss Baddie), not Augusta"}
+{"verify": "https://www.youtube.com/watch?v=s18f2gILcwA", "role": "mention", "identity_confidence": "wrong_person", "reason": "UK/Australia radio interview, not Augusta"}
+{"verify": "https://www.youtube.com/watch?v=JOSk8HfHbhg", "role": "mention", "identity_confidence": "wrong_person", "reason": "education director at Rugby School Nigeria"}
+{"verify": "https://www.youtube.com/watch?v=VusTOW8-zjY", "role": "mention", "identity_confidence": "wrong_person", "reason": "Atlantic City business roundtable, not Augusta"}
+{"verify": "https://www.youtube.com/watch?v=G40xZATtkUc", "role": "mention", "identity_confidence": "wrong_person", "reason": "UK art interviews, not Augusta"}
+{"verify": "https://www.youtube.com/watch?v=kRLhOWlLj8I", "role": "mention", "identity_confidence": "wrong_person", "reason": "Invest Atlantic City, not Augusta"}
+{"verify": "https://www.youtube.com/watch?v=0x_hynduQ9I", "role": "mention", "identity_confidence": "wrong_person", "reason": "Mount Kelly (UK school) podcast, not Augusta"}
+{"verify": "https://www.youtube.com/watch?v=7tfkZ2rZ-9Y", "role": "mention", "identity_confidence": "wrong_person", "reason": "J. Walter Thompson UK CEO, not Augusta"}
+{"verify": "https://www.youtube.com/watch?v=CO75GXqHogQ", "role": "mention", "identity_confidence": "wrong_person", "reason": "skunk expert channel, not Augusta"}
+{"verify": "https://www.youtube.com/watch?v=dLRnfttvrUU", "role": "mention", "identity_confidence": "wrong_person", "reason": "BMe Pittsburgh, not Augusta"}
+{"verify": "https://www.youtube.com/watch?v=h2SdS9IIx5Q", "role": "mention", "identity_confidence": "wrong_person", "reason": "different person (J'Nai Whitehead)"}
+{"verify": "https://www.youtube.com/watch?v=Iypgb33Af7g", "role": "appearance", "identity_confidence": "wrong_person", "reason": "BlueMaxima game interview with a different James Whitehead"}
+{"identity_fix": "wikipedia_wrong", "wrong_url": "https://en.wikipedia.org/wiki/Jim_Whitehead_(politician)", "reason": "Augusta GA politician and tire dealer; the card's wealth is the Black Stone Minerals director James W. Whitehead (Vanderbilt BS, Rice MBA, Houston). Wikidata match was name only."}
+{"identity_fix": "card_wrong", "field": "age", "reason": "84 comes from the wrong Wikidata match (politician born 1942)"}
+{"identity_fix": "card_wrong", "field": "education", "reason": "Academy of Richmond County is the politician's; BSM director lists Vanderbilt BS and Rice MBA"}
