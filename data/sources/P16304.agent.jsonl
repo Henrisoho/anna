@@ -1,0 +1,43 @@
+{"verify": "https://www.youtube.com/watch?v=q_MpZdyrPuw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=8XiW8DUA29w", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=EwqZ64o-Gy8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=r7uykik4WUA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=rWk35SWQT0Y", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=i4cvZXp7P5o", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=EY8T_4DTSY0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=WjPJ6ZqVONU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=CjrJrlhgHZI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=PaPb0mhUxWE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=6zW3qqs74Ss", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=tXTvXFNEzj0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=5y1iZTlMsks", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=6JB4VaAELpk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=FeYj-FnZCkg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=vb9CxvotyAc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=mdYmzu_YE1A", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=vUtVtFl_Es4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=1mGBqfGM5-o", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=YClEp1Dqmys", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=DDrzmQCLW2g", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=MKpRpGJ_1Aw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=0tpNMq5bMBY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=3LaD1cxxpU4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=X7hm7gDaxYY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=GfNMLGH37N4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=_Xfs8Mnqqp0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=OZZRU1j_-Y4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=GFQPS6e06aE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=d-ZWG38PxJU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=PqSKab1RsYg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=VPmSNy01zf8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=FITW3144fhA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=SSJrqf3Lwfo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=tVblg8qgy84", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=v-HlWhnEojQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=1_j7JFf7uKI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=k6Nvy8HG-Zg", "identity_confidence": "wrong_person"}
+{"person_id": "P16304", "type": "filing", "url": "https://www.sec.gov/Archives/edgar/data/0001944399/000121390026100218/ea0305348-20f_perpetuals.htm", "title": "Perpetuals.com Ltd - Form 20-F - FY2026", "outlet": "SEC EDGAR", "date": "2026", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "officer table lists Satoshi Kobayashi, Co-Chief Executive Officer, Interim CFO, Representative Director (Earlyworks renamed Perpetuals.com)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16304", "type": "article_interview", "url": "https://www.panabee.com/quote/satoshi-kobayashi-on-the-acquisition-of-perpetual-markets-ltd-elws-123025", "title": "Satoshi Kobayashi, Earlyworks CEO", "outlet": "Panabee", "date": "2025-12-30", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "quote page titled Earlyworks CEO on the Perpetual Markets acquisition; Earlyworks is now Perpetuals.com", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16304", "type": "ownership", "url": "https://simplywall.st/stocks/us/commercial-services/nasdaq-elws/perpetualscom/ownership", "title": "Perpetuals.com Ltd", "outlet": "Simply Wall St", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "ownership page for Perpetuals.com (formerly Earlyworks) lists Satoshi Kobayashi as a major holder", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16304", "type": "profile", "url": "https://www.marketscreener.com/insider/SATOSHI-KOBAYASHI-A2SPHS/", "title": "Satoshi Kobayashi", "outlet": "MarketScreener", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "insider page lists Co-CEO, CFO and Representative Director of Perpetuals.com", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16304", "done": true, "categories_empty": ["podcast", "video", "talk", "own_writing", "social_account", "earnings_call", "philanthropy", "second_degree", "culture"], "notes": "Screen items are all name-only matches to other Satoshi Kobayashis (kickboxer, French racehorse trainer, ITU wireless committee), marked wrong_person. Searched English and Japanese for podcast, interview, hobby, book, car and Kronos X/UpsideOnly coverage: nothing about this person. Gruhn interviews are about the company, not him. jp.linkedin.com could not be fetched, so no social line. No Wikipedia page surfaced and none was guessed. SEC 20-F fetch was blocked, so its line rests on the search snippet."}

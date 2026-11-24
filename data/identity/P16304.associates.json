@@ -1,0 +1,12 @@
+[
+ {
+  "name": "Patrick Gruhn",
+  "relation": "business_partner",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/0001944399/000121390026100218/ea0305348-20f_perpetuals.htm"
+ },
+ {
+  "name": "Hiroki Yamamoto",
+  "relation": "cofounder",
+  "source_url": "https://it.marketscreener.com/insider/HIROKI-YAMAMOTO-A3D4JE/"
+ }
+]
