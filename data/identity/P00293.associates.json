@@ -1,0 +1,32 @@
+[
+ {
+  "name": "Debra Black (Debra Ressler)",
+  "relation": "spouse_or_partner",
+  "source_url": "https://curemelanoma.org/about-mra/board-of-directors/debra-black"
+ },
+ {
+  "name": "Antony Ressler",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Leon_Black"
+ },
+ {
+  "name": "Marc Rowan",
+  "relation": "cofounder",
+  "source_url": "https://fortune.com/2023/09/26/apollo-ceo-marc-rowan-leon-black-jeffrey-epstein/"
+ },
+ {
+  "name": "Josh Harris",
+  "relation": "cofounder",
+  "source_url": "https://www.businessinsider.com/leon-black-conspiracy-lawsuit-apollo-global-management-josh-harris-2022-6"
+ },
+ {
+  "name": "William D. Cohan",
+  "relation": "biographer",
+  "source_url": "https://www.penguinrandomhouse.com/books/739893/money-to-burn-by-william-d-cohan/9780593716342/"
+ },
+ {
+  "name": "Debra and Leon Black Family Foundation",
+  "relation": "family_office",
+  "source_url": "https://www.hks.harvard.edu/announcements/75-million-gift-debra-and-leon-black-family-foundation-support-us-military-and"
+ }
+]
