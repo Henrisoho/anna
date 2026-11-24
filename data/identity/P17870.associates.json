@@ -1,5 +1,22 @@
 [
-  {"name": "Jacob Helberg", "relation": "spouse_or_partner", "source_url": "https://www.spreaker.com/episode/keith-rabois-and-jacob-helberg-on-the-us-china-cold-war-the-election-and-silicon-valley--41161606"},
-  {"name": "Vinod Khosla", "relation": "business_partner", "source_url": "https://www.khoslaventures.com/people_kr.html"},
-  {"name": "Peter Thiel", "relation": "business_partner", "source_url": "https://foundersfund.com/team/keith-rabois/"}
+ {
+  "name": "Jacob Helberg",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.spreaker.com/episode/keith-rabois-and-jacob-helberg-on-the-us-china-cold-war-the-election-and-silicon-valley--41161606"
+ },
+ {
+  "name": "Vinod Khosla",
+  "relation": "business_partner",
+  "source_url": "https://www.khoslaventures.com/people_kr.html"
+ },
+ {
+  "name": "Peter Thiel",
+  "relation": "business_partner",
+  "source_url": "https://foundersfund.com/team/keith-rabois/"
+ },
+ {
+  "name": "Eric Wu",
+  "relation": "cofounder",
+  "source_url": "https://www.youtube.com/watch?v=S-XiCr8CXyM"
+ }
 ]

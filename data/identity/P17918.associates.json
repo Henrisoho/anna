@@ -13,5 +13,10 @@
   "name": "Venus Williams",
   "relation": "business_partner",
   "source_url": "https://www.youtube.com/watch?v=frT35Isq4sU"
+ },
+ {
+  "name": "Garry Tan",
+  "relation": "cofounder",
+  "source_url": "https://www.youtube.com/watch?v=e_4DGi1uAVs"
  }
 ]
