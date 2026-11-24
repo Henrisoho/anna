@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Andrew Feldman",
+  "relation": "business_partner",
+  "source_url": "https://techcrunch.com/2026/05/14/cerebras-ipo-makes-billions-for-benchmark-but-vc-eric-vishria-almost-didnt-take-the-meeting/"
+ },
+ {
+  "name": "Tim Howes",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Eric_Vishria"
+ },
+ {
+  "name": "Bruce Dunlevie",
+  "relation": "business_partner",
+  "source_url": "https://techcrunch.com/2026/05/14/cerebras-ipo-makes-billions-for-benchmark-but-vc-eric-vishria-almost-didnt-take-the-meeting/"
+ },
+ {
+  "name": "Peter Fenton",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=mPxB1oeAIIc"
+ }
+]
