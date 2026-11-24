@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Mark Zuckerberg",
+  "relation": "business_partner",
+  "source_url": "https://about.fb.com/news/2021/09/note-from-mark-zuckerberg/"
+ },
+ {
+  "name": "Michael Abrash",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=hqbGJ7lSMOE"
+ },
+ {
+  "name": "Dina Powell McCormick",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=pEZqna33REw"
+ }
+]
