@@ -42,3 +42,4 @@
 {"verify": "https://www.youtube.com/watch?v=8FkrDvdIaiM", "identity_confidence": "wrong_person", "person_id": "P17777"}
 {"verify": "https://www.youtube.com/watch?v=l2ZgxXWpR-M", "identity_confidence": "wrong_person", "person_id": "P17777"}
 {"done": true, "categories_empty": ["own_writing", "philanthropy", "second_degree"], "notes": "Web search (11 queries) and YouTube helper (15 queries) run; Adecoagro CEO identity confirmed via Agrofy, AS/COA, Forbes, Adecoagro channel. No books, op-eds or hobby or philanthropy source found; LinkedIn only; no X account seen. Hobby queries (polo, golf, wine, rugby, weekend) gave nothing personal. Wikipedia EN Mariano_Bosch is a rugby player (not this person; card has no wiki URL). IDB pensions and labour items in screen judged wrong person. Web search budget ran out at 11 searches for this person; ProPublica skipped (not US). Remaining hobby/personal angle unsearched beyond these."}
+{"culture_done": true, "pid": "P17777"}
