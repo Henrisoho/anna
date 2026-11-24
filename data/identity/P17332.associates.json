@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Jerry Jones",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=0yxS4wequIQ"
+ },
+ {
+  "name": "Jenny Allison",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www2.baylor.edu/baylorproud/?p=2607"
+ },
+ {
+  "name": "Roland O. Burns",
+  "relation": "business_partner",
+  "source_url": "https://www.fool.com/earnings/call-transcripts/2026/05/06/comstock-crk-q1-2026-earnings-call-transcript/"
+ }
+]
