@@ -1,0 +1,24 @@
+[
+ {
+  "name": "Jen Rubio",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.harpersbazaar.com/culture/a63780219/blasberg-dispatch-rubio/"
+ },
+ {
+  "name": "Caterina Fake",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Stewart_Butterfield",
+  "note": "Flickr co-founder; former spouse 2001-2007"
+ },
+ {
+  "name": "Cal Henderson",
+  "relation": "cofounder",
+  "source_url": "https://indexventures.com/blog/slack-changing-the-way-we-work"
+ },
+ {
+  "name": "Jason Classon",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Stewart_Butterfield",
+  "note": "Ludicorp and Gradfinder co-founder"
+ }
+]

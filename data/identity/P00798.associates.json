@@ -8,5 +8,15 @@
   "name": "Evan Williams",
   "relation": "cofounder",
   "source_url": "https://www.telegraph.co.uk/technology/twitter/4388880/Profile-Twitter-founders-Jack-Dorsey-Biz-Stone-and-Evan-Williams.html"
+ },
+ {
+  "name": "Jim McKelvey",
+  "relation": "cofounder",
+  "source_url": "https://mckelveyconnect.washu.edu/blog/2021/02/03/the-takeoff-interview-jim-mckelvey-co-founder-of-square-founder-of-invisibly-and-author-of-the-innovation-stack/"
+ },
+ {
+  "name": "Roelof Botha",
+  "relation": "business_partner",
+  "source_url": "https://sequoiacap.com/podcast/jack-dorsey-every-company-can-now-be-a-mini-agi"
  }
 ]
