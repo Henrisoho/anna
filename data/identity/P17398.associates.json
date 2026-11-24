@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Peter Weinberg",
+  "relation": "cofounder",
+  "source_url": "https://www.bloomberg.com/news/articles/2022-09-26/perella-weinberg-names-bednar-ceo-as-weinberg-hands-over-reins"
+ },
+ {
+  "name": "Joseph Perella",
+  "relation": "cofounder",
+  "source_url": "https://money.whatfinger.com/2026/01/12/everyones-watching-tech-but-the-next-big-deals-may-be-industrial/"
+ },
+ {
+  "name": "Dietrich Becker",
+  "relation": "business_partner",
+  "source_url": "https://www.bloomberg.com/news/articles/2020-03-05/perella-weinberg-promotes-becker-and-bednar-to-co-presidents"
+ }
+]
