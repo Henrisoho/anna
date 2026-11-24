@@ -1,0 +1,11 @@
+{"verify": "https://www.youtube.com/watch?v=H0JOxacmRTc", "identity_confidence": "wrong_person", "reason": "funeral video for a different William Staples"}
+{"verify": "https://www.youtube.com/watch?v=yHkMULWh9UM", "identity_confidence": "wrong_person", "reason": "artist William Staples, Pastoral Pictures gallery talk, not the GitLab CEO"}
+{"verify": "https://www.youtube.com/watch?v=SBfuruZWHUg", "identity_confidence": "wrong_person", "reason": "artist William Staples gallery clip, different person"}
+{"verify": "https://www.youtube.com/watch?v=cq4pXc_gud8", "identity_confidence": "wrong_person", "reason": "artist William Staples gallery talk, different person"}
+{"verify": "https://www.youtube.com/watch?v=IM2Ob05MJnE", "identity_confidence": "low", "reason": "own_channel upload with no link to GitLab; identity not established"}
+{"verify": "https://www.youtube.com/watch?v=k39zJcWL3dk", "identity_confidence": "wrong_person", "reason": "49er sailing campaign; Sailing Canada profile of a different William Staples of Quebec"}
+{"verify": "https://www.youtube.com/watch?v=uY-3WkhGStg", "identity_confidence": "wrong_person", "reason": "news clip about a 109-year-old man, unrelated"}
+{"verify": "https://www.youtube.com/watch?v=a6K9UUoXWgE", "identity_confidence": "low", "reason": "facilitation-themed upload; likely a different William Staples (UHCL educator); not established"}
+{"verify": "https://www.youtube.com/watch?v=AWlFmr6gaaA", "identity_confidence": "wrong_person", "reason": "Dr William Staples of UHCL, a different person (education, not GitLab)"}
+{"verify": "https://www.youtube.com/watch?v=oxo3wbJTP-8", "identity_confidence": "low", "reason": "facilitation training video; identity not established"}
+{"verify": "https://www.youtube.com/watch?v=jhSPNokyqMs", "identity_confidence": "low", "reason": "unrelated own_channel upload; identity not established"}
