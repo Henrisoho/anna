@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Frank Dunphy",
+  "relation": "business_partner",
+  "source_url": "https://www.sothebys.com/en/articles/an-interview-with-frank-and-lorna-dunphy"
+ },
+ {
+  "name": "Ronnie O'Sullivan",
+  "relation": "close_friend",
+  "source_url": "https://www.hotpress.com/lifestyle-sports/ronnie-osullivan-im-everything-but-zen-i-fall-apart-regularly-23002554"
+ },
+ {
+  "name": "Maia Norman",
+  "relation": "spouse_or_partner",
+  "source_url": "https://m-news.artron.net/20120611/n240985.html"
+ }
+]

@@ -1,0 +1,27 @@
+[
+ {
+  "name": "Elaine Wynn",
+  "relation": "spouse_or_partner",
+  "source_url": "https://m.lasvegassun.com/news/2010/apr/05/loving-dissolution-mr-and-mrs-wynn/"
+ },
+ {
+  "name": "Andrea Hissom Wynn",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.washingtontimes.com/news/2011/apr/30/casino-mogul-wynn-weds-andrea-hissom-in-las-vegas/"
+ },
+ {
+  "name": "Kazuo Okada",
+  "relation": "business_partner",
+  "source_url": "https://dealbook.nytimes.com/2012/02/27/war-at-wynn-opens-a-legal-can-of-worms/"
+ },
+ {
+  "name": "Paul Anka",
+  "relation": "close_friend",
+  "source_url": "https://chartable.com/podcasts/our-way-with-paul-anka-and-skip-bronson/episodes/165031890-steve-wynn-the-man-who-built-modern-las-vegas-part-one"
+ },
+ {
+  "name": "Skip Bronson",
+  "relation": "close_friend",
+  "source_url": "https://chartable.com/podcasts/our-way-with-paul-anka-and-skip-bronson/episodes/165031890-steve-wynn-the-man-who-built-modern-las-vegas-part-one"
+ }
+]
