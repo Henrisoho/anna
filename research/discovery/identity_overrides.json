@@ -92,5 +92,28 @@
  "P17013": {
   "deceased_reported": "2026-07-24 per company announcement (lane 353)",
   "note": "Company announced Brian Malloy died 2026-07-24 (lane 353); confirm before any use"
+ },
+ "P16922": {
+  "wikipedia_url": "",
+  "wikidata_url": "",
+  "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Brian_Duffy_(chef)): Card role is Atlassian Chief Revenue Officer; this URL is the chef Brian Duffy. Screen items are chef, astronaut, photographer and singer namesakes."
+ },
+ "P17039": {
+  "wikipedia_url": "",
+  "wikidata_url": "",
+  "age": "",
+  "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Peter_Woo): Article is about Hong Kong politician and businessman Peter Woo (born 1946 in Shanghai), not the Cathay General Bancorp vice chairman"
+ },
+ "P17202": {
+  "wikipedia_url": "",
+  "wikidata_url": "",
+  "age": "",
+  "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Mark_Pearson_(entrepreneur)): page is a London-based businessman born 1980 (MyVoucherCodes, Markco Media), not the Equitable Holdings CEO in the card"
+ },
+ "P17208": {
+  "wikipedia_url": "",
+  "wikidata_url": "",
+  "age": "",
+  "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Greg_Smith_(British_Army_officer)): article is Major General Gregory Stephen Smith, British Army officer born 1956 in Norwich; not the Teradyne CEO"
  }
 }
