@@ -1,0 +1,30 @@
+{"verify": "https://www.youtube.com/watch?v=Ar7u3qohHWI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ieYxH6BSI_c", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=dZLsA0M1yhM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=XszJkmsrccI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=eCb6N8XOHl8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=uUZvvZgP9h4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=afNQLlTRvfM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=dpTqdp8QFSA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=cKDtlSbrsUo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=A5jX7OGJSfA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=sNWF4vq-q8Q", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Xy6v5vVPnJM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=6qxB-roQDxA", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=lKZjAeWbxVo", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=NXMc4bqNlcc", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=9EMQK3_v1Ik", "identity_confidence": "low", "exclude": "private_family"}
+{"verify": "https://www.youtube.com/watch?v=ehL9tt-Y1fU", "identity_confidence": "low", "exclude": "private_family"}
+{"verify": "https://www.youtube.com/watch?v=pil-K07SFZI", "identity_confidence": "low", "exclude": "private_family"}
+{"verify": "https://www.youtube.com/watch?v=z9m46yxxWOw", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=FVI-Z4R3Coo", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=0HQ6q4vAizg", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=IDXeAPPGjDg", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=fN4tmPZPGBE", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=DGOYFAcrCS8", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=oWgoQcFUTEU", "identity_confidence": "low"}
+{"person_id": "P17239", "type": "profile", "url": "https://www.opendoor.com/w/about", "title": "Opendoor About (leadership: Giang LeGrice, Chief Operating Officer)", "outlet": "Opendoor", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "Opendoor page lists Giang LeGrice as Chief Operating Officer leading Market Operations (card current_role, publicly known as Giang LeGrice)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17239", "type": "article_interview", "url": "https://betakit.com/kaz-nejatian-brings-former-shopify-second-in-command-to-opendoor/", "title": "Kaz Nejatian brings his former Shopify second-in-command to Opendoor", "outlet": "BetaKit", "date": "2025-10-14", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "Giang LeGrice, Shopify VP of operations joining Opendoor as operations lead (card org term opendoor, role since ~Nov 2025)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17239", "type": "profile", "url": "https://theorg.com/org/opendoor/org-chart/giang-legrice", "title": "Giang Legrice (Opendoor org chart profile)", "outlet": "The Org", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "medium", "identity_reason": "third-party org profile lists COO at Opendoor since Nov 2025 and earlier Shopify and Hootsuite roles; not verified against a primary filing", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17239", "type": "second_degree", "url": "https://betakit.com/kaz-nejatian-brings-former-shopify-second-in-command-to-opendoor/", "title": "Kaz Nejatian on Giang LeGrice (reported X post calling her his second-in-command at Shopify)", "outlet": "BetaKit", "date": "2025-10-14", "language": "en", "length_sec": 0, "role": "second_degree", "speaker": "Kaz Nejatian", "identity_confidence": "high", "identity_reason": "Opendoor CEO's public post about LeGrice, reported by BetaKit; card role Opendoor COO", "topics_hint": "", "found_by": "agent"}
+{"done": true, "categories_empty": ["podcast_guest", "video_interview", "talk_keynote", "own_writing", "social_account", "earnings_call", "philanthropy_foundation", "ownership", "non_english", "culture_refs"], "notes": "Searched ~25 web queries and 13 YouTube queries. Name is Giang LeGrice (Opendoor COO, ex-Shopify VP ops). No interviews, podcasts, talks, LinkedIn or X account found for LeGrice; Opendoor about page and BetaKit (Oct 2025) confirm role. Opendoor Q2 2026 and Q3 2025 earnings transcripts list Nejatian, Schwartz and Judd, not LeGrice. Vietnamese-language search returned nothing for LeGrice. Most screen items named Giang Nguyen are other people (Vietnamese singers, authors, crypto, a multifamily investor) and are marked wrong_person or low. No hobby or culture titles on any fetched page. ProPublica: no personal foundation. Wikipedia: none."}

@@ -1,0 +1,39 @@
+{"verify": "https://www.youtube.com/watch?v=T84gpiiOYRs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=0pBNahv8BUI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Gmtp7z2Q51M", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=WfDK8kbGY48", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=TJkC4xkOliI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=MiPA_9R2mys", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=RKlqv_kOzzQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=eXe-1Selh0A", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=VEAj2ZHxe1o", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=OW8TXSuFA1I", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ed3_QFWBMiI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ctE36k4dswE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Utc2TyIb40A", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ckZWKAfIV5w", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=2ZNADgycK4M", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=E8a69i1WVRc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=FQxLUW9P26Q", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=TUpY6kWzY_E", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=pr_apzJNQbg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=fGLM2wlRNwg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=cmjf7AR4UPc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=R3fce68QXzs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=PPGZWM4sdo0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=uOEMpIFH9KE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=w5dLvcAnK9Q", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=WvgS9LGZGQs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Ixcc85DcuqA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=vb77spRhbho", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Ul1QrZZDEFE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=6saXjUPR2lQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ZeHk0x2oH8k", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=kk4yuqcDuBk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=jSNU4_GpdCs", "identity_confidence": "wrong_person"}
+{"identity_fix": "card_wrong", "field": "current_role", "reason": "Card says current President, Electronic Instruments since 2008. AMETEK investor page (search result) says John W. Hardin has held the role since July 2008, but a 2016 SEC 8-K summary names Tony J. Ciampitti President, Electronic Instruments effective Jan 1, 2017; current status unconfirmed, may be stale"}
+{"person_id": "P17237", "type": "profile", "url": "https://investors.ametek.com/node/14346", "title": "John W. Hardin, President - Electronic Instruments (AMETEK investor biography)", "outlet": "AMETEK Investor Relations", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "company bio of John W. Hardin, President Electronic Instruments since July 2008, matches card role and year", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17237", "type": "profile", "url": "https://www.ametek.com/who-we-are/management-team", "title": "AMETEK management team", "outlet": "AMETEK", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "medium", "identity_reason": "company management page lists John (Wes) Hardin; listing conflicts with other AMETEK pages on current status", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17237", "type": "profile", "url": "https://www.comparably.com/companies/ametek/john-wesley-hardin-jr", "title": "John Wesley Hardin Jr. - President of Electronic Instruments at AMETEK", "outlet": "Comparably", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "executive profile titled John Wesley Hardin Jr., President of Electronic Instruments at AMETEK", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17237", "type": "filing", "url": "https://www.sec.gov/Archives/edgar/data/0001037868/000129993308003617/htm_28258.htm", "title": "AMETEK Inc Form 8-K (FY2008) on Electronic Instruments leadership change", "outlet": "SEC EDGAR", "date": "2008", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "8-K names John Wesley Hardin as President, Electronic Instruments in July 2008, matching card", "topics_hint": "", "found_by": "agent"}
+{"done": true, "categories_empty": ["podcast_episode", "video", "written_interview", "op_ed", "newsletter", "social_account", "earnings_call", "philanthropy", "ownership", "second_degree", "culture"], "notes": "All 33 screen items are the 19th-century outlaw John Wesley Hardin (wrong_person). Real person: John W. (Wes) Hardin, AMETEK President Electronic Instruments. Searched podcast, interview, keynote, fireside, YouTube (11 queries, no AMETEK-Hardin hits), op-ed/newsletter (none), LinkedIn (none verified), earnings calls (transcripts list CEO/CFO only), philanthropy and AMETEK Foundation (no board listing found), hobbies golf/hunting/fishing/boat and reading/movie (none found), associates (none identified on card). Education per Comparably summary: BS EE University of Missouri-Columbia, MBA Webster University. Directorships at FMH Aerospace, AEM, Muirhead, Spectro Scientific (MarketScreener only, not listed as ownership). Non-English not searched. investors.ametek.com, ametek.com, sec.gov and comparably blocked for fetch (curl 403/429, WebFetch DNS fail); facts from search summaries."}
