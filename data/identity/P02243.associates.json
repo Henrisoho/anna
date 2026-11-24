@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Greg Brockman",
+  "relation": "cofounder",
+  "source_url": "https://fs.blog/knowledge-project-podcast/greg-brockman/"
+ },
+ {
+  "name": "Jack Altman",
+  "relation": "family_public_figure",
+  "source_url": "https://www.youtube.com/watch?v=mZUG0pr5hBo"
+ },
+ {
+  "name": "Oliver Mulherin",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.philanthropy.com/news/openais-sam-altman-and-husband-among-new-giving-pledge-signers/"
+ },
+ {
+  "name": "Keach Hagey",
+  "relation": "biographer",
+  "source_url": "https://techcrunch.com/2025/06/01/sam-altman-biographer-keach-hagey-explains-why-the-openai-ceo-was-born-for-this-moment"
+ }
+]

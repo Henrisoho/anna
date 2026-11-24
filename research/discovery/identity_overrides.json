@@ -12,7 +12,7 @@
   "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Tom_Wolf): Tom Wolf (b. 1948) is the former Pennsylvania governor; the Hugging Face co-founder has no matching page in Wikipedia search"
  },
  "P03943": {
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Peter_Jackson",
+  "wikipedia_url": "",
   "wikidata_url": "",
   "note": "Enrichment linked this row to Peter Jackson (British businessman, Flutter CEO). The listed person is the New Zealand filmmaker (wealth from movies and digital effects).",
   "education": ""
