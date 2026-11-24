@@ -1,0 +1,32 @@
+[
+ {
+  "name": "Bianca Zwart",
+  "relation": "business_partner",
+  "source_url": "https://www.buzzsprout.com/2439079/episodes/17774012-a-conversation-with-bunq-s-ceo-ali-niknam-and-chief-strategy-officer-bianca-zwart"
+ },
+ {
+  "name": "Joris Beckers",
+  "relation": "business_partner",
+  "source_url": "https://peopleforpeople.info/dutch-tech-entrepreneurs-unite-to-provide-aid-for-refugees/"
+ },
+ {
+  "name": "Robert Vis",
+  "relation": "business_partner",
+  "source_url": "https://peopleforpeople.info/dutch-tech-entrepreneurs-unite-to-provide-aid-for-refugees/"
+ },
+ {
+  "name": "Stijn Bronzwaer",
+  "relation": "biographer",
+  "source_url": "https://www.youtube.com/watch?v=8bdzaCmwSV4"
+ },
+ {
+  "name": "Joris Kooiman",
+  "relation": "biographer",
+  "source_url": "https://www.banken.nl/nieuws/27416/boek-over-bunq-oprichter-niknam-verschijnt-ondanks-advocaten-en-privedetective"
+ },
+ {
+  "name": "Merijn Rengers",
+  "relation": "biographer",
+  "source_url": "https://www.bright.nl/nieuws/2139064/dit-is-de-enige-echte-tech-bro-van-nederland.html"
+ }
+]
