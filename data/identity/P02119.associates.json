@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Egon Durban",
+  "relation": "business_partner",
+  "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/egon-durbans-group-will-soon-own-nearly-40-percent-of-raiders"
+ },
+ {
+  "name": "Michael Meldman",
+  "relation": "business_partner",
+  "source_url": "https://frontofficesports.com/article/mark-davis-selling-more-minority-stakes-raiders/"
+ },
+ {
+  "name": "Tom Brady",
+  "relation": "business_partner",
+  "source_url": "https://www.raiders.com/video/mark-davis-tom-brady-wnba-nfl-baron-davis"
+ },
+ {
+  "name": "Al Davis",
+  "relation": "family_public_figure",
+  "source_url": "https://www.raiders.com/news/mark-davis-reflects-on-father-al-davis-legacy-and-love-for-las-vegas"
+ }
+]

@@ -63,3 +63,23 @@
 {"person_id": "P02767", "type": "talk", "url": "https://www.pega.com/insights/resources/alan-trefler-keynote-highlights-pegaworld-2025", "title": "Alan Trefler keynote highlights, PegaWorld 2025", "outlet": "Pegasystems", "date": "2025", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "high", "identity_reason": "Trefler keynote, PegaWorld 2025", "topics_hint": "business, AI", "found_by": "agent"}
 {"person_id": "P02767", "type": "article_interview", "url": "https://cxobsession.beehiiv.com/p/alan-trefler-the-wonderful-wizard-of-oz-gartner-san-diego", "title": "Alan Trefler: the wonderful wizard of Oz (Gartner, San Diego)", "outlet": "CXObsession", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "medium", "identity_reason": "Blog report on Trefler Gartner keynote, undated", "topics_hint": "business", "found_by": "agent"}
 {"person_id": "P02767", "type": "profile", "url": "https://www.cxotalk.com/bio/alan-trefler-founder-ceo-pegasystems", "title": "Alan Trefler, Founder and CEO, Pegasystems (CXOTalk bio)", "outlet": "CXOTalk", "date": "", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "high", "identity_reason": "Trefler CXOTalk bio, episode 104", "topics_hint": "business", "found_by": "agent"}
+{"verify": "https://www.youtube.com/watch?v=JVCOyFJTMXY", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=a8DgFzNyNvs", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=YA06kcUH7Lw", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=JU2wddjzppI", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=z5657kuuETg", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=6knRC3b7JNQ", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=E_qSK9X-NLQ", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=enKzU2GW82g", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=3cuI7cOVyP4", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=XRBnzDxXcx0", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=kb5xMF1RkPQ", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=6ijFDhuDH0s", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=hX5fN-R68uU", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=b2mbZ-wYuNM", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=aGSn63bXv1w", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=Uwk2giN4h34", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=sBpsY080dOI", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=0g9GlfJxKFE", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=EzhljmKpBno", "role": "appearance", "identity_confidence": "high"}
+{"done": true, "categories_empty": ["social_account", "second_degree"], "notes": "Social: searched LinkedIn, Instagram, X: no verified handle found (pega.com and the foundation site gave none). Second-degree: searched Pam Trefler and Don Schuerman with Trefler: no joint or spouse interview found; the Trefler Foundation about page and Dartmouth AI profile name Pam as co-founder of the foundation. Non-English: German PegaEXPO 2011 interview found; Chinese-language search returned English sources only. Chess (World Open 1975, Dartmouth '77 chess club) is the strongest personal-interest thread; Trefler's restoration firm (Trefler's, est. 1921) ownership comes from one article, medium. Hobby searches for golf, art collecting, charity chess found nothing new. Screen verify lines added for 19 'mention' items that are his own interviews."}
