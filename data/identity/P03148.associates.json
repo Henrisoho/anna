@@ -1,1 +1,37 @@
-[]
+[
+ {
+  "name": "Jacqueline Freed",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.nytimes.com/1985/03/17/style/jacqueline-s-freed-to-weddavid-e-simon-next-june.html"
+ },
+ {
+  "name": "Eli Simon",
+  "relation": "family_public_figure",
+  "source_url": "https://commercialobserver.com/2026/05/eli-simon-simon-property-group/"
+ },
+ {
+  "name": "Melvin Simon",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Melvin_Simon"
+ },
+ {
+  "name": "Herb Simon",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Herb_Simon_(businessman)"
+ },
+ {
+  "name": "Paul Skjodt",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/David_Simon_(CEO)"
+ },
+ {
+  "name": "Brian McDade",
+  "relation": "business_partner",
+  "source_url": "https://www.fool.com/earnings/call-transcripts/2025/11/03/simon-property-spg-earnings-call-transcript"
+ },
+ {
+  "name": "Michael Rubin",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=c6L1KIJu198"
+ }
+]

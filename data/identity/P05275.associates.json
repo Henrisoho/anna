@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Katharine Graham",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Donald_E._Graham"
+ },
+ {
+  "name": "Amanda Bennett",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Donald_E._Graham"
+ },
+ {
+  "name": "Mary Graham (Mary Wissler)",
+  "relation": "spouse_or_partner",
+  "source_url": "https://Www.Wikipedia.org/wiki/Mary_Graham_(writer)"
+ }
+]

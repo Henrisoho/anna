@@ -25,6 +25,11 @@ def log(person_id, stage, **kw):
 
 
 def skip_reason(r):
+    import json as _j
+    ov_p = os.path.join(ROOT, "research/discovery/identity_overrides.json")
+    ov = _j.load(open(ov_p)).get(r["person_id"], {}) if os.path.exists(ov_p) else {}
+    if ov.get("deceased"):
+        return "deceased " + ov["deceased"]
     if re.search(CFG["skip_if_notes_match"], r.get("research_notes", ""), re.I) or "identity uncertain" in r.get("research_status", ""):
         return "flagged in research_notes"
     return ""

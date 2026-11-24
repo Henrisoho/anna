@@ -1,1 +1,22 @@
-[]
+[
+ {
+  "name": "Paolo Pellegrini",
+  "relation": "business_partner",
+  "source_url": "https://tiger21.com/?p=4166"
+ },
+ {
+  "name": "Gregory Zuckerman",
+  "relation": "biographer",
+  "source_url": "https://www.youtube.com/watch?v=yMZl2uKWEvA"
+ },
+ {
+  "name": "Alina de Almeida",
+  "relation": "spouse_or_partner",
+  "source_url": "https://scmp.com/magazines/style/entertainment/article/3258813/who-billionaire-john-paulsons-young-fiancee-alina-de-almeida-68-year-old-donald-trump-mega-donor"
+ },
+ {
+  "name": "Jenny Zaharia Paulson",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.scmp.com/magazines/style/entertainment/article/3265273/why-jenny-paulson-humiliated-her-ex-husbands-divorce-offer-she-shares-2-daughters-billionaire-donald"
+ }
+]

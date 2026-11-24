@@ -19,10 +19,11 @@
  "source_of_wealth": "Simon Property",
  "industry": "Real Estate",
  "wikidata_url": "http://www.wikidata.org/entity/Q2674039",
- "wikipedia_url": "",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/David_Simon_(CEO)",
  "associates": [],
  "alias_of": "",
  "wikipedia_check": "overridden",
- "note": "Enrichment name-matched this row to Baron Simon of Highbury (BP). The listed person is David E. Simon, chairman and CEO of Simon Property Group (US).",
+ "deceased": "2026-03-22",
+ "note": "Enrichment had name-matched this row to Baron Simon of Highbury (BP). The listed person is David E. Simon of Simon Property Group, who died 22 March 2026 (Wikipedia, PR Newswire). Skip for outreach.",
  "alias_ids": []
 }

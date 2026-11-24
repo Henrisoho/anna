@@ -1,0 +1,32 @@
+[
+ {
+  "name": "Ezzeldeen Masri",
+  "relation": "close_friend",
+  "source_url": "https://www.youtube.com/watch?v=N4xT0x6lARk"
+ },
+ {
+  "name": "Elle Lanning",
+  "relation": "business_partner",
+  "source_url": "https://techcrunch.com/2023/01/24/kind-bar-daniel-lubetzky-camino-partners/"
+ },
+ {
+  "name": "Gregory Galel",
+  "relation": "business_partner",
+  "source_url": "https://techcrunch.com/2023/01/24/kind-bar-daniel-lubetzky-camino-partners/"
+ },
+ {
+  "name": "Anouck Gotlib",
+  "relation": "business_partner",
+  "source_url": "https://techcrunch.com/2023/01/24/kind-bar-daniel-lubetzky-camino-partners/"
+ },
+ {
+  "name": "Roman Lubetzky",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Daniel_Lubetzky"
+ },
+ {
+  "name": "Sonia Lubetzky",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Daniel_Lubetzky"
+ }
+]

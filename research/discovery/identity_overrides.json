@@ -1,3 +1,8 @@
 {
- "P03148": {"wikipedia_url": "", "age": "", "note": "Enrichment name-matched this row to Baron Simon of Highbury (BP). The listed person is David E. Simon, chairman and CEO of Simon Property Group (US)."}
+ "P03148": {
+  "wikipedia_url": "https://en.wikipedia.org/wiki/David_Simon_(CEO)",
+  "age": "",
+  "deceased": "2026-03-22",
+  "note": "Enrichment had name-matched this row to Baron Simon of Highbury (BP). The listed person is David E. Simon of Simon Property Group, who died 22 March 2026 (Wikipedia, PR Newswire). Skip for outreach."
+ }
 }
