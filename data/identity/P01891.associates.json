@@ -1,0 +1,20 @@
+[
+ {
+  "name": "Adi Godrej",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Nadir_Godrej",
+  "note": "older brother; chairman of Godrej Group"
+ },
+ {
+  "name": "Jamshyd Godrej",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Nadir_Godrej",
+  "note": "first cousin; chairman and MD of Godrej & Boyce"
+ },
+ {
+  "name": "Pirojsha Godrej",
+  "relation": "family_public_figure",
+  "source_url": "https://www.businesstoday.in/latest/corporate/story/who-is-pirojsha-godrej-meet-the-next-gen-leader-of-godrej-industries-his-net-worth-more-525478-2026-04-14",
+  "note": "nephew (Adi's son); named successor as group chairperson"
+ }
+]

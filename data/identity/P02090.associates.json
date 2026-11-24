@@ -1,0 +1,27 @@
+[
+ {
+  "name": "Harriet Stephens",
+  "relation": "spouse_or_partner",
+  "source_url": "https://talkbusiness.net/2019/10/harriet-and-warren-stephens-looking-for-wow-factor-with-arkansas-arts-center-overhaul/"
+ },
+ {
+  "name": "Miles Stephens",
+  "relation": "family_public_figure",
+  "source_url": "https://www.stephens.com/news/stephens-announces-ceo-succession-with-third-generation-of-family-leadership"
+ },
+ {
+  "name": "John Stephens",
+  "relation": "family_public_figure",
+  "source_url": "https://www.stephens.com/news/stephens-announces-ceo-succession-with-third-generation-of-family-leadership"
+ },
+ {
+  "name": "Jackson T. Stephens",
+  "relation": "family_public_figure",
+  "source_url": "https://walton.uark.edu/magazine/posts/jack-stephens-hall-of-fame-career.php"
+ },
+ {
+  "name": "Witt Stephens",
+  "relation": "business_partner",
+  "source_url": "https://encyclopediaofarkansas.net/entries/jackson-thomas-stephens-5438/"
+ }
+]

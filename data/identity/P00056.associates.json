@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Christine Hearst Schwarzman",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.blackstone.com/?p=49694"
+ },
+ {
+  "name": "Zibby Owens",
+  "relation": "family_public_figure",
+  "source_url": "https://zibbyowens.podbean.com/e/stephen-a-schwarzman-what-it-takes"
+ },
+ {
+  "name": "Jon Gray",
+  "relation": "business_partner",
+  "source_url": "https://www.calcalistech.com/articles/0,7340,L-3925937,00.html"
+ },
+ {
+  "name": "Peter G. Peterson",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Stephen_A._Schwarzman"
+ }
+]
