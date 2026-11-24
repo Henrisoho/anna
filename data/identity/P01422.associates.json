@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Jasmin Larian Hekmat",
+  "relation": "family_public_figure",
+  "source_url": "https://www.thezoereport.com/fashion/jasmin-larian-hekmat-bratz-cult-gaia"
+ },
+ {
+  "name": "Angela Neman",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Isaac_Larian"
+ },
+ {
+  "name": "Fred Larian",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Isaac_Larian"
+ },
+ {
+  "name": "Larian Family Foundation",
+  "relation": "family_office",
+  "source_url": "https://projects.propublica.org/nonprofits/organizations/994453264"
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Michael Novogratz",
+  "relation": "close_friend",
+  "source_url": "https://en.wikipedia.org/wiki/Joseph_Lubin_(entrepreneur)"
+ },
+ {
+  "name": "Vitalik Buterin",
+  "relation": "cofounder",
+  "source_url": "https://cointelegraph.com/interview/joseph-lubin-people-said-ethereum-could-not-be-done-but-it-is-a-remarkable-success"
+ },
+ {
+  "name": "Joseph Chalom",
+  "relation": "business_partner",
+  "source_url": "https://statementdog.com/analysis/SBET/earnings_calls/318326"
+ }
+]
