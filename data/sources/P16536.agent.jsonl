@@ -1,0 +1,9 @@
+{"verify": "https://www.youtube.com/watch?v=pMLBywXpekU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=-XvLqor630c", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=oWP68NhVEeo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=mkp_aLkeiZg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=GKXR-U3UQ9o", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=znfFI0TlvdE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=x3dQHq2F0Aw", "identity_confidence": "wrong_person"}
+{"person_id": "P16536", "type": "profile", "url": "https://ir.viking.com/company/executive-team", "title": "executive team", "outlet": "Viking Holdings investor relations", "date": "", "role": "about", "identity_confidence": "high", "identity_reason": "Viking EVP of Sales; joined Viking 2006 after Grand Circle Travel; BS finance and MBA University of Miami (card: Viking EVP, Sales)", "found_by": "agent", "language": "en", "length_sec": 0, "topics_hint": ""}
+{"done": true, "categories_empty": ["podcast", "video", "own_writing", "social", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english", "culture"], "notes": "All 7 screen items are for other people (memorial and funeral services for a Milton Hugh Jarrett, a retired constable; a sermon stream; an unrelated video): marked wrong_person. Card matches the Viking executive, confirmed on the Viking IR executive page (fetched). About 19 web searches, 10 YouTube queries (none show him speaking). A 2019 Travel Market Report quote from him was seen only in a search summary with no URL, so not listed. Insider-trading aggregator pages not used. No Wikipedia article found, none guessed. ProPublica: no hits. Hobbies and culture not found."}
