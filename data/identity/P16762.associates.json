@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Richard Agree",
+  "relation": "family_public_figure",
+  "source_url": "https://www.reit.com/news/articles/agree-realty-celebrates-30th-ipo-anniversary-sees-growth-potential-ahead"
+ },
+ {
+  "name": "Peter Coughenour",
+  "relation": "business_partner",
+  "source_url": "https://s206.q4cdn.com/455732330/files/doc_financials/2026/q1/ADC-Q1-2026-Earnings-Call-Transcript.pdf"
+ },
+ {
+  "name": "Laith Hermiz",
+  "relation": "business_partner",
+  "source_url": "https://benzinga.com/z/6023880"
+ }
+]
