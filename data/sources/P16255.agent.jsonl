@@ -1,0 +1,36 @@
+{"verify": "https://www.youtube.com/watch?v=r25lmmV9LrI", "role": "mention", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=A5hhF7HWlVA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=EwxoTHBmxPQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=nPZYuVb-zGA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=g1v3N53PX8Q", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=boElXpiLRmA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=0O1t3zGAUO4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Bz5p-QxSdXs", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=lG3urt0PCxQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=s0t_r3LUsBg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=TesdZqBLzcE", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=1PyAkw0B9pY", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=Yaf4FWordEk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=o8IEhwzNAYk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=yYXx92DOdVA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=wr-pz2MoQiw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=8DF1VFoLonI", "identity_confidence": "wrong_person"}
+{"person_id": "P16255", "type": "article_interview", "url": "https://www.wellsfargo.com/about/corporate/governance/powell/", "title": "Scott E. Powell", "outlet": "Wells Fargo", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "Wells Fargo governance bio: senior executive vice president and chief operating officer", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16255", "type": "article_interview", "url": "https://www.americanbanker.com/news/shake-up-continues-at-wells-fargo-with-poaching-of-santanders-ceo", "title": "Shake-up continues at Wells Fargo with poaching of Santander's CEO", "outlet": "American Banker", "date": "2019-12", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "high", "identity_reason": "Wells Fargo COO hire from Santander Holdings USA CEO, interview quoted", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16255", "type": "article_interview", "url": "https://fortune.com/2024/02/16/biden-administration-eases-wells-fargo-oversight-saying-bank-sufficiently-fixed-toxic-culture-years-scandals/", "title": "biden administration eases wells fargo oversight saying bank sufficiently fixed toxic culture years scandals", "outlet": "Fortune", "date": "2024-02-16", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "high", "identity_reason": "Wells Fargo COO Scott Powell interviewed on bank culture and consent orders", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16255", "type": "profile", "url": "https://www.americanbanker.com/news/can-scott-powell-bring-stability-to-santanders-embattled-us-auto-unit", "title": "Can Scott Powell bring stability to Santander's embattled U.S. auto unit?", "outlet": "American Banker", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "medium", "identity_reason": "Profile of Santander Holdings USA CEO Scott Powell, former CEO now Wells Fargo COO per card history", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16255", "type": "philanthropy", "url": "https://www.end.org/team/scott-powell/", "title": "scott powell", "outlet": "The END Fund", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "medium", "identity_reason": "END Fund team page; board membership also listed for Scott E Powell, Wells Fargo COO on LittleSis", "topics_hint": "", "found_by": "agent"}
+{"verify": "https://www.youtube.com/watch?v=pPyQnVPUtPw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=6LpOUHrN94M", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=K_1xzQp8yQQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=H_leeRXTt2A", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=HhRP0yyz_4E", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=lNlUJVBX_V8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ZPGpxemL3fc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=g8ndx6eqIyM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=aLHFgeJdkgw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=5QkqW6wiFPI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Z_PL38jjVL0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=DFtIGITDwPo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=bCLAJXrS6_c", "identity_confidence": "low"}
+{"done": true, "categories_empty": ["culture", "own_writing", "podcast_or_video_beyond_CNBC_clip", "earnings_call", "ownership", "social_accounts", "second_degree", "non_english"], "notes": "Searched 20 web queries (identity, COO interviews, podcast, keynote, Santander era, CRO move, Minnesota alumni, hobbies, favorite books, LinkedIn/X, Spanish) and 10 YouTube queries. Card is Wells Fargo COO; name Scott Powell is common, so about 26 screen items are other people and were marked wrong_person or low. Wells Fargo governance bio and Fortune 2024 interview found. A Sept 2026 Business Wire notice says he moves to Chief Risk Officer in mid-January 2027 (card still accurate today). No hobbies, books or social accounts found. Non-English search returned only Spanish commentary (Vozpopuli) with a slug-only title, not used. Wikipedia: no page on card and none found; not guessed. ProPublica not run as no personal foundation identified."}
