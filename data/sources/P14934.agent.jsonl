@@ -1,0 +1,21 @@
+{"person_id": "P14934", "type": "profile", "url": "https://en.wikipedia.org/wiki/Shanthi_Feeds", "title": "Shanthi Feeds", "outlet": "Wikipedia", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "company page lists Key people R Lakshmanan (Chairman and MD), founder, Coimbatore", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P14934", "type": "profile", "url": "https://shanthifeeds.com/about.html", "title": "Shanthi Feeds Private Limited", "outlet": "Shanthi Feeds (company website)", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "company about page describes Mr. R. Lakshmanan as founder and managing director, Coimbatore", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P14934", "type": "filing", "url": "https://www.careratings.com/upload/CompanyFiles/PR/202603120330_Shanthi_Feeds_Private_Limited.pdf", "title": "Shanthi Feeds Private Limited", "outlet": "CARE Ratings", "date": "2026-03-04", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "CARE rating press release names R. Lakshmanan (Managing Director) of Shanthi Feeds", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P14934", "verify": "https://podcasts.apple.com/us/podcast/download-or-read-pdf-knowledge-economy-in-the/id1821811984?i=1000713734900&uo=4", "identity_confidence": "wrong_person"}
+{"person_id": "P14934", "verify": "https://www.youtube.com/watch?v=MpBeCCQ5zUc", "identity_confidence": "wrong_person"}
+{"person_id": "P14934", "verify": "https://www.youtube.com/watch?v=dG2zXTv6tOo", "identity_confidence": "wrong_person"}
+{"person_id": "P14934", "verify": "https://www.youtube.com/watch?v=EBlsuoT9ORw", "identity_confidence": "wrong_person"}
+{"person_id": "P14934", "verify": "https://www.youtube.com/watch?v=x2WiOFCfC_A", "identity_confidence": "wrong_person"}
+{"person_id": "P14934", "verify": "https://www.youtube.com/watch?v=4nVpr77Zg4s", "exclude": "private_family"}
+{"person_id": "P14934", "verify": "https://www.youtube.com/watch?v=FbBc7c5kmnE", "exclude": "private_family"}
+{"person_id": "P14934", "verify": "https://www.youtube.com/watch?v=O9yujlvS8E4", "identity_confidence": "wrong_person"}
+{"person_id": "P14934", "verify": "https://www.youtube.com/watch?v=yN4HZBrJdsE", "identity_confidence": "wrong_person"}
+{"person_id": "P14934", "verify": "https://www.youtube.com/watch?v=k7LmPY2i9mU", "identity_confidence": "low"}
+{"person_id": "P14934", "verify": "https://www.youtube.com/watch?v=ZPwvIMceqWg", "identity_confidence": "low"}
+{"person_id": "P14934", "verify": "https://www.youtube.com/watch?v=PlxI9ADSoYY", "identity_confidence": "wrong_person"}
+{"person_id": "P14934", "verify": "https://www.youtube.com/watch?v=YRsYzKVtH98", "identity_confidence": "wrong_person"}
+{"person_id": "P14934", "verify": "https://www.youtube.com/watch?v=F3YxcSGmQwA", "identity_confidence": "wrong_person"}
+{"person_id": "P14934", "verify": "https://www.youtube.com/watch?v=5wEq_X0R9U4", "identity_confidence": "wrong_person"}
+{"person_id": "P14934", "verify": "https://www.youtube.com/watch?v=3N4_VZDF7mM", "identity_confidence": "wrong_person"}
+{"person_id": "P14934", "verify": "https://www.youtube.com/watch?v=kRkbz0IWTi0", "identity_confidence": "low"}
+{"person_id": "P14934", "done": true, "categories_empty": ["podcast guest", "video interviews", "written interviews", "own writing", "social accounts", "earnings calls", "philanthropy", "second-degree", "non-English (Tamil)", "culture titles"], "notes": "Company founder and chairman/MD of Shanthi Feeds (Coimbatore). Most screen items are other people named R Lakshmanan (IAS officers, MPs, MLAs, consultants) and were marked wrong_person; one wedding item excluded as private_family. Searched YouTube (many queries), web (company, Tamil, LinkedIn, awards, PFRC, Rotary, earnings, philanthropy, hobbies) and found no interview, podcast, book or hobby source. Trade-press and PFRC news items naming a Lakshmanan were not added (identity only medium). No elected office seen for this person. ProPublica not applicable (India)."}
