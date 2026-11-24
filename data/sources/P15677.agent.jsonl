@@ -1,0 +1,34 @@
+{"person_id": "P15677", "verify": "https://www.youtube.com/watch?v=IDgDWbQtlKI", "identity_confidence": "wrong_person"}
+{"person_id": "P15677", "verify": "https://www.youtube.com/watch?v=bLdNhZ6kAzo", "identity_confidence": "wrong_person"}
+{"person_id": "P15677", "verify": "https://www.youtube.com/watch?v=gzcSLyUEa48", "identity_confidence": "wrong_person"}
+{"person_id": "P15677", "verify": "https://www.youtube.com/watch?v=Tbf-o2DtIJI", "identity_confidence": "wrong_person"}
+{"person_id": "P15677", "verify": "https://www.youtube.com/watch?v=sFsgKIiPHlU", "identity_confidence": "wrong_person"}
+{"person_id": "P15677", "verify": "https://www.youtube.com/watch?v=tsXP5dhLQRU", "identity_confidence": "wrong_person"}
+{"person_id": "P15677", "verify": "https://www.youtube.com/watch?v=GhS3G1h_sZw", "identity_confidence": "wrong_person"}
+{"person_id": "P15677", "verify": "https://www.youtube.com/watch?v=h2SucZp8ETM", "identity_confidence": "wrong_person"}
+{"person_id": "P15677", "verify": "https://www.youtube.com/watch?v=Owhuc3fxw-g", "identity_confidence": "wrong_person"}
+{"person_id": "P15677", "verify": "https://www.youtube.com/watch?v=TYHVQssoDEs", "identity_confidence": "wrong_person"}
+{"person_id": "P15677", "verify": "https://www.youtube.com/watch?v=wwDNemiLE9k", "identity_confidence": "wrong_person"}
+{"person_id": "P15677", "verify": "https://www.youtube.com/watch?v=5_UDKANepVs", "identity_confidence": "wrong_person"}
+{"person_id": "P15677", "verify": "https://www.youtube.com/watch?v=6yel2aCavlg", "identity_confidence": "wrong_person"}
+{"person_id": "P15677", "verify": "https://www.youtube.com/watch?v=c8lI2seS3qU", "identity_confidence": "wrong_person"}
+{"person_id": "P15677", "verify": "https://www.youtube.com/watch?v=5SmQV1n99co", "identity_confidence": "wrong_person"}
+{"person_id": "P15677", "verify": "https://www.youtube.com/watch?v=AGJz9XWBdIQ", "identity_confidence": "wrong_person"}
+{"person_id": "P15677", "verify": "https://www.youtube.com/watch?v=EmaZYB9_2xU", "identity_confidence": "wrong_person"}
+{"person_id": "P15677", "verify": "https://www.youtube.com/watch?v=hk10WfUlciM", "identity_confidence": "wrong_person"}
+{"person_id": "P15677", "verify": "https://www.youtube.com/watch?v=6wjzzgYGdMc", "identity_confidence": "wrong_person"}
+{"person_id": "P15677", "verify": "https://www.youtube.com/watch?v=VWkV3eFMVl8", "identity_confidence": "wrong_person"}
+{"person_id": "P15677", "verify": "https://www.youtube.com/watch?v=fqHkSprxZ94", "identity_confidence": "wrong_person"}
+{"person_id": "P15677", "verify": "https://www.youtube.com/watch?v=8Tc4vhJaUY0", "identity_confidence": "wrong_person"}
+{"person_id": "P15677", "verify": "https://www.youtube.com/watch?v=msCZa5TPUPA", "identity_confidence": "wrong_person"}
+{"person_id": "P15677", "verify": "https://www.youtube.com/watch?v=08xFeU5Rby8", "identity_confidence": "wrong_person"}
+{"person_id": "P15677", "verify": "https://www.youtube.com/watch?v=1czs6I5kpCE", "identity_confidence": "wrong_person"}
+{"person_id": "P15677", "verify": "https://www.youtube.com/watch?v=IDcD743x3D4", "identity_confidence": "wrong_person"}
+{"person_id": "P15677", "verify": "https://www.youtube.com/watch?v=mXJPpo01jOc", "identity_confidence": "wrong_person"}
+{"person_id": "P15677", "verify": "https://www.youtube.com/watch?v=WfPWecwIEBA", "identity_confidence": "wrong_person"}
+{"person_id": "P15677", "verify": "https://www.youtube.com/watch?v=IV8sEhnkmFg", "identity_confidence": "wrong_person"}
+{"person_id": "P15677", "identity_fix": "card_wrong", "field": "source_of_wealth", "reason": "Amkor board seat ended 2025-10-28; John D. Liu became Amkor EVP Corporate Development and Strategy on 2025-11-03 (Amkor leadership page and board release)"}
+{"person_id": "P15677", "type": "profile", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "date": "", "found_by": "agent", "topics_hint": "", "url": "https://www.whirlpoolcorp.com/project/john-d-liu.html", "title": "John D. Liu | Whirlpool Corp", "outlet": "Whirlpool Corp", "identity_confidence": "high", "identity_reason": "Whirlpool director; card source_of_wealth WHIRLPOOL CORP Director; bio lists Amkor EVP, Essex Equity CEO, Greenhill CFO"}
+{"person_id": "P15677", "type": "profile", "language": "zh", "length_sec": 0, "role": "about", "speaker": "", "date": "", "found_by": "agent", "topics_hint": "", "url": "https://amkor.com/cn/leadership/john-liu", "title": "John Liu - Amkor Technology", "outlet": "Amkor Technology", "identity_confidence": "high", "identity_reason": "Amkor board member and EVP Corporate Development; card source_of_wealth AMKOR Director"}
+{"person_id": "P15677", "type": "profile", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "date": "2024-12-16", "found_by": "agent", "topics_hint": "", "url": "https://www.businesswire.com/news/home/20241216259573/en/Amkor-Technology-Names-John-Liu-to-Board-of-Directors", "title": "Amkor Technology Names John Liu to Board of Directors", "outlet": "Business Wire", "identity_confidence": "high", "identity_reason": "Amkor board appointment of John Liu; card AMKOR Director"}
+{"person_id": "P15677", "done": true, "categories_empty": ["podcast", "video", "own_writing", "social", "earnings_call", "philanthropy", "ownership", "second_degree", "culture"], "notes": "Screen items (29) all describe a different John D. Liu (ecologist and filmmaker, plus NYC comptroller John Liu), so all verified wrong_person. Corporate John D. Liu: Whirlpool and Amkor bios found (profile). Searched podcasts (Greenhill, Essex), YouTube (10+ queries, only ecologist hits), interviews, Amkor earnings transcripts (no him), ProPublica (0 results), foundations, LinkedIn and X (none verified), favorite books and hobbies (none). Richmond Hill and Reservoir Media Form 4 snippets link him to ownership but the filings were not fetchable, so none listed. Associates: none sourced with a clear relation."}
