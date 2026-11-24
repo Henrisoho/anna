@@ -1,0 +1,36 @@
+{"identity_fix": "card_wrong", "field": "name / source_of_wealth / current_role", "reason": "Card says Martin Thompson, KMI President. Public KMI management page and search results name Thomas A. Martin as KMI President; no public source found tying the name Martin Thompson to Kinder Morgan. Card may need re-keying."}
+{"verify": "https://www.youtube.com/watch?v=pttTfuJ5OEc", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=1Tx7LNERap0", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=dZrrjvgag7c", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=FwQGy2IqMuo", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=MC1EKLQ2Wmg", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=z7twjdnSYy4", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=03GsLxVdVzU", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=-sti-eWvt2Q", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=_KvFapRkR9I", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=S4LzzuMTqjs", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=tM4YskS94b0", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=sIBrFuzR3cs", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Pz-4co8IaI8", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=f2lWACzAS94", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=VbTJHQe3nNg", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=OqsAGFExFgQ", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=d50SxnI1D6Y", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=oxjT7veKi9c", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=qDhTjE0XmkE", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=cJDcPeQG7Bw", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=yqS-SJZiKIM", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=mnzzMmNzW4o", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=0fUWuMqYn18", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=2fAhdkdVVr4", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=eKVpea51tvo", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=fDGWWpHlzvw", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=4dfk3ucthN8", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=q_DCipkMsy0", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=pL2XOgmtF5o", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=A5ovSBt0-C0", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=fXY6Z4-31iA", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=YnoTGzKBsc4", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=1KRYH75wgy4", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ZLBH4l7dCFA", "role": "mention", "identity_confidence": "wrong_person"}
+{"done": true, "categories_empty": ["podcast_episode", "video", "article_interview", "op_ed", "social_account", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english", "culture"], "notes": "Identity unresolved. All screen items are other Martin Thompsons (performance software engineer, ITAM Forum founder, Java Champion, Susquehanna, TransFICC), none tied to Kinder Morgan; marked wrong_person. KMI president is Thomas A. (Tom) Martin, who is NOT attached here because the name differs from the card. Searched: KMI interviews, podcasts, conferences, LinkedIn, earnings calls, favorite book, hobby, foundation, Wikipedia, X/Instagram, Q&A, Spanish. Only Tom Martin material surfaced (2018 P&GJ Q&A, KMI Foundation director listing, earnings call participant lists) and was not attached. Parent should decide whether card should be re-keyed to Thomas A. Martin."}

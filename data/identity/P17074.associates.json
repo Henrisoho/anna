@@ -1,0 +1,17 @@
+[
+ {
+  "name": "E. Oscar Robertson",
+  "relation": "family_public_figure",
+  "source_url": "https://news.belmont.edu/belmont-alumnus-named-president-of-commercial-bank/"
+ },
+ {
+  "name": "Terry Lee",
+  "relation": "business_partner",
+  "source_url": "https://news.belmont.edu/belmont-alumnus-named-president-of-commercial-bank/"
+ },
+ {
+  "name": "Robertson Holding Company, L.P.",
+  "relation": "family_office",
+  "source_url": "https://govinfo.gov/content/pkg/FR-2023-12-26/pdf/2023-28383.pdf"
+ }
+]
