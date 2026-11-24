@@ -1,0 +1,14 @@
+{"person_id": "P15346", "type": "video", "url": "https://www.youtube.com/watch?v=LPsmr1u38lQ", "title": "Round Table: US-India Trade Deal पर क्या बोले Parag Dairy के MD Pritam Shah? | PM Modi | Sahil Joshi", "outlet": "Aaj Tak", "date": "", "language": "hi", "length_sec": 855, "role": "appearance", "identity_confidence": "high", "identity_reason": "title names Pritam Shah as MD of Parag Dairy (card: Parag Milk Foods)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15346", "type": "video", "url": "https://www.youtube.com/watch?v=AGYXCAazaew", "title": "Feedback given on Futures & Options Workshop by Mr .Pritam Shah", "outlet": "INVESYS", "date": "", "language": "en", "length_sec": 114, "role": "appearance", "identity_confidence": "low", "identity_reason": "name only, no company or role in title", "topics_hint": "futures and options, stock market workshop", "found_by": "agent"}
+{"verify": "https://www.youtube.com/watch?v=EQTMq-YQU5U", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=6x9UOAoaI-E", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=OCgfiwbn-PU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=CcQJBk0zs1w", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=dXXD6wDqvGQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=jZdefn9sCpE", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=8bZmAmk_cVQ", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=YZGs65dvsr0", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=sPmaowfLTGI", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=QEcWkPrrzHc", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=rBPVSVWbMRo", "identity_confidence": "low"}
+{"done": true, "categories_empty": ["podcast_guest", "written_interview_profile", "own_writing", "social_account", "earnings_call", "philanthropy", "ownership", "second_degree", "culture"], "notes": "Business-only presence. Searched interviews, profiles, podcasts, Hindi-language, X, LinkedIn, Instagram, earnings calls (he is not a speaker on the Q2 FY27, Q4 FY26 or Q1 FY26 calls), philanthropy, favourite book, golf/club/marathon, chess/cars/art, resort, Devendra and Akshali second-degree searches, and 20+ YouTube queries. Only one new appearance found (Aaj Tak round table, Hindi). Many screen own_channel items and song-credit items are a singer named Pritam Shah, not this person. Fetch failures for businessworld.in, india.entrepreneur.com, in.marketscreener.com, theorg.com. No Wikipedia page for him found in search. Devendra Shah and Akshali Shah are same-surname associates, relation not confirmed on a fetched page, so no associates listed."}
