@@ -1,0 +1,14 @@
+{"person_id": "P15449", "type": "article_interview", "url": "https://businessindia.co/climatechange/cris-pumps-save-nearly-14-billion-units-of-electricity", "title": "CRI’s pumps save nearly 14 billion units of electricity", "outlet": "Business India", "date": "2020-09-12", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "high", "identity_reason": "Quoted as G. Soundararajan, vice-chairman of CRI Pumps (card: CRI Pumps)", "topics_hint": "climate action", "found_by": "agent"}
+{"person_id": "P15449", "type": "article_interview", "url": "https://businessindia.co/amp/story/csr/social-inclusion/cri-pumps-in-coimbatore-has-a-host-of-socially-responsible-programmes", "title": "CRI Pumps in Coimbatore has a host of socially responsible programmes", "outlet": "Business India", "date": "2020-10-21", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "high", "identity_reason": "Quoted as G. Soundararajan, vice-chairman of CRI (card: CRI Pumps)", "topics_hint": "community service", "found_by": "agent"}
+{"verify": "https://www.youtube.com/watch?v=3Xbi-aSpU2s", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=JrkNKWJbYvU", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=x2oHUcSbCfU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=5HxDHhTS84I", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=IKJjP0Qs9E8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=kfgVFy4xKNo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=D5jHVWBuOys", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=UM8r-1MnuFw", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=vITQpzlXbhI", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=QqM-vgTuUzw", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=xtyv4Tz8CuI", "identity_confidence": "low"}
+{"done": true, "categories_empty": ["podcast_guest", "video_interview_talk", "own_writing", "social_account", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english", "culture"], "notes": "No Wikipedia URL on card; ProPublica not applicable (India). 18 web searches (interview, profile, podcast, LinkedIn, X/Instagram, hobby, sports, books, movies, Tamil, video, covaipost, cars/horses, speeches) and 11 YouTube queries. Found two 2020 Business India pieces quoting him. Company press releases and aggregator director pages not listed. Identity: company person, chairman or vice-chairman of CRI. Screen church-convention items refer to a different G. Soundararajan (pastor) and marked wrong_person; religious items not added. Trust and memorial items not used. No culture references found."}

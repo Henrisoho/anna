@@ -1,0 +1,18 @@
+{"person_id": "P15489", "type": "profile", "url": "https://www.biospectrumindia.com/article/pdf/2815", "title": "Cotton King", "outlet": "BioSpectrum", "date": "2006-12-14", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "Rasi Seeds company profile names S Senthilnathan as director, finance (card: Director Rasi Seeds, previously Director-Finance)", "topics_hint": "", "found_by": "agent"}
+{"verify": "https://www.youtube.com/watch?v=25JvV2iU1mU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=I3S3L7HqcZA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Ud8rptJsGrA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=eu6J_tZcW4w", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=KO7XFz4c37E", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=x_6taUFXV9w", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=_bLG0E7pavk", "exclude": "private_family"}
+{"verify": "https://www.youtube.com/watch?v=Nl8N2G0fFIM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=VOACCcoZtj0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=5fpPE7BOGmM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ixGU4qC9WaM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=YfR2oW-Nwwk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=1vVVrgkiICM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=bnh1Gsk1Q1I", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=uYOuvrpemhs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=lP50_k7GuIY", "identity_confidence": "wrong_person"}
+{"done": true, "categories_empty": ["podcast_guest", "video_interview_talk", "own_writing", "social_account", "earnings_call", "philanthropy", "ownership", "non_english", "culture"], "notes": "Card has no wikipedia_url, so no Wikipedia fetch. ProPublica not applicable (India). 18 web searches (company, interview, profile, LinkedIn, podcast, Instagram/X, hobby, book, music, Tamil-script, philanthropy, news, association, Q&A) and 10+ YouTube queries; company-level results only. Screen mentions are other Senthilnathans (academics, poet, radiologist) and were marked wrong_person; a wedding video was excluded as private_family. Only one person-specific source (2006 BioSpectrum profile). Earnings call not applicable (private company). Second-degree: founder profile covers the link."}
