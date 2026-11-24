@@ -1,0 +1,32 @@
+[
+ {
+  "name": "Steve Purcella",
+  "relation": "business_partner",
+  "source_url": "https://teamropingjournal.com/ropers-stories/good-ropings-great-horses-and-the-things-that-matter-most-to-johnny-trotter/"
+ },
+ {
+  "name": "Jana Trotter",
+  "relation": "spouse_or_partner",
+  "source_url": "https://teamropingjournal.com/ropers-stories/from-racing-to-roping-johnny-trotter/"
+ },
+ {
+  "name": "Anne Marion",
+  "relation": "business_partner",
+  "source_url": "https://www.tchof.com/post/johnny-trotter"
+ },
+ {
+  "name": "John Marion",
+  "relation": "business_partner",
+  "source_url": "https://www.tchof.com/post/johnny-trotter"
+ },
+ {
+  "name": "Karen Blodgett",
+  "relation": "business_partner",
+  "source_url": "https://www.tchof.com/post/johnny-trotter"
+ },
+ {
+  "name": "Glenn Blodgett",
+  "relation": "business_partner",
+  "source_url": "https://www.tchof.com/post/johnny-trotter"
+ }
+]
