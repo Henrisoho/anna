@@ -1,0 +1,21 @@
+{"person_id": "P15383", "found_by": "agent", "length_sec": 0, "language": "en", "speaker": "", "type": "profile", "url": "https://hap.in/board-of-directors.php", "title": "HAP - Welcome to Hatsun Agro Product Ltd - India's leading private dairy", "outlet": "Hatsun Agro Product Ltd", "date": "", "role": "about", "identity_confidence": "high", "identity_reason": "company board page lists C. Sathyan as Vice-Chairman; matches card current_role and org_terms hatsun", "topics_hint": ""}
+{"person_id": "P15383", "found_by": "agent", "length_sec": 0, "language": "en", "speaker": "", "type": "filing", "url": "https://www.hap.in/pdf/Re-Appointment of Mr. C Sathyan, as Executive Vice Chairman of the Company.pdf", "title": "Re Appointment of Mr. C Sathyan, as Executive Vice Chairman of the Company", "outlet": "Hatsun Agro Product Ltd", "date": "", "role": "about", "identity_confidence": "high", "identity_reason": "company filing on the executive vice chairman appointment; matches card org_terms hatsun", "topics_hint": ""}
+{"person_id": "P15383", "found_by": "agent", "length_sec": 0, "language": "en", "speaker": "", "type": "filing", "url": "https://www.hap.in/pdf/annualreport/ANNUAL_REPORT_2025.pdf", "title": "ANNUAL REPORT 2025", "outlet": "Hatsun Agro Product Ltd", "date": "2025", "role": "about", "identity_confidence": "high", "identity_reason": "company annual report; matches card org_terms hatsun", "topics_hint": ""}
+{"verify": "https://podcasts.apple.com/us/podcast/tamil-nadu-chief-minister-breakfast-scheme-tnbreakfastscheme/id1635718876?i=1000625655838&uo=4", "identity_confidence": "wrong_person"}
+{"verify": "https://podcasts.apple.com/us/podcast/c-ayyappan-ghost-story/id1521329786?i=1000508345360&uo=4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Eghw2dOeOC0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=hR6iqT-tuFg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=v0OAVjlPCR0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=AGpVBZ-16dY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=t5Y96tXvvzQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=5mAs3Un-dFc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=aNL-GrrljpE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=olN64nEBrgY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=NgZbPVSRQHQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=LdVklBWVAoA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=XwHQ0vTtfng", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=8ko46kwPG4U", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=WWe4vxlV0FA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=1-3O_XUJxsk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=p5kDKzgVvV0", "identity_confidence": "wrong_person"}
+{"done": true, "categories_empty": ["podcast_episode", "video", "talk", "article_interview", "op_ed", "newsletter", "social_account", "earnings_call", "philanthropy", "ownership", "second_degree", "culture"], "notes": "Only company leadership pages and filings name this executive. Searched podcasts, 10 YouTube queries, interviews and profiles, LinkedIn, earnings call transcripts, speeches and keynotes, columns, golf, cricket, chess, music, cars and books hobby angles, and interviews of the company chairman. No interview or personal hobby found. Screen items (17) are other people with the same surname (marked wrong_person). No Wikipedia page on card. ProPublica not applicable (not US)."}
