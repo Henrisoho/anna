@@ -17,3 +17,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P14709 | Lord Popat | former UK minister, PM's trade envoy |
 | P14654 | Shobhana Bhartia | nominated Rajya Sabha member 2006-2012 |
 | P15138 | Sridhar Vembu | government advisory board appointment |
+| P14704 | Bob Dhillon | honorary consul general of Belize in Canada; appointed Alberta boards (minor) |
