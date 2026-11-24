@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Aileen Kennedy Roberts",
+  "relation": "spouse_or_partner",
+  "source_url": "https://barnesfoundation.org/press/press-releases/aileen-roberts-elected-chair-of-the-board"
+ },
+ {
+  "name": "Ralph J. Roberts",
+  "relation": "family_public_figure",
+  "source_url": "https://corporate.comcast.com/news-information/news-feed/comcast-founder-ralph-roberts-95-dies"
+ },
+ {
+  "name": "Tucker Roberts",
+  "relation": "family_public_figure",
+  "source_url": "https://www.inquirer.com/philly/business/comcast/comcast-roberts-son-tucker-roberts-cable-president-television-video-games-esports-fusion-activision-blizzard-overwatch-league-20180109.html"
+ },
+ {
+  "name": "Michael Cavanagh",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=Ysa4tPd2GEk"
+ }
+]

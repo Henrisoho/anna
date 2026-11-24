@@ -134,3 +134,5 @@
 {"verify": "https://www.youtube.com/watch?v=V0yiEiIK9r0", "role": "appearance"}
 {"verify": "https://www.youtube.com/watch?v=KQlLK8eMZkQ", "role": "appearance"}
 {"verify": "https://www.youtube.com/watch?v=uR6Wza9bS_o", "role": "appearance"}
+{"identity_fix": "wikipedia_right", "url": "https://en.wikipedia.org/wiki/Steve_Case", "reason": "card check was no_summary; raw page is the AOL co-founder (Williams 1980, Revolution LLC, Case Foundation)"}
+{"done": true, "categories_empty": ["earnings_call", "social", "non_english"], "notes": "Revolution is private, so no earnings calls; social: only the Wikidata X and LinkedIn already on file, no new verified accounts; non-English: Chinese-language searches returned only English pages. Mistaken same-name item Uyw7lgUg6eY marked low. Ran about 15 web searches plus 4 hobby angles and 10 YouTube helper queries; Wikipedia raw and ProPublica checked. Hobby signals are thin (Hawaii, ocean expeditions, Punahou), no golf or sailing confirmed."}

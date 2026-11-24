@@ -1,0 +1,9 @@
+[
+ {"name": "John Hancock (John Langley Hayward)", "relation": "family_public_figure", "source_url": "https://en.wikipedia.org/wiki/Gina_Rinehart"},
+ {"name": "Lang Hancock", "relation": "family_public_figure", "source_url": "https://en.Wikipedia.com/wiki/Lang_Hancock"},
+ {"name": "Rose Porteous", "relation": "family_public_figure", "source_url": "https://en.wikipedia.org/wiki/Gina_Rinehart"},
+ {"name": "Frank Rinehart", "relation": "spouse_or_partner", "source_url": "https://en.wikipedia.org/wiki/Gina_Rinehart"},
+ {"name": "Peter Wright", "relation": "business_partner", "source_url": "https://en.wikipedia.org/wiki/Gina_Rinehart"},
+ {"name": "Adele Ferguson", "relation": "biographer", "source_url": "https://www.booktopia.com.au/gina-rinehart-adele-ferguson/prod9781742610979.html"},
+ {"name": "Debi Marshall", "relation": "biographer", "source_url": "https://www.penguin.com.au/books/the-house-of-hancock-the-rise-and-rise-of-gina-rinehart-9781742756745"}
+]

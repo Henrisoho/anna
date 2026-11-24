@@ -102,3 +102,5 @@
 {"verify": "https://www.youtube.com/watch?v=zkFivv8UJRE", "role": "appearance"}
 {"verify": "https://www.youtube.com/watch?v=5QmAvMj7Pg8", "identity_confidence": "low", "identity_reason_note": "title only; could be another Brian Roberts"}
 {"verify": "https://www.youtube.com/watch?v=F_viKL93t0M", "identity_confidence": "medium", "identity_reason_note": "podcast with Brian Roberts; confirm identity"}
+{"identity_fix": "card_wrong", "field": "current_role", "reason": "Comcast lists Brian Roberts as Chairman and Co-CEO on 2026 call listings; card says CEO only"}
+{"done": true, "categories_empty": ["social", "non_english"], "notes": "Social: only the Wikidata X and Instagram already on file. Non-English: Hebrew and Chinese searches gave only summaries of English pages, no in-language source. About 16 web searches, 4 hobby angles and 10 YouTube queries. Squash (Maccabiah) and golf (Augusta National, via reporting) are the personal-interest signals. Many existing screen items are other people named Brian Roberts (MLB, music, basketball) and are marked wrong_person."}
