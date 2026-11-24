@@ -1,0 +1,19 @@
+{"verify": "https://www.youtube.com/watch?v=Ib41QX9fy-U", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=fUVZyDLlFnE", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=YiR5TEYn0AA", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=eH9XKIS_5O0", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=xHPKgdY73Yo", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=CrDJceAKCAc", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=KkSNDv7NFKg", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=UaS0KgIeA60", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=AHsrj6dtiyY", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=elXjyhkJWp4", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Wgajg1v2S4Q", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=trzTKM9hIb0", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ce0HqwZIKew", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=A4o_y0ivurU", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=vSriuxfoumk", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=kFR93mbrgG8", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=XDACm2z6ZQw", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=AoF19Z_ylaU", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P17747", "type": "profile", "url": "https://investors.quantaservices.com/company-information/management-team", "title": "Donald Wayne - Executive Vice President and General Counsel (Quanta management team)", "outlet": "Quanta Services investor relations", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Quanta IR page: Donald Wayne, EVP and General Counsel of Quanta Services (card role match); prior Archrock SVP and GC 2006-2017", "topics_hint": "legal, energy infrastructure", "found_by": "agent"}
