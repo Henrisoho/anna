@@ -14,10 +14,11 @@
  "current_role": "",
  "source_of_wealth": "Nutanix",
  "industry": "Software、Services",
- "wikidata_url": "http://www.wikidata.org/entity/Q122166840",
- "wikipedia_url": "https://en.wikipedia.org/wiki/Dheeraj_Pandey",
+ "wikidata_url": "",
+ "wikipedia_url": "",
  "associates": [],
  "alias_of": "",
- "wikipedia_check": "ok",
+ "wikipedia_check": "overridden",
+ "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Dheeraj_Pandey): Raw page is only '#REDIRECT Nutanix' (no person article); card wikipedia_check says ok but it points to a company redirect",
  "alias_ids": []
 }

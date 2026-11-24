@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Edward C. Johnson II",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Abigail_Johnson"
+ },
+ {
+  "name": "Edward Johnson III",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Abigail_Johnson"
+ },
+ {
+  "name": "Kathleen (Kathy) Murphy",
+  "relation": "business_partner",
+  "source_url": "https://www.fidelity.com/bin-public/060_www_fidelity_com/documents/Bloomberg-Markets-on-AJ-and-KM.pdf"
+ },
+ {
+  "name": "Justin Baer",
+  "relation": "biographer",
+  "source_url": "https://www.buzzsprout.com/2607021/episodes/19130220-from-funds-to-crypto"
+ }
+]

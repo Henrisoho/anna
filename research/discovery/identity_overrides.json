@@ -50,5 +50,16 @@
  "P04016": {
   "deceased": "2026-11-21",
   "note": "Paolo Bulgari died 21 November 2026 (Wikipedia, Euronews). Skip for outreach."
+ },
+ "P07698": {
+  "wikipedia_url": "",
+  "wikidata_url": "",
+  "age": "",
+  "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Eric_Wu): Target is Taiwanese politician Wu Tung-sheng (Legislative Yuan, NTU LLB, Harvard LLM), not the Opendoor co-founder; card's Harvard/NTU education and Taiwan details come from that page"
+ },
+ "P13344": {
+  "wikipedia_url": "",
+  "wikidata_url": "",
+  "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Dheeraj_Pandey): Raw page is only '#REDIRECT Nutanix' (no person article); card wikipedia_check says ok but it points to a company redirect"
  }
 }

@@ -26,6 +26,7 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 | P01541 | Theodore Leonsis | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Ted_Leonsis", "reason": "card URL confirmed: Georgetown BA, Monumental owner, born 1957"} |
 | P01608 | Gil Shwed | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Gil_Shwed", "reason": "raw page confirms Check Point co-founder and executive chairman"} |
 | P01608 | Gil Shwed | card_wrong | {"field": "current_role", "reason": "blank on card; Check Point Executive Chairman since Dec 2024 after Nadav Zafrir became CEO"} |
+| P01610 | Steve Wynn | card_wrong | {"field": "current_role", "reason": "Wynn resigned as chairman and CEO of Wynn Resorts in February 2018 and left the company; Wikipedia lists him as former CEO (2002-2018), so 'current_role: Cofounder, Wynn Resorts' is outdated"} |
 | P01682 | John Caudwell | card_wrong | {"person_id": "P01682", "field": "home_city", "reason": "card says Stoke-on-Trent; recent sources (SCMP 2023, Mayfair Times, Monaco Info) place him in Monaco and Mayfair; Stoke is his childhood home"} |
 | P01886 | Jiang Nanchun | wikipedia_right | {"person_id": "P01886", "url": "https://en.wikipedia.org/wiki/Jason_Jiang", "reason": "Raw page confirms Focus Media founder, born 1973, matches card age 53"} |
 | P01891 | Nadir Godrej | card_wrong | {"field": "current_role", "reason": "Card says Chairperson, Godrej Industries Group. Apr 2026 announcements (Business Today 2026-04-13) say Pirojsha Godrej succeeds him as chairperson effective 2026-08-14 and Nadir becomes Chairman Emeritus. Handover not verified as completed."} |
@@ -89,6 +90,9 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 | P07020 | Thomas Powell | card_wrong | {"field": "home_city", "reason": "Card says Giddings, Texas; every source places Thomas W. Powell in Houston (Powell Industries HQ). No source found linking him to Giddings."} |
 | P07348 | Tory Burch | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Tory_Burch"} |
 | P07371 | Anastasia Soare | card_wrong | {"field": "age", "reason": "Wikipedia gives birth date 28 Dec 1957; as of 2026-11-24 she is 68, card says 69"} |
+| P07698 | Eric Wu | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Eric_Wu_(businessman)"} |
+| P07698 | Eric Wu | card_wrong | {"field": "age", "reason": "Opendoor co-founder born c. 1983 per Wikipedia (Eric Wu (businessman)); Fortune listed him at 37 in 2020. Card age 73 is wrong"} |
+| P07698 | Eric Wu | card_wrong | {"field": "education", "reason": "Opendoor co-founder's education is University of Arizona (BA) per Wikipedia and Inman 2019; Harvard Law and National Taiwan University belong to the politician page"} |
 | P07714 | Philippe Journo | wikipedia_right | {"url": "https://fr.wikipedia.org/wiki/Philippe_Journo", "reason": "French article matches born 7 June 1961 in Tunis, ESSEC, Compagnie de Phalsbourg"} |
 | P07734 | David Grainger | deceased | {"date": "2025-01-09", "source_url": "https://news.wttw.com/2025/01/14/david-grainger-chicago-businessman-and-philanthropist-dies-97"} |
 | P07803 | Paul Marshall | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Paul_Marshall_(investor)", "person_id": "P07803"} |
@@ -110,6 +114,7 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 | P11943 | Sir Martin Sorrell | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Martin_Sorrell", "note": "checked, WPP founder and S4 Capital executive chairman, matches card"} |
 | P12144 | Richard Walters | card_wrong | {"field": "age", "reason": "Companies House officer record for Richard John Walters (G. Walters (Holdings)) gives a birth year of 1980, inconsistent with age 61 on the card"} |
 | P12144 | Richard Walters | card_wrong | {"field": "education", "reason": "LaGuardia / Music & Art education matches the rapper Slick Rick on Wikipedia, not evidence for the Walters Group director"} |
+| P13311 | Catherine Zeta-Jones | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Catherine_Zeta-Jones"} |
 | P13312 | Michael Douglas | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Michael_Douglas", "reason": "card wikipedia_url blank; raw page is the actor (Wall Street, UN Messenger of Peace, NTI); matches card", "person_id": "P13312", "found_by": "agent", "identity_reason": "name and actor role match card"} |
 | P13418 | Ed Sheeran | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Ed_Sheeran"} |
 | P13422 | Geoffrey Kent | card_wrong | {"person_id": "P13422", "field": "education", "reason": "Wikipedia says Kent attended Duke of York School in Nairobi; card says Lenana School. Not verified against a second source."} |
