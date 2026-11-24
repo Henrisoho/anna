@@ -1,0 +1,10 @@
+{"person_id": "P15450", "identity_fix": "deceased", "url": "https://www.icra.in/Rating/GetRationalReportFilePdf?id=136168", "reason": "ICRA rating report (July 2025) describes the company's promoter as Late G. Venkateswara Rao, so the card person is deceased"}
+{"person_id": "P15450", "verify": "https://www.youtube.com/watch?v=nUy2Ka8dUmM", "identity_confidence": "wrong_person"}
+{"person_id": "P15450", "verify": "https://www.youtube.com/watch?v=b_68Y2r4TrA", "identity_confidence": "wrong_person"}
+{"person_id": "P15450", "verify": "https://www.youtube.com/watch?v=YpCYxfhKZ9I", "identity_confidence": "wrong_person"}
+{"person_id": "P15450", "verify": "https://www.youtube.com/watch?v=27WwaHEUnCY", "identity_confidence": "wrong_person"}
+{"person_id": "P15450", "verify": "https://www.youtube.com/watch?v=AUxgi08wBoY", "identity_confidence": "wrong_person"}
+{"person_id": "P15450", "verify": "https://www.youtube.com/watch?v=yT_0WoSz8jg", "identity_confidence": "wrong_person"}
+{"person_id": "P15450", "verify": "https://www.youtube.com/watch?v=3eyn120zElk", "identity_confidence": "low"}
+{"person_id": "P15450", "verify": "https://www.youtube.com/watch?v=aFNswphwEnI", "identity_confidence": "low"}
+{"person_id": "P15450", "done": true, "categories_empty": ["podcast", "video", "article_interview", "profile", "own_writing", "social", "earnings_call", "philanthropy", "ownership", "second_degree", "culture"], "notes": "Subject is deceased per ICRA credit reports (identity_fix). Company (seafood exporter, Andhra Pradesh) is the card link; ICRA reports name the family as promoters, which is not used. Searched interviews, podcasts, fireside/keynote, hobbies (golf, cars, farm, books, films), philanthropy, social, Nellore/Chennai profiles: nothing found for the card person. Smart City chairman videos (G. Venkateswara Rao) are a different person by name only, marked wrong_person; several other name-only videos marked low. No ProPublica (India). No Wikipedia page on card. Associates: none eligible (no non-family associate stated on a fetched page)."}
