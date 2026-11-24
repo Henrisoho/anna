@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Holly Peterson",
+  "relation": "family_public_figure",
+  "source_url": "https://fightingirish.com/%E2%80%8B%E2%80%8Bpeterson-family-endow-swimming-diving-head-coach-position"
+ },
+ {
+  "name": "Spencer Rascoff",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Hotwire.com"
+ },
+ {
+  "name": "Eric Grosse",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Hotwire.com"
+ },
+ {
+  "name": "Gregg Brockway",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Hotwire.com"
+ }
+]

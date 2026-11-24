@@ -1,0 +1,38 @@
+{"verify": "https://www.youtube.com/watch?v=h3k7rtQ2DY8", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=euV8yesPQEk", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=54Ph2z7kvKk", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=mdKl2NRlC6U", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=swpX2iCzEyM", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=w3mCQ8K_ZTo", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=cVcktfKKLmA", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=etYHsxXjmbc", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=qh0UMqGLU9s", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=iKFoaN1l4gM", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=JmpFrfcWKmY", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=y3zBru0ktPQ", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=kEnCvMuF-n8", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=kZO7y-guqnk", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=dQmWVuZeJDI", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=hYlfOPwzYWs", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=9j3CfsFvw1o", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=CT9HjIgQA9A", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=fNkFb3z61E0", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=awqqIeh1meU", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=QDp1Prh67Sk", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=j6N3gybfe44", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=f6jf1NwnRmI", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=WG8WuGV3yHM", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=hxz2EL2TKE8", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=76jJpudCXtA", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=WVGY-xKCAG0", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=MGJ9cQtT72c", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=02T_FdbRrXo", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=rLw8FnSHCI4", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=QLngjQ8WM0w", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Lu-H4by-q4U", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=PF-PJoyOddw", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=JXWzi0EJe5A", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=R19rHo5gfiM", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P16692", "type": "profile", "url": "https://www.savethechildren.org/us/about-us/leadership-and-trustees/peter-benjamin", "title": "Peter Benjamin", "outlet": "Save the Children", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "bio: President of Marmaxx (TJ Maxx and Marshalls), 33 years at TJX, Marshalls 1990; matches card (TJX, Marmaxx, SEVP)", "topics_hint": "retail, board service, education (Brown psychology)", "found_by": "agent"}
+{"person_id": "P16692", "type": "philanthropy", "url": "https://www.savethechildren.org/us/about-us/media-and-news/2024-press-releases/save-the-children-welcomes-five-new-board-of-trustees-members", "title": "Save the Children Welcomes Five New Board of Trustees Members", "outlet": "Save the Children", "date": "2024", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "medium", "identity_reason": "search summary says Peter Benjamin is among five new trustees (Feb 2024); page not fetched", "topics_hint": "children's charity, board", "found_by": "agent"}
+{"done": true, "categories_empty": ["podcast_guest", "video_interview", "article_interview", "own_writing", "social_account", "earnings_call", "ownership", "second_degree", "culture"], "notes": "All 35 screen items are a different Peter Benjamin (Rev. Peter Benjamin ministry in Bangalore, musicians, UK, kids cartoons, etc.), marked wrong_person. Searched 25+ web queries and 20+ YouTube queries (TJX, Marmaxx, Marshalls, keynote, interview, podcast, WWD/Retail Dive, earnings call, LinkedIn, X/Instagram, Brown alumni, Boston press, favorites and hobbies). Only identity-confirmed sources are the Save the Children trustee bio and 2024 board release. Save the Children bio page returned 403 to curl, so it is listed from the search result. Hobby searches found nothing. No TJX earnings call with him found. ProPublica search returned 0. TJX Wikipedia (fetched via search-result title) has no mention of him. No person-level Wikipedia page. Non-English not searched (name collisions are Hindi ministry content). Associate Ernie Herrman (TJX CEO) named in the bio-linked search results."}
