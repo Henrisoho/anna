@@ -1,0 +1,25 @@
+{"verify": "https://www.youtube.com/watch?v=LtTCI-cftXk", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=EdEB4aNjgGg", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=D_Y3_FyrnfA", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=_MlX6NXpshE", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=AJyXt9rBks4", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=ccz3hQt-GoU", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=52Nkyt7wROE", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=r-fr94UGLMU", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=UmGBrZKPMu4", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=lGljnEJcNA4", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=3CCxjgDFaJc", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=kwwW29SagJc", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=asbMaBqT2AM", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=S99or4uMLCo", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=XY4EqJGteGI", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=ja5KFbK-x1E", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=-ehIk6v-AuU", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=11A5LHqGpV0", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=ZXTMmT6yy7s", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=c2hi4Eyy1zs", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=iRz_9ZlafuQ", "identity_confidence": "low"}
+{"person_id": "P17485", "type": "filing", "url": "https://www.stocktitan.net/sec-filings/KPLT/8-k-katapult-holdings-inc-reports-material-event-485c21d829f0.html", "title": "Katapult Holdings 8-K (material event, board governance reset)", "outlet": "StockTitan (SEC 8-K)", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "medium", "identity_reason": "8-K text in search snippet names Kyle Hanson as executive chair (card: Katapult Executive Chairman); not fetched, SEC and StockTitan blocked from session", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17485", "type": "profile", "url": "https://www.zonebourse.com/insider/KYLE-HANSON-A1BV62/", "title": "Kyle Hanson (insider profile)", "outlet": "Zonebourse", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "medium", "identity_reason": "Lists Executive Chairman of Katapult Holdings (card match); same insider ID as Kyle F. Hanson page; not fetched, host returned 403", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17485", "type": "profile", "url": "https://uk.marketscreener.com/insider/KYLE-F-HANSON-A1BV62/", "title": "Kyle F. Hanson (insider profile)", "outlet": "MarketScreener", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "medium", "identity_reason": "Insider profile for Kyle F. Hanson, executive roles at Katapult and Community Choice Financial (card match on Katapult)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17485", "done": true, "categories_empty": ["podcast_episode", "video", "talk", "article_interview", "own_writing", "social", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english", "culture"], "notes": "About 17 web searches and 11 YouTube queries. Identity: card says Katapult Executive Chairman; insider profiles and an 8-K snippet tie Kyle F. Hanson to Katapult Executive Chairman and Community Choice Financial president or executive chairman (name variant Kyle F. Hanson, not on card). All 21 free-screen items are marked low: no fetched source connects them to Katapult or Community Choice (Onewheel rider, Timber Age Systems mass timber founder in Durango, Valparaiso student, church and coaching clips, etc.). Katapult SEC pages and zonebourse returned 403 to curl. No Katapult or Community Choice podcast, keynote, or hobby content found. Wikipedia not reachable. Culture: nothing tied to him."}
