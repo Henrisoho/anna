@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Nicolas Cary",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Peter_Smith_(American_businessman)"
+ },
+ {
+  "name": "Ben Reeves",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Peter_Smith_(American_businessman)"
+ },
+ {
+  "name": "Jerry Jones",
+  "relation": "business_partner",
+  "source_url": "https://dallasnews.com/business/2022/04/13/dallas-cowboys-strike-deal-with-blockchaincom-in-nfls-first-crypto-partnership"
+ }
+]
