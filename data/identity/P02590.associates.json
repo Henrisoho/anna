@@ -1,0 +1,27 @@
+[
+ {
+  "name": "Beyonce Knowles",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Jay-Z"
+ },
+ {
+  "name": "Dame Dash",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Jay-Z"
+ },
+ {
+  "name": "Juan Perez",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Jay-Z"
+ },
+ {
+  "name": "Desiree Perez",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Jay-Z"
+ },
+ {
+  "name": "Rick Rubin",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=xEMniH7jzs4"
+ }
+]

@@ -4,5 +4,11 @@
   "age": "",
   "deceased": "2026-03-22",
   "note": "Enrichment had name-matched this row to Baron Simon of Highbury (BP). The listed person is David E. Simon of Simon Property Group, who died 22 March 2026 (Wikipedia, PR Newswire). Skip for outreach."
+ },
+ "P04449": {
+  "wikipedia_url": "",
+  "wikidata_url": "",
+  "age": "",
+  "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Tom_Wolf): Tom Wolf (b. 1948) is the former Pennsylvania governor; the Hugging Face co-founder has no matching page in Wikipedia search"
  }
 }

@@ -1,0 +1,20 @@
+# Identity fixes reported by discovery agents (to check)
+
+Wrong Wikipedia links are removed automatically. Everything below needs a human check before it is applied.
+
+| person_id | name | fix | detail |
+|---|---|---|---|
+| P00181 | Wang Chuanfu | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Wang_Chuanfu", "reason": "raw page checked, BYD founder and chairman, matches card", "person_id": "P00181", "found_by": "agent"} |
+| P00327 | Daniel Ek | card_wrong | {"field": "current_role", "reason": "card says CEO, Spotify; Ek stepped down as Spotify CEO (YouTube title 'Why Spotify CEO Daniel Ek Is Stepping Down After Nearly Two Decades'); Wikipedia infobox lists him as co-founder and chairman of Neko Health and chairman of Helsing (https://en.wikipedia.org/w |
+| P00442 | Roger Penske | card_wrong | {"field": "education", "reason": "Card says Lehigh University (Drop Out). Lehigh News (Class of 1959 member) and Encyclopedia.com (BA 1959) say he graduated; one Chief Executive profile says did not graduate. Needs a check."} |
+| P01886 | Jiang Nanchun | wikipedia_right | {"person_id": "P01886", "url": "https://en.wikipedia.org/wiki/Jason_Jiang", "reason": "Raw page confirms Focus Media founder, born 1973, matches card age 53"} |
+| P02565 | Glen Taylor | card_wrong | {"field": "education", "reason": "Wikipedia lists Harvard University MBA in addition to Minnesota State (BS)"} |
+| P02565 | Glen Taylor | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Glen_Taylor", "reason": "born 1941, Timberwolves and Taylor Corp match"} |
+| P03148 | David Simon | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/David_Simon_(CEO)"} |
+| P03148 | David Simon | card_wrong | {"field": "education", "reason": "Card lists Christ's Hospital (the BP peer's school). Wikipedia lists North Central High School, Indiana University BS 1983 and Columbia MBA 1985."} |
+| P03148 | David Simon | card_wrong | {"field": "current_role", "reason": "Died March 22, 2026 per Wikipedia and WSJ; Eli Simon succeeded him as CEO and president."} |
+| P03548 | Michael Ashcroft | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Michael_Ashcroft", "reason": "born 1946, Belize and pollster match card"} |
+| P04449 | Thomas Wolf | card_wrong | {"person_id": "P04449", "field": "age", "reason": "78 matches Pennsylvania governor Tom Wolf (b. 1948), not the Hugging Face co-founder"} |
+| P04449 | Thomas Wolf | card_wrong | {"person_id": "P04449", "field": "education", "reason": "Dartmouth, MIT, Hill School are the governor's; co-founder profiles report a physics background in France (Ecole polytechnique, Paris PhD) and patent law"} |
+| P04449 | Thomas Wolf | card_wrong | {"person_id": "P04449", "field": "wikidata_url", "reason": "Q7794795 and the linked social accounts (governortomwolf) belong to the governor, not the Hugging Face co-founder"} |
+| P04859 | Stewart Butterfield | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Stewart_Butterfield"} |
