@@ -1,0 +1,30 @@
+{"verify": "https://www.youtube.com/watch?v=C42YpDmCJJA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=dFKNpqcBeyQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=-xxvltxPFpU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=4kb5Ay1AfdI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=1EAVr5C1CYA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=wRbMW035YDk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ibzwcs2-2zY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=RuGoLCZ03eo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=E0AFCrd2MEU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=UgulJHsEeEU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=nZ_-4KDmUng", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=6MMgOpN8pqA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=JrppXyXnqkM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=vF7WJwJTaT8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ZiRAu4lOMR0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=G4WgTIlDKnw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=tond2fMOtOY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=u2hhgmWNKMs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=lpMSHZWsVJo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=GaljcYUoHrs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=0F6oym1D32I", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=aBVxOXQyeTs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=aZdUCzk-jBQ", "identity_confidence": "wrong_person"}
+{"person_id": "P16035", "type": "profile", "url": "https://fintool.com/app/research/companies/CLPR/people/sam-levinson", "title": "Sam Levinson", "outlet": "fintool", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "Co-Chairman and director of Clipper Realty (CLPR), matches source_of_wealth", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16035", "type": "profile", "url": "https://fintool.com/app/research/companies/FPH/people/sam-levinson", "title": "Sam Levinson", "outlet": "fintool", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "Director of Five Point Holdings (FPH), matches source_of_wealth", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16035", "type": "profile", "url": "https://www.dynastyfinancialpartners.com/team/sam-levinson/", "title": "Sam Levinson | Dynasty Financial Partners", "outlet": "Dynasty Financial Partners", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "medium", "identity_reason": "Team bio: Director of Dynasty Financial Partners 2004-2015, principal at Glick Family Investments; ties to Clipper Realty board", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16035", "type": "profile", "url": "https://www.massinvestordatabase.com/Glick+Family+Investments/investmentfirm.php", "title": "FI Glick Family Investments", "outlet": "Mass Investor Database", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "medium", "identity_reason": "Firm listing names Sam Levinson as Managing Partner of Glick Family Investments (card has Glick family office)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16035", "type": "profile", "url": "https://wikipedia.com/wiki/Clipper_Equity", "title": "Clipper Equity", "outlet": "Wikipedia", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "medium", "identity_reason": "Wikipedia on Clipper Equity, partnership led by David Bistricer and Sam Levinson (Clipper Realty affiliate)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P16035", "type": "filing", "url": "https://www.sec.gov/Archives/edgar/data/1649096/000143774920011180/levin20200518_sc13da.htm", "title": "SC 13D/A 1 levin20200518_sc13da.htm SCHEDULE 13D/A levin20200518_sc13da.htm", "outlet": "SEC EDGAR", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "medium", "identity_reason": "Schedule 13D/A reporting person Levinson Sam on Clipper Realty common stock", "topics_hint": "", "found_by": "agent"}
+{"done": true, "categories_empty": ["1 podcast guest", "2 video interview", "3 written interview", "4 own writing", "5 social", "6 earnings call", "7 philanthropy", "9 second-degree", "10 non-English", "11 culture"], "notes": "Card matches Clipper Realty co-chairman and Glick Family Investments (not the Euphoria director). All 23 screen items are about the Euphoria TV director, marked wrong_person via verify. Searched: Clipper/Glick/Five Point/Sonida interview, podcast, LinkedIn, Instagram/X, earnings calls (no Levinson in excerpts), philanthropy (no foundation found; ProPublica 'Glick Family Foundation' Plainview NY not tied), Bistricer second-degree, Hebrew/Yiddish, favorite book/hobby (none). YouTube helper ~20 queries, no matches. Wikipedia: card has no page; fetch of wikipedia.com and dynastyfinancialpartners.com via WebFetch failed, curl used for Dynasty. Sonida/Canary Wharf unverified and omitted."}
