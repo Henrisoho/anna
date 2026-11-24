@@ -42,3 +42,22 @@
 {"person_id": "P03596", "type": "philanthropy", "url": "https://projects.propublica.org/nonprofits/api/v2/search.json?q=128%20Collective%20Foundation", "title": "128 Collective Foundation (ProPublica 990 search result, EIN 83-2899018, Palo Alto CA)", "outlet": "ProPublica Nonprofit Explorer", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "medium", "identity_reason": "foundation name matches InfluenceWatch link to Preston-Werner; EIN listed in Palo Alto", "topics_hint": "", "found_by": "agent"}
 {"person_id": "P03596", "type": "ownership", "url": "https://pitchbook.com/profiles/investor/432924-94", "title": "Preston-Werner Ventures overview", "outlet": "PitchBook", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "firm co-founded by Tom and Theresa Preston-Werner per Crunchbase and other profiles", "topics_hint": "venture investing, climate, social justice", "found_by": "agent"}
 {"person_id": "P03596", "type": "second_degree", "url": "https://www.youtube.com/watch?v=0Ztv_GGaYIA", "title": "Fireside Chat with Scott Chacon, Co-Founder of GitHub & Chatterbug at Factory Berlin", "outlet": "Unicorn Bakery - Der Gruender Podcast", "date": "2019", "language": "en", "length_sec": 3063, "role": "second_degree", "speaker": "Scott Chacon", "identity_confidence": "medium", "identity_reason": "Chatterbug (co-founded with subject) and GitHub; subject is co-founder of Chatterbug", "topics_hint": "Chatterbug, language learning, startups", "found_by": "agent"}
+{"verify": "https://www.youtube.com/watch?v=mGTpU5XUAA8", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=oA7mCjY5ySA", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=Pa2d6wb2XNQ", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=BMve1OCKj6M", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=ZJEvpxEq3Ms", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=Hi2V1x1AkD8", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=cIQdlTf3eKM", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=T4VtBcmbbSs", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=-bAAlPXB2-c", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=7DoB0SCUtOk", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=Wn1zx_HB-LU", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=eDvZByD3wRw", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=52gouVi91vE", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=haX80gi8VgA", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=gGxDnZ9JV2w", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=i9p-WR0vWnk", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=VaOuvM0w_oo", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=iBQU3GmS3q0", "role": "appearance", "identity_confidence": "high"}
+{"done": true, "categories_empty": ["earnings_call", "non_english"], "notes": "Searched 15+ web queries (interviews, podcasts, hobbies incl. golf/wine/bike, philanthropy, PWV ownership, social, second-degree on spouse/cofounders, German-language), 30+ YouTube queries, Wikipedia raw links, ProPublica (128 Collective Foundation found). Hobby angle: mountain bike, beer, tater tots (Uses This). Social: X/LinkedIn already on file via Wikidata; dev.to added; no other verified accounts found. Earnings: none (not an exec of a public company). Non-English: no German or other-language interview found. Verify lines applied to 18 mention items that are speaking appearances. Wikipedia check ok (GitHub co-founder page confirmed)."}
