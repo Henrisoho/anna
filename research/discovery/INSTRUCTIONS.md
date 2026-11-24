@@ -67,6 +67,9 @@ The card's `wikipedia_url` may be wrong: earlier enrichment matched many by name
 person, ignore it and append {"identity_fix": "wikipedia_wrong", "wrong_url": "<url>", "reason": "<short>"}; if you
 find the right page, add {"identity_fix": "wikipedia_right", "url": "<url>"}. Also flag a wrong age or role this way
 ({"identity_fix": "card_wrong", "field": "...", "reason": "..."}).
+The person is defined by the card's `source_of_wealth` and `org_terms` (company and role). When `wikipedia_check` is not
+"ok", the card's age, education and Wikipedia page may come from a name-only match to someone else: if they do not fit
+the company person, research the company person and flag the age, education or page as wrong, never the reverse.
 Check every source against the identity card: same company, role, city, or education. A wrong person is worse than
 nothing. Common names need an org term or a clearly matching context. If you cannot tell, mark `"low"`.
 
