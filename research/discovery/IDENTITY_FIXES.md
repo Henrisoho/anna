@@ -14,6 +14,7 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 | P00821 | Peter Thomson | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Peter_Thomson_(racing_driver)"} |
 | P00821 | Peter Thomson | card_wrong | {"field": "current_role", "reason": "Thomvest bio and Wikipedia say co-chairman of Woodbridge; Thomson Reuters IR says chairman. Sources disagree, card shows chairman only"} |
 | P00821 | Peter Thomson | card_wrong | {"field": "wikipedia_url", "reason": "Screen YouTube items and earlier enrichment were mostly for other Peter Thomsons (golfer, UN envoy, coaches). Card needs the verified Wikipedia URL above"} |
+| P00916 | Rajan Bharti Mittal | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Rajan_Mittal"} |
 | P01541 | Theodore Leonsis | card_wrong | {"field": "age", "reason": "Wikipedia birth date 1957-01-08 gives age 69 on 2026-11-24, card says 70"} |
 | P01541 | Theodore Leonsis | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Ted_Leonsis", "reason": "card URL confirmed: Georgetown BA, Monumental owner, born 1957"} |
 | P01608 | Gil Shwed | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Gil_Shwed", "reason": "raw page confirms Check Point co-founder and executive chairman"} |
@@ -45,14 +46,21 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 | P04859 | Stewart Butterfield | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Stewart_Butterfield"} |
 | P05089 | Brian Roberts | card_wrong | {"field": "current_role", "reason": "Comcast lists Brian Roberts as Chairman and Co-CEO on 2026 call listings; card says CEO only"} |
 | P07371 | Anastasia Soare | card_wrong | {"field": "age", "reason": "Wikipedia gives birth date 28 Dec 1957; as of 2026-11-24 she is 68, card says 69"} |
+| P07820 | Rony Abovitz | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Rony_Abovitz", "reason": "card wikipedia_check was no_summary; article confirms Magic Leap and MAKO founder, born 1971, University of Miami"} |
 | P08030 | Anton Rabie | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Anton_Rabie", "reason": "checked raw page: Canadian co-founder and co-CEO of Spin Master; matches card"} |
 | P09637 | David Pearl | card_wrong | {"field": "age", "reason": "Wikipedia birth 10/1944; at 2026-11-24 he is 82, card says 81"} |
 | P09637 | David Pearl | card_wrong | {"field": "current_role", "reason": "Tottenham Hotspur vice president reported (All Football App, Wikipedia); card has no football role"} |
 | P10152 | Riccardo Zacconi | card_wrong | {"field": "age", "reason": "card says 58; Wikipedia gives birth date 11 May 1967, so 59 as of 2026-11-24"} |
+| P11943 | Sir Martin Sorrell | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Martin_Sorrell", "note": "checked, WPP founder and S4 Capital executive chairman, matches card"} |
+| P12144 | Richard Walters | card_wrong | {"field": "age", "reason": "Companies House officer record for Richard John Walters (G. Walters (Holdings)) gives a birth year of 1980, inconsistent with age 61 on the card"} |
+| P12144 | Richard Walters | card_wrong | {"field": "education", "reason": "LaGuardia / Music & Art education matches the rapper Slick Rick on Wikipedia, not evidence for the Walters Group director"} |
 | P13422 | Geoffrey Kent | card_wrong | {"person_id": "P13422", "field": "education", "reason": "Wikipedia says Kent attended Duke of York School in Nairobi; card says Lenana School. Not verified against a second source."} |
 | P14053 | David Cordani | card_wrong | {"field": "source_of_wealth", "reason": "Card says Chairman and CEO; Cigna announced (2026-03-03) he retires as CEO effective 2026-07-01 and becomes executive chairman; Brian Evanko succeeds as CEO"} |
 | P14053 | David Cordani | card_wrong | {"field": "current_role", "reason": "Current role is executive chairman of The Cigna Group after 2026-07-01 (card field empty)"} |
+| P14063 | Hemant Kanoria | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Hemant_Kanoria", "person_id": "P14063"} |
+| P14063 | Hemant Kanoria | card_wrong_check | {"field": "age", "reason": "64 is consistent with birth date 5 Aug 1962 in Wikipedia-mirror results; no change", "person_id": "P14063"} |
 | P15968 | Aaron Levie | card_wrong | {"field": "age", "reason": "Wikipedia gives birth date 27 Dec 1984, so age is 41 on 2026-11-24; card says 40", "source_url": "https://en.wikipedia.org/wiki/Aaron_Levie"} |
+| P18430 | David A. Steinberg | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/David_A._Steinberg", "note": "checked, same person as Zeta Global co-founder and CEO"} |
 | P18487 | Eren Bali | card_wrong | {"field": "age", "reason": "Card says 43, but Wikipedia gives birth year 1984 (Malatya), which implies 42 in 2026", "source_url": "https://en.wikipedia.org/wiki/Eren_Bali"} |
 | P19074 | Yat Siu | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Yat_Siu", "reason": "checked raw page: Hong Kong entrepreneur born 1973 in Vienna, co-founder of Animoca Brands; matches card"} |
 | P20332 | Glen Tullman | card_wrong | {"field": "age", "reason": "Wikipedia gives birth year 1959, so age is about 67 in Nov 2026, not 68"} |

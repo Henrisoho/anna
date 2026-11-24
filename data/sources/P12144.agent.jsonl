@@ -1,0 +1,29 @@
+{"verify": "https://www.youtube.com/watch?v=yDU055mxE-M", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=aRNK-q91Vyw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Can4NBCSf04", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=6BGkht09RHs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=XLYLrAPtyhw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=UkwJvwua7Zw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=jBaRW2Kw8GM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=qOHelk2BvKU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=z1jLfXEh7MM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=1dxs-ITAaQg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=9POzJKC3bpA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=x9YR633amCw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=NVSHv_HQWk4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=VxWP00AMALE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=JxoU2Ii5MZQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Zb9uAQNECwU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=aenHMf-qjB8", "identity_confidence": "wrong_person"}
+{"verify": "https://x.com/iamSlickRick", "identity_confidence": "wrong_person"}
+{"verify": "https://www.facebook.com/SlickRick", "identity_confidence": "wrong_person"}
+{"verify": "https://www.slickrickisart.com/", "identity_confidence": "wrong_person"}
+{"person_id": "P12144", "type": "filing", "url": "https://find-and-update.company-information.service.gov.uk/company/02686054/officers", "title": "G. Walters (Holdings) Limited: officers (Richard John Walters, director appointed 5 Oct 2006, Hirwaun House)", "outlet": "Companies House", "date": "2006-10-05", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "medium", "identity_reason": "card role: director of G. Walters (Holdings) Ltd since Oct 2006; birth year on record conflicts with card age", "topics_hint": "company director", "found_by": "agent"}
+{"person_id": "P12144", "type": "filing", "url": "https://find-and-update.company-information.service.gov.uk/company/02686054/persons-with-significant-control", "title": "G. Walters (Holdings) Limited: persons with significant control (Richard John Walters)", "outlet": "Companies House", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "medium", "identity_reason": "card org terms walters/hirwaun; PSC list names Richard John Walters", "topics_hint": "family holding company", "found_by": "agent"}
+{"person_id": "P12144", "type": "ownership", "url": "https://uk.marketscreener.com/insider/RICHARD-JOHN-WALTERS-A0PA1T/relations", "title": "Richard John Walters: directorships (Celtic Energy, G. Walters (Holdings), Ffos Las, Avalon Glen)", "outlet": "MarketScreener", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "medium", "identity_reason": "aggregator insider page, unverified; lists director posts for Richard John Walters incl. Ffos Las racecourse company", "topics_hint": "coal, racecourse, directorships", "found_by": "agent"}
+{"person_id": "P12144", "type": "filing", "url": "https://business.senedd.wales/documents/s6501/Paper%202.pdf", "title": "Senedd written paper on Celtic Energy (says Richard Walters acquired the company in 2004)", "outlet": "Senedd Cymru business committee", "date": "2012", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "medium", "identity_reason": "Senedd paper names Richard Walters as owner of Celtic Energy; not confirmed as the card person", "topics_hint": "coal mining Wales", "found_by": "agent"}
+{"person_id": "P12144", "type": "ownership", "url": "https://www.racingpost.com/news/ffos-las-under-new-ownership-after-arc-buys-welsh-track-from-dai-walters/332225", "title": "Ffos Las under new ownership after ARC buys Welsh track from Dai Walters", "outlet": "Racing Post", "date": "2018-05-21", "language": "en", "length_sec": 0, "role": "second_degree", "identity_confidence": "low", "identity_reason": "about Dai Walters (Walters family, Walters Group), not Richard; racecourse context only", "topics_hint": "horse racing, racecourse", "found_by": "agent", "speaker": "Dai Walters"}
+{"person_id": "P12144", "type": "philanthropy", "url": "https://wales247.co.uk/walters-group-announce-velindre-as-charity-partner", "title": "Walters Group announce Velindre as charity partner", "outlet": "Wales 247", "date": "2019", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "medium", "identity_reason": "Walters Group (holding company G. Walters (Holdings) is card company); chairman Dave Walters co-launched, Richard not named", "topics_hint": "charity, cancer care", "found_by": "agent"}
+{"identity_fix": "wikipedia_wrong", "wrong_url": "https://en.wikipedia.org/wiki/Slick_Rick", "reason": "Slick Rick is the rapper Ricky Martin Lloyd Walters (born 1965, London); the card's business role (Walters Group director, Hirwaun) is a different person"}
+{"identity_fix": "card_wrong", "field": "age", "reason": "Companies House officer record for Richard John Walters (G. Walters (Holdings)) gives a birth year of 1980, inconsistent with age 61 on the card"}
+{"identity_fix": "card_wrong", "field": "education", "reason": "LaGuardia / Music & Art education matches the rapper Slick Rick on Wikipedia, not evidence for the Walters Group director"}

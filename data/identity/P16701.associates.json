@@ -1,0 +1,42 @@
+[
+ {
+  "name": "Amos Newman",
+  "relation": "family_public_figure",
+  "source_url": "https://www.nonesuch.com/journal/watch-randy-newman-amos-billboard-hollywood-reporter-film-tv-music-conference-2013-11-01"
+ },
+ {
+  "name": "Eric Newman",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Randy_Newman"
+ },
+ {
+  "name": "Gretchen Preece",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Randy_Newman"
+ },
+ {
+  "name": "Alfred Newman",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Randy_Newman"
+ },
+ {
+  "name": "Lionel Newman",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Randy_Newman"
+ },
+ {
+  "name": "Emil Newman",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Randy_Newman"
+ },
+ {
+  "name": "Thomas Newman",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Randy_Newman"
+ },
+ {
+  "name": "David Newman",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Randy_Newman"
+ }
+]
