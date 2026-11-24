@@ -1,0 +1,33 @@
+{"person_id": "P17145", "type": "profile", "url": "https://www.bessemerinvestors.com/team/david-barr", "title": "David Barr, Managing Director (Bessemer Investors team bio)", "outlet": "Bessemer Investors", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Card: Managing Director, Bessemer Investors; bio names Warburg Pincus, Butler Capital, Harvard MBA, Wesleyan", "topics_hint": "biking, paddleboarding, traveling; Wesleyan University trustee; Good Shepherd Services finance committee chair", "found_by": "agent"}
+{"person_id": "P17145", "type": "filing", "url": "https://www.sec.gov/Archives/edgar/data/0001260221/000126022117000051/form8-k101117newboardmembe.htm", "title": "TransDigm Group INC - Form 8-K - FY2017 (new board member)", "outlet": "SEC EDGAR", "date": "2017-10-11", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "medium", "identity_reason": "Oct 2017 8-K announcing new board member; search summary links this to David A. Barr (TransDigm director, Bessemer MD)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17145", "type": "filing", "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022124000015/tdg-20240125.htm", "title": "TransDigm Group INC - Form DEF 14A - FY2023", "outlet": "SEC EDGAR", "date": "2024-01-25", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "medium", "identity_reason": "Proxy named in search results as naming Mr. Barr Compensation Committee chair; SEC page not fetchable here", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17145", "type": "philanthropy", "url": "https://goodshepherds.org/about/board-staff/", "title": "Board & Staff (Good Shepherd Services)", "outlet": "Good Shepherd Services", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "medium", "identity_reason": "Search snippet lists Treasurer David A. Barr, Bessemer; page returned a verification loader on fetch", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17145", "type": "podcast_episode", "url": "https://moiglobal.com/zurich-project-podcast-david-barr/", "title": "Zurich Project podcast: David Barr", "outlet": "MOI Global", "date": "", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "low", "identity_reason": "URL names David Barr; page text does not show his firm, so it may be a different David Barr", "topics_hint": "value investing", "found_by": "agent"}
+{"verify": "https://www.youtube.com/watch?v=i_AnmwVELVU", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=Hx6a4rG0FP8", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=C7crXU0B-JM", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=8lgGF1yS4VE", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=b7ZZ7ajdkDg", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=5-gVR-rbvnw", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=IJffdH5dvhk", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=HTMTLml2TFI", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=UaflKxGSftc", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=gNncfgli9LA", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=eCoyKyv0RBo", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=5ehHzjrNn9Q", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=YDcDxpD1-Fg", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=sX08e0AcgTM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=VPcOQZZ6jgY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=WvKzoEbxU8M", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=n8JZKtPbScc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=c--InupMbMo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=8KMCeFjZGQA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=lrE7ASFBA2o", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=7g7_yw2qwwk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=QkKVFw_L8AA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=TF5HFvsSI3o", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=3Kt59UWiay0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=jJ8Bgk_2MTU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=OiJzRGzj2Vk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ta2AbSOoGqI", "identity_confidence": "wrong_person"}
+{"done": true, "categories_empty": ["4 own writing", "5 social", "6 earnings calls", "9 second-degree", "10 non-English", "11 CULTURE"], "notes": "Card matched on Bessemer Investors MD (bio fetched via curl) and TransDigm board (search results only; SEC pages not fetchable). Bio gives biking, paddleboarding, traveling; Wesleyan trustee; Good Shepherd Services finance committee chair (philanthropy). The bio also mentions a spouse and home town; omitted as private. Most screen items under the name David Barr are other people (franchising, Pender Fund Canada, military, Geek's Guide, Joep Lange, The Real Life Buyer) or unidentifiable own-channel uploads (marked low, not used for culture). No personal LinkedIn found (only the company LinkedIn on the bio page). ProPublica: no David Barr foundation match. TransDigm earnings calls: Barr not a participant in results seen. Culture searched (books, reading, favorite), none verified. Non-English not searched. Podcasts: only low-confidence leads (MOI Global). Associates: none named publicly in sources reviewed."}
