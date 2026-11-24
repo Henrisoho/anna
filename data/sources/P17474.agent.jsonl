@@ -1,0 +1,18 @@
+{"verify": "https://www.youtube.com/watch?v=Ce1EANVQEvQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=6m1pNxgxo8Q", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=pXkGKP9SRVc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=p_4GeLa2wjs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=kAI8R2dT4PU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=wRrxY_MJwS4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=9raa-yOzGCA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=_rR4S-QDSO4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=I4GsibNd0U0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=FaYnLuuDM0g", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=KltdXGZrpqo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=PYkD60Ntmig", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=XW7Ng9g4Kuc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=9IaCfj-xXBE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=JGdCi5qHxGM", "identity_confidence": "wrong_person"}
+{"identity_fix": "card_wrong", "field": "source_of_wealth", "reason": "manh.com leadership page lists Bob Howell (Robert G Howell) as Executive Vice President and Chief Sales Officer, promoted 2025; 'EVP, Americas Sales' is an older title (Form 4 and older bio)."}
+{"person_id": "P17474", "type": "profile", "url": "https://manh.com/about-us/who-we-are/leadership-team/bob-howell", "title": "Bob Howell - Leadership Team (Manhattan Associates)", "outlet": "Manhattan Associates", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Manhattan Associates chief sales officer; BS Paper Science, Miami University; Logility career", "topics_hint": "", "found_by": "agent"}
+{"done": true, "categories_empty": ["1 podcast guest (searched interview and podcast angles; only other Manhattan podcasts)", "2 video (10 YouTube helper queries: only other Robert Howells, all marked wrong_person)", "3 written interview (searched; none)", "4 own writing (searched blog and byline; none)", "5 social (LinkedIn and X searched; no verified account seen)", "6 earnings calls (named by the CEO on the Q2 2025 call; he does not speak)", "7 philanthropy (ProPublica search: no matching foundation)", "8 ownership (searched; nothing personal)", "9 second_degree (no spouse or cofounder on card; no associates found)", "11 culture (searched favorite book and reading list; nothing)", "hobbies (golf, fishing, hunting, volunteering, Atlanta searched; nothing tied to him)"], "notes": "No wikipedia_url on card, so no Wikipedia fetch. Name is common: all 15 screen YouTube items are other people (mobile-home investors, a philosopher, an author, a film producer, others), marked wrong_person. Manhattan leadership page fetched via curl (WebFetch host failed). Current title is Chief Sales Officer per manh.com; third-party profiles disagree. Q2 2025 earnings call transcripts name him for the promotion. Did not search non-English sources (US executive, no signal). Third-party home-area data not recorded."}

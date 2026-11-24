@@ -30,3 +30,4 @@
 {"person_id": "P17783", "type": "earnings_call", "url": "https://seekingalpha.com/article/4784076-eastman-kodak-company-kodk-q1-2025-earnings-call-transcript", "title": "Eastman Kodak Company (KODK) Q1 2025 Earnings Call Transcript", "outlet": "Seeking Alpha", "date": "2025-05-08", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "Kodak Q1 2025 earnings call with CEO", "topics_hint": "", "found_by": "agent"}
 {"person_id": "P17783", "verify": "https://www.youtube.com/watch?v=-OyP7BqIdZU", "identity_confidence": "high", "identity_reason": "title names Kodak CEO James Continenza as the interviewee on drug production; not opened"}
 {"person_id": "P17783", "verify": "https://www.youtube.com/watch?v=bSxmuYcET5A", "identity_confidence": "high", "identity_reason": "Kodak CEO clip on pharmaceutical production; CEO role per card, speaker not opened"}
+{"person_id": "P17783", "culture_done": true, "pid": "P17783"}

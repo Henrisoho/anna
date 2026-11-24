@@ -51,3 +51,4 @@
 {"verify": "https://www.youtube.com/watch?v=lRqyu2m2-Yk", "identity_confidence": "low", "found_by": "agent"}
 {"verify": "https://www.youtube.com/watch?v=F_xzAch0luw", "identity_confidence": "low", "found_by": "agent"}
 {"person_id": "P09041", "done": true, "categories_empty": ["podcast", "own_writing", "social", "earnings_call", "philanthropy", "second_degree"], "notes": "20 YouTube queries and 16 web searches; Wikipedia refs and ProPublica (no David Rowland foundation found). No podcast guest spot, book, op-ed, verified social account, earnings call or philanthropy under his name found. Many YouTube David Rowland hits are other people (nutrition, audio developer, furniture, care-sector) and were marked wrong_person or low. Second-degree: Venetia Lean 2012 WealthBriefing interview mentioned in search but no confirmed URL, so not listed."}
+{"person_id": "P09041", "culture_done": true, "pid": "P09041"}

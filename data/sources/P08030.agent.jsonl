@@ -34,3 +34,5 @@
 {"verify": "https://www.youtube.com/watch?v=JRNNw442ke4", "role": "appearance", "identity_confidence": "high"}
 {"verify": "https://www.youtube.com/watch?v=i05Yk-RGV0U", "role": "appearance", "identity_confidence": "high"}
 {"verify": "https://www.youtube.com/watch?v=AxcjJRqjnMg", "role": "appearance", "identity_confidence": "high"}
+{"person_id": "P08030", "culture_ref": {"work": "Slumdog Millionaire", "creator": "Danny Boyle", "medium": "film", "how": "favorite", "detail": "2010 Streets of Toronto profile says he watches one movie a year and gives two thumbs up to Slumdog Millionaire (profile wording, not his direct quote)", "quote": "He watches one movie per year (two thumbs up to Slumdog Millionaire).", "first_person": false, "source_url": "https://streetsoftoronto.com/toronto-culture/anton-rabie/", "identity_confidence": "medium"}}
+{"person_id": "P08030", "culture_done": true, "pid": "P08030"}
