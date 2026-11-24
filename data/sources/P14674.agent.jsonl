@@ -1,0 +1,18 @@
+{"person_id": "P14674", "verify": "https://www.youtube.com/watch?v=XcBdz6SQBhA", "identity_confidence": "low"}
+{"person_id": "P14674", "verify": "https://www.youtube.com/watch?v=bs7DY5DuWU4", "role": "appearance", "identity_confidence": "high"}
+{"person_id": "P14674", "verify": "https://www.youtube.com/watch?v=-UJnVJDPryU", "identity_confidence": "wrong_person"}
+{"person_id": "P14674", "verify": "https://www.youtube.com/watch?v=-BFc1L-5OVw", "identity_confidence": "wrong_person"}
+{"person_id": "P14674", "verify": "https://www.youtube.com/watch?v=0FQ8qccZDC0", "identity_confidence": "low"}
+{"person_id": "P14674", "verify": "https://www.youtube.com/watch?v=vjevC5ffVVE", "identity_confidence": "low"}
+{"person_id": "P14674", "verify": "https://www.youtube.com/watch?v=r7iXj7IO27Y", "identity_confidence": "low"}
+{"person_id": "P14674", "verify": "https://www.youtube.com/watch?v=LyzTUoqsHek", "identity_confidence": "wrong_person"}
+{"person_id": "P14674", "verify": "https://www.youtube.com/watch?v=QTkZygw6h_8", "identity_confidence": "low"}
+{"person_id": "P14674", "verify": "https://www.youtube.com/watch?v=yX6idBJ4jvQ", "identity_confidence": "wrong_person"}
+{"person_id": "P14674", "verify": "https://www.youtube.com/watch?v=xEUw4luOi54", "identity_confidence": "low"}
+{"person_id": "P14674", "verify": "https://www.youtube.com/watch?v=MW8nDiVuPwg", "identity_confidence": "wrong_person"}
+{"person_id": "P14674", "verify": "https://www.youtube.com/watch?v=vU4WuebPfK4", "identity_confidence": "wrong_person"}
+{"person_id": "P14674", "verify": "https://www.youtube.com/watch?v=uVr2Z7WnBuo", "identity_confidence": "wrong_person"}
+{"person_id": "P14674", "verify": "https://www.youtube.com/watch?v=X7WXcVKunv4", "identity_confidence": "wrong_person"}
+{"person_id": "P14674", "verify": "https://www.youtube.com/watch?v=Kst5s9FzPqw", "identity_confidence": "low"}
+{"person_id": "P14674", "type": "profile", "url": "https://en.wikipedia.org/wiki/Lava_International", "title": "Lava International", "outlet": "Wikipedia", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Wikipedia company page names Vishal Sehgal as a founder; card org term Lava", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P14674", "done": true, "categories_empty": ["culture", "hobbies", "own_writing", "social", "philanthropy", "ownership", "earnings_call", "non_english"], "notes": "Co-founder of Lava International (card org term; founder list on the company's Wikipedia page). No Wikipedia article for him was found and the card has none. Most screen items are other people named Vishal Sehgal (dental, hair-care and skin-product clinics or brands) and are marked wrong_person. A personal channel under the name Vishal Sehgal has comedy, speech and song videos, but nothing ties it to the Lava co-founder, so those are marked low and none were added. Searched 17 web queries and 10 YouTube queries, including hobby, book, philanthropy and op-ed angles; no interviews beyond the screen's ET Now and Zee Business items, no books, no verified social accounts and no keynotes found. Second-degree search for co-founders found no interview naming him. Associates: co-founders named on the company Wikipedia page (Hari Om Rai, Shailendra Nath Rai, Sunil Bhalla). No elected office, government post or party founding found; spouse not identified. ProPublica not applicable (India)."}

@@ -1,0 +1,19 @@
+# Officials pending Henri's decision
+
+People who hold or held public office. Skip or keep: Henri to decide. Politics stays out of every hook either way.
+
+| pid | name | office |
+|---|---|---|
+| | Chris Wright | US Energy Secretary |
+| | Mehmet Oz | CMS Administrator |
+| | Mike Pompeo | former US Secretary of State |
+| | Parag Shah | (flagged earlier) |
+| | Sabu Jacob | party founder (Twenty20) |
+| P14953 | Vijay Darda | former Rajya Sabha member |
+| P14920 | Vijay Sankeshwar | former Lok Sabha member |
+| P14935 | Nara Bhuvaneswari | spouse of a chief minister |
+| P14725 | Lord Nash | former UK schools minister, life peer |
+| P14731 | Earl of Stockton | former MEP and district councillor |
+| P14709 | Lord Popat | former UK minister, PM's trade envoy |
+| P14654 | Shobhana Bhartia | nominated Rajya Sabha member 2006-2012 |
+| P15138 | Sridhar Vembu | government advisory board appointment |
