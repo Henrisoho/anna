@@ -1,4 +1,7 @@
 [
- {"name": "Dany Garcia", "relation": "cofounder", "source_url": "https://www.thewrap.com/dwayne-rock-johnson-manager-dany-garcia"},
- {"name": "Lauren Hashian", "relation": "spouse_or_partner", "source_url": "https://en.wikipedia.org/wiki/Dwayne_Johnson"}
+ {
+  "name": "Lauren Hashian",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Dwayne_Johnson"
+ }
 ]
