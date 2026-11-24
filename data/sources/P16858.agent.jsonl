@@ -1,0 +1,27 @@
+{"person_id": "P16858", "language": "en", "found_by": "agent", "type": "filing", "url": "https://www.sec.gov/Archives/edgar/data/43920/000162828026001556/gef-20260109.htm", "title": "GREIF, INC - Form DEF 14A - FY2026", "outlet": "SEC EDGAR", "date": "2026", "role": "about", "identity_reason": "Greif proxy names John W. McNamara as independent director since 2009 (card: Greif director)", "length_sec": 0, "topics_hint": "", "identity_confidence": "high"}
+{"person_id": "P16858", "language": "en", "found_by": "agent", "type": "filing", "url": "https://www.sec.gov/Archives/edgar/data/0000043920/000004392018000004/a2018proxystatement.htm", "title": "GREIF INC - Form DEF 14A - FY2017", "outlet": "SEC EDGAR", "date": "2018", "role": "about", "identity_reason": "Greif proxy nominee list includes John W. McNamara; family tie to director Judith D. Hook", "length_sec": 0, "topics_hint": "", "identity_confidence": "high"}
+{"person_id": "P16858", "language": "en", "found_by": "agent", "type": "profile", "url": "https://investor.greif.com/corporate-governance/board-of-directors", "title": "Board of Directors", "outlet": "Greif, Inc. investor relations", "role": "about", "identity_reason": "Greif board listing: John W. McNamara, former president and owner of Corporate Visions Limited, LLC", "length_sec": 0, "date": "", "topics_hint": "", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=uC3Q0JoLb1Q", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=FxH1ibo_Lt4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=YEyrEoZyw_8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=JMT6m10DiHw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=k00dIEBQ4b0", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=0XdT22J_YnY", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=2icmHPJATRg", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=IGLkTVS5JOc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=9c22ua9UPdU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=8PA-zfS5OuM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=qV_8psEhCzI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=CT8Vk5JlZ2o", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=FuQzfWWrwbI", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=ITRmyj66ABs", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=gmWU92a2rt8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=80ubbfgmfno", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=agGk83GQAy4", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=ppJFqxq2Jic", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=-JhAenc2nhY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ttOtYJWb_x0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=3GoNRwdM7zo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=JpKSO5CXNdY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Ygkx1-xO_uE", "identity_confidence": "wrong_person"}
+{"done": true, "categories_empty": ["podcast_guest", "video", "written_interview", "own_writing", "social", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english", "culture"], "notes": "Card matches Greif director only (SEC proxy, Greif board page via search). Most screen John McNamara hits are other people (Trumbo and Magicians writers, Marathon des Sables athlete, Capital Gazette victim, musicians, real estate, Bronx historian), marked wrong_person or low. Searched name+Greif, Corporate Visions (aviation training firm, Canada and Ohio aviation leads did not match), Judith Hook family, LinkedIn, X, Instagram, Wikipedia (none for this person), ProPublica (name query returned nothing; Greif Foundation has no officer tie found), hobby angles (golf, sailing, flying). No interviews, talks, hobbies or culture refs found for this person. Associate: aunt Judith D. Hook (Greif director) from proxy."}
