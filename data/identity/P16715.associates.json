@@ -1,0 +1,27 @@
+[
+ {
+  "name": "Tom Leighton",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Paul_Sagan"
+ },
+ {
+  "name": "George Conrades",
+  "relation": "business_partner",
+  "source_url": "https://www.institutionalinvestor.com/article/2btfudw7d264e0qx5fksg/portfolio/paul-sagan-of-akamai-technologies"
+ },
+ {
+  "name": "Daniel Lewin",
+  "relation": "cofounder",
+  "source_url": "https://www.institutionalinvestor.com/article/2btfudw7d264e0qx5fksg/portfolio/paul-sagan-of-akamai-technologies"
+ },
+ {
+  "name": "Ann Burks Sagan",
+  "relation": "spouse_or_partner",
+  "source_url": "https://news.northwestern.edu/stories/2012/09/sagan-journalism-fellowships"
+ },
+ {
+  "name": "Bruce Sagan",
+  "relation": "family_public_figure",
+  "source_url": "https://news.wttw.com/2025/09/22/longtime-chicago-publisher-arts-leader-bruce-sagan-passes-away-96"
+ }
+]

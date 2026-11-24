@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Mary Hynes",
+  "relation": "spouse_or_partner",
+  "source_url": "https://stanfordmag.org/contents/in-a-league-of-her-own"
+ },
+ {
+  "name": "David Baker",
+  "relation": "cofounder",
+  "source_url": "https://www.genengnews.com/topics/artificial-intelligence/protein-designs-ai-revolution-inside-david-bakers-communal-brain/"
+ },
+ {
+  "name": "Ryan Watts",
+  "relation": "cofounder",
+  "source_url": "https://timmermanreport.com/2023/03/the-future-of-neuroscience-drug-rd-ryan-watts-on-the-long-run/"
+ },
+ {
+  "name": "Alex Schuth",
+  "relation": "cofounder",
+  "source_url": "https://timmermanreport.com/2023/03/the-future-of-neuroscience-drug-rd-ryan-watts-on-the-long-run/"
+ }
+]

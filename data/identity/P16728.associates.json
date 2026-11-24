@@ -1,0 +1,12 @@
+[
+ {
+  "name": "Reid Hoffman",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Matt_Cohler"
+ },
+ {
+  "name": "Bill Gurley",
+  "relation": "business_partner",
+  "source_url": "https://techcrunch.com/?p=19155"
+ }
+]
