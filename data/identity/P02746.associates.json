@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Michelle Yee",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.scmp.com/magazines/style/people/entrepreneurs/article/3307681/meet-linkedin-billionaire-co-founder-reid-hoffmans-ultra-private-wife-michelle-yee-she-gave-being"
+ },
+ {
+  "name": "Peter Thiel",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=J2klGJRrjqw"
+ },
+ {
+  "name": "Eric Ly",
+  "relation": "cofounder",
+  "source_url": "https://www.youtube.com/watch?v=uiG4mCo_VqE"
+ },
+ {
+  "name": "Aria Finger",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=auNiiQovjow"
+ }
+]
