@@ -42,8 +42,11 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 | P02546 | Jonathan Tisch | card_wrong | {"field": "current_role", "reason": "HPScast (2026-02-11) calls him former Executive Chairman of Loews Hotels; Giants roster lists him as Treasurer; Wikipedia says he stepped down as Loews Corp Co-Chairman of the Offices of the President on 2024-12-31. Card should say former executive chairman."} |
 | P02559 | David Booth | wikipedia_right | {"person_id": "P02559", "url": "https://en.wikipedia.org/wiki/David_G._Booth", "reason": "card wikipedia_url empty; page is the Dimensional founder (born 1946, Lawrence KS)"} |
 | P02559 | David Booth | card_wrong | {"person_id": "P02559", "field": "age", "reason": "Wikipedia birth date 2 Dec 1946 gives age 79 on 2026-11-24, card says 80"} |
+| P02564 | Sylvan Adams | wikipedia_right | {"person_id": "P02564", "url": "https://en.wikipedia.org/wiki/Sylvan_Adams", "reason": "Confirmed: born 1 Nov 1958 Quebec City, Iberville Developments, Israel and WJC Israel match the card"} |
+| P02564 | Sylvan Adams | card_wrong | {"person_id": "P02564", "field": "current_role", "reason": "Card says owner of Iberville Developments; Wikipedia and McGill say he was president and CEO for about 25 years (past tense), succeeded by son; he also stepped back from Israel-Premier Tech in 2025"} |
 | P02565 | Glen Taylor | card_wrong | {"field": "education", "reason": "Wikipedia lists Harvard University MBA in addition to Minnesota State (BS)"} |
 | P02565 | Glen Taylor | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Glen_Taylor", "reason": "born 1941, Timberwolves and Taylor Corp match"} |
+| P02850 | Nir Zuk | wikipedia_right | {"url": "https://he.wikipedia.org/wiki/ניר_צוק_(יזם)", "person_id": "P02850", "date": ""} |
 | P02872 | Tom Ford | wikipedia_right | {"person_id": "P02872", "url": "https://en.wikipedia.org/wiki/Tom_Ford", "reason": "card wikipedia_url empty; page is the fashion designer and filmmaker (born 1961, Austin TX), matching card role"} |
 | P02974 | Mike Repole | card_wrong | {"field": "age", "reason": "Wikipedia gives birth date January 21, 1969, so age is 57 on 2026-11-24; card says 58"} |
 | P02993 | Sheryl Sandberg | wikipedia_right | {"person_id": "P02993", "url": "https://en.wikipedia.org/wiki/Sheryl_Sandberg"} |
@@ -67,14 +70,17 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 | P04838 | Frank McCourt | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Frank_McCourt_(executive)"} |
 | P04859 | Stewart Butterfield | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Stewart_Butterfield"} |
 | P05089 | Brian Roberts | card_wrong | {"field": "current_role", "reason": "Comcast lists Brian Roberts as Chairman and Co-CEO on 2026 call listings; card says CEO only"} |
-| P05230 | Luiza Helena Trajano | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Luiza_Trajano", "person_id": "P05230"} |
+| P05230 | Luiza Helena Trajano | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Luiza_Trajano", "person_id": "P05230", "date": ""} |
 | P05230 | Luiza Helena Trajano | card_wrong | {"field": "age", "reason": "en.wikipedia gives birth date 9 October 1948; age is 78 on 2026-11-24, card says 75", "person_id": "P05230"} |
 | P05360 | Paul McCartney | card_wrong | {"field": "age", "reason": "Born 18 June 1942 (Wikipedia). Card says 83; he is 84 as of 2026-11-24."} |
 | P05360 | Paul McCartney | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Paul_McCartney"} |
+| P05872 | Christian Angermayer | card_wrong | {"field": "home_city", "reason": "card says London; The Standard (2024) reports he left London for Switzerland", "source_url": "https://www.standard.co.uk/news/world/german-cryptocurrency-christian-angermayer-london-b1184757.html"} |
 | P05883 | Ben Silbermann | card_wrong | {"field": "current_role", "reason": "Card says Cofounder, Pinterest. Silbermann stepped down as CEO in June 2022 and is now Executive Chairman (Wikipedia; Pinterest newsroom 2022-06-28). Card should read Executive Chairman, Pinterest; co-founder.", "source_url": "https://newsroom.pinterest.com/news/ |
 | P05959 | Yvon Chouinard | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Yvon_Chouinard", "reason": "raw page is the Patagonia climber and founder, born 1938, matches card"} |
+| P06268 | Bruce Springsteen | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Bruce_Springsteen"} |
 | P07348 | Tory Burch | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Tory_Burch"} |
 | P07371 | Anastasia Soare | card_wrong | {"field": "age", "reason": "Wikipedia gives birth date 28 Dec 1957; as of 2026-11-24 she is 68, card says 69"} |
+| P07734 | David Grainger | deceased | {"date": "2025-01-09", "source_url": "https://news.wttw.com/2025/01/14/david-grainger-chicago-businessman-and-philanthropist-dies-97"} |
 | P07820 | Rony Abovitz | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Rony_Abovitz", "reason": "card wikipedia_check was no_summary; article confirms Magic Leap and MAKO founder, born 1971, University of Miami"} |
 | P07901 | Sarah Irving | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Sarah_Irving", "reason": "Canadian businesswoman, former Irving Oil EVP and Chief Brand Officer, Dartmouth/Tuck alumna; matches card"} |
 | P08030 | Anton Rabie | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Anton_Rabie", "reason": "checked raw page: Canadian co-founder and co-CEO of Spin Master; matches card"} |
@@ -82,12 +88,14 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 | P09611 | Abel Matutes | card_wrong | {"person_id": "P09611", "field": "current_role", "reason": "Card says President of Grupo Empresas Matutes. The Palladium team page lists Abel Matutes Juan (b. 1941) as Chairman of the Board, and Abel Matutes Prats (b. 1977) as President of Palladium; press describes the father as founder and chairma |
 | P09637 | David Pearl | card_wrong | {"field": "age", "reason": "Wikipedia birth 10/1944; at 2026-11-24 he is 82, card says 81"} |
 | P09637 | David Pearl | card_wrong | {"field": "current_role", "reason": "Tottenham Hotspur vice president reported (All Football App, Wikipedia); card has no football role"} |
+| P09997 | P Barrett Brown | card_wrong | {"person_id": "P09997", "field": "source_of_wealth", "reason": "Card ties P Barrett Brown to Brown & Brown, Inc. (BRO) EVP. Screen video sources are about Barrett Lancaster Brown (born 1981, Dallas), the journalist and Anonymous-linked writer; his Wikipedia biography shows no insurance career. Some  |
 | P10097 | Shantanu Narayen | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Shantanu_Narayen"} |
 | P10152 | Riccardo Zacconi | card_wrong | {"field": "age", "reason": "card says 58; Wikipedia gives birth date 11 May 1967, so 59 as of 2026-11-24"} |
 | P11245 | Mark Getty | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Mark_Getty", "reason": "raw page matches card"} |
 | P11943 | Sir Martin Sorrell | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Martin_Sorrell", "note": "checked, WPP founder and S4 Capital executive chairman, matches card"} |
 | P12144 | Richard Walters | card_wrong | {"field": "age", "reason": "Companies House officer record for Richard John Walters (G. Walters (Holdings)) gives a birth year of 1980, inconsistent with age 61 on the card"} |
 | P12144 | Richard Walters | card_wrong | {"field": "education", "reason": "LaGuardia / Music & Art education matches the rapper Slick Rick on Wikipedia, not evidence for the Walters Group director"} |
+| P13312 | Michael Douglas | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Michael_Douglas", "reason": "card wikipedia_url blank; raw page is the actor (Wall Street, UN Messenger of Peace, NTI); matches card", "person_id": "P13312", "found_by": "agent"} |
 | P13422 | Geoffrey Kent | card_wrong | {"person_id": "P13422", "field": "education", "reason": "Wikipedia says Kent attended Duke of York School in Nairobi; card says Lenana School. Not verified against a second source."} |
 | P14053 | David Cordani | card_wrong | {"field": "source_of_wealth", "reason": "Card says Chairman and CEO; Cigna announced (2026-03-03) he retires as CEO effective 2026-07-01 and becomes executive chairman; Brian Evanko succeeds as CEO"} |
 | P14053 | David Cordani | card_wrong | {"field": "current_role", "reason": "Current role is executive chairman of The Cigna Group after 2026-07-01 (card field empty)"} |
@@ -104,6 +112,8 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 | P18841 | Peter Smith | card_wrong | {"field": "age", "reason": "Card age 80 matches the British Savills chairman (born 1946); the Blockchain.com co-founder page gives birth year c. 1989"} |
 | P18841 | Peter Smith | card_wrong | {"field": "education", "reason": "Mill Hill School and Wharton come from the Savills chairman; the Blockchain.com co-founder page lists University of London (graduate study in economics)"} |
 | P19074 | Yat Siu | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Yat_Siu", "reason": "checked raw page: Hong Kong entrepreneur born 1973 in Vienna, co-founder of Animoca Brands; matches card"} |
+| P19975 | Mikita Mikado | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Mikita_Mikado", "reason": "Raw page confirms PandaDoc co-founder, Minsk-born Belarusian IT entrepreneur, BSUIR education; matches card"} |
+| P19975 | Mikita Mikado | card_wrong | {"field": "current_role", "reason": "Card says Co-founder and CEO. PandaDoc's own AI information page (seen in search snippet, undated) says he moved from CPO to CEO in Jan 2026 and Keith Rabkin became CEO; a third-party listing says Mikado is CPO. Re-check before using role"} |
 | P20332 | Glen Tullman | card_wrong | {"field": "age", "reason": "Wikipedia gives birth year 1959, so age is about 67 in Nov 2026, not 68"} |
 | P21309 | Jack Hidary | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Jack_Hidary", "reason": "card check no_summary; page confirmed as the SandboxAQ CEO"} |
 | P21878 | Parag Agrawal | wikipedia_right | {"person_id": "P21878", "url": "https://en.wikipedia.org/wiki/Parag_Agrawal", "reason": "Raw page confirms Twitter CEO who founded Parallel Web Systems, IIT Bombay and Stanford; matches card"} |

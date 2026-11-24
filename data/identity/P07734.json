@@ -18,6 +18,8 @@
  "wikipedia_url": "",
  "associates": [],
  "alias_of": "",
- "wikipedia_check": "",
+ "wikipedia_check": "overridden",
+ "deceased_reported": "2025-01-09",
+ "note": "Agent reported death (WTTW obituary 2025-01-14, David W. Grainger, 97). Not verified here: the site blocks automated fetches. Skipped until checked.",
  "alias_ids": []
 }

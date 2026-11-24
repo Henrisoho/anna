@@ -1,0 +1,12 @@
+[
+ {
+  "name": "Darren Thomas",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Thomas_Foods_International"
+ },
+ {
+  "name": "Bob Rowe",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Thomas_Foods_International"
+ }
+]

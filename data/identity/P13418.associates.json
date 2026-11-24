@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Cherry Seaborn",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.aol.com/lifestyle/ed-sheeran-calls-wife-cherry-201216458.html"
+ },
+ {
+  "name": "Stuart Camp",
+  "relation": "business_partner",
+  "source_url": "https://www.musicbusinessworldwide.com/stuart-camp-ed-sheeran-weve-never-disagreed-over-anything-major-99-of-the-time-we-think-the-same-way"
+ },
+ {
+  "name": "John Sheeran",
+  "relation": "family_public_figure",
+  "source_url": "https://www.belfasttelegraph.co.uk/entertainment/music/news/ed-sheerans-father-shares-details-of-his-life-in-art-in-speech-at-charity-event/42026078.html"
+ },
+ {
+  "name": "Matt Sheeran",
+  "relation": "family_public_figure",
+  "source_url": "https://www.billboard.com/pro/matt-sheeran-ed-sheeran-andrea-bocelli-perfect-chart-beat-podcast/"
+ }
+]

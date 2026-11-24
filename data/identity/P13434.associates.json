@@ -1,0 +1,27 @@
+[
+ {
+  "name": "Trudie Styler",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Sting_(musician)"
+ },
+ {
+  "name": "Stewart Copeland",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=Z0Q4Eej04WM"
+ },
+ {
+  "name": "Edin Karamazov",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Edin_Karamazov"
+ },
+ {
+  "name": "Shaggy",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=bdneye4pzMw"
+ },
+ {
+  "name": "Dominic Miller",
+  "relation": "business_partner",
+  "source_url": "https://www.aol.com/articles/sting-expands-2026-north-american-185340241.html"
+ }
+]

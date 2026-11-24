@@ -38,5 +38,9 @@
   "wikidata_url": "",
   "age": "",
   "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Peter_Smith_(British_businessman)): Article is the former Savills chairman born 1946 (Mill Hill School, Wharton AMP), not the Blockchain.com co-founder"
+ },
+ "P07734": {
+  "deceased_reported": "2025-01-09",
+  "note": "Agent reported death (WTTW obituary 2025-01-14, David W. Grainger, 97). Not verified here: the site blocks automated fetches. Skipped until checked."
  }
 }
