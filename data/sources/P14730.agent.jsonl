@@ -1,0 +1,28 @@
+{"person_id": "P14730", "verify": "https://podcasts.apple.com/us/podcast/the-peach-pod-episode-5-from-the-field-to-the-mic/id1795494353?i=1000702266818&uo=4", "identity_confidence": "low"}
+{"person_id": "P14730", "verify": "https://podcasts.apple.com/us/podcast/inspirational-indie-author-interview-164-terry-lister/id1080135033?i=1000664275396&uo=4", "identity_confidence": "wrong_person"}
+{"person_id": "P14730", "verify": "https://www.youtube.com/watch?v=a7kDK1gLPVE", "identity_confidence": "wrong_person"}
+{"person_id": "P14730", "verify": "https://www.youtube.com/watch?v=OAvzOGmBKxU", "identity_confidence": "wrong_person"}
+{"person_id": "P14730", "verify": "https://www.youtube.com/watch?v=4QkcTg718Gw", "identity_confidence": "wrong_person"}
+{"person_id": "P14730", "verify": "https://www.youtube.com/watch?v=Qlnzor5kjlk", "identity_confidence": "wrong_person"}
+{"person_id": "P14730", "verify": "https://www.youtube.com/watch?v=mYAQGUxV450", "identity_confidence": "wrong_person"}
+{"person_id": "P14730", "verify": "https://www.youtube.com/watch?v=UyRJ-lCKb2Q", "identity_confidence": "wrong_person"}
+{"person_id": "P14730", "verify": "https://www.youtube.com/watch?v=_1Nk8oSsN5k", "identity_confidence": "wrong_person"}
+{"person_id": "P14730", "verify": "https://www.youtube.com/watch?v=LzY4_Xl079w", "identity_confidence": "wrong_person"}
+{"person_id": "P14730", "verify": "https://www.youtube.com/watch?v=4iTRznrczgQ", "identity_confidence": "wrong_person"}
+{"person_id": "P14730", "verify": "https://www.youtube.com/watch?v=8qP5-kNZ31U", "identity_confidence": "wrong_person"}
+{"person_id": "P14730", "verify": "https://www.youtube.com/watch?v=a-0w9cBNt0o", "identity_confidence": "wrong_person"}
+{"person_id": "P14730", "verify": "https://www.youtube.com/watch?v=BMiQ_M6ifXo", "identity_confidence": "wrong_person"}
+{"person_id": "P14730", "verify": "https://www.youtube.com/watch?v=BdJVg4Do9z4", "identity_confidence": "wrong_person"}
+{"person_id": "P14730", "verify": "https://www.youtube.com/watch?v=O9heOf_aWjk", "identity_confidence": "wrong_person"}
+{"person_id": "P14730", "verify": "https://www.youtube.com/watch?v=xVOAhIi5xxo", "identity_confidence": "wrong_person"}
+{"person_id": "P14730", "verify": "https://www.youtube.com/watch?v=5kgeOEEdabE", "identity_confidence": "wrong_person"}
+{"person_id": "P14730", "verify": "https://www.youtube.com/watch?v=3-eL1B3t-So", "identity_confidence": "wrong_person"}
+{"person_id": "P14730", "verify": "https://www.youtube.com/watch?v=IK5D_iWRjuI", "identity_confidence": "wrong_person"}
+{"person_id": "P14730", "verify": "https://www.youtube.com/watch?v=gQcoWSbtBD8", "identity_confidence": "wrong_person"}
+{"person_id": "P14730", "verify": "https://www.youtube.com/watch?v=ie4TYDEe9eo", "identity_confidence": "wrong_person"}
+{"person_id": "P14730", "verify": "https://www.youtube.com/watch?v=LNhBkr7we1o", "identity_confidence": "wrong_person"}
+{"person_id": "P14730", "verify": "https://www.youtube.com/watch?v=F6LUMCKibSk", "identity_confidence": "low"}
+{"person_id": "P14730", "type": "profile", "url": "https://listers.co.uk/about", "title": "About the Listers Group", "outlet": "Listers Group", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "company page names Terry Lister as co-founder of Listers (car dealer group, card source_of_wealth car sales)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P14730", "type": "ownership", "url": "https://www.birminghampost.co.uk/business/rich-list-2018-no41-terry-14163235", "title": "Rich List 2018: No.41 - Terry Lister and family", "outlet": "Business Live", "date": "2018-01-25", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "page says Terry Lister co-founded the Listers car dealership in Coventry", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P14730", "type": "ownership", "url": "https://www.birminghampost.co.uk/business/business-news/birmingham-post-rich-list-2016-10721947", "title": "Birmingham Post Rich List 2016: No.35 - Terry Lister & family", "outlet": "Business Live", "date": "2016-01-21", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "page says Terry Lister co-founded the Listers car dealership in Coventry", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P14730", "done": true, "categories_empty": ["podcast_guest", "video_talk_interview", "written_interview_profile_q_and_a", "own_writing_book", "earnings_call", "philanthropy", "social_account", "second_degree_talks", "non_english", "culture"], "notes": "Card is the Listers car dealer group co-founder (Coventry 1979, with Keith Bradshaw). Almost all screen items (Bermuda politician, travel author, Bermuda TV clips) are a different Terry Lister and were marked wrong_person; one Cleveland Browns channel item marked low. Searched podcast, video/YouTube (about 20 queries), interview, profile, favourites/book/film/hobby, golf/racing/collection, charity, LinkedIn/Instagram/X, Keith Bradshaw second-degree. Only company and rich-list pages found; no personal interviews, books, social accounts or hobbies tied to him. Company videos are not personal. No ProPublica (UK). Elected office or party founding: none found for this person (the Bermuda politician with the same name is a different person). Associates: Keith Bradshaw (cofounder)."}
