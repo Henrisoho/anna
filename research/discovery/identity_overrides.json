@@ -140,5 +140,25 @@
  },
  "P16123": {
   "deceased_reported": "2025-07-14 per Stanford Lawyer remembrance (lane 556)"
+ },
+ "P15348": {
+  "wikipedia_url": "",
+  "wikidata_url": "",
+  "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Saurabh_Mittal): Page describes a Singapore-based founder of Mission Holdings (born 1973), not the Greenlam MD and CEO; the IIT Delhi and Mission Holdings screen items follow that person"
+ },
+ "P15561": {
+  "wikipedia_url": "",
+  "wikidata_url": "",
+  "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Nir_Zohar): Raw page is a redirect to the Wix.com company article; no person article exists at this title"
+ },
+ "P15629": {
+  "wikipedia_url": "",
+  "wikidata_url": "",
+  "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/David_Moreno_(politician)): Page is about a Spanish Vox politician from Talavera de la Reina, not the FTAI Aviation president"
+ },
+ "P15877": {
+  "wikipedia_url": "",
+  "wikidata_url": "",
+  "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Keith_Smith_(chemist)): Page is Keith Smith the Swansea chemist (born 1947, Manchester education), not the Boyd Gaming president and CEO"
  }
 }

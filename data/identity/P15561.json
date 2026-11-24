@@ -17,10 +17,11 @@
  "current_role": "",
  "source_of_wealth": "Wix.com Ltd. (WIX) - President; Fiverr International Ltd. (FVRR) - Director",
  "industry": "",
- "wikidata_url": "http://www.wikidata.org/entity/Q140528524",
- "wikipedia_url": "https://en.wikipedia.org/wiki/Nir_Zohar",
+ "wikidata_url": "",
+ "wikipedia_url": "",
  "associates": [],
  "alias_of": "",
- "wikipedia_check": "ok",
+ "wikipedia_check": "overridden",
+ "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Nir_Zohar): Raw page is a redirect to the Wix.com company article; no person article exists at this title",
  "alias_ids": []
 }

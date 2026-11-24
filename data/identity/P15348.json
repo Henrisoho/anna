@@ -19,6 +19,7 @@
  "wikipedia_url": "",
  "associates": [],
  "alias_of": "",
- "wikipedia_check": "",
+ "wikipedia_check": "overridden",
+ "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Saurabh_Mittal): Page describes a Singapore-based founder of Mission Holdings (born 1973), not the Greenlam MD and CEO; the IIT Delhi and Mission Holdings screen items follow that person",
  "alias_ids": []
 }

@@ -1,0 +1,19 @@
+{"verify": "https://www.youtube.com/watch?v=WCUw1V9pHII", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=wkIXxr9EohM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=DgfVb7QXsjE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=W99ViBZxtUQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=0NuQBVf2nd0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=AWbTMYUHy_I", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=FV7mzY9_1BI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=FIApdrgJ7Ug", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=E6nGU8iDCeM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=kfbkDOcbDQ4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=0RqDlKlCIdQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=yuV2ztMiCHQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=EcBn7bg2-Bc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=-u8j4SQ9q8Y", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=ALaLkiekouI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=WYpnRJgoTbY", "identity_confidence": "wrong_person"}
+{"person_id": "P15428", "type": "profile", "url": "https://en.everybodywiki.com/Laborate_Pharmaceuticals", "title": "Laborate Pharmaceuticals", "outlet": "EverybodyWiki", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "medium", "identity_reason": "Company wiki page with founder bio of Ajay Bhatia (card source_of_wealth); page was not readable from this session", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15428", "type": "profile", "url": "https://yourstory.com/2025/11/how-laborate-pharmaceuticals-grew-from-a-family-enterprise-to-a-global-pharma-powerhouse", "title": "How Laborate Pharmaceuticals grew from a family enterprise to a global pharma company", "outlet": "YourStory", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Names Ajay Bhatia as co-founder of Laborate Pharmaceuticals (card source_of_wealth)", "topics_hint": "", "found_by": "agent"}
+{"done": true, "categories_empty": ["podcast", "video", "written_interview", "own_writing", "social", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english", "culture"], "notes": "Screen items (16) are a different Ajay Bhatia (a former prison official, a mobile.de CEO and others), marked wrong_person; one event video marked low. Card company Laborate Pharmaceuticals (Panipat/Paonta Sahib) confirmed only via company profiles and YourStory. Searched interviews, podcasts, Hindi, LinkedIn/X (none verified), annual report and earnings calls (none for him), awards, philanthropy and CSR (company news only, not personal), hobbies and favourites (none). Interviews with a company director are about the company, not this person, so not listed. Associates not listed: pages naming co-founders were not readable. ProPublica not applicable (non-US)."}

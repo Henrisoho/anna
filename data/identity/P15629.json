@@ -18,10 +18,11 @@
  "current_role": "President, FTAI Aviation Ltd. (NASDAQ: FTAI), since Feb 2026",
  "source_of_wealth": "FTAI Aviation Ltd. (FTAI) - President",
  "industry": "",
- "wikidata_url": "http://www.wikidata.org/entity/Q125635647",
- "wikipedia_url": "https://en.wikipedia.org/wiki/David_Moreno_(politician)",
+ "wikidata_url": "",
+ "wikipedia_url": "",
  "associates": [],
  "alias_of": "",
- "wikipedia_check": "ok",
+ "wikipedia_check": "overridden",
+ "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/David_Moreno_(politician)): Page is about a Spanish Vox politician from Talavera de la Reina, not the FTAI Aviation president",
  "alias_ids": []
 }

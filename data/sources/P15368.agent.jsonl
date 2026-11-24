@@ -1,0 +1,18 @@
+{"person_id": "P15368", "type": "second_degree", "url": "https://issuu.com/nlgi/docs/may_june_2019_nlgi_spokesman/46", "title": "May / June 2019 NLGI Spokesman", "outlet": "NLGI Spokesman", "date": "2019", "language": "en", "length_sec": 0, "role": "second_degree", "speaker": "Durgesh Sanjivrao Chandavarkar", "identity_confidence": "medium", "identity_reason": "Standard Greases and Specialities CMD interview; says Vinod Vyas founded Standard Greases in 1983 (card company)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15368", "type": "profile", "url": "https://www.marketscreener.com/insider/VINOD-SOMALAL-VYAS-A1WGGI/", "title": "VINOD SOMALAL VYAS A1WGGI", "outlet": "MarketScreener", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Founder and Co-Managing Director of Standard Greases & Specialities Pvt Ltd, Mumbai (card current_role); also Tide Water Oil director", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15368", "type": "philanthropy", "url": "https://paperli.ai/company/standard-greases-foundation-U88900MH2025NPL454510", "title": "STANDARD GREASES FOUNDATION", "outlet": "Paperli company registry listing", "date": "2025", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "medium", "identity_reason": "Mumbai foundation with Standard Greases name; Vinod Somalal Vyas listed as director", "topics_hint": "", "found_by": "agent"}
+{"verify": "https://www.youtube.com/watch?v=YwNHjBjtbD0", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=i3U5QVa3gPA", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=lC3vnn9XiXg", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=c9qwfo4QYcM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=5zk2_O1Zvd4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=4vzc6QU6Igo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=zoSNl8k4L_w", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=MNdU5LOUXws", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ge9R5XYNrzk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=DIaI2u4ITCE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=bHdZRmp52tY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=yFL-qxBrbUY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Ob3m6vsevoU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=9VBOGQJRIxE", "identity_confidence": "wrong_person"}
+{"done": true, "categories_empty": ["podcast", "video", "written_interview", "own_writing", "social", "earnings_call", "ownership", "non_english", "culture"], "notes": "Name is shared with many other people: screen items from performers, astrology and an unrelated finance channel were marked wrong_person or low. Card company only confirmed via corporate registry aggregators (MarketScreener, Tofler) and a 2019 NLGI interview with the CMD (issuu not fetchable). Searched Veedol/Tide Water board and AGM transcripts (no earnings call with him), Hindi, philanthropy (Standard Greases Foundation director), hobbies, books, LinkedIn/Instagram (none verified). Veedol board page and issuu not reachable from this session. Associates not listed because the relevant pages were not fetched."}
