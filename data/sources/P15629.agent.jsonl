@@ -1,0 +1,41 @@
+{"identity_fix": "wikipedia_wrong", "wrong_url": "https://en.wikipedia.org/wiki/David_Moreno_(politician)", "reason": "Page is about a Spanish Vox politician from Talavera de la Reina, not the FTAI Aviation president"}
+{"person_id": "P15629", "type": "earnings_call", "url": "https://www.fool.com/earnings/call-transcripts/2026/02/26/ftai-ftai-q4-2025-earnings-call-transcript/", "title": "FTAI (FTAI) Q4 2025 Earnings Call Transcript", "outlet": "Motley Fool", "date": "2026-02-26", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "Call participants list President and COO David Moreno; card: President, FTAI Aviation (NASDAQ: FTAI)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15629", "type": "earnings_call", "url": "https://www.fool.com/earnings/call-transcripts/2026/04/30/ftai-ftai-q1-2026-earnings-transcript/", "title": "FTAI (FTAI) Q1 2026 Earnings Transcript", "outlet": "Motley Fool", "date": "2026-04-30", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "Call participants list President David Moreno; card: President, FTAI Aviation", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15629", "type": "earnings_call", "url": "https://www.youtube.com/watch?v=PIWC259s-6c", "title": "FTAI Aviation Q2 2026 Earnings Call | Module Factory Engine Leasing Operations Boost Cash", "outlet": "i101", "date": "", "language": "en", "length_sec": 3622, "role": "appearance", "identity_confidence": "medium", "identity_reason": "FTAI Aviation Q2 2026 call recording; a Q2 2026 transcript listing names David Moreno as President (speaker presence not checked on this page)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15629", "type": "earnings_call", "url": "https://www.youtube.com/watch?v=212hLIywVyE", "title": "FTAI Aviation Ltd. Q3 2026 Earnings Call | CFM56 Engine Module Factory Deliveries & Leases", "outlet": "i101", "date": "", "language": "en", "length_sec": 3480, "role": "appearance", "identity_confidence": "medium", "identity_reason": "FTAI Aviation Q3 2026 call recording; a Q3 2026 transcript summary names David Moreno as President (speaker presence not checked on this page)", "topics_hint": "", "found_by": "agent"}
+{"verify": "https://www.youtube.com/watch?v=z5n3L1sHBQE", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=4PQFRdsEAb4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=x3gsKs39xok", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=f6cdu3-ZZxA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=V0G8gRSLVD0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=rESdHsZe_sw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=mSwZENtrHTU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ONQNxDjfqto", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=Q8JONTtRJZs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=7Ry_7z84rQQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=9NY9x9zRh6k", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=N5DHXlQKTqI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=-JifpiELIxk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=tBZkMA3f4PA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=be7X3eJjJWI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=6i1J-ikjbzo", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=y_t29b05wk8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=uiKwEiEc6K8", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=esDJLlewCyM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=vtcT6ikIiGg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=UqOjr8sXYwo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=fR5MbGuOd9Y", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=RQY3Ax-DVp0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=a045ukl2IYM", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=OolqJc7ZVd0", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=McoqnplegDM", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=6p4-u3TtNN0", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=QA0kRLWd1K0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=SIEElTUoX8w", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=hZHlu_Rfmn0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Pn6XduSTFT4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=QNFGO2CLIdo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Vb0aE-jRVZQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=de2nQrh9v8k", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=YxkfmLJAXGQ", "identity_confidence": "wrong_person"}
+{"done": true, "categories_empty": ["podcast", "keynote_talk", "video_interview_panel", "written_interview", "own_writing", "social", "philanthropy", "ownership", "second_degree", "non_english", "culture", "hobby"], "notes": "FTAI Aviation President card. Card Wikipedia page is a Spanish politician (wrong). All 35 screen items are other David Morenos (footballers, DJs, a police sergeant, an author), marked wrong_person or low. Verified Motley Fool transcripts for Q4 2025 and Q1 2026 list him as President; Q2 and Q3 2026 i101 call recordings added at medium. Searched 22 web queries, 13 YouTube queries; no podcast, keynote, own writing, social account, philanthropy (ProPublica empty), hobby or culture title found. Q3 2025 transcripts (investing.com, insidermonkey, gurufocus) were not fetchable. Associates from call participant lists."}
