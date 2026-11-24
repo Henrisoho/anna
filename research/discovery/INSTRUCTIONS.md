@@ -91,6 +91,9 @@ music, flying, racing) with no family in it is not private_family: keep it only 
 to this person (same name plus a link from a bio, company or social profile), set identity_confidence by that
 tie, and put the hobby in topics_hint. If nothing ties it to them, mark it low.
 
+`topics_hint` holds only safe hook topics (passions, hobbies, fandoms, causes, collections, side investments). Never put
+family or children details, religion, politics, health, home or location, or legal or marital matters in it.
+
 When a person is finished (categories 1 to 11) append: {"done": true, "categories_empty": ["..."], "notes": "<short>"}
 
 ## Culture lines (category 11), one per named work, in `<person_id>.agent.jsonl`
