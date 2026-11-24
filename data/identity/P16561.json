@@ -18,10 +18,11 @@
  "current_role": "Founder and Chairman of the Board, OSI Systems Inc. (Nasdaq: OSIS), Hawthorne, CA",
  "source_of_wealth": "OSI SYSTEMS INC (OSIS) - Director",
  "industry": "",
- "wikidata_url": "http://www.wikidata.org/entity/Q5250497",
- "wikipedia_url": "https://en.wikipedia.org/wiki/Deepak_Chopra_(Canada_Post)",
+ "wikidata_url": "",
+ "wikipedia_url": "",
  "associates": [],
  "alias_of": "",
- "wikipedia_check": "suspect_no_org",
+ "wikipedia_check": "overridden",
+ "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Deepak_Chopra_(Canada_Post)): linked page is about Canada Post, not the OSI Systems founder; card says OSI Systems chairman",
  "alias_ids": []
 }

@@ -130,6 +130,82 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 | P16178 | James Quincey | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/James_Quincey"} |
 | P16178 | James Quincey | card_wrong | {"field": "source_of_wealth", "reason": "Card says Chairman and CEO. Quincey stepped down as CEO on 2026-03-31 (Henrique Braun succeeded him) and is Executive Chairman per the company site."} |
 | P16178 | James Quincey | card_wrong | {"field": "current_role", "reason": "Current role is Executive Chairman, The Coca-Cola Company (since 2026-03-31). Card role blank."} |
+| P16464 | Lawrence M. Kellerman | card_wrong | {"field": "current_role", "reason": "May 2, 2026 Fermi release calls him co-founder and Managing Partner of Twenty First Century Utilities; no source seen names him a co-founder of Fermi America (Toby Neugebauer is the Fermi co-founder)"} |
+| P16483 | Mark E Lashier | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Mark_Lashier"} |
+| P16488 | Imran Ali Khan | card_wrong | {"field": "name", "reason": "Card says Imran Ali Khan. The Proem, Verishop, ex-Snap CSO, Dave and Zeta executive is Imran Khan (X profile @dottkhan, Wikipedia). Imran Ali Khan is a different executive (EMPG and Dubizzle Group, Dubai)."} |
+| P16488 | Imran Ali Khan | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Imran_Khan_(businessman)"} |
+| P16492 | Peter Sanford | card_wrong | {"field": "name", "reason": "PACS Services president is published as PJ Sanford (healthmanagement.org release, Skilled Nursing News); the given name Peter is not confirmed by any source seen"} |
+| P16509 | James Whitehead | card_wrong | {"field": "age", "reason": "84 comes from the wrong Wikidata match (politician born 1942)"} |
+| P16509 | James Whitehead | card_wrong | {"field": "education", "reason": "Academy of Richmond County is the politician's; BSM director lists Vanderbilt BS and Rice MBA"} |
+| P16514 | John B Wood | card_wrong | {"field": "source_of_wealth", "reason": "Washington Technology (2026-11-03) says Mark Griffin was promoted to CEO and John Wood became executive chairman; card still says Chairman and CEO. https://www.washingtontechnology.com/companies/2026/11/telos-promotes-griffin-ceo-wood-steps-back/417001/"} |
+| P16519 | Carlos M Sepulveda | card_wrong | {"field": "source_of_wealth", "reason": "Cinemark bio says Chairman of the Board since May 2022; Triumph Financial chairman since its 2010 inception; card says Director"} |
+| P16520 | F Thomson Leighton | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/F._Thomson_Leighton"} |
+| P16522 | Andrew Hunt | card_wrong | {"field": "age", "reason": "card says 62; 2023 SEC proxy lists age 41 and a 2025-26 profile lists 43"} |
+| P16528 | Timothy A Leach | card_wrong | {"field": "source_of_wealth", "reason": "Halliburton Dec 2025 release says Leach retired from ConocoPhillips Aug 2025 and joined Halliburton board; ConocoPhillips pages still list him as advisor and board member (conflict)"} |
+| P16529 | Katherine L. Adams | card_wrong | {"field": "current_role", "reason": "Apple Dec 2025 newsroom: Jennifer Newstead becomes GC Mar 1 2026; Katherine Adams moves to SVP Government Affairs and retires late 2026"} |
+| P16539 | Stephen J Luczo | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Stephen_J._Luczo"} |
+| P16540 | Rajesh Subramaniam | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Raj_Subramaniam"} |
+| P16545 | Scott M Shaw | card_wrong | {"field": "current_role", "reason": "card empty; sources show Scott M. Shaw is President and CEO of Lincoln Tech (Lincoln Educational Services), joined 2001"} |
+| P16550 | Richard Tyler Morse | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Tyler_Morse"} |
+| P16559 | Raymond J. Lane | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Raymond_J._Lane"} |
+| P16561 | Deepak Chopra | card_wrong | {"field": "education", "reason": "OSI founder profiles list Punjab Engineering College, a UMass graduate degree and a Stanford executive MBA (1984); University of Delhi not found for him"} |
+| P16561 | Deepak Chopra | card_wrong | {"field": "current_role", "reason": "OSI announced CEO succession in 2024 (Ajay Mehra CEO from Jan 1 2025); Chopra is Executive Chairman per May 2025 release"} |
+| P16562 | Mellody L Hobson | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Mellody_Hobson"} |
+| P16569 | Rex D Geveden | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Rex_Geveden"} |
+| P16569 | Rex D Geveden | card_wrong | {"field": "current_role", "reason": "Card lists Director, TTM Technologies; TTM governance and a 2026 TTM press release describe him as Chair of the TTM board"} |
+| P16570 | Brendan Horgan | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Brendan_Horgan"} |
+| P16571 | Shuji Nakamura | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Shuji_Nakamura"} |
+| P16597 | Christopher A Wright | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Chris_Wright"} |
+| P16598 | Maryann T. Mannen | card_wrong | {"field": "source_of_wealth", "reason": "Owens Corning board: news item (https://www.itiger.com/hans/news/2609112365) reports Maryann T. Mannen will not stand for re-election at the 2026 annual meeting, so the card entry Owens Corning Director is likely outdated"} |
+| P16608 | Robert D Isom Jr | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Robert_Isom"} |
+| P16613 | Greg Williams | card_wrong | {"person_id": "P16613", "field": "name", "reason": "Vivani Medical director and 10% owner in SEC listings is Gregg G. Williams (chairman of Williams International). Card reads Greg Williams; no Vivani tie found for the other Greg Williams hits."} |
+| P16613 | Greg Williams | card_wrong | {"person_id": "P16613", "field": "industry", "reason": "Card says Adtech; the Vivani Medical board chair Gregg G. Williams runs Williams International, an aviation gas turbine maker, and is a medical device investor."} |
+| P16615 | Lawrence S Coben | wikipedia_right | {"person_id": "P16615", "url": "https://en.wikipedia.org/wiki/Lawrence_S._Coben"} |
+| P16615 | Lawrence S Coben | card_wrong | {"person_id": "P16615", "field": "current_role", "reason": "Coben stepped down as NRG CEO effective April 30, 2026; Robert Gaudette succeeded him (announced Jan 8, 2026). Card still lists Chairman, President and CEO."} |
+| P16617 | John J Lupica | card_wrong | {"field": "source_of_wealth", "reason": "Chubb news release (https://news.chubb.com/2025-11-04-Chubb-Announces-John-Lupica-to-Retire) says John Lupica retires effective 2025-12-31; the Vice Chrm title is a former title"} |
+| P16624 | Ronald D Sugar | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Ronald_Sugar"} |
+| P16625 | Miguel Patricio | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Miguel_Patricio"} |
+| P16639 | John P Sauerland | card_wrong | {"field": "current_role", "reason": "Card lists Progressive CFO as current; he retired from Progressive July 3 2026 and Andrew Quigg succeeded him (source https://finance.yahoo.com/news/progressive-pgr-cfo-john-sauerland-205702674.html)"} |
+| P16642 | Christian Ulbrich | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Christian_Ulbrich"} |
+| P16644 | Michael D Siegal | card_wrong | {"field": "source_of_wealth", "reason": "Card lists Ryerson Holding Director and Olympic Steel Executive Chairman. Olympic Steel merged into Ryerson (closing announced 2026, per barchart release) and Siegal was named Ryerson board chairman. Card should show Ryerson chairman."} |
+| P16645 | Michael P Doss | card_wrong | {"field": "source_of_wealth", "reason": "Card says President and CEO of Graphic Packaging. AJC (Dec 24, 2025) reports Doss agreed to step down Dec 31, 2025 and Robbert Rietbroek was named successor effective Jan 1. Card role is stale as of 2026."} |
+| P16652 | William C. Emerson | card_wrong | {"field": "source_of_wealth", "reason": "Skillman bio and 2025 news say he retired as Rocket president at end of 2025 and remains a director"} |
+| P16656 | James F Cleary | card_wrong | {"field": "source_of_wealth", "reason": "Cencora press release of 2026-03-17 says James F. Cleary retires as EVP and CFO effective 2026-06-30 and advises through end of 2026; card still lists him as current CFO"} |
+| P16660 | William J Ready | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Bill_Ready"} |
+| P16670 | Thomas J McInerney | card_wrong | {"field": "current_role", "reason": "Genworth named CFO Jerome Upton CEO as McInerney retires after 14 years (Insurance Business, 2026-11-01); McInerney on leave from early July 2026", "source_url": "https://www.insurancebusinessmag.com/us/news/breaking-news/genworth-ceo-mcinerney-to-retire-cfo-upto |
+| P16674 | Jason Lippert | card_wrong | {"field": "current_role", "reason": "Lippert retired as President and CEO of LCI Industries (announced June 4, 2026 per LCI 8-K exhibit https://www.sec.gov/Archives/edgar/data/0000763744/000076374426000037/lciiex991pressrelease20260.htm); Johnny Sirpilla named interim CEO; Lippert advisory for one y |
+| P16677 | Anre D Williams | card_wrong | {"field": "current_role", "reason": "Card says Senior Executive Advisor at American Express through Nov 2026; Fintech Leaders interview (fetched, May 2025) says he was announced as leaving in November 2025, and search summaries of the Jan 2025 American Express departure notice say the advisory role  |
+| P16680 | Kush Parmar | card_wrong | {"field": "current_role", "reason": "card says director at Camp4; SEC filings found in search show Parmar as a 10% owner through 5AM funds, not a Camp4 director (Andrew Schwab is the 5AM-linked director)"} |
+| P16700 | Sharon D Garrett | card_wrong | {"field": "current_role", "reason": "Ross 8-K dated 2026-09-11 says she resigned from the Ross board and committees effective Oct 1, 2026; card still lists her as a current independent director"} |
+| P16709 | Antonio Carrillo | card_wrong | {"field": "current_role", "reason": "CRH press release of June 22, 2026 says the Arcosa acquisition is expected to close in Q1 2027; card date Oct 23, 2026 is not supported. He is still listed as Arcosa President and CEO in June 2026 coverage."} |
+| P16709 | Antonio Carrillo | card_wrong | {"field": "current_role", "reason": "Card says NRG director since 2019; NRG sources also show lead independent director (Aug 2024) and chair succession (Apr 30, 2026, announced Jan 2026). Current NRG role needs a recent filing."} |
+| P16715 | Paul Sagan | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Paul_Sagan"} |
+| P16718 | Marc Tessier-Lavigne | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Marc_Tessier-Lavigne"} |
+| P16724 | Rachel L Brand | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Rachel_Brand", "reason": "Wikipedia article on Rachel Lee Brand, US Associate Attorney General 2017-2018 who joined Walmart as EVP; card has no wikipedia_url"} |
+| P16724 | Rachel L Brand | card_wrong | {"field": "current_role", "reason": "card lists Walmart EVP as current; Talk Business (2025-09-17) reports she leaves Walmart at end of fiscal year Jan. 31 2026, and the National Constitution Center bio says she previously served as Walmart EVP and chief legal officer"} |
+| P16728 | Matt Cohler | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Matt_Cohler"} |
+| P16731 | Robert Quartermain | card_wrong | {"field": "source_of_wealth", "reason": "Kitco 2026-11-05 calls him co-chair of Dakota Gold; sponsored Kitco 2026-10-19 piece and a Quartr summary say Jack Henris became CEO on Aug 18, 2026. Card still lists CEO."} |
+| P16748 | Patrice Louvet | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Patrice_Louvet", "person_id": "P16748"} |
+| P16762 | Joey Agree | card_wrong | {"person_id": "P16762", "field": "variants", "reason": "Legal name appears as Joel N. Agree in MarketScreener and SEC-derived listings; Agree Realty transcripts list 'Joey Agree, President & Chief Executive Officer'. Suggest adding 'Joel N. Agree' as a variant."} |
+| P16769 | Martin Mucci | card_wrong | {"person_id": "P16769", "field": "current_role", "reason": "Card blank; Paychex sources name Martin Mucci as Paychex Chairman of the Board (since Dec 2021, Chairman after Oct 2022 retirement as CEO); former President and CEO 2010-2022"} |
+| P16770 | Bruce R Chizen | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Bruce_Chizen", "person_id": "P16770"} |
+| P16772 | David Powers | card_wrong | {"field": "source_of_wealth", "reason": "Deckers board seat ended at the 2025 annual meeting per Deckers press release (businesswire 2025-07-24); card still shows Deckers Director"} |
+| P16777 | Ann M Livermore | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Ann_Livermore"} |
+| P16787 | Stuart Essig | card_wrong | {"field": "current_role", "reason": "Integra LifeSciences leadership page says he has been chairman, president and CEO since May 2026 (CEO effective May 1, 2026, per company press release); card lists only chairman"} |
+| P16798 | Benjamin G Wolff | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Ben_Wolff"} |
+| P16799 | Philippe Botteri | card_wrong | {"person_id": "P16799", "field": "current_role", "reason": "UiPath board page lists him as partner at Accel on the board; card says Independent Director. Committee role not confirmed in a page I saw."} |
+| P16800 | Timothy J Naughton | card_wrong | {"field": "current_role", "reason": "card says Chair of Vivmark Residential; the only Vivmark listing seen labels Timothy J Naughton as Director, and AvalonBay sources show him as executive chairman through 2022 (not Vivmark chair)"} |
+| P16821 | Christopher L Winfrey | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Chris_Winfrey"} |
+| P16840 | John J. Diez | card_wrong | {"field": "source_of_wealth", "reason": "Card says Ryder President and COO. Ryder bio (ryder.com:443 John J. Diez page) says he has been Ryder Chief Executive Officer since March 31, 2026, and was elected to the Ryder board in March 2026. Ryder press release Dec 12, 2025 (HDT and Trucking Dive) conf |
+| P16840 | John J. Diez | card_wrong | {"field": "current_role", "reason": "Card field is empty. Current role per Ryder bio: chief executive officer of Ryder System, Inc. (NYSE: R) since March 31, 2026. Also Jackson Health Foundation incoming chair (foundation board page)."} |
+| P16851 | David W Dorman | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/David_Dorman"} |
+| P16855 | Enrique T Salem | wikipedia_right | {"person_id": "P16855", "url": "https://en.wikipedia.org/wiki/Enrique_Salem"} |
+| P16864 | John Rakolta Jr | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/John_Rakolta"} |
+| P16867 | Prashant Singh | card_wrong | {"field": "name", "reason": "Revvity CEO and Amphenol director (the source_of_wealth roles) is Prahlad Singh (Prahlad R. Singh), not Prashant Singh. The 33 screened YouTube items are other people with this name (IIT Bombay channel, Bhojpuri actor, UPSC toppers, a Tanishq manager, a visual artist)."} |
+| P16871 | Brian R Niccol | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Brian_Niccol"} |
+| P16876 | Peter Salzmann | card_wrong | {"person_id": "P16876", "field": "source_of_wealth", "reason": "Pete Salzmann retired as Immunovant CEO and director (separation effective 2025-04-20); Eric Venker named CEO 2025-04-21 per STAT and The Pharma Letter; card still lists him as CEO"} |
+| P16885 | Eric L Veiel | card_wrong | {"field": "current_role", "reason": "T. Rowe Price bios (hk bio page, Angle podcast pages, Q3 2026 earnings call transcript) list Eric L. Veiel as President, Co-head of Global Investments and CIO; card says Head of Global Investments and CIO"} |
+| P16886 | Peter A Weinberg | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Peter_Weinberg"} |
 | P16913 | H Eric Bolton Jr | card_wrong | {"field": "source_of_wealth", "reason": "Card says President and CEO of MAA; Bolton was CEO until March 31, 2025 and has been Executive Chairman since April 1, 2025 (SEC 8-K FY2024 https://www.sec.gov/Archives/edgar/data/912595/000095017024135004/maa-20241210.htm)"} |
 | P16929 | Barbara Weber | card_wrong | {"field": "current_role", "reason": "Card says stepping down; Tango announced 2026-08-06 that Executive Chair Barbara Weber left, employment ended effective 2026-08-03, and she left all officer and board roles (per company release and 8-K coverage)."} |
 | P16929 | Barbara Weber | card_wrong | {"field": "source_of_wealth", "reason": "Card lists Director of Revolution Medicines (RVMD); she resigned from that board on 2025-06-18 per 8-K coverage."} |
@@ -145,10 +221,14 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 | P16977 | David Liu | card_wrong | {"field": "education", "reason": "card lists Columbia University and Purdue University; the Harvard/Broad David R. Liu has a Harvard A.B. (1994) and UC Berkeley Ph.D. (1999) per the Wikipedia raw page and the Berkeley alumni profile"} |
 | P16984 | Deirdre O'brien | wikipedia_right | {"url": "https://Www.Wikipedia.org/wiki/Deirdre_O%27Brien"} |
 | P16990 | Andrew Bosworth | wikipedia_right | {"person_id": "P16990", "url": "https://en.wikipedia.org/wiki/Andrew_Bosworth"} |
+| P16999 | Lauren R Hobart | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Lauren_Hobart"} |
 | P17013 | Brian J Malloy | card_wrong | {"field": "current_role", "reason": "Card says President and CEO since July 1, 2026. Carpenter announced on 27 Jul 2026 that Brian Malloy passed away on 24 Jul 2026; Tony Thene returned as CEO effective immediately. source_of_wealth has the same stale title."} |
+| P17019 | William Hornbuckle | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/William_Hornbuckle"} |
 | P17039 | Peter Wu | card_wrong | {"field": "age", "reason": "2024 Cathay General Bancorp proxy lists Peter Wu at age 75; card says 80"} |
 | P17039 | Peter Wu | card_wrong | {"field": "education", "reason": "Cathay proxy says Peter Wu holds a Ph.D. in Mathematics and names no Columbia or Cincinnati degree; card lists Columbia Business School and University of Cincinnati"} |
+| P17042 | Arnaud Weber | card_wrong | {"field": "current_role", "reason": "Block 8-K (Item 5.02) filed 2026-06-05 says Arnaud Weber, the Company's Engineering Lead, departed Block on June 5, 2026"} |
 | P17043 | Patricia F Russo | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Patricia_Russo"} |
+| P17047 | Payam Zamani | card_wrong | {"field": "source_of_wealth", "reason": "Card says Inspirato CEO as current; Crunchbase lists CEO tenure as Aug 2024 to Feb 3, 2026 (https://crunchbase.com/person/payam-zamani), so the title may be out of date"} |
 | P17054 | Harry M Jansen Kraemer Jr | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Harry_Kraemer"} |
 | P17063 | Michael J Boskin | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Michael_Boskin"} |
 | P17071 | Martin Thompson | card_wrong | {"field": "name / source_of_wealth / current_role", "reason": "Card says Martin Thompson, KMI President. Public KMI management page and search results name Thomas A. Martin as KMI President; no public source found tying the name Martin Thompson to Kinder Morgan. Card may need re-keying."} |
@@ -187,6 +267,7 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 | P17282 | Ronald Sargent | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Ron_Sargent", "reason": "Raw page matches: Kroger chairman and interim CEO, former Staples CEO, Harvard BA and MBA, Wells Fargo and Five Below boards"} |
 | P17286 | John P Surma | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/John_P._Surma"} |
 | P17294 | Assaf Wand | card_wrong | {"person_id": "P17294", "field": "source_of_wealth", "reason": "card says Executive Chairman BoD; a search result (coverager.com) reports Wand resigned from the Hippo board effective 2025-04-21; page could not be fetched"} |
+| P17297 | Phillip D Yeager | card_wrong | {"field": "source_of_wealth", "reason": "CFO Dive (Sept 14, 2026, https://www.cfodive.com/news/hub-group-names-new-cfo-provides-accounting-error-update/830323/) reports David Yeager returned as CEO; Phillip D. Yeager remains president and vice chairman, so 'CEO' in the card is out of date"} |
 | P17300 | William R McDermott | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Bill_McDermott"} |
 | P17307 | Michael S. Brown | card_wrong | {"field": "education", "reason": "No public source ties a Michael S. Brown to Cornell and UC Santa Barbara. Nobel laureate Michael S. Brown has Penn degrees; Battery Ventures GP Michael M. Brown lists Georgetown."} |
 | P17307 | Michael S. Brown | card_wrong | {"field": "source_of_wealth", "reason": "Travel + Leisure CEO is Michael D. Brown, not Michael S. Brown; the 10% owner filings for Braze and Sprinklr are Michael M. Brown of Battery Ventures. Card appears to merge several people; identity unresolved."} |

@@ -115,5 +115,27 @@
   "wikidata_url": "",
   "age": "",
   "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Greg_Smith_(British_Army_officer)): article is Major General Gregory Stephen Smith, British Army officer born 1956 in Norwich; not the Teradyne CEO"
+ },
+ "P16509": {
+  "wikipedia_url": "",
+  "wikidata_url": "",
+  "age": "",
+  "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Jim_Whitehead_(politician)): Augusta GA politician and tire dealer; the card's wealth is the Black Stone Minerals director James W. Whitehead (Vanderbilt BS, Rice MBA, Houston). Wikidata match was name only."
+ },
+ "P16522": {
+  "wikipedia_url": "",
+  "wikidata_url": "",
+  "age": "",
+  "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Andy_Hunt_(author)): Andy Hunt (author) is the Pragmatic Programmer co-author; the card person is the Warby Parker co-founder and director"
+ },
+ "P16561": {
+  "wikipedia_url": "",
+  "wikidata_url": "",
+  "note": "Wikipedia link was a different person (https://en.wikipedia.org/wiki/Deepak_Chopra_(Canada_Post)): linked page is about Canada Post, not the OSI Systems founder; card says OSI Systems chairman"
+ },
+ "P16797": {
+  "wikipedia_url": "",
+  "wikidata_url": "",
+  "note": "Wikipedia link was a different person (https://www.Wikipedia.org/wiki/Bill_Wheat): Wikipedia Bill Wheat is a Louisiana state senator (District 37, formerly House District 73), not the D.R. Horton EVP and CFO"
  }
 }
