@@ -1,0 +1,22 @@
+{"verify": "https://www.youtube.com/watch?v=0XHsF28RiaI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=9nzBz8_8Hk0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=K62_Yz4HJEU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=DJrLzHmIONY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=9McdC80YY68", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=sYOvdr1ooKY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Iku5eJcSp6Y", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=RSscO1Hoj8U", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=hSbMuwelA9E", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=16Fsrrks44A", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ZMrDzDzXKt0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=gQFYfpfYlIU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=_lccGfAhkDw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=rz-RZUQNo18", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=rhpR7yvtJs0", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=q5lxpuHeeX8", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=Lg2sJo1y1OI", "identity_confidence": "low"}
+{"person_id": "P15407", "type": "talk", "url": "https://cdn.shopify.com/s/files/1/0642/7787/2830/files/Transcript-of-AGM-September-30-2023.pdf", "title": "Transcript of AGM September 30 2023", "outlet": "REDTAPE Limited", "date": "2023-09-30", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "AGM transcript lists Rashid Ahmed Mirza as Director and Chairman and he chairs and speaks", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15407", "type": "profile", "url": "https://blinkx.in/insights/rashid-mirza", "title": "Rashid Mirza Board Membership", "outlet": "BlinkX", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "board page lists him as Chairman (Non-Executive) of Redtape Ltd and a Diploma in Leather Technology from London, matches card", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15407", "type": "video", "url": "https://www.youtube.com/watch?v=T_CXKnd7I50", "title": "small ride on bullet classic 350 || vlog 02 . mini kashmir surankote @ rashid mirza", "outlet": "Rashid Mirza", "date": "", "language": "en", "length_sec": 274, "role": "appearance", "identity_confidence": "low", "identity_reason": "channel name matches but no bio or company link found tying the channel to the RedTape chairman", "topics_hint": "motorcycles (Royal Enfield Bullet)", "found_by": "agent"}
+{"identity_fix": "card_wrong", "field": "current_role", "reason": "card says non-executive chairman, but the 2023 AGM transcript shows the appointment of Rashid Ahmed Mirza as Whole-Time Director was put to shareholders"}
+{"done": true, "categories_empty": ["podcast guest", "article_interview", "own_writing", "social_account", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english", "culture"], "notes": "Indian person, not US, so no ProPublica search; no foundation site found; no Wikipedia page for him (search returned only an unrelated namesake). About 19 web searches and 10 YouTube queries. Most screen items under this name are a different Rashid Mirza (UK-based barrister, a paediatric doctor, a political commentator, a singer), flagged wrong_person or low. Own-channel items are unlinked to him, so low. Searched podcast, interviews, Instagram, LinkedIn, X, favourite books, films, music, sports, art and cars, keynotes, philanthropy, earnings calls, shareholding filings, Hindi. Only verified item is the 2023 AGM transcript (he chairs and speaks) and a board-membership profile page. Chairman message and board pages on the company site did not render in fetch. Shareholding data found only on aggregator sites, not fetched filings, so ownership empty. Associate listed from the AGM transcript only."}
