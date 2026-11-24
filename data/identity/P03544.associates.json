@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Sue Gross",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Sue_Gross"
+ },
+ {
+  "name": "Amy Schwartz Gross",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Bill_H._Gross"
+ },
+ {
+  "name": "Mohamed El-Erian",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Bill_H._Gross"
+ },
+ {
+  "name": "Mary Childs",
+  "relation": "biographer",
+  "source_url": "https://www.morningstar.com/podcasts/the-long-view/mary-childs-rise-fall-bond-king"
+ }
+]

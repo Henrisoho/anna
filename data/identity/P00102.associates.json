@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Jeff Bezos",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/MacKenzie_Scott"
+ },
+ {
+  "name": "Dan Jewett",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/MacKenzie_Scott"
+ },
+ {
+  "name": "Jeannie Ringo Tarkenton",
+  "relation": "close_friend",
+  "source_url": "https://fortune.com/2025/11/16/mackenzie-scott-college-roommate-gave-her-1000-inspired-her-philanthropy/"
+ }
+]
