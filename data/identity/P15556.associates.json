@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Richard R. Whitt III",
+  "relation": "business_partner",
+  "source_url": "https://content.markel.com/api/public/content/shareholder-letter-2021"
+ },
+ {
+  "name": "William Green",
+  "relation": "biographer",
+  "source_url": "https://www.theinvestorspodcast.com/richer-wiser-happier/wealth-wisdom-happiness-w-tom-gayner"
+ },
+ {
+  "name": "Susan Gayner",
+  "relation": "spouse_or_partner",
+  "source_url": "https://experience.mcintire.virginia.edu/?p=9422"
+ }
+]

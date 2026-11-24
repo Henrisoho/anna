@@ -1,0 +1,31 @@
+{"verify": "https://www.youtube.com/watch?v=zjwTiFMwJkg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=LF95X4f3kIQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=qFHl6ksApWU", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=rKQm_gSjijM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=aWoLn5kCM6k", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Wo67WTc-uQ8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=UpKqx3iUvEU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=-KNRmRGXzww", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=aH3ULoHIV70", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=UrA--Do6GR8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=LiMsEZuEGqs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=zqsFgjGLIdY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ZCiCQjL0G7g", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Mi7_YnP5Y08", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=MXXlvdPFCaQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Uspl_d0ctA4", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=pbmDyQcFm_4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=z21m6lIDWYE", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=2zxT-Fcx7sg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=xS4ndDgIb-k", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=2RNXMFR8pTc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=hHwQOQabXSI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=GA92L5XvHz4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=B_7eQEo14Ro", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=e7i0IqAJjJo", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=wSqQws09QU8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Oaj9s3da6Cw", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=CXELsk1vnWs", "identity_confidence": "wrong_person"}
+{"person_id": "P15554", "type": "article_interview", "url": "https://journal.businesstoday.org/bt-online/2020/video-interview-an-inside-look-into-the-philosophy-of-peter-yu-managing-partner-at-cartesian-capital", "title": "Video Interview: An Inside Look Into the Philosophy of Peter Yu, Managing Partner at Cartesian Capital", "outlet": "Business Today", "date": "2020-02-11", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "high", "identity_reason": "page: Peter Yu, Founder and Managing Partner of Cartesian Capital Group, a private equity firm managing over $3 billion", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15554", "type": "philanthropy", "url": "https://alumni.princeton.edu/stories/peter-yu-83-honoring-past-while-helping-shape-future", "title": "Peter Yu ’83: Honoring the Past While Helping to Shape the Future", "outlet": "Princeton Alumni", "date": "2017-06-14", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "Princeton alumni story: Peter Yu '83, managing partner of Cartesian Capital Group, named global seminar fund gift", "topics_hint": "education philanthropy", "found_by": "agent"}
+{"done": true, "categories_empty": ["podcast guest", "talk or keynote", "own writing", "social accounts", "earnings call", "ownership", "second-degree", "non-English", "culture"], "notes": "Most screen hits are other people named Peter Yu (medical, Indigenous Australia, Singapore actor, martyr, Kyndryl, judo, Hong Kong PwC, Star Awards). Verified as wrong_person or low. Kept only the Business Today interview (screen) plus two new pages: Business Today article page and Princeton alumni story (named gift). Searches: 16 web, 10 YouTube queries, ProPublica (no US foundation for this person), Wikipedia (none found), hobbies (golf, tennis, sailing, collection, wine, art, marathon, passion: none tied to this Peter Yu), social (LinkedIn/X not found; only a different Hong Kong Peter Yu), earnings call (Factorial Q2 and Q3 2026 results searched; no Yu speaking found), Chinese-language search (none). Harvard Law alumni event and AlTi bio pages failed to load (404/403) so not listed. Card education is blank; Princeton '83 and Harvard Law JD '90 appear in public sources."}
