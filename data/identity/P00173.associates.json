@@ -3,5 +3,10 @@
   "name": "William Reeves",
   "relation": "cofounder",
   "source_url": "https://en.wikipedia.org/wiki/William_Reeves_(finance)"
+ },
+ {
+  "name": "Joe La Placa",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Joe_La_Placa"
  }
 ]

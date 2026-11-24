@@ -4,6 +4,7 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 
 | person_id | name | fix | detail |
 |---|---|---|---|
+| P00146 | Lei Jun | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Lei_Jun"} |
 | P00161 | John Fredriksen | card_wrong | {"field": "age", "reason": "Wikipedia gives birth date 11 May 1944, so age is 82 on 2026-11-24; card says 81"} |
 | P00181 | Wang Chuanfu | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Wang_Chuanfu", "reason": "raw page checked, BYD founder and chairman, matches card", "person_id": "P00181", "found_by": "agent"} |
 | P00287 | James Dyson | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/James_Dyson"} |
@@ -19,6 +20,8 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 | P00896 | David Green | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/David_Green_(entrepreneur)", "reason": "card had no Wikipedia URL; article is the Hobby Lobby founder, born 1941 in Emporia, Kansas, which matches the card age 85"} |
 | P00896 | David Green | card_wrong | {"field": "wikipedia_url", "reason": "card blank; correct page is David_Green_(entrepreneur)"} |
 | P00916 | Rajan Bharti Mittal | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Rajan_Mittal"} |
+| P01312 | Marc Lore | card_wrong | {"field": "current_role", "reason": "card is empty; sources show Founder, Chairman and CEO of Wonder Group, former Walmart US eCommerce CEO, and co-owner of Minnesota Timberwolves and Lynx"} |
+| P01457 | Robin Li | card_wrong | {"field": "education", "reason": "card says Bachelor of Arts/Science; Wikipedia says Bachelor of Management (information management) from Peking University"} |
 | P01541 | Theodore Leonsis | card_wrong | {"field": "age", "reason": "Wikipedia birth date 1957-01-08 gives age 69 on 2026-11-24, card says 70"} |
 | P01541 | Theodore Leonsis | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Ted_Leonsis", "reason": "card URL confirmed: Georgetown BA, Monumental owner, born 1957"} |
 | P01608 | Gil Shwed | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Gil_Shwed", "reason": "raw page confirms Check Point co-founder and executive chairman"} |
@@ -50,6 +53,7 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 | P03148 | David Simon | card_wrong | {"field": "current_role", "reason": "Died March 22, 2026 per Wikipedia and WSJ; Eli Simon succeeded him as CEO and president."} |
 | P03175 | Jyoti Bansal | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Jyoti_Bansal"} |
 | P03246 | Howard Marks | wikipedia_right | {"person_id": "P03246", "url": "https://en.wikipedia.org/wiki/Howard_Marks_(investor)"} |
+| P03306 | Marc Lasry | card_wrong | {"field": "age", "reason": "card says 66; Wikipedia category 1959 births and a 23 September 1959 birthdate from search snippet give 67 on 2026-11-24"} |
 | P03548 | Michael Ashcroft | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Michael_Ashcroft", "reason": "born 1946, Belize and pollster match card"} |
 | P03835 | Jim Chanos | wikipedia_right | {"person_id": "P03835", "url": "https://en.wikipedia.org/wiki/Jim_Chanos"} |
 | P03943 | Peter Jackson | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Peter_Jackson", "reason": "Sir Peter Robert Jackson, NZ filmmaker, born 31 Oct 1961 Wellington"} |
@@ -63,16 +67,22 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 | P04838 | Frank McCourt | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Frank_McCourt_(executive)"} |
 | P04859 | Stewart Butterfield | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Stewart_Butterfield"} |
 | P05089 | Brian Roberts | card_wrong | {"field": "current_role", "reason": "Comcast lists Brian Roberts as Chairman and Co-CEO on 2026 call listings; card says CEO only"} |
+| P05230 | Luiza Helena Trajano | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Luiza_Trajano", "person_id": "P05230"} |
+| P05230 | Luiza Helena Trajano | card_wrong | {"field": "age", "reason": "en.wikipedia gives birth date 9 October 1948; age is 78 on 2026-11-24, card says 75", "person_id": "P05230"} |
 | P05360 | Paul McCartney | card_wrong | {"field": "age", "reason": "Born 18 June 1942 (Wikipedia). Card says 83; he is 84 as of 2026-11-24."} |
 | P05360 | Paul McCartney | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Paul_McCartney"} |
+| P05883 | Ben Silbermann | card_wrong | {"field": "current_role", "reason": "Card says Cofounder, Pinterest. Silbermann stepped down as CEO in June 2022 and is now Executive Chairman (Wikipedia; Pinterest newsroom 2022-06-28). Card should read Executive Chairman, Pinterest; co-founder.", "source_url": "https://newsroom.pinterest.com/news/ |
 | P05959 | Yvon Chouinard | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Yvon_Chouinard", "reason": "raw page is the Patagonia climber and founder, born 1938, matches card"} |
 | P07348 | Tory Burch | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Tory_Burch"} |
 | P07371 | Anastasia Soare | card_wrong | {"field": "age", "reason": "Wikipedia gives birth date 28 Dec 1957; as of 2026-11-24 she is 68, card says 69"} |
 | P07820 | Rony Abovitz | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Rony_Abovitz", "reason": "card wikipedia_check was no_summary; article confirms Magic Leap and MAKO founder, born 1971, University of Miami"} |
+| P07901 | Sarah Irving | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Sarah_Irving", "reason": "Canadian businesswoman, former Irving Oil EVP and Chief Brand Officer, Dartmouth/Tuck alumna; matches card"} |
 | P08030 | Anton Rabie | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Anton_Rabie", "reason": "checked raw page: Canadian co-founder and co-CEO of Spin Master; matches card"} |
 | P08050 | Ruth Porat | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Ruth_Porat"} |
+| P09611 | Abel Matutes | card_wrong | {"person_id": "P09611", "field": "current_role", "reason": "Card says President of Grupo Empresas Matutes. The Palladium team page lists Abel Matutes Juan (b. 1941) as Chairman of the Board, and Abel Matutes Prats (b. 1977) as President of Palladium; press describes the father as founder and chairma |
 | P09637 | David Pearl | card_wrong | {"field": "age", "reason": "Wikipedia birth 10/1944; at 2026-11-24 he is 82, card says 81"} |
 | P09637 | David Pearl | card_wrong | {"field": "current_role", "reason": "Tottenham Hotspur vice president reported (All Football App, Wikipedia); card has no football role"} |
+| P10097 | Shantanu Narayen | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Shantanu_Narayen"} |
 | P10152 | Riccardo Zacconi | card_wrong | {"field": "age", "reason": "card says 58; Wikipedia gives birth date 11 May 1967, so 59 as of 2026-11-24"} |
 | P11245 | Mark Getty | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Mark_Getty", "reason": "raw page matches card"} |
 | P11943 | Sir Martin Sorrell | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Martin_Sorrell", "note": "checked, WPP founder and S4 Capital executive chairman, matches card"} |
@@ -84,6 +94,7 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 | P14063 | Hemant Kanoria | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Hemant_Kanoria", "person_id": "P14063"} |
 | P15484 | Rami Ranger | card_wrong | {"field": "age", "reason": "Born 3 July 1947 per Wikipedia, so 79 on 2026-11-24, card says 78", "source_url": "https://en.wikipedia.org/wiki/Rami_Ranger,_Baron_Ranger"} |
 | P15968 | Aaron Levie | card_wrong | {"field": "age", "reason": "Wikipedia gives birth date 27 Dec 1984, so age is 41 on 2026-11-24; card says 40", "source_url": "https://en.wikipedia.org/wiki/Aaron_Levie"} |
+| P15976 | Robert Reffkin | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Robert_Reffkin", "reason": "American entrepreneur, Compass co-founder; matches card"} |
 | P16178 | James Quincey | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/James_Quincey"} |
 | P16178 | James Quincey | card_wrong | {"field": "source_of_wealth", "reason": "Card says Chairman and CEO. Quincey stepped down as CEO on 2026-03-31 (Henrique Braun succeeded him) and is Executive Chairman per the company site."} |
 | P16178 | James Quincey | card_wrong | {"field": "current_role", "reason": "Current role is Executive Chairman, The Coca-Cola Company (since 2026-03-31). Card role blank."} |
@@ -95,4 +106,5 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 | P19074 | Yat Siu | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Yat_Siu", "reason": "checked raw page: Hong Kong entrepreneur born 1973 in Vienna, co-founder of Animoca Brands; matches card"} |
 | P20332 | Glen Tullman | card_wrong | {"field": "age", "reason": "Wikipedia gives birth year 1959, so age is about 67 in Nov 2026, not 68"} |
 | P21309 | Jack Hidary | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Jack_Hidary", "reason": "card check no_summary; page confirmed as the SandboxAQ CEO"} |
+| P21878 | Parag Agrawal | wikipedia_right | {"person_id": "P21878", "url": "https://en.wikipedia.org/wiki/Parag_Agrawal", "reason": "Raw page confirms Twitter CEO who founded Parallel Web Systems, IIT Bombay and Stanford; matches card"} |
 | P22076 | Matt Clifford | card_wrong | {"field": "age", "reason": "Wikipedia gives birth month November 1985 only; card age 41 may be 40 depending on birthday"} |

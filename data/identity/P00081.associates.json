@@ -18,5 +18,10 @@
   "name": "Daniel Huttenlocher",
   "relation": "business_partner",
   "source_url": "https://www.nytimes.com/2021/11/21/books/review/the-age-of-ai-henry-kissinger-eric-schmidt-daniel-huttenlocher.html"
+ },
+ {
+  "name": "Jonathan Rosenberg",
+  "relation": "business_partner",
+  "source_url": "http://www.hachettebookgroup.com/titles/eric-schmidt/how-google-works/9781455582341/"
  }
 ]
