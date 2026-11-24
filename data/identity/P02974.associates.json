@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Tom Brady",
+  "relation": "business_partner",
+  "source_url": "https://www.cnbc.com/amp/2024/01/30/tom-brady-nutrition-apparel-brands-merging-with-nobull.html"
+ },
+ {
+  "name": "Kobe Bryant",
+  "relation": "business_partner",
+  "source_url": "https://foxbusiness.com/sports/kobe-bryant-wife-vanessa-bodyarmor-mike-repole"
+ },
+ {
+  "name": "Tom Roberts",
+  "relation": "business_partner",
+  "source_url": "https://www.tuttomercatoweb.com/serie-c/spezia-roberts-da-benvenuto-repole-costruiremo-sostenibile-2293735"
+ },
+ {
+  "name": "Maria Repole",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.mskcc.org/news-releases/mskcc-announces-transformative-gift-establish-nonna-s-garden-foundation-initiative-cancer-care-and-research"
+ }
+]
