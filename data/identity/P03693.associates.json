@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Amy France",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.nascar.com/news-media/2015/01/03/amy-brian-france-passionate-about-worthy-causes/amp/"
+ },
+ {
+  "name": "Lesa France Kennedy",
+  "relation": "family_public_figure",
+  "source_url": "https://www.si.com/racing/2015/01/23/nascar-lesa-france-kennedy-daytona-rising-rolex-24-interview"
+ },
+ {
+  "name": "Jim France",
+  "relation": "family_public_figure",
+  "source_url": "https://www.nascar.com/news-media/2017/02/24/daytona-days-a-france-family-affair/amp/"
+ },
+ {
+  "name": "Bill France Jr.",
+  "relation": "family_public_figure",
+  "source_url": "https://www.upi.com/Sports_News/2003/09/13/Brian-France-named-NASCARs-chairman/29671063492907/"
+ }
+]

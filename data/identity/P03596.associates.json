@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Theresa Preston-Werner",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Tom_Preston-Werner"
+ },
+ {
+  "name": "Chris Wanstrath",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Tom_Preston-Werner"
+ },
+ {
+  "name": "P. J. Hyett",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Tom_Preston-Werner"
+ },
+ {
+  "name": "Scott Chacon",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=0Ztv_GGaYIA"
+ }
+]
