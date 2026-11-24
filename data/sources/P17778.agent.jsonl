@@ -41,3 +41,4 @@
 {"verify": "https://www.youtube.com/watch?v=-GtrE8Cyq24", "identity_confidence": "high", "role": "appearance"}
 {"identity_fix": "card_wrong", "field": "current_role", "reason": "Recent sources (William Blair, Juvenescence bio, 2026 Serina release) list him as co-founder and Executive Chairman of Juvenescence, not CEO; card also lists managing partner of MediqVentures but search results show him as founder of MediqVentures and managing partner of Palantir Group"}
 {"identity_fix": "card_wrong", "field": "current_role", "reason": "Card omits 2026 Co-Chairman role at Serina Therapeutics (Board of Directors, with Simba Gill); card calls him director only"}
+{"culture_done": true, "pid": "P17778"}
