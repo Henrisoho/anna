@@ -137,6 +137,7 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 | P18841 | Peter Smith | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Peter_Smith_(American_businessman)"} |
 | P18841 | Peter Smith | card_wrong | {"field": "age", "reason": "Card age 80 matches the British Savills chairman (born 1946); the Blockchain.com co-founder page gives birth year c. 1989"} |
 | P18841 | Peter Smith | card_wrong | {"field": "education", "reason": "Mill Hill School and Wharton come from the Savills chairman; the Blockchain.com co-founder page lists University of London (graduate study in economics)"} |
+| P18914 | Will Ahmed | wikipedia_right | {"person_id": "P18914", "url": "https://en.wikipedia.org/wiki/Will_Ahmed"} |
 | P19074 | Yat Siu | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Yat_Siu", "reason": "checked raw page: Hong Kong entrepreneur born 1973 in Vienna, co-founder of Animoca Brands; matches card"} |
 | P19975 | Mikita Mikado | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Mikita_Mikado", "reason": "Raw page confirms PandaDoc co-founder, Minsk-born Belarusian IT entrepreneur, BSUIR education; matches card"} |
 | P19975 | Mikita Mikado | card_wrong | {"field": "current_role", "reason": "Card says Co-founder and CEO. PandaDoc's own AI information page (seen in search snippet, undated) says he moved from CPO to CEO in Jan 2026 and Keith Rabkin became CEO; a third-party listing says Mikado is CPO. Re-check before using role"} |
