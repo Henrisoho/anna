@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Sabina de Balkany",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Paul_Marshall_(investor)"
+ },
+ {
+  "name": "Ian Wace",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Paul_Marshall_(investor)"
+ },
+ {
+  "name": "Winston Marshall",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Paul_Marshall_(investor)"
+ },
+ {
+  "name": "Penny Marshall",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Paul_Marshall_(investor)"
+ }
+]
