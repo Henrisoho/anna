@@ -1,0 +1,18 @@
+{"person_id": "P17548", "type": "filing", "url": "https://ng.investing.com/news/sec-filings/sandisk-names-new-chief-accounting-officer-93CH-1809711", "title": "Sandisk names new Chief Accounting Officer (summary of 8-K filing)", "outlet": "Investing.com", "date": "2025-03-11", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "names Michael R. Pokorny as Chief Accounting Officer and principal accounting officer of Sandisk (card: Sandisk CAO)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17548", "type": "profile", "url": "https://investor.sandisk.com/corporate-governance/management-team", "title": "Sandisk management team (investor relations)", "outlet": "Sandisk Investor Relations", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "medium", "identity_reason": "official management page listed in results for the CAO search; name not confirmed on the fetched copy, role confirmed by the 8-K summary", "topics_hint": "", "found_by": "agent"}
+{"verify": "https://www.youtube.com/watch?v=vfBSqC_zrFY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=FEogHBn-ek8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=wH3OvTBUNjY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=jsI5f13_Vy0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=p5XZ2CuF4Ow", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=-p2cpTiX9SA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=BmcDtl49I8o", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=fbDAQGzdWyo", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=N5YBf0XnYN4", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=O8PuejRyLY0", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=aKNq9fExniA", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=CjyplEX7SU8", "exclude": "private_family"}
+{"verify": "https://www.youtube.com/watch?v=j4Xob9i_dqA", "exclude": "private_family"}
+{"verify": "https://www.youtube.com/watch?v=hhMrMqSPOws", "exclude": "private_family"}
+{"verify": "https://www.youtube.com/watch?v=sH9f633vAP4", "exclude": "private_family"}
+{"done": true, "categories_empty": ["1 podcast", "2 video", "3 written interviews", "4 own writing", "5 social", "6 earnings_call", "7 philanthropy", "8 ownership", "9 second_degree", "10 non-English", "11 culture"], "notes": "Card matches Sandisk CAO (8-K summary). Screen 'Michael Pokorny' items are mostly other people: Maryland Community Investment Corporation CEO (affordable housing, ex Reinvestment Fund), a stand-up comedian (Dark Time / bringbackcomedy), a Czech software firm interview. Baseball own-channel items not tied to the Sandisk CAO (a different Michael Pokorny pitched at SUNY Old Westbury), so marked low. Family home videos excluded. Searched 17 web queries (CAO, Splunk, Amazon, UMD, LinkedIn, X, golf and running, KPMG and Walker & Dunlop, speaker panels, podcasts, earnings calls, investor day) and about 20 YouTube queries. No interviews, talks, books, philanthropy (ProPublica empty), or culture refs found. Associates: none public beyond executives; associates file left empty."}
