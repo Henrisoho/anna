@@ -1,0 +1,29 @@
+{"person_id": "P17027", "type": "filing", "url": "https://www.sec.gov/Archives/edgar/data/1512717/000121390023090602/ea189157-13dsoleus_theratech.htm", "title": "Theratechnologies Inc. - Form SC 13D - FY2023 (Soleus)", "outlet": "SEC EDGAR", "date": "2023", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "13D describes Guy Levy as founder, CEO and CIO of the Soleus investment manager (card: Soleus CIO)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17027", "type": "filing", "url": "https://capedge.com/filing/1041934/0001193125-22-253362/EDAP-SC13GA", "title": "EDAP TMS SC 13G/A (Soleus holding)", "outlet": "CapEdge", "date": "2022", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "medium", "identity_reason": "EDAP TMS 13G/A; Soleus-affiliated 13G filings name Levy as reporting person (card: EDAP TenPercentOwner)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17027", "type": "profile", "url": "https://www.insidermonkey.com/hedge-fund/soleus-capital/1217/", "title": "Guy Levy - Soleus Capital - 2026 13F Holdings, Performance, and AUM", "outlet": "Insider Monkey", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "describes Guy Levy as founder and Managing Partner of Soleus Capital Management, Greenwich CT", "topics_hint": "healthcare long/short equity", "found_by": "agent"}
+{"person_id": "P17027", "type": "profile", "url": "https://ca.marketscreener.com/insider/GUY-LEVY-A17UOU/experience", "title": "Guy Levy - experience (MarketScreener insider profile)", "outlet": "MarketScreener", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "medium", "identity_reason": "lists Guy Levy as CIO of Soleus Capital Management LP; BioAtla board seat 2020-2022 per search summary", "topics_hint": "", "found_by": "agent"}
+{"verify": "https://www.youtube.com/watch?v=RkQ7FJN21VY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=7Q7JhpT3Y-Q", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=_9Vy6PBAl7Q", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=-JB4w1GsAS4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=XhHG-7Ue3oA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=DNNmMMZvjsU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=QC5V7eo6l_Q", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=SI6q5vVnPpY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=YTxj49iMw1s", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=74yY4NTnF20", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=8qePHrjZXoI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=w80PNbM_csI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=pc3xmg5hfAk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=5ZkTnBJpBVI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=CiIu6soEzzY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=x7Vdhwjst9o", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=DwdK7UOmCzw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Dxm9nl5Kit4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ryTtu7roNl0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=NjMRvR_vsLM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=2clagBMT0dI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=DEkyWHAYQSU", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=sZq9YmK39uk", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=bndFOFcSYo0", "identity_confidence": "low"}
+{"done": true, "categories_empty": ["podcast_guest", "video_interview", "written_interview", "own_writing", "social", "earnings_call", "philanthropy", "culture", "second_degree", "non_english"], "notes": "Card is Soleus Capital (Greenwich). Most screen items are different people (David Guy Levy film director, Guy Levy-Yurista of Synthace, a dentist and a doctor named Guy Levy, a trading coach, an Israeli academic) and are marked wrong_person. Searches: 17+ web queries (interview, podcast, book, hobby, social, foundation 990, co-founder Steven Musumeci), 15+ YouTube queries; no interview or culture reference tied to this Soleus Guy Levy found. Ownership filings (Theratechnologies 13D, EDAP 13G/A) listed. Institutional Investor Soleus articles had no Levy text in the fetched page, not used. Wikipedia: no Guy Levy article for this person; a Hebrew-footballer article is a different person. ProPublica not run (no name-tied nonprofit found in search)."}
