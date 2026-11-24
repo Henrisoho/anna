@@ -17,3 +17,4 @@
 {"verify": "https://www.youtube.com/watch?v=YlNFR-a4Qrg", "role": "mention", "identity_confidence": "wrong_person"}
 {"verify": "https://www.youtube.com/watch?v=oYO1wwooiA0", "role": "mention", "identity_confidence": "wrong_person"}
 {"verify": "https://www.youtube.com/watch?v=tLtaHB0cVnk", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P17633", "type": "profile", "url": "https://www.kinetik.com/about-us/our-team/", "title": "Kinetik: Our Team", "outlet": "Kinetik Holdings", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "medium", "identity_reason": "company leadership page surfaced for Matt Wall queries; not opened", "topics_hint": "", "found_by": "agent"}
