@@ -1,7 +1,1 @@
-[
- {
-  "name": "Steve Jobs",
-  "relation": "spouse_or_partner",
-  "source_url": "https://en.wikipedia.org/wiki/Laurene_Powell_Jobs"
- }
-]
+[{"name":"Steve Jobs","relation":"spouse_or_partner","source_url":"https://en.wikipedia.org/wiki/Laurene_Powell_Jobs"}]

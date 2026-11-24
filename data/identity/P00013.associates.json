@@ -13,5 +13,20 @@
   "name": "Steuart Walton",
   "relation": "family_public_figure",
   "source_url": "https://www.youtube.com/watch?v=OTQbF1goL9g"
+ },
+ {
+  "name": "Lynne McNabb Walton",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.influencewatch.org/non-profit/town-branch-foundation/"
+ },
+ {
+  "name": "Tom Walton",
+  "relation": "family_public_figure",
+  "source_url": "https://www.fortune.com/2026/04/03/walmart-walton-family-bentonville-arkansas-billionaires-philanthropy-investment/"
+ },
+ {
+  "name": "Annie Proietti",
+  "relation": "family_public_figure",
+  "source_url": "https://www.insidephilanthropy.com/home/2023-7-17-walton-heirs-pumped-big-bucks-into-their-foundations-in-2021"
  }
 ]
