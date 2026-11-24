@@ -1,0 +1,27 @@
+[
+ {
+  "name": "Jennifer Gilbert",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Dan_Gilbert"
+ },
+ {
+  "name": "Gary Gilbert",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Dan_Gilbert"
+ },
+ {
+  "name": "Ron Berman",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Dan_Gilbert"
+ },
+ {
+  "name": "Lindsay Gross",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Dan_Gilbert"
+ },
+ {
+  "name": "Josh Luber",
+  "relation": "cofounder",
+  "source_url": "https://www.youtube.com/watch?v=5qvt_PiRexM"
+ }
+]
