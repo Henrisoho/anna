@@ -13,6 +13,8 @@ ap.add_argument("--min-footprint", type=float, default=0)
 a = ap.parse_args()
 d = "research/discovery/lanes"
 taken = {l.strip() for f in glob.glob(f"{d}/lane_*.txt") for l in open(f) if l.strip()}
+# anyone with an agent file already has been worked (partial runs go through topup_queue.txt)
+taken |= {f.split("/")[-1].split(".")[0] for f in glob.glob("data/sources/*.agent.jsonl")}
 alias = canonical_map()
 alias.update({l.strip(): "skip" for l in open("research/discovery/skip_ids.txt") if l.strip()})
 nwmap = {}
