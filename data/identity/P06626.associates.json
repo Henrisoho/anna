@@ -1,7 +1,17 @@
 [
- {
-  "name": "Tony Ryan",
-  "relation": "business_partner",
-  "source_url": "https://en.wikipedia.org/wiki/Michael_O%27Leary_(businessman)"
- }
+  {
+    "name": "Eddie O'Leary",
+    "relation": "family_public_figure",
+    "source_url": "https://www.irishtimes.com/sport/racing/michael-o-leary-more-hands-on-than-he-likes-to-let-on-1.1724209"
+  },
+  {
+    "name": "Tony Ryan",
+    "relation": "cofounder",
+    "source_url": "https://Www.Wikipedia.org/wiki/Tony_Ryan"
+  },
+  {
+    "name": "Anita O'Leary",
+    "relation": "spouse_or_partner",
+    "source_url": "https://www.businesspost.ie/news/oleary-charity-sells-e22m-worth-of-ryanair-shares/"
+  }
 ]

@@ -1,9 +1,32 @@
 [
-  {"name": "Nithin Kamath", "relation": "cofounder", "source_url": "https://en.wikipedia.org/wiki/Nikhil_Kamath"},
-  {"name": "Revathi Kamath", "relation": "family_public_figure", "source_url": "https://www.republicworld.com/business/startups/raising-two-billionaires-revathi-kamath-on-how-family-shaped-zerodha"},
-  {"name": "Amanda Puravankara", "relation": "spouse_or_partner", "source_url": "https://en.wikipedia.org/wiki/Nikhil_Kamath"},
-  {"name": "Abhijeet Pai", "relation": "business_partner", "source_url": "https://en.wikipedia.org/wiki/Nikhil_Kamath"},
-  {"name": "Ankit Nagori", "relation": "business_partner", "source_url": "https://www.etnownews.com/companies/zerodhas-nikhil-kamath-becomes-franchise-team-owner-for-details-article-114052275"},
-  {"name": "Prashanth Prakash", "relation": "business_partner", "source_url": "https://www.etnownews.com/companies/zerodhas-nikhil-kamath-becomes-franchise-team-owner-for-details-article-114052275"},
-  {"name": "Kishore Biyani", "relation": "business_partner", "source_url": "https://www.thehindu.com/business/nikhil-kamath-kishore-biyani-launch-the-foundery-to-mentor-entrepreneurs/article70426676.ece"}
+ {
+  "name": "Nithin Kamath",
+  "relation": "cofounder",
+  "source_url": "https://www.businesstoday.in/latest/corporate/story/i-quickly-realised-that-nikhil-is-a-better-trader-than-i-am-nithin-kamath-on-the-origins-of-zerodha-388279-2023-07-05"
+ },
+ {
+  "name": "Abhijeet Pai",
+  "relation": "business_partner",
+  "source_url": "https://startup.outlookindia.com/investors/abhijeet-pai-joins-nikhil-kamath-and-richard-pattle-in-true-beacon-s-core-team-news-6841"
+ },
+ {
+  "name": "Richard Pattle",
+  "relation": "cofounder",
+  "source_url": "https://startup.outlookindia.com/investors/abhijeet-pai-joins-nikhil-kamath-and-richard-pattle-in-true-beacon-s-core-team-news-6841"
+ },
+ {
+  "name": "Revathi Kamath",
+  "relation": "family_public_figure",
+  "source_url": "https://www.republicworld.com/business/startups/raising-two-billionaires-revathi-kamath-on-how-family-shaped-zerodha"
+ },
+ {
+  "name": "Ankit Nagori",
+  "relation": "business_partner",
+  "source_url": "https://www.etnownews.com/companies/zerodhas-nikhil-kamath-becomes-franchise-team-owner-for-details-article-114052275"
+ },
+ {
+  "name": "Prashanth Prakash",
+  "relation": "business_partner",
+  "source_url": "https://www.etnownews.com/companies/zerodhas-nikhil-kamath-becomes-franchise-team-owner-for-details-article-114052275"
+ }
 ]

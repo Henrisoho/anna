@@ -1,1 +1,17 @@
-[]
+[
+ {
+  "name": "Tiffany Stewart",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.benzinga.com/general/entertainment/24/10/41198729/mark-cuban-put-his-wife-through-this-fast-food-test-before-their-wedding"
+ },
+ {
+  "name": "Brian Cuban",
+  "relation": "family_public_figure",
+  "source_url": "https://nbclosangeles.com/news/business/money-report/mark-cubans-brother-on-finding-success-im-never-going-to-be-a-billionaire-and-im-ok-with-that/2468143"
+ },
+ {
+  "name": "Todd Wagner",
+  "relation": "cofounder",
+  "source_url": "https://learningleader.com/episode/004-how-todd-wagner-and-mark-cuban-sold-broadcast-com-to-yahoo-for-5-7-billion/"
+ }
+]
