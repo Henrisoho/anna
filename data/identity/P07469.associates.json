@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Alexis Stewart",
+  "relation": "family_public_figure",
+  "source_url": "https://www.scmp.com/magazines/style/entertainment/article/3284603/meet-alexis-stewart-martha-stewart-dishing-dirt-her-new-netflix-docu-her-only-daughter-previously"
+ },
+ {
+  "name": "Snoop Dogg",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=L3YWExof-eI"
+ },
+ {
+  "name": "Dhaval Bhanusali",
+  "relation": "business_partner",
+  "source_url": "https://iheart.com/podcast/1119-the-martha-stewart-podcas-98310874/episode/skincare-part-2-the-science-178578467"
+ }
+]

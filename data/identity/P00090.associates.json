@@ -1,0 +1,37 @@
+[
+ {
+  "name": "Usha Mittal",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.bollywoodshaadis.com/articles/lakshmi-mittal-usha-mittal-love-story-phone-call-love-letter-kids-grandkids-simi-garewal-53252"
+ },
+ {
+  "name": "Aditya Mittal",
+  "relation": "family_public_figure",
+  "source_url": "https://finviz.com/news/376132/arcelormittal-marks-its-20th-anniversary-with-special-steel-talks-podcast-featuring-lakshmi-and-aditya-mittal"
+ },
+ {
+  "name": "Vanisha Mittal-Bhatia",
+  "relation": "family_public_figure",
+  "source_url": "https://www.outlookindia.com/sports/cricket/rajasthan-royals-new-owners-mittal-family-poonawalla-ipl-news"
+ },
+ {
+  "name": "Amit Bhatia",
+  "relation": "family_public_figure",
+  "source_url": "https://www.outlookindia.com/sports/football/liverpool-owners-fenway-sports-group-indian-investors-lakshmi-mittal-son-in-law-amit-bhatia-report"
+ },
+ {
+  "name": "Adar Poonawalla",
+  "relation": "business_partner",
+  "source_url": "https://www.tribuneindia.com/news/sports/mittal-family-acquires-rajasthan-royals-in-partnership-with-adar-poonawalla/"
+ },
+ {
+  "name": "Manoj Badale",
+  "relation": "business_partner",
+  "source_url": "https://www.outlookindia.com/sports/cricket/rajasthan-royals-new-owners-mittal-family-poonawalla-ipl-news"
+ },
+ {
+  "name": "Tim Bouquet",
+  "relation": "biographer",
+  "source_url": "https://hachette.co.uk/titles/tim-bouquet-2/cold-steel/9780349120973"
+ }
+]
