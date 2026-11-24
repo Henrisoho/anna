@@ -134,6 +134,18 @@ def appearance(card, title, desc="", outlet=""):
     return "mention"
 
 
+FAMILY = re.compile(r"recital|birthday|wedding|baby|first steps|graduation|lacrosse|wall ball|little league|"
+                    r"christening|bar mitzvah|bat mitzvah|grandkids|family (album|vacation)|kids in pool", re.I)
+PUBLIC_EVENT = re.compile(r"speech|keynote|commencement|address|interview|official|cover|band|lessons|tribute", re.I)
+
+
+def private_family(v):
+    """Home videos of family events or children (do-not-use): small personal uploads with family-event titles."""
+    try: views = int(re.sub(r"[^\d]", "", v.get("views", "")) or 0)
+    except ValueError: views = 0
+    return views < 5000 and bool(FAMILY.search(v["title"])) and not PUBLIC_EVENT.search(v["title"])
+
+
 def screen(r):
     pid = r["person_id"]
     card = json.load(open(os.path.join(path("identity_dir"), pid + ".json")))
@@ -157,6 +169,8 @@ def screen(r):
         if url in seen:
             continue
         conf = judge(card, " ".join([v["title"], v["channel"], v["snippet"]]))
+        if conf and private_family(v):
+            continue
         if conf:
             seen.add(url)
             s = secs(v["length"])
@@ -187,7 +201,7 @@ def screen(r):
     for it in items:
         fx = fixes.get(it["url"])
         if fx:
-            if fx.get("identity_confidence") in ("wrong_person", "low"):
+            if fx.get("identity_confidence") in ("wrong_person", "low") or fx.get("exclude"):
                 continue
             it = {**it, "role": fx.get("role", it["role"]), "identity_confidence": fx.get("identity_confidence", it["identity_confidence"]), "verified_by_agent": True}
         kept.append(it)

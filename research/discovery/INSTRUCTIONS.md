@@ -81,6 +81,10 @@ nothing. Common names need an org term or a clearly matching context. If you can
 Corrections to screen items (optional): {"verify": "<url from sources.jsonl>", "role": "appearance|mention",
 "identity_confidence": "high|medium|low|wrong_person"}
 
+Private family content (home videos of their children, family events, recitals, kids' sports, personal
+channels with a handful of views) must not be used. Drop it with: {"verify": "<url>", "exclude": "private_family"}.
+Do not add such items as new sources either.
+
 When a person is finished (categories 1 to 11) append: {"done": true, "categories_empty": ["..."], "notes": "<short>"}
 
 ## Culture lines (category 11), one per named work, in `<person_id>.agent.jsonl`

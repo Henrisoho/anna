@@ -63,3 +63,4 @@
 {"verify": "https://www.youtube.com/watch?v=BYtqqAW0SP8", "role": "wrong_person", "identity_confidence": "low"}
 {"identity_fix": "wikipedia_right", "url": "https://en.wikipedia.org/wiki/Mary_Dillon_(businesswoman)"}
 {"identity_fix": "card_wrong", "field": "source_of_wealth", "reason": "Foot Locker CEO tenure ended in 2025 per Wikipedia and Retail Dive; card still reads CEO"}
+{"culture_done": true, "pid": "P17688"}

@@ -51,3 +51,4 @@
 {"person_id": "P13437", "verify": "https://www.youtube.com/watch?v=x59Xj-YDZsQ", "role": "appearance", "identity_confidence": "high"}
 {"person_id": "P13437", "verify": "https://www.youtube.com/watch?v=A_9kvlW-S5M", "role": "appearance", "identity_confidence": "high"}
 {"done": true, "categories_empty": ["non_english"], "notes": "Wikipedia disambiguation page then Antonio Neri (businessman) raw page checked and refs scanned; ProPublica search returned no relevant org. No personal foundation found (HPE Foundation is corporate, not listed). Times 2019 interview cited by Wikipedia has no URL in results, not listed. Excluded wrong-person hits: Symposium Podcast mental coach, Italian personal channels, Italian lighting executive, painter Marco Neri. Spouse not named publicly so no second-degree search on spouse. Spanish and Italian searches found nothing. YouTube helper about 23 queries."}
+{"culture_done": true, "pid": "P13437"}
