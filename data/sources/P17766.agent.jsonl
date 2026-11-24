@@ -1,0 +1,6 @@
+{"verify": "https://www.youtube.com/watch?v=PlfXQSHqlwE", "role": "appearance", "identity_confidence": "high", "identity_reason": "Nasdaq Behind the Bell: The Hackett Group CEO Ted Fernandez joined at MarketSite"}
+{"verify": "https://www.youtube.com/watch?v=aBMOYOKzCRA", "role": "mention", "identity_confidence": "wrong_person", "identity_reason": "generic name-look video, no Hackett or Miami match"}
+{"verify": "https://www.youtube.com/watch?v=tsBK4XZLVpw", "role": "mention", "identity_confidence": "wrong_person", "identity_reason": "99 Humans describes Ted Fernandez as Global Head of Product at another company"}
+{"verify": "https://www.youtube.com/watch?v=6UrSkUs7yIY", "role": "mention", "identity_confidence": "wrong_person", "identity_reason": "same 99 Humans episode: Global Head of Product, not the Hackett CEO"}
+{"verify": "https://www.youtube.com/watch?v=YxiJhjaxF3M", "role": "mention", "identity_confidence": "wrong_person", "identity_reason": "music-recommendation segment with Alisha Fernandez Miranda's brother, no Hackett link"}
+{"verify": "https://www.youtube.com/watch?v=xry2IAlaUcU", "role": "mention", "identity_confidence": "wrong_person", "identity_reason": "tribute to Bro. Ted Fernandez, FMS (religious brother, Sagip Ka 2000 Foundation)"}
