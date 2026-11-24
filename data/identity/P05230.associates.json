@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Frederico Trajano",
+  "relation": "family_public_figure",
+  "source_url": "https://www.youtube.com/watch?v=RiU1lPZchUQ"
+ },
+ {
+  "name": "Gilberto Dimenstein",
+  "relation": "close_friend",
+  "source_url": "https://revistatrip.uol.com.br/trip-fm/luiza-trajano-fala-sobre-sucesso-poder-e-familia"
+ },
+ {
+  "name": "Marcelo Silva",
+  "relation": "business_partner",
+  "source_url": "https://revistatrip.uol.com.br/trip-fm/luiza-trajano-fala-sobre-sucesso-poder-e-familia"
+ }
+]
