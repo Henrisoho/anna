@@ -1,0 +1,11 @@
+{"verify": "https://www.youtube.com/watch?v=sSAsnLuHDug", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=E3zrhZs9aZo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=od-ZuHYNScw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=qW1_WUxI_nA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=MdzqIVDRwgk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=LQTAT8WSqeY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=JOLf_kDF4fo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=CnvurS_GRcc", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=baMnQ7jK0cM", "identity_confidence": "low"}
+{"person_id": "P14954", "type": "profile", "url": "https://www.zyduslife.com/public/pdf/board-of-director-profile/Profile-Nitin-Desai.pdf", "title": "Profile Nitin Desai", "outlet": "Zydus Lifesciences", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Chairman and Managing Director, Desai Brothers Limited, Pune (card org term); Zydus board profile; Zydus independent director", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P14954", "done": true, "categories_empty": ["podcast_episode", "article_interview", "op_ed", "social_account", "earnings_call", "ownership", "second_degree", "culture"], "notes": "Name collisions: most screen hits are UN Nitin Desai (Rio 1992, IGF, sustainable development) or the late Bollywood art director Nitin Chandrakant Desai, marked wrong_person. Only confirmed match is a 2016 Lila Poonawalla Foundation speech (Chairman and MD, Desai Brothers). Zydus board profile (search result only, zyduslife.com not reachable from sandbox) and Marathi/Hindi-language search confirm Desai Brothers, PBMA and H.V. Desai Eye Hospital chair roles; PBMA site not reachable. No Wikipedia page found for this person (card wikipedia_url empty). No LinkedIn, podcast, book or interview found. ProPublica skipped (India-based). No elected office found. Searched wildlife, Michigan, golf/cricket, favourite book, annual report, PBMA philanthropy, Sanjana Desai family interview, keynote, LinkedIn, Marathi."}
