@@ -1,0 +1,19 @@
+{"person_id": "P17633", "type": "profile", "url": "https://ir.kinetik.com/governance/management/default.aspx", "title": "Kinetik management: Matt Wall, Executive Vice President and Chief Operating Officer", "outlet": "Kinetik Holdings investor relations", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Kinetik Holdings (KNTK) executive, company match; card lists Kinetik", "topics_hint": "midstream operations", "found_by": "agent"}
+{"person_id": "P17633", "type": "earnings_call", "url": "https://seekingalpha.com/article/4601000-kinetik-holdings-inc-kntk-q1-2023-earnings-call-transcript", "title": "Kinetik Holdings Inc. (KNTK) Q1 2023 Earnings Call Transcript", "outlet": "Seeking Alpha", "date": "2023-05-04", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "lists Matt Wall, Chief Operating Officer, among company participants", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17633", "type": "profile", "url": "https://theorg.com/org/kinetik/org-chart/matt-wall", "title": "Matt Wall, Kinetik org chart entry", "outlet": "TheOrg", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "medium", "identity_reason": "Kinetik COO listing", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17633", "type": "video", "url": "https://www.youtube.com/watch?v=EDOoyYBMIaA", "title": "Kinetik (NYSE: KNTK) Rings The Closing Bell", "outlet": "New York Stock Exchange", "date": "2023", "language": "en", "length_sec": 49, "role": "about", "identity_confidence": "low", "identity_reason": "NYSE event for Kinetik executives; Wall not confirmed on the clip", "topics_hint": "", "found_by": "agent"}
+{"verify": "https://www.youtube.com/watch?v=xnGhSMVfHsY", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=hGT8B9NoZwk", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=FOsHANpYstc", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=qdleZ0deeqo", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=LMYpi4feTOM", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Oe1awuf6qYA", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=NePnME4e3u8", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=IKowJQuTBDo", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=IfWSz6LDdi8", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=6FvTzIT_z2w", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=FNCldmyPXww", "role": "mention", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=GUqEAE-xvKw", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=YlNFR-a4Qrg", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=oYO1wwooiA0", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=tLtaHB0cVnk", "role": "mention", "identity_confidence": "wrong_person"}
