@@ -1,0 +1,27 @@
+[
+ {
+  "name": "Randy Kendrick",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Ken_Kendrick"
+ },
+ {
+  "name": "Derrick Hall",
+  "relation": "business_partner",
+  "source_url": "https://www.mlb.com/news/ken-kendrick-derrick-hall-discuss-state-of-d-backs-in-2026"
+ },
+ {
+  "name": "Larry Fitzgerald",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Ken_Kendrick"
+ },
+ {
+  "name": "Kevin Durant",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Ken_Kendrick"
+ },
+ {
+  "name": "Andy Roddick",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Ken_Kendrick"
+ }
+]

@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Sonia Gardner",
+  "relation": "cofounder",
+  "source_url": "https://en.wikipedia.org/wiki/Sonia_Gardner"
+ },
+ {
+  "name": "Cathy Lasry",
+  "relation": "spouse_or_partner",
+  "source_url": "https://www.clarku.edu/news/2022/03/30/building-a-biology-legacy/"
+ },
+ {
+  "name": "Steve Apostolopoulos",
+  "relation": "business_partner",
+  "source_url": "https://www.espn.com/story/_/id/50060732"
+ },
+ {
+  "name": "Stephen Curry",
+  "relation": "business_partner",
+  "source_url": "https://www.pgatour.com/article/news/latest/2023/10/19/tgl-announces-san-francisco-team-ownership-group-led-by-marc-lasrys-avenue-capital-group-and-stephen-curry"
+ }
+]
