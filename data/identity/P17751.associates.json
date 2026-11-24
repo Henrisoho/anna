@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Reid Hoffman",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=4SaDu2OJdQQ"
+ },
+ {
+  "name": "John Lilly",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=c9Mjxmip7Mo"
+ },
+ {
+  "name": "Sarah Sze",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/w/index.php?title=David_Sze&action=raw"
+ }
+]

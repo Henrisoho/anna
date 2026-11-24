@@ -1,0 +1,16 @@
+{"person_id": "P17805", "type": "video", "url": "https://www.youtube.com/watch?v=sHPIRiYVJEs", "title": "Dr. Howard Berger on CNBC's Mad Money", "outlet": "RadNet", "date": "2024-03-01", "language": "en", "length_sec": 458, "role": "appearance", "identity_confidence": "high", "identity_reason": "name and RadNet CEO match card (org term radnet)", "topics_hint": "healthcare business, breast imaging", "found_by": "agent"}
+{"person_id": "P17805", "type": "earnings_call", "url": "https://www.youtube.com/watch?v=ofsCCQp_wHY", "title": "[RDNT stock] RadNet Q4 2020 Earnings Call (3/8/21)", "outlet": "DueDiligence", "date": "2021-03-08", "language": "en", "length_sec": 4155, "role": "appearance", "identity_confidence": "medium", "identity_reason": "RadNet earnings call; upload by third party, speaker not shown in snippet; card org term radnet", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17805", "type": "video", "url": "https://www.youtube.com/watch?v=baVi-wQkGIM", "title": "RadNet's CEO and Office Environment - Q1 2019", "outlet": "Comparably", "date": "", "language": "en", "length_sec": 31, "role": "about", "identity_confidence": "medium", "identity_reason": "name and RadNet CEO match card (org term radnet)", "topics_hint": "workplace culture", "found_by": "agent"}
+{"person_id": "P17805", "type": "second_degree", "url": "https://www.youtube.com/watch?v=ftKolnunkEk", "title": "Radnet - Paul Colacchio", "outlet": "Village Television", "date": "", "language": "en", "length_sec": 539, "role": "second_degree", "identity_confidence": "low", "identity_reason": "title names RadNet; Berger not confirmed in snippet", "topics_hint": "", "found_by": "agent", "speaker": "Paul Colacchio"}
+{"verify": "https://www.youtube.com/watch?v=tSUSlCH8Efo", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=ORS-07szEYI", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=gBnNpYIG7FE", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=NS7fu4nnCZk", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=EMBr-fgPREg", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=6xs252QM9uI", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=pTd7iAcsMI8", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=GbIo1hu_62Q", "role": "appearance", "identity_confidence": "medium"}
+{"verify": "https://www.youtube.com/watch?v=ZD3D9fqKUa8", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=EpZIUppgA0A", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=qBJ36hTy02s", "role": "appearance", "identity_confidence": "high"}
+{"verify": "https://www.youtube.com/watch?v=2jhzTVzjKwY", "role": "appearance", "identity_confidence": "high"}

@@ -1,0 +1,17 @@
+{"person_id": "P17751", "type": "video", "url": "https://www.youtube.com/watch?v=stcJftHJp1A", "title": "Techonomy 2012: The End of Offline", "outlet": "Techonomy Media", "date": "2012", "language": "en", "length_sec": 2470, "role": "appearance", "identity_confidence": "high", "identity_reason": "panel names David Sze of Greylock Partners; card says Nextdoor director (Greylock-backed company)", "topics_hint": "venture investing, tech trends", "found_by": "agent"}
+{"person_id": "P17751", "type": "article_interview", "url": "https://web.archive.org/web/20131003055724/https://blog.semilshah.com/2013/10/02/a-career-of-company-building-text-of-my-discussion-with-david-sze/", "title": "A Career Of Company Building: Text Of My Discussion With David Sze", "outlet": "Haywire (Semil Shah blog, archived copy)", "date": "2013-10-02", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "Greylock managing partner David Sze; linked from his Wikipedia article", "topics_hint": "career, company building", "found_by": "agent"}
+{"person_id": "P17751", "type": "profile", "url": "https://www.forbes.com/pictures/ehfk45efgjm/david-sze-2/", "title": "Midas List 2013: The Top 10 (David Sze profile)", "outlet": "Forbes", "date": "2013", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Forbes Midas List entry for Greylock partner David Sze, linked from Wikipedia", "topics_hint": "", "found_by": "agent"}
+{"verify": "https://www.youtube.com/watch?v=QYBlxwenVko", "identity_confidence": "high", "role": "appearance"}
+{"verify": "https://www.youtube.com/watch?v=FFyBnaZRYfA", "identity_confidence": "high", "role": "appearance"}
+{"verify": "https://www.youtube.com/watch?v=oWqytdzEnpc", "identity_confidence": "high", "role": "appearance"}
+{"verify": "https://www.youtube.com/watch?v=P_qwn0HkH4o", "identity_confidence": "high", "role": "appearance"}
+{"verify": "https://www.youtube.com/watch?v=mLLHbvH8h9I", "identity_confidence": "high", "role": "appearance"}
+{"verify": "https://www.youtube.com/watch?v=c9Mjxmip7Mo", "identity_confidence": "high", "role": "appearance"}
+{"verify": "https://www.youtube.com/watch?v=4SaDu2OJdQQ", "identity_confidence": "high", "role": "appearance"}
+{"verify": "https://www.youtube.com/watch?v=u7mJBrsemsE", "identity_confidence": "high", "role": "appearance"}
+{"verify": "https://www.youtube.com/watch?v=3qndWT8OCo8", "identity_confidence": "high", "role": "appearance"}
+{"verify": "https://www.youtube.com/watch?v=XYeFogpnZ_c", "identity_confidence": "high", "role": "appearance"}
+{"verify": "https://www.youtube.com/watch?v=JVjnosarLLs", "identity_confidence": "high", "role": "appearance"}
+{"verify": "https://www.youtube.com/watch?v=iTUiuN6ExhI", "identity_confidence": "medium", "role": "appearance"}
+{"verify": "https://www.youtube.com/watch?v=7sLtIdcX75k", "identity_confidence": "low"}
+{"identity_fix": "wikipedia_right", "url": "https://en.wikipedia.org/w/index.php?title=David_Sze&action=raw"}
