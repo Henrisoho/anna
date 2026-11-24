@@ -72,3 +72,4 @@
 {"verify": "https://www.youtube.com/watch?v=rz6_3BzKutE", "role": "appearance"}
 {"verify": "https://www.youtube.com/watch?v=eeyBROL5qpA", "role": "appearance"}
 {"verify": "https://www.youtube.com/watch?v=uxqKBrWFu44", "role": "appearance"}
+{"person_id": "P20332", "type": "filing", "url": "https://sec.gov/Archives/edgar/data/1639225/000119312520211890/0001193125-20-211890.txt", "title": "Transcript of CNBC Squawk on the Street interview with Livongo CEO Glen Tullman and Teladoc CEO Jason Gorvic (filed with merger materials)", "outlet": "SEC EDGAR (Livongo Health, CIK 1639225)", "date": "2020-08-05", "language": "en", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "high", "identity_reason": "Livongo CEO Glen Tullman named in filing", "topics_hint": "", "found_by": "agent"}
