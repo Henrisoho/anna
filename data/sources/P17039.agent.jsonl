@@ -1,0 +1,42 @@
+{"identity_fix": "wikipedia_wrong", "wrong_url": "https://en.wikipedia.org/wiki/Peter_Woo", "reason": "Article is about Hong Kong politician and businessman Peter Woo (born 1946 in Shanghai), not the Cathay General Bancorp vice chairman"}
+{"identity_fix": "card_wrong", "field": "age", "reason": "2024 Cathay General Bancorp proxy lists Peter Wu at age 75; card says 80"}
+{"identity_fix": "card_wrong", "field": "education", "reason": "Cathay proxy says Peter Wu holds a Ph.D. in Mathematics and names no Columbia or Cincinnati degree; card lists Columbia Business School and University of Cincinnati"}
+{"person_id": "P17039", "type": "profile", "url": "https://www.cathaybank.com/cathay-general/corporate-governance", "title": "Corporate Governance - Board of Directors listing", "outlet": "Cathay General Bancorp", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Board listing: Peter Wu, Vice Chairman of Cathay General Bancorp and Cathay Bank (card source_of_wealth match)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17039", "type": "filing", "url": "https://sec.gov/Archives/edgar/data/861842/000143774924011784/caty20240329_def14a.htm", "title": "Cathay General Bancorp Form DEF 14A 2024 proxy statement", "outlet": "SEC EDGAR", "date": "2024", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Proxy bio: Peter Wu, Ph.D., Vice Chairman since 2014, Director since 2003, GBC Bancorp co-founder; holds about 1.06 percent of shares", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P17039", "type": "profile", "url": "https://www.americanbanker.com/news/gbc-bancorp-in-los-angeles-names-peter-wu-as-president", "title": "GBC Bancorp In Los Angeles Names Peter Wu As President", "outlet": "American Banker", "date": "1998-03-26", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "medium", "identity_reason": "Peter Wu, chief operating officer and founder of GBC Bancorp and General Bank, Los Angeles; same career line as the Cathay role on card", "topics_hint": "banking career, Los Angeles", "found_by": "agent"}
+{"person_id": "P17039", "type": "article_interview", "url": "https://labusinessjournal.com/?p=10253", "title": "Bank Deal Splits GBC Directors", "outlet": "Los Angeles Business Journal", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "medium", "identity_reason": "Names Chief Executive Peter Wu of GBC, a family member controlling about 13 percent of stock; matches co-founder history on card", "topics_hint": "banking", "found_by": "agent"}
+{"person_id": "P17039", "type": "philanthropy", "url": "https://nextshark.com/cathay-bank-foundation-donates-1-million", "title": "Cathay Bank Foundation donates $1 MILLION to help fight anti-Asian hate", "outlet": "NextShark", "date": "2021-08-19", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Quoted as vice chairman of Cathay Bank and chairman of Cathay Bank Foundation; Cathay Bank org match", "topics_hint": "philanthropy, anti-racism grants", "found_by": "agent"}
+{"person_id": "P17039", "type": "philanthropy", "url": "https://cathaybank.com/about-us/insights-by-cathay/45th-annual-golf-tournament", "title": "Cathay Bank Raises $92,000 for Local Nonprofits", "outlet": "Cathay Bank", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Quoted as Chairman of the Cathay Bank Foundation thanking golfers and sponsors of the annual charity golf tournament", "topics_hint": "charity golf tournament, philanthropy", "found_by": "agent"}
+{"person_id": "P17039", "type": "philanthropy", "url": "https://projects.propublica.org/nonprofits/organizations/743052411", "title": "Cathay Bank Foundation - Nonprofit Explorer (Form 990-PF)", "outlet": "ProPublica Nonprofit Explorer", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Foundation filings list Peter Wu (Chair); EIN 74-3052411 is Cathay Bank Foundation, El Monte CA", "topics_hint": "philanthropy", "found_by": "agent"}
+{"verify": "https://www.youtube.com/watch?v=1gSXFHGuftU", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=CkQ-bUA5NE0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Ye0loOGSYik", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=4kz7HjZzXmw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=6uQJvJ9_XJg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=xrE1lJguxsc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=alQ677Nl5DM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=gA2l8vghWfs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=YVZEKmkfqMg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=iKqVfV8XRJ0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=-yTG8C2XJiU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=7u4L1hgV86U", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=UT7Be2YeQtk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Qqov9VpIYjg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ihLXF2FmoaM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=j9jWDVvIKkg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=BIzigv2dEWA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=WiJhPpJ4rdc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=VoyFSyu1vVQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=qVyYLkH0ODc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=VGSMsxw3_Q4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Sjya5vpZ3kM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=engk2Ja-4zM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=iUgEZqQyO1Y", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=qa0Ju2TAegQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=A5nzsmGhSUo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Wm00erH4hDo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=EW__IH-I3UY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=YaGVz9wZBis", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=QZAtln_ReHg", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=slA_JgTVe-w", "identity_confidence": "low"}
+{"done": true, "categories_empty": ["podcast_episode", "video_interview", "talk_keynote", "culture", "social_account", "earnings_call"], "notes": "Searched Cathay and GBC angles (about 20 web searches), 10+ YouTube queries, Wikipedia raw page (wrong person, Peter Woo HK), ProPublica (Cathay Bank Foundation), 2024 DEF 14A. No podcast, talk, or verified social account found. No culture titles or hobbies tied to this banker found. Screen YouTube items are other people named Peter Wu (taiji, table tennis, fashion, Xavvi AI, baccarat, dance). Verified social accounts not found; a LinkedIn hit was not verified and not listed."}
