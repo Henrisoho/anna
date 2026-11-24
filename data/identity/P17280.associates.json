@@ -1,0 +1,27 @@
+[
+ {
+  "name": "Jonathan (Jody) Durst",
+  "relation": "family_public_figure",
+  "source_url": "https://www.leadersmag.com/issues/2024.2_Apr/PDFs/LEADERS_Douglas_Jonathan_Durst_Durst_Organization.pdf"
+ },
+ {
+  "name": "Susanne Durst",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Douglas_Durst"
+ },
+ {
+  "name": "Robert Durst",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Douglas_Durst"
+ },
+ {
+  "name": "Seymour Durst",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Douglas_Durst"
+ },
+ {
+  "name": "Erich McEnroe",
+  "relation": "business_partner",
+  "source_url": "https://www.durst.org/about/mcenroe"
+ }
+]
