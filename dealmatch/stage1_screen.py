@@ -225,7 +225,11 @@ if __name__ == "__main__":
     rows = people()
     if len(sys.argv) > 3:
         ids = set(open(sys.argv[3]).read().split()); rows = [r for r in rows if r["person_id"] in ids]
-    rows.sort(key=lambda r: (not r["wikipedia_url"], -nw(r)))
+    if os.environ.get("SCREEN_ORDER") == "asc_under_1b":
+        # lowest known net worth first, under $1B; then unknown; billionaires last
+        rows.sort(key=lambda r: (0 if 0 < nw(r) < 1000 else 1 if nw(r) == 0 else 2, nw(r)))
+    else:
+        rows.sort(key=lambda r: (not r["wikipedia_url"], -nw(r)))
     if len(sys.argv) > 2 and sys.argv[2] != "all":
         rows = rows[: int(sys.argv[2])]
     os.makedirs(path("raw_cache"), exist_ok=True)
