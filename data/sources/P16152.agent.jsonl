@@ -1,0 +1,24 @@
+{"person_id": "P16152", "verify": "https://www.youtube.com/watch?v=gBNXwvdmfZM", "identity_confidence": "low"}
+{"person_id": "P16152", "verify": "https://www.youtube.com/watch?v=_smKCVPGcT0", "identity_confidence": "wrong_person"}
+{"person_id": "P16152", "verify": "https://www.youtube.com/watch?v=_smKCVPGcT0", "exclude": "private_family"}
+{"person_id": "P16152", "verify": "https://www.youtube.com/watch?v=5NNuNufucOY", "identity_confidence": "low"}
+{"person_id": "P16152", "verify": "https://www.youtube.com/watch?v=CA9BTBkr9wk", "identity_confidence": "low"}
+{"person_id": "P16152", "verify": "https://www.youtube.com/watch?v=gi6OIY-fuLI", "identity_confidence": "low"}
+{"person_id": "P16152", "verify": "https://www.youtube.com/watch?v=Y-ulgJMg_m4", "identity_confidence": "low"}
+{"person_id": "P16152", "verify": "https://www.youtube.com/watch?v=8C3ZgVGyOEc", "identity_confidence": "low"}
+{"person_id": "P16152", "verify": "https://www.youtube.com/watch?v=nmZs7arJt8c", "identity_confidence": "low"}
+{"person_id": "P16152", "verify": "https://www.youtube.com/watch?v=VZ6VUlm9PLI", "identity_confidence": "low"}
+{"person_id": "P16152", "verify": "https://www.youtube.com/watch?v=1YEk6BhMgg8", "identity_confidence": "low"}
+{"person_id": "P16152", "verify": "https://www.youtube.com/watch?v=VFK3KQAvA8Y", "identity_confidence": "low"}
+{"person_id": "P16152", "verify": "https://www.youtube.com/watch?v=IU4_FjVe1r8", "identity_confidence": "low"}
+{"person_id": "P16152", "verify": "https://www.youtube.com/watch?v=WvTrAVRTMag", "identity_confidence": "low"}
+{"person_id": "P16152", "verify": "https://www.youtube.com/watch?v=2TI1_giVhtA", "identity_confidence": "wrong_person"}
+{"person_id": "P16152", "verify": "https://www.youtube.com/watch?v=FaGdxOsbeWk", "identity_confidence": "low"}
+{"person_id": "P16152", "verify": "https://www.youtube.com/watch?v=zsDvR8TVl_Y", "identity_confidence": "low"}
+{"person_id": "P16152", "verify": "https://www.youtube.com/watch?v=roTgmOsVrB0", "identity_confidence": "low"}
+{"person_id": "P16152", "verify": "https://www.youtube.com/watch?v=lBFRAiIFc1A", "identity_confidence": "low"}
+{"type": "profile", "url": "https://www.fico.com/en/rich-deal", "title": "Rich Deal", "outlet": "FICO", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "FICO executive page: Executive Vice President, Chief Human Resources Officer (card role)", "topics_hint": "", "person_id": "P16152", "found_by": "agent"}
+{"type": "profile", "url": "https://www.fico.com/blogs/author/richard-deal", "title": "Richard Deal", "outlet": "FICO Blogs", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "FICO blog author bio: leads Human Resources function (matches card)", "topics_hint": "", "person_id": "P16152", "found_by": "agent"}
+{"type": "profile", "url": "https://www.fico.com/br/rich-deal", "title": "Rich Deal", "outlet": "FICO (Brazil site)", "date": "", "language": "pt", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "FICO executive bio, Executive Vice President and HR director (matches card)", "topics_hint": "", "person_id": "P16152", "found_by": "agent"}
+{"type": "article_interview", "url": "https://benefitspro.com/2022/01/21/the-future-of-the-hr-profession-a-qa-with-rich-deal", "title": "The Future of the HR Profession: A Q&A with Rich Deal", "outlet": "BenefitsPro", "date": "2022-01-21", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "medium", "identity_reason": "Q&A with Rich Deal on HR; FICO CHRO per search summary, page not fetched (blocked)", "topics_hint": "", "person_id": "P16152", "found_by": "agent"}
+{"person_id": "P16152", "done": true, "categories_empty": ["social_account", "earnings_call", "ownership", "philanthropy", "second_degree", "culture"], "notes": "Identity is Richard S. Deal, EVP and CHRO at FICO. Screen items are mostly a different Richard Deal (piano and personal channels, no tie to FICO), a Coterie Insurance Business Development Richard Deal, and a 2022 memorial for an unrelated Richard Deal (excluded). FICO pages blocked to curl (Incapsula) and WebFetch DNS, so FICO bios are listed from search results. BenefitsPro blocked (Cloudflare), listed from search summary. No hobbies, works, social accounts, earnings call speech, ownership or foundation found. Wikipedia: no page surfaced, card has no wikipedia_url. ProPublica search returned nothing. Searched LinkedIn, awards, Harley, books, hobby, interview, talk and YouTube angles."}
