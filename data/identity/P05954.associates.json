@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Geeta Gupta-Fisker",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Henrik_Fisker"
+ },
+ {
+  "name": "Burkhard Huhnke",
+  "relation": "business_partner",
+  "source_url": "https://seekingalpha.com/article/4624105-fisker-inc-fsr-q2-2023-earnings-call-transcript"
+ },
+ {
+  "name": "David King",
+  "relation": "business_partner",
+  "source_url": "https://seekingalpha.com/article/4651391-fisker-inc-fsr-q3-2023-earnings-call-transcript"
+ }
+]
