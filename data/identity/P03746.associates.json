@@ -1,0 +1,37 @@
+[
+ {
+  "name": "Ann Simons",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Alan_Sugar"
+ },
+ {
+  "name": "Karren Brady",
+  "relation": "business_partner",
+  "source_url": "https://www.pressreader.com/uk/sunday-people/20220109/285190131509556"
+ },
+ {
+  "name": "Claude Littner",
+  "relation": "close_friend",
+  "source_url": "https://www.ibtimes.co.uk/trust-me-lord-sugar-thoroughly-decent-human-being-says-apprentices-claude-littner-1596698"
+ },
+ {
+  "name": "Terry Venables",
+  "relation": "business_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Alan_Sugar"
+ },
+ {
+  "name": "Daniel Sugar",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Alan_Sugar"
+ },
+ {
+  "name": "Simon Sugar",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Alan_Sugar"
+ },
+ {
+  "name": "Nick Hewer",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=2Y5gxvXc6wI"
+ }
+]

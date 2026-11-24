@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Susan Cheah Seok Cheng",
+  "relation": "spouse_or_partner",
+  "source_url": "https://stories.sunway.com.my/from-junior-executive-to-group-leader-guided-by-her-father-and-a-belief-in-family-harmony/"
+ },
+ {
+  "name": "Sarena Cheah",
+  "relation": "family_public_figure",
+  "source_url": "https://stories.sunway.com.my/from-junior-executive-to-group-leader-guided-by-her-father-and-a-belief-in-family-harmony/"
+ },
+ {
+  "name": "Evan Cheah",
+  "relation": "family_public_figure",
+  "source_url": "https://e.vnexpress.net/news/business/billionaires/who-is-jeffrey-cheah-malaysian-billionaire-behind-the-firm-acquiring-singapore-property-developer-mcl-land-for-578m-4941470.html"
+ },
+ {
+  "name": "Jeffrey Sachs",
+  "relation": "business_partner",
+  "source_url": "https://www.youtube.com/watch?v=nVAXbCVQ5o8"
+ }
+]
