@@ -33,3 +33,4 @@
 {"verify": "https://www.youtube.com/watch?v=E7OVqDXXKa0", "role": "appearance", "identity_confidence": "high"}
 {"verify": "https://www.youtube.com/watch?v=LGASghkGTVI", "role": "appearance", "identity_confidence": "high"}
 {"person_id": "P15545", "done": true, "categories_empty": ["own_writing", "social_account", "philanthropy", "ownership", "second_degree"], "notes": "Searched: interviews (EN, PL, BG), podcasts, hobby/sport/marathon, books/op-eds, LinkedIn/X/Instagram (only Wikidata LinkedIn already listed, no X or Instagram verified), foundation/philanthropy (none found), earnings calls (Q4 2023/2024/2025 found; Q1/Q2 2026 Fortune pages unverified, not listed), Wikipedia raw read. ProPublica not applicable. No spouse or co-founder named publicly, so no second-degree sources. Wikipedia card age 61 consistent with 1965 birth date."}
+{"culture_done": true, "pid": "P15545"}
