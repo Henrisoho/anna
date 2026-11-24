@@ -1,0 +1,24 @@
+{"verify": "https://www.youtube.com/watch?v=BLYcRfiHGRc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=CTuOhC6LDXg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=hoCrbyZfmqc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=D7cAolGSx6w", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=_U5fMcXQ2Bk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=DEkihag2amM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=pGM1uTV2t0g", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=QAefFhwqgaM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=lILfTs6nCLQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=abvPoPGaOpM", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=xpJTnDr11QA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=itsDknLYYpY", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=RSLDtnCu7WI", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=TeDaac5-Pbs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=_0q98sX6Jkc", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=7gvobJSvBow", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ZYTdGLRbVs8", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=bUKUlY6tJfI", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=kQYG9OkmITk", "identity_confidence": "wrong_person"}
+{"person_id": "P15759", "type": "profile", "url": "https://ir.51talk.com/Board-of-Directors?item=9", "title": "51Talk Investor Relations - Board of Directors", "outlet": "51Talk Online Education Group IR", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "51Talk independent director bio: CFO 2015-2018, Texas CPA, FinVolution and Zepp boards", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15759", "type": "profile", "url": "https://finvolution.gcs-web.com/governance/board-of-directors", "title": "Board of Directors", "outlet": "FinVolution Group IR", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "FinVolution independent director since 2017, Texas CPA, Kneron CFO bio", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15759", "type": "profile", "url": "https://ir.zepp.com/company-profile", "title": "Company Profile", "outlet": "Zepp Health IR", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Zepp Health independent director Jimmy Lai, prior CFO of China-listed education company", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P15759", "type": "filing", "url": "https://www.secform4.com/filings/1691445/0001493152-26-025158.htm", "title": "Sec Form 4 Filing - Lai Jimmy Y. @ FinVolution Group - 2026-05-24", "outlet": "secform4.com", "date": "2026-05-24", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Form 4 filer Lai Jimmy Y., FinVolution director", "topics_hint": "", "found_by": "agent"}
+{"done": true, "categories_empty": ["podcast", "video", "own_writing", "social", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english", "culture"], "notes": "Name collision: screen YouTube items are all Jimmy Lai Chee-ying (Next Media, HK), marked wrong_person; card person is Jimmy Y. Lai, CPA, 51Talk CFO 2015-2018, director at 51Talk, FinVolution, Zepp, Youdao, Kneron CFO. Searched 20+ web queries (interviews, podcasts, keynotes, LinkedIn, X, Instagram, hobbies, reading lists, Chinese-language) and 18 YouTube helper queries; only board and filing pages found. ProPublica returned no results. No Wikipedia page for this person. Dr. Jim Lai (Fusion Bank, ln.edu.hk bio) is a different person, excluded. Youdao and Kneron have no direct interview or profile pages found."}
