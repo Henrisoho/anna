@@ -1,0 +1,62 @@
+{"person_id": "P14707", "type": "video", "url": "https://www.youtube.com/watch?v=Hg2493M_o68", "title": "The State of Marketplaces Report - Roger Lee, Battery Ventures; Daniel Hoffer, Autotech Ventures", "outlet": "Marketplace Conference", "date": "", "language": "en", "length_sec": 2714, "role": "appearance", "identity_confidence": "high", "identity_reason": "named as General Partner, Battery Ventures (card org/role)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P14707", "type": "video", "url": "https://www.youtube.com/watch?v=E2K5xtb014s", "title": "Roger Lee (Battery Ventures): The State of Marketplaces", "outlet": "Marketplace Conference", "date": "", "language": "en", "length_sec": 1912, "role": "appearance", "identity_confidence": "high", "identity_reason": "named as Battery Ventures on video title", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P14707", "type": "video", "url": "https://www.youtube.com/watch?v=FpULbfSld3o", "title": "Roger Lee (Battery Ventures): The State of Marketplaces Report", "outlet": "Marketplace Conference", "date": "", "language": "en", "length_sec": 1390, "role": "appearance", "identity_confidence": "high", "identity_reason": "named as Battery Ventures on video title", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P14707", "type": "video", "url": "https://www.youtube.com/watch?v=ePc4LPRiaZE", "title": "\"What Series A Investors Look For\" - Matt Cohler, Benchmark, Roger Lee, Battery Ventures", "outlet": "Marketplace Conference", "date": "", "language": "en", "length_sec": 1355, "role": "appearance", "identity_confidence": "high", "identity_reason": "Battery Ventures named on video title", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P14707", "type": "video", "url": "https://www.youtube.com/watch?v=3SubzYD0BSg", "title": "How to Make Customer Success a Board Priority", "outlet": "Gainsight", "date": "", "language": "en", "length_sec": 1942, "role": "appearance", "identity_confidence": "high", "identity_reason": "snippet names Roger Lee of Battery Ventures", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P14707", "type": "video", "url": "https://www.youtube.com/watch?v=ih76DzVB3tQ", "title": "RED Herring Magazine, RH.tv Interview", "outlet": "sammymatik", "date": "", "language": "en", "length_sec": 346, "role": "appearance", "identity_confidence": "high", "identity_reason": "snippet: interview with Roger Lee, General Partner of Battery Ventures", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P14707", "type": "newsletter", "url": "https://battery.com/blog-author/roger-lee/", "title": "Author : Roger Lee", "outlet": "Battery Ventures", "date": "", "language": "en", "length_sec": 0, "role": "own_writing", "identity_confidence": "high", "identity_reason": "Battery Ventures blog author page for General Partner Roger Lee", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P14707", "type": "article_interview", "url": "https://yaledailynews.com/blog/2017/04/28/roger-lee-tech-entrepreneur-holds-passion-for-education/", "title": "Roger Lee, tech entrepreneur holds passion for education", "outlet": "Yale Daily News", "date": "2017", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Yale class of 1994 and Battery General Partner per search summary", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P14707", "type": "filing", "url": "https://portfoliosavvy.com/report/000141588924023239-lee-roger-h-2024-09-09", "title": "Roger H. Lee - 09 Sep 2024 Form 4 Insider Report for Sprinklr, Inc. (CXM)", "outlet": "Portfolio Savvy", "date": "2024", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "medium", "identity_reason": "Form 4 for Roger H. Lee, Battery-linked 10% owner of Sprinklr (card source of wealth)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P14707", "identity_fix": "card_wrong", "field": "age", "reason": "Yale class of 1994 (Yale Daily News) and Battery Ventures career do not fit age 76 on the card"}
+{"person_id": "P14707", "identity_fix": "card_wrong", "field": "education", "reason": "Yale University (class of 1994) per Yale Daily News, not University of Oregon"}
+{"verify": "https://podcasts.apple.com/us/podcast/roger-lee-hayden-racing-royalty/id1669631345?i=1000737402895&uo=4", "identity_confidence": "wrong_person"}
+{"verify": "https://podcasts.apple.com/us/podcast/customizing-a-sustainable-future-in-manufacturing/id1763030800?i=1000698056149&uo=4", "identity_confidence": "low"}
+{"verify": "https://podcasts.apple.com/us/podcast/ilt017-roger-lee-discusses-uk-equities-interest-rates/id1505378128?i=1000774555673&uo=4", "identity_confidence": "wrong_person"}
+{"verify": "https://podcasts.apple.com/us/podcast/music-and-the-american-revolution-with-roger-lee-hall/id1532955215?i=1000771884276&uo=4", "identity_confidence": "wrong_person"}
+{"verify": "https://podcasts.apple.com/us/podcast/%E7%82%BA%E4%BB%80%E9%BA%BC%E6%9C%89%E4%BA%9B%E4%BA%BA%E4%B8%8D%E6%96%B7%E5%BE%80%E4%B8%8A%E7%88%AC-%E4%B9%9F%E4%BA%9B%E4%BA%BA%E5%B0%B1%E6%98%AF%E6%B2%92%E8%BE%A6%E6%B3%95%E6%99%89%E5%8D%87-ep34-%E9%BB%91%E5%B8%B6%E6%95%99%E7%B7%B4roger-lee/id1653883136?i=1000672005711&uo=4", "identity_confidence": "wrong_person"}
+{"verify": "https://podcasts.apple.com/us/podcast/why-is-fashion-still-not-sustainable/id261786876?i=1000492220254&uo=4", "identity_confidence": "low"}
+{"verify": "https://podcasts.apple.com/us/podcast/tip-of-the-tongue-episode-269-a-conversation-with-roger-lee/id1693272284?i=1000703394915&uo=4", "identity_confidence": "low"}
+{"verify": "https://podcasts.apple.com/us/podcast/tip-of-the-tongue-episode-269-a-conversation-with-roger-lee/id1484084016?i=1000703394441&uo=4", "identity_confidence": "low"}
+{"verify": "https://podcasts.apple.com/us/podcast/roger-lee-wisconsin-season-3/id1694564196?i=1000772911835&uo=4", "identity_confidence": "wrong_person"}
+{"verify": "https://podcasts.apple.com/us/podcast/roger-lee-survivor-songwriter/id1739072693?i=1000656800778&uo=4", "identity_confidence": "wrong_person"}
+{"verify": "https://podcasts.apple.com/us/podcast/roger-lee-wisconsin-season-3/id6786033477?i=1000774899518&uo=4", "identity_confidence": "wrong_person"}
+{"verify": "https://podcasts.apple.com/us/podcast/roger-lee-a-pure-voice-of-hope-and-inspiration/id1676137919?i=1000623748500&uo=4", "identity_confidence": "wrong_person"}
+{"verify": "https://podcasts.apple.com/us/podcast/roger-lee/id1519793017?i=1000479074856&uo=4", "identity_confidence": "low"}
+{"verify": "https://podcasts.apple.com/us/podcast/roger-lee-life-is-full-of-surprises-always-be/id1723882003?i=1000760910028&uo=4", "identity_confidence": "wrong_person"}
+{"verify": "https://podcasts.apple.com/us/podcast/roger-lee-how-to-make-money-from-your-art/id1723198396?i=1000656810793&uo=4", "identity_confidence": "wrong_person"}
+{"verify": "https://podcasts.apple.com/us/podcast/roger-lee-working-the-pads/id1509497532?i=1000553442013&uo=4", "identity_confidence": "wrong_person"}
+{"verify": "https://podcasts.apple.com/us/podcast/roger-lee-entrepreneur-coach-dancer-episode-067/id1771081919?i=1000671011416&uo=4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=r7xNy8DRkkg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=83OxM2vxftQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=K3aRYmimKeA", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=YWG_Fe3S4-o", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=UiCM57yX15M", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=qhju5lzb6Lg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=3e2h9riZ-As", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=p2HFUtpLjy0", "role": "appearance"}
+{"verify": "https://www.youtube.com/watch?v=EAok4sEzgpw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=_JU4J9RgzGg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=KbCnsCZp7dw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=UbZxbM3AcWw", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=dGssNjEjIi4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=A7PbjLdmp2Q", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=XzspupHZ8HU", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=zhbcOIe8Evg", "role": "appearance"}
+{"verify": "https://www.youtube.com/watch?v=MCR6d_0QE7M", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=GFpzXVrpyQ0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=i15FU4Vf_fs", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=huUnNxmOsr0", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=0CXV-iRb0TQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=TUHmCSBHORQ", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=yz3sm3Wpz7w", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=SIKgjoFYzIk", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=1Jh9-CYpG8w", "role": "appearance"}
+{"verify": "https://www.youtube.com/watch?v=MxRSaKoQMas", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=XrCl1Izlcfg", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=gwpAUzxmYBo", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=sNkTT9nE68Y", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=4MSWgSOJon4", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=sB9eeHDr1bc", "role": "appearance"}
+{"verify": "https://www.youtube.com/watch?v=18iVxrw7ZAQ", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=fDHxaOIwe18", "identity_confidence": "wrong_person"}
+{"person_id": "P14707", "done": true, "categories_empty": ["culture", "social"], "notes": "Card matches Roger Lee, General Partner at Battery Ventures (card lists 10% owner status for Braze and Sprinklr; Sprinklr filings in search list Roger H. Lee as a 10% owner through Battery entities). About 38 screen items are other people named Roger Lee (racing, TAL Group CEO, Cavendish, Roger Lee Martin, photography, dance, etc.) and are marked wrong_person; 8 unclear items marked low. Battery Marketplace Conference and Notable Capital items kept as appearances. Searches: podcasts, video, articles, own writing, social, Braze/Sprinklr board, filings, philanthropy (SMART and board roles per Yale Daily News summary), hobbies (golf/sailing/wine, favorite book, Twenty Minute VC, reading) and culture. No hobby, culture title or social account found. Sandbox could not reach most hosts (Yale, Battery, Crunchbase, YouTube page, Wikipedia), so no page was fetched and the associates file is empty. Card has no Wikipedia; the Wikipedia Roger Lee (entrepreneur) page is a different person, not used. ProPublica search returned a family-named foundation match with no URL, not listed. Spouse or self: no elected office, government post or party founding found."}
