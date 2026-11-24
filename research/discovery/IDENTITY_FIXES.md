@@ -6,16 +6,25 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 |---|---|---|---|
 | P00181 | Wang Chuanfu | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Wang_Chuanfu", "reason": "raw page checked, BYD founder and chairman, matches card", "person_id": "P00181", "found_by": "agent"} |
 | P00327 | Daniel Ek | card_wrong | {"field": "current_role", "reason": "card says CEO, Spotify; Ek stepped down as Spotify CEO (YouTube title 'Why Spotify CEO Daniel Ek Is Stepping Down After Nearly Two Decades'); Wikipedia infobox lists him as co-founder and chairman of Neko Health and chairman of Helsing (https://en.wikipedia.org/w |
+| P00356 | David Reuben | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/David_and_Simon_Reuben"} |
+| P00356 | David Reuben | card_wrong | {"field": "home_city", "reason": "Oct 2026 reports (LBC, Fortune) say David Reuben moved from London to Monaco; tax residence disputed"} |
 | P00442 | Roger Penske | card_wrong | {"field": "education", "reason": "Card says Lehigh University (Drop Out). Lehigh News (Class of 1959 member) and Encyclopedia.com (BA 1959) say he graduated; one Chief Executive profile says did not graduate. Needs a check."} |
+| P01541 | Theodore Leonsis | card_wrong | {"field": "age", "reason": "Wikipedia birth date 1957-01-08 gives age 69 on 2026-11-24, card says 70"} |
+| P01541 | Theodore Leonsis | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Ted_Leonsis", "reason": "card URL confirmed: Georgetown BA, Monumental owner, born 1957"} |
 | P01608 | Gil Shwed | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Gil_Shwed", "reason": "raw page confirms Check Point co-founder and executive chairman"} |
 | P01608 | Gil Shwed | card_wrong | {"field": "current_role", "reason": "blank on card; Check Point Executive Chairman since Dec 2024 after Nadav Zafrir became CEO"} |
 | P01682 | John Caudwell | card_wrong | {"person_id": "P01682", "field": "home_city", "reason": "card says Stoke-on-Trent; recent sources (SCMP 2023, Mayfair Times, Monaco Info) place him in Monaco and Mayfair; Stoke is his childhood home"} |
 | P01886 | Jiang Nanchun | wikipedia_right | {"person_id": "P01886", "url": "https://en.wikipedia.org/wiki/Jason_Jiang", "reason": "Raw page confirms Focus Media founder, born 1973, matches card age 53"} |
 | P01891 | Nadir Godrej | card_wrong | {"field": "current_role", "reason": "Card says Chairperson, Godrej Industries Group. Apr 2026 announcements (Business Today 2026-04-13) say Pirojsha Godrej succeeds him as chairperson effective 2026-08-14 and Nadir becomes Chairman Emeritus. Handover not verified as completed."} |
 | P01891 | Nadir Godrej | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Nadir_Godrej", "reason": "card wikipedia_check no_summary; page matches chemical engineer, Godrej Industries and Agrovet"} |
+| P01961 | Hemant Taneja | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Hemant_Taneja"} |
+| P02008 | Frank Slootman | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Frank_Slootman", "note": "Netherlands-born, Erasmus, Data Domain, Snowflake; card country US is current residence and citizenship"} |
+| P02098 | Sean Parker | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Sean_Parker"} |
+| P02242 | Jerry Yang | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Jerry_Yang"} |
 | P02288 | John Paul DeJoria | wikipedia_right | {"person_id": "P02288", "url": "https://en.wikipedia.org/wiki/John_Paul_DeJoria", "reason": "Raw page confirms co-founder of Paul Mitchell and Patron, born 13 April 1944 (age 82 matches card)"} |
 | P02565 | Glen Taylor | card_wrong | {"field": "education", "reason": "Wikipedia lists Harvard University MBA in addition to Minnesota State (BS)"} |
 | P02565 | Glen Taylor | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Glen_Taylor", "reason": "born 1941, Timberwolves and Taylor Corp match"} |
+| P02974 | Mike Repole | card_wrong | {"field": "age", "reason": "Wikipedia gives birth date January 21, 1969, so age is 57 on 2026-11-24; card says 58"} |
 | P02993 | Sheryl Sandberg | wikipedia_right | {"person_id": "P02993", "url": "https://en.wikipedia.org/wiki/Sheryl_Sandberg"} |
 | P03148 | David Simon | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/David_Simon_(CEO)"} |
 | P03148 | David Simon | card_wrong | {"field": "education", "reason": "Card lists Christ's Hospital (the BP peer's school). Wikipedia lists North Central High School, Indiana University BS 1983 and Columbia MBA 1985."} |

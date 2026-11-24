@@ -1,0 +1,27 @@
+[
+ {
+  "name": "Victoria Osteen",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Joel_Osteen"
+ },
+ {
+  "name": "Alexandra Osteen",
+  "relation": "family_public_figure",
+  "source_url": "https://www.crosswalk.com/video/alexandra-osteen-talks-new-lakewood-music-album-oh-how-worthy.html"
+ },
+ {
+  "name": "John Osteen",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Joel_Osteen"
+ },
+ {
+  "name": "Dolores (Dodie) Osteen",
+  "relation": "family_public_figure",
+  "source_url": "https://en.wikipedia.org/wiki/Joel_Osteen"
+ },
+ {
+  "name": "Tyler Perry",
+  "relation": "close_friend",
+  "source_url": "https://www.wftv.com/news/trending-now/tyler-perry-donates-to-harvey-relief-and-defends-pal-joel-osteen/601718763/?outputType=amp"
+ }
+]
