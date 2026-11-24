@@ -1,0 +1,6 @@
+[
+ {"name": "Peter Thiel", "relation": "business_partner", "source_url": "https://en.wikipedia.org/wiki/Joe_Lonsdale"},
+ {"name": "Alex Karp", "relation": "cofounder", "source_url": "https://blog.joelonsdale.com/p/ep-64-the-palantir-interview-with"},
+ {"name": "Tayler Lonsdale", "relation": "spouse_or_partner", "source_url": "https://www.youtube.com/watch?v=Lo5hTYmoQI4"},
+ {"name": "Bari Weiss", "relation": "business_partner", "source_url": "https://fortune.com/2023/05/30/university-of-austin-marc-andreessen-joe-lonsdale-bari-weiss/"}
+]
