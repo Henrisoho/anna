@@ -1,0 +1,17 @@
+[
+ {
+  "name": "Michael Smolyansky",
+  "relation": "family_public_figure",
+  "source_url": "https://www.twst.com/interview/michael-smolyansky-lifeway-foods-inc-lway"
+ },
+ {
+  "name": "Ludmila Smolyansky",
+  "relation": "family_public_figure",
+  "source_url": "https://projects.propublica.org/nonprofits/api/v2/organizations/993033956.json"
+ },
+ {
+  "name": "Edward Smolyansky",
+  "relation": "family_public_figure",
+  "source_url": "https://projects.propublica.org/nonprofits/api/v2/organizations/993033956.json"
+ }
+]
