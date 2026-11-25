@@ -1,0 +1,34 @@
+{"person_id": "P12795", "identity_fix": "card_wrong", "field": "name", "reason": "'Lady Smith' is a courtesy title, not a personal name; the screen hits are for unrelated people in unrelated fields and none ties to the card's company or role"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=ZTEh4JM-oAs", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=26CDGyIW9A8", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=_6CIPPIAUqM", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=wXJ0j5VtE88", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=U6Zew6YusiE", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=r1rPutKNjXE", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=DhkqhLSqOGA", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=EtolaOdEX64", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=ZHnBvAM73-k", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=eJCyjKEaWq4", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=u_v2PB_CI3c", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=afMaLRS__3A", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=JO4wg14hKD8", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=eV3eXR6tNLc", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=yrzO49ge9kw", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=avGbfyiMLcM", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=4yqx0DWaZRA", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=q3J2Ubw4VRU", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=9xq-mMT7MNI", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=8QM5OuCOHQc", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=LU_QUH6fJ0k", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=Ocq5VtvK4tk", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=qZy2BBVKT0U", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=SmMY1p38YP0", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=LbKzHxIZnTs", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=yItO05JxHlw", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=oc2hCyysS6k", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=6OaK-sOUjFY", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=-wcuGetFR5c", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=5bGxuUFTWXA", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=tRpUF4L6ruw", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "verify": "https://www.youtube.com/watch?v=08TGoY4GOto", "identity_confidence": "wrong_person"}
+{"person_id": "P12795", "done": true, "categories_empty": ["podcast_guest", "video", "written_interview", "profile", "own_writing", "social", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english", "culture"], "notes": "Identity unresolved: the card name is a courtesy title and all 32 screen items are for unrelated people, so they are marked wrong_person and the name is marked card_wrong. Five identity searches only (company and role lookups, and fashion press pages); no sources were added and no further searching was done, per the rule for family-linked cards. Neither the person nor their spouse is shown holding or having held elected office, a government post, a party office, or having founded a party in the pages read. No associates listed."}

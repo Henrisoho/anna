@@ -50,3 +50,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P12989 | Valeriy Khoroshkovskyi | former elected and government posts (Ukraine) |
 | P12951 | Wang Xiaochuan | screen titles suggest CPPCC membership (national advisory body), unverified |
 | P12802 | Adam Portnoy | honorary consul general of Bulgaria (per Pioneer Institute bio) |
+| P12796 | Phebe Novakovic | former Defense Department and CIA official posts |
