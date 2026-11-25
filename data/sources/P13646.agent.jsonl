@@ -1,0 +1,9 @@
+{"verify": "https://www.youtube.com/watch?v=IhkrmtKLxqc", "person_id": "P13646", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=dhBlw6yIF58", "person_id": "P13646", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=y1xD7nxLgzs", "person_id": "P13646", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=deoWzoDHB8I", "person_id": "P13646", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=jytT505G3Rg", "person_id": "P13646", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=wTFjzgxggk8", "person_id": "P13646", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=sAhA4eKnAN0", "person_id": "P13646", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=XCvtV-QJl9o", "person_id": "P13646", "identity_confidence": "wrong_person"}
+{"done": true, "person_id": "P13646", "categories_empty": [], "notes": "Identity unresolved. The card gives only source_of_wealth Technology, with no company, role or org terms, and every screen item is about a football player of the same name, so all 8 screen items were marked wrong_person. The first 5 searches (general technology, co-founder, London investor, executive profile, Wikipedia) returned several different people named Ben White in technology and finance, and none could be tied to a card company or role, so searching stopped there as instructed. No sources added and no categories searched beyond that. No elected office, government post or party office found in these searches; spouse not identified."}
