@@ -43,3 +43,5 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P13361 | Joseph P. Adams Jr. | former Executive Director, federal Air Transportation Stabilization Board (2002) |
 | P13354 | Gavyn Davies | former economic adviser to the Prime Minister (1976-79); spouse Sue Nye is a life peer |
 | P13245 | Mallika Srinivasan | chairs the Public Enterprises Selection Board (government post) |
+| P13207 | Lord Alli | appointed life peer in the House of Lords |
+| P13211 | Sharon Harel | spouse held a government-appointed advisory chair and stood for elected office |
