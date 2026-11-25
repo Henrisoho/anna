@@ -575,3 +575,5 @@ P13281 to P13297 (17 people: Wehrly, Roberts, Spokes, Short, Seybold, Warren, Sa
 - P08884 Adrian Binks (skipped as unresolved; card says only Business services): very likely the Argus Media chairman and CEO (owner of the commodity price-reporting firm). Un-skip and re-run with Argus Media as the company.
 
 - P08780 Xu Mingxing (Star Xu, OKX): briefly detained in 2017 per press, and OKX entered a 2025 US guilty plea over AML violations. Reputational flag; Henri to decide.
+
+- P08764 Peter Pasko (skipped as unresolved; card names no company): very likely the ESET co-founder and board chairman (Slovakia), also runs a private art gallery. Un-skip and re-run with ESET as the company.

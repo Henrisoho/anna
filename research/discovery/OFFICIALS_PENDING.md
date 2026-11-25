@@ -124,3 +124,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P08950 | Sir Martin Franklin | Antigua and Barbuda Special Economic Envoy from 2015 (per Wikipedia) |
 | P08911 | Peter Cruddas | life peer in the House of Lords (2021); former party co-treasurer (2011 to 2012) |
 | P08852 | Oleksandr Yaroslavskyi | former Verkhovna Rada deputy (2002 to 2006) |
+| P08761 | David Ross (Carphone Warehouse) | life peer; former National Portrait Gallery trustee and chair (government-appointed) |
