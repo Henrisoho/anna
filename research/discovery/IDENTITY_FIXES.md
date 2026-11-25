@@ -563,3 +563,5 @@ P13281 to P13297 (17 people: Wehrly, Roberts, Spokes, Short, Seybold, Warren, Sa
 - P10028 Gautam Thapar: arrested in 2021 (ED, Yes Bank-linked loans case). Reputational and legal risk; Henri to decide. Hobby: golf.
 
 - P09219 Griffin Perry: father Rick Perry is a former Texas governor and US Energy Secretary and co-founded Fermi America with him. Politically exposed family, like Rohan Murty; Henri to decide.
+
+- P09344 Derrick Smith (skipped as unresolved): very likely the Coolmore racing partner of Michael Tabor (P09045) and John Magnier, per the fetched Michael Tabor Wikipedia page. Un-skip and re-run with Coolmore and horse racing as the identity angle.
