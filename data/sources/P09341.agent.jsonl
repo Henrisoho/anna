@@ -1,0 +1,30 @@
+{"person_id": "P09341", "type": "profile", "url": "https://en.wikipedia.org/wiki/John_Hargreaves_(businessman)", "title": "John Hargreaves (businessman)", "outlet": "Wikipedia", "date": "", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Founder of Matalan (fashion retail), matches card source_of_wealth Fashion and age", "topics_hint": "", "language": "en", "found_by": "agent"}
+{"person_id": "P09341", "type": "article_interview", "url": "https://www.theindustry.fashion/matalan-founder-john-hargreaves-returns-as-chairman/", "title": "Matalan founder John Hargreaves returns as Chairman", "outlet": "The Industry Fashion", "date": "2022-07-25", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Matalan founder quoted in a statement, fashion card match", "topics_hint": "", "language": "en", "found_by": "agent"}
+{"person_id": "P09341", "type": "article_interview", "url": "https://www.retailgazette.co.uk/blog/2022/07/matalan-john-hargreaves/", "title": "Matalan founder John Hargreaves returns as chair", "outlet": "Retail Gazette", "date": "2022-07-25", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Matalan founder, fashion card match", "topics_hint": "", "language": "en", "found_by": "agent"}
+{"person_id": "P09341", "type": "article_interview", "url": "https://www.retailgazette.co.uk/blog/2022/12/matalan-john-hargreaves-bid/", "title": "Matalan founder John Hargreaves makes final offer to retain control", "outlet": "Retail Gazette", "date": "2022-12-19", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Matalan founder, fashion card match", "topics_hint": "", "language": "en", "found_by": "agent"}
+{"person_id": "P09341", "verify": "https://www.youtube.com/watch?v=3Df-2Drd6dc", "role": "mention", "identity_confidence": "high"}
+{"person_id": "P09341", "verify": "https://www.youtube.com/watch?v=nfLA8c-Q2Fs", "identity_confidence": "wrong_person"}
+{"person_id": "P09341", "verify": "https://www.youtube.com/watch?v=UurQmra0Gr4", "identity_confidence": "wrong_person"}
+{"person_id": "P09341", "verify": "https://www.youtube.com/watch?v=7LFGwMRmL9M", "identity_confidence": "wrong_person"}
+{"person_id": "P09341", "verify": "https://www.youtube.com/watch?v=IHviiNQf0e0", "identity_confidence": "wrong_person"}
+{"person_id": "P09341", "verify": "https://www.youtube.com/watch?v=UvIoNvaHZ2U", "identity_confidence": "wrong_person"}
+{"person_id": "P09341", "verify": "https://www.youtube.com/watch?v=wS6mCBGaWTQ", "identity_confidence": "wrong_person"}
+{"person_id": "P09341", "verify": "https://www.youtube.com/watch?v=W6_AsXOOoUE", "identity_confidence": "wrong_person"}
+{"person_id": "P09341", "verify": "https://www.youtube.com/watch?v=7obgg1pCtIA", "identity_confidence": "wrong_person"}
+{"person_id": "P09341", "verify": "https://www.youtube.com/watch?v=TPSMOK2vl20", "identity_confidence": "wrong_person"}
+{"person_id": "P09341", "verify": "https://www.youtube.com/watch?v=RCI_GUzOIZw", "identity_confidence": "wrong_person"}
+{"person_id": "P09341", "verify": "https://www.youtube.com/watch?v=Sy9B5xttlLg", "identity_confidence": "wrong_person"}
+{"person_id": "P09341", "verify": "https://www.youtube.com/watch?v=lvDEfi9RlCE", "identity_confidence": "wrong_person"}
+{"person_id": "P09341", "verify": "https://www.youtube.com/watch?v=tKPYcTgNkRo", "identity_confidence": "wrong_person"}
+{"person_id": "P09341", "verify": "https://www.youtube.com/watch?v=Sol6iOo4bJw", "identity_confidence": "wrong_person"}
+{"person_id": "P09341", "verify": "https://www.youtube.com/watch?v=YN_4TayF27A", "identity_confidence": "wrong_person"}
+{"person_id": "P09341", "verify": "https://www.youtube.com/watch?v=LlUcTBoL2dc", "identity_confidence": "wrong_person"}
+{"person_id": "P09341", "verify": "https://www.youtube.com/watch?v=d7Dpr42sCJw", "identity_confidence": "wrong_person"}
+{"person_id": "P09341", "verify": "https://www.youtube.com/watch?v=k3_xbmzbT2U", "identity_confidence": "wrong_person"}
+{"person_id": "P09341", "verify": "https://www.youtube.com/watch?v=XkALkJZJUio", "identity_confidence": "wrong_person"}
+{"person_id": "P09341", "verify": "https://www.youtube.com/watch?v=Nu8mtj0Bi90", "identity_confidence": "wrong_person"}
+{"person_id": "P09341", "verify": "https://www.youtube.com/watch?v=l1ksS8zCHOk", "identity_confidence": "wrong_person"}
+{"person_id": "P09341", "verify": "https://www.youtube.com/watch?v=o2ijTol-NNU", "identity_confidence": "wrong_person"}
+{"person_id": "P09341", "verify": "https://www.youtube.com/watch?v=mdq07w3Qrng", "identity_confidence": "wrong_person"}
+{"person_id": "P09341", "verify": "https://www.youtube.com/watch?v=nnl1UpGA8WM", "identity_confidence": "wrong_person"}
+{"person_id": "P09341", "done": true, "categories_empty": ["podcast", "video", "own_writing", "social", "earnings_call", "philanthropy", "ownership", "culture", "second_degree"], "notes": "Identity: Matalan founder (fashion), Wikipedia page matches card; card wikipedia_check was suspect but the page fits. Searches run: 16 web searches (interview, podcast, trade-press profile, Times profile, golf/horses/cars, favourite books and films, yacht/racehorse/football, philanthropy, LinkedIn/X/Instagram/Substack, trade-event speaking, local press, return-as-chair and results coverage) and 11 YouTube helper queries; Wikipedia raw page fetched and its references checked. The Drapers and Times profile pages were not reachable from this sandbox, so not listed. No associate named on a fetched page apart from family, so no second-degree search and associates file is empty. No ProPublica search (not a US person). No elected office, government post, party office or party founding found in searches. Screen items mostly matched other people with the same name and were marked wrong_person."}
