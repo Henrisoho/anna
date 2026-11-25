@@ -87,3 +87,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P11259 | Lord Haughey | life peer, House of Lords; spouse is a Lord Lieutenant |
 | P11258 | Graham Tuckwell | former adviser, Australian Department of the Prime Minister and Cabinet |
 | P11101 | Nigel Wray | reported former Conservative Party treasurer (search snippet only) |
+| P11093 | Alan Armstrong | US Senator for Oklahoma (appointed 2026, fills Mullin seat through year end) |
