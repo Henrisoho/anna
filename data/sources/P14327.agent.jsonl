@@ -1,0 +1,22 @@
+{"person_id": "P14327", "identity_fix": "card_wrong", "field": "name", "reason": "Card name 'The Muirhead' with org term 'industry' is a brand, company or family name (product catalogue items and Muirhead and Sons Ltd), not one person. No person-level search done."}
+{"person_id": "P14327", "verify": "https://www.youtube.com/watch?v=HrjhpKA9vcM", "identity_confidence": "wrong_person"}
+{"person_id": "P14327", "verify": "https://www.youtube.com/watch?v=RS4zFr9f0ZY", "identity_confidence": "wrong_person"}
+{"person_id": "P14327", "verify": "https://www.youtube.com/watch?v=3KHAMx3ZIdg", "identity_confidence": "wrong_person"}
+{"person_id": "P14327", "verify": "https://www.youtube.com/watch?v=INHMMXxi8dg", "identity_confidence": "wrong_person"}
+{"person_id": "P14327", "verify": "https://www.youtube.com/watch?v=-e1h1LVQcs8", "identity_confidence": "wrong_person"}
+{"person_id": "P14327", "verify": "https://www.youtube.com/watch?v=TQG1M1SEwhg", "identity_confidence": "wrong_person"}
+{"person_id": "P14327", "verify": "https://www.youtube.com/watch?v=g2MLIajILjc", "identity_confidence": "wrong_person"}
+{"person_id": "P14327", "verify": "https://www.youtube.com/watch?v=uO_VKUrQD-M", "identity_confidence": "wrong_person"}
+{"person_id": "P14327", "verify": "https://www.youtube.com/watch?v=7laEi-zhFUc", "identity_confidence": "wrong_person"}
+{"person_id": "P14327", "verify": "https://www.youtube.com/watch?v=DKS3YBn8uuQ", "identity_confidence": "wrong_person"}
+{"person_id": "P14327", "verify": "https://www.youtube.com/watch?v=4X-Zfds2BLM", "identity_confidence": "wrong_person"}
+{"person_id": "P14327", "verify": "https://www.youtube.com/watch?v=rO28F_kgqe4", "identity_confidence": "wrong_person"}
+{"person_id": "P14327", "verify": "https://www.youtube.com/watch?v=lE-6z74kFZo", "identity_confidence": "wrong_person"}
+{"person_id": "P14327", "verify": "https://www.youtube.com/watch?v=Qm1FLs4XusU", "identity_confidence": "wrong_person"}
+{"person_id": "P14327", "verify": "https://www.youtube.com/watch?v=kH10b7h7aoE", "identity_confidence": "wrong_person"}
+{"person_id": "P14327", "verify": "https://www.youtube.com/watch?v=HeuDSavU5EQ", "exclude": "private_family"}
+{"person_id": "P14327", "verify": "https://www.youtube.com/watch?v=7Wlj0taXh6A", "identity_confidence": "wrong_person"}
+{"person_id": "P14327", "verify": "https://www.youtube.com/watch?v=vFiDj5c83GI", "identity_confidence": "wrong_person"}
+{"person_id": "P14327", "verify": "https://www.youtube.com/watch?v=bAtf__xn8rg", "identity_confidence": "wrong_person"}
+{"person_id": "P14327", "verify": "https://www.youtube.com/watch?v=8sJKttidZtk", "identity_confidence": "wrong_person"}
+{"person_id": "P14327", "done": true, "categories_empty": ["podcast", "video_interview", "written_interview", "own_writing", "social", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english", "culture"], "notes": "Card is a brand or family name, not a single person, so the card_wrong identity_fix on name was written and no further searching was done. All screen items are marked wrong_person except a memorial service video, which is excluded as family content. Not researched, so no elected office, government post or party founding was checked for any individual; no person was identified."}
