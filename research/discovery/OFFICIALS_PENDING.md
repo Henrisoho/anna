@@ -35,3 +35,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P13807 | Mahendra Mohan Gupta | former Rajya Sabha member (2006-12) |
 | P13780 | Sheikh Sultan bin Jassim Al Thani | former Qatari government official per ICIJ; card name garbled; skipped pending decision |
 | P13709 | Lord Foster (Norman Foster) | life peer (House of Lords, left 2010) |
+| P13683 | Harshvardhan Neotia | honorary consul (per Wikipedia), past FICCI president (minor) |
