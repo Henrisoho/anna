@@ -54,3 +54,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P12735 | Liu Chuanzhi | deputy to the 9th and 10th National People's Congress; party congress delegate |
 | P12793 | Vasyl Khmelnytsky | former People's Deputy of Ukraine (1998-2002, 2006-2014) |
 | P12511 | SP Oswal | past government-appointed advisory and committee posts (per Vardhman leadership page) |
+| P12505 | Jared Polis | sitting Governor of Colorado (elected) |
