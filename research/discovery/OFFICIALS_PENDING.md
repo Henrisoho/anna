@@ -26,3 +26,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P14304 | Lord Farmer (Michael Farmer) | life peer, former Conservative Party co-treasurer |
 | P14170 | Duke of Rutland (David Manners) | hereditary Lords seat 1999, stood in Lords by-elections 2005-2016 |
 | P14118 | Lochlann Quinn | chaired ESB, an Irish state utility board (appointed, minor) |
+| P14064 | Sunil Kanoria | past Planning Commission member, honorary consul of Spain in Kolkata |
