@@ -1,0 +1,2 @@
+{"person_id": "P13540", "identity_fix": "card_wrong", "field": "name", "reason": "Card names a family ('The Goodliffe family'), not one person, so the card is not a single person"}
+{"person_id": "P13540", "done": true, "categories_empty": ["podcast_guest", "video", "written_interview", "own_writing", "social", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english", "culture"], "notes": "Card is a family rather than one person, so identity_fix card_wrong on name was written and no searching was done for this card."}
