@@ -1,0 +1,35 @@
+{"person_id": "P13623", "type": "profile", "url": "https://corbettkeeling.com/our-people/michael-wright", "title": "Michael Wright", "outlet": "Corbett Keeling", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "bio names him as founder of Riviera Travel, card org term riviera", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P13623", "type": "profile", "url": "https://phoenix-equity.com/story/michael-wright/", "title": "Michael’s story", "outlet": "Phoenix Equity Partners", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "profile of Michael Wright, founder of Riviera Travel, matches card", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P13623", "type": "video", "url": "https://www.youtube.com/watch?v=NZU84rwGk0U", "title": "Michael Wright, Riviera Travel", "outlet": "E2E", "date": "", "language": "en", "length_sec": 364, "role": "appearance", "identity_confidence": "high", "identity_reason": "video titled with his name and Riviera Travel, matches card", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P13623", "verify": "https://www.youtube.com/watch?v=SfqlddtOByg", "identity_confidence": "wrong_person"}
+{"person_id": "P13623", "verify": "https://www.youtube.com/watch?v=-vdb65bpid0", "identity_confidence": "wrong_person"}
+{"person_id": "P13623", "verify": "https://www.youtube.com/watch?v=0wBsKhJjHu0", "identity_confidence": "wrong_person"}
+{"person_id": "P13623", "verify": "https://www.youtube.com/watch?v=cIdnDGpiWNk", "identity_confidence": "wrong_person"}
+{"person_id": "P13623", "verify": "https://www.youtube.com/watch?v=n4APEWzAVCY", "identity_confidence": "wrong_person"}
+{"person_id": "P13623", "verify": "https://www.youtube.com/watch?v=njtHRzy5658", "identity_confidence": "wrong_person"}
+{"person_id": "P13623", "verify": "https://www.youtube.com/watch?v=JjWgTp6x1O8", "identity_confidence": "wrong_person"}
+{"person_id": "P13623", "verify": "https://www.youtube.com/watch?v=4GDVUDE2IlE", "identity_confidence": "wrong_person"}
+{"person_id": "P13623", "verify": "https://www.youtube.com/watch?v=XDtTky8QC6U", "identity_confidence": "wrong_person"}
+{"person_id": "P13623", "verify": "https://www.youtube.com/watch?v=97SEcKKdo2A", "identity_confidence": "wrong_person"}
+{"person_id": "P13623", "verify": "https://www.youtube.com/watch?v=qGsQ7cK-bV8", "identity_confidence": "wrong_person"}
+{"person_id": "P13623", "verify": "https://www.youtube.com/watch?v=ZbHjYOI2pfo", "identity_confidence": "wrong_person"}
+{"person_id": "P13623", "verify": "https://www.youtube.com/watch?v=Q8qEdctttD0", "identity_confidence": "wrong_person"}
+{"person_id": "P13623", "verify": "https://www.youtube.com/watch?v=MeoVyjZyot8", "identity_confidence": "wrong_person"}
+{"person_id": "P13623", "verify": "https://www.youtube.com/watch?v=WlOepyxyw1o", "identity_confidence": "wrong_person"}
+{"person_id": "P13623", "verify": "https://www.youtube.com/watch?v=5vb55ZPRvmA", "identity_confidence": "wrong_person"}
+{"person_id": "P13623", "verify": "https://www.youtube.com/watch?v=CzDfFzkf_yA", "identity_confidence": "wrong_person"}
+{"person_id": "P13623", "verify": "https://www.youtube.com/watch?v=K-k-x6JcVGY", "identity_confidence": "wrong_person"}
+{"person_id": "P13623", "verify": "https://www.youtube.com/watch?v=OE4tQpQ3fcs", "identity_confidence": "wrong_person"}
+{"person_id": "P13623", "verify": "https://www.youtube.com/watch?v=6kIIRSmJxBg", "identity_confidence": "wrong_person"}
+{"person_id": "P13623", "verify": "https://www.youtube.com/watch?v=sZjRizodXJA", "identity_confidence": "wrong_person"}
+{"person_id": "P13623", "verify": "https://www.youtube.com/watch?v=tmZQ6BeofLw", "identity_confidence": "wrong_person"}
+{"person_id": "P13623", "verify": "https://www.youtube.com/watch?v=grL96iFRSBQ", "identity_confidence": "wrong_person"}
+{"person_id": "P13623", "verify": "https://www.youtube.com/watch?v=1mvk12vjbWM", "identity_confidence": "wrong_person"}
+{"person_id": "P13623", "verify": "https://www.youtube.com/watch?v=Ow7jVtdc9Fg", "identity_confidence": "wrong_person"}
+{"person_id": "P13623", "verify": "https://www.youtube.com/watch?v=EfnQX3tYNoE", "identity_confidence": "wrong_person"}
+{"person_id": "P13623", "verify": "https://www.youtube.com/watch?v=e8j4ROVDHR4", "identity_confidence": "wrong_person"}
+{"person_id": "P13623", "verify": "https://www.youtube.com/watch?v=Tx0qiK8vuY0", "identity_confidence": "wrong_person"}
+{"person_id": "P13623", "verify": "https://www.youtube.com/watch?v=__Qp2tnHegk", "identity_confidence": "wrong_person"}
+{"person_id": "P13623", "verify": "https://www.youtube.com/watch?v=NaxDnGYQ_xA", "identity_confidence": "wrong_person"}
+{"person_id": "P13623", "identity_fix": "card_wrong", "field": "current_role", "reason": "corbettkeeling.com bio says he joined its consumer travel advisory team in 2018, so the card's retired status may be out of date"}
+{"person_id": "P13623", "done": true, "categories_empty": ["podcast", "social", "earnings_call", "own_writing", "second_degree", "non_english", "culture", "ownership"], "notes": "Identity tied to Riviera Travel founder (Burton-on-Trent) via a fetched adviser bio and the Phoenix profile link. The card's Wikipedia is empty. Most screen items are a different person with the same name and were marked wrong_person. Searched guest podcasts, interviews, profiles and Travel Weekly pieces, own writing, social (no personal account found), charity (one article found and excluded on framing), earnings (private company), ownership, second-degree, non-English, culture, and four hobby angles (football club, classic cars, reading, podcast). About 20 YouTube queries. The Phoenix profile could only be listed from search (phoenix-equity.com not reachable). No elected office, government post, party office, or party founded found for him or his spouse."}
