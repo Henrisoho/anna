@@ -74,3 +74,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P11862 | Amal Clooney | UK Special Envoy for Media Freedom 2019-2020 (government post) |
 | P11858 | Lord Heseltine | former MP 1966-2001, former Deputy Prime Minister; life peer |
 | P11742 | Li Ruigang | past Shanghai government and party posts |
+| P11694 | Lord Zac Goldsmith | former MP and minister; life peer |
