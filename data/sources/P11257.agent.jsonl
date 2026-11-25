@@ -1,0 +1,19 @@
+{"person_id": "P11257", "type": "profile", "url": "https://investors.bullish.com/board-member/andrew-bliss", "title": "Andrew C. Bliss", "outlet": "Bullish investor relations", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "Bullish board member and founding-team director, matches card (Director, Bullish)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P11257", "type": "ownership", "url": "https://www.quiverquant.com/insiders/1974191/Andrew-Bliss", "title": "Andrew Bliss", "outlet": "Quiver Quantitative", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "medium", "identity_reason": "BLSH insider page for Bullish director, matches card (Director, Bullish; Bliss Capital holdings)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P11257", "verify": "https://www.youtube.com/watch?v=s_Zt0ml4QE4", "identity_confidence": "wrong_person"}
+{"person_id": "P11257", "verify": "https://www.youtube.com/watch?v=Wa_T2XQXbe4", "identity_confidence": "wrong_person"}
+{"person_id": "P11257", "verify": "https://www.youtube.com/watch?v=FFYfaGXGjx4", "identity_confidence": "wrong_person"}
+{"person_id": "P11257", "verify": "https://www.youtube.com/watch?v=4YG7YQDzxI4", "identity_confidence": "wrong_person"}
+{"person_id": "P11257", "verify": "https://www.youtube.com/watch?v=dn_r9FxOYxw", "identity_confidence": "wrong_person"}
+{"person_id": "P11257", "verify": "https://www.youtube.com/watch?v=0CVSUa6Eq9Y", "identity_confidence": "wrong_person"}
+{"person_id": "P11257", "verify": "https://www.youtube.com/watch?v=G8u5FLWY5lE", "identity_confidence": "wrong_person"}
+{"person_id": "P11257", "verify": "https://www.youtube.com/watch?v=iyUr74CULUM", "identity_confidence": "wrong_person"}
+{"person_id": "P11257", "verify": "https://www.youtube.com/watch?v=aMpP8ODJZok", "identity_confidence": "wrong_person"}
+{"person_id": "P11257", "verify": "https://www.youtube.com/watch?v=3dGWVcZx2Iw", "identity_confidence": "wrong_person"}
+{"person_id": "P11257", "verify": "https://www.youtube.com/watch?v=MovlwAo_uDM", "identity_confidence": "low"}
+{"person_id": "P11257", "verify": "https://www.youtube.com/watch?v=BJ9a8Rn2WK4", "identity_confidence": "wrong_person"}
+{"person_id": "P11257", "verify": "https://www.youtube.com/watch?v=Uw_68pId67Y", "identity_confidence": "wrong_person"}
+{"person_id": "P11257", "verify": "https://www.youtube.com/watch?v=pvfxNLTrLUY", "identity_confidence": "wrong_person"}
+{"person_id": "P11257", "verify": "https://www.youtube.com/watch?v=gGFbFVBzrp8", "identity_confidence": "wrong_person"}
+{"person_id": "P11257", "verify": "https://www.youtube.com/watch?v=cX8vxZvIkqM", "identity_confidence": "low"}
+{"person_id": "P11257", "done": true, "categories_empty": ["podcast_episode", "video", "talk", "article_interview", "op_ed", "book", "newsletter", "social_account", "earnings_call", "philanthropy", "second_degree", "culture"], "notes": "Ran about 17 web searches (Bullish director, block.one, podcast, earnings calls, Wikipedia, LinkedIn, social accounts, book and hobby angles, commencement and keynote, insider filings, foundations, alumni, second-degree Blumer and Farley) and 16 YouTube helper queries. Bullish IR page would not fetch (host did not resolve), so its line rests on the search result. Wikipedia search found no article for this name. No US foundation identified, so no ProPublica search. No podcast, talk, interview, or writing by this person found; earnings call transcripts exist but no speaker named Bliss. No hobbies or works tied to him. Most screen items are other people named Andrew Bliss (percussion, wrestling, a different company) and were marked wrong_person. No elected office, government post, party office, or party founding seen in these searches; spouse not identified. No associates confirmed on a fetched page."}
