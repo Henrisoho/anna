@@ -1,0 +1,27 @@
+{"person_id": "P11847", "verify": "https://www.youtube.com/watch?v=PTSnFV-wCG8", "exclude": "private_family"}
+{"person_id": "P11847", "verify": "https://www.youtube.com/watch?v=NPYyFucqNdE", "identity_confidence": "low"}
+{"person_id": "P11847", "verify": "https://www.youtube.com/watch?v=KTCQ7DXKm5o", "identity_confidence": "low"}
+{"person_id": "P11847", "verify": "https://www.youtube.com/watch?v=9nAOTvIIzd8", "identity_confidence": "low"}
+{"person_id": "P11847", "verify": "https://www.youtube.com/watch?v=hs6OAPIadlU", "exclude": "private_family"}
+{"person_id": "P11847", "verify": "https://www.youtube.com/watch?v=uhT5BWQxUdc", "exclude": "private_family"}
+{"person_id": "P11847", "verify": "https://www.youtube.com/watch?v=AO1QLuhUAqE", "exclude": "private_family"}
+{"person_id": "P11847", "verify": "https://www.youtube.com/watch?v=NFjwZUi2cXc", "identity_confidence": "low"}
+{"person_id": "P11847", "verify": "https://www.youtube.com/watch?v=DNQRuE4FIEU", "identity_confidence": "low"}
+{"person_id": "P11847", "verify": "https://www.youtube.com/watch?v=ri_RCZwxiIE", "identity_confidence": "low"}
+{"person_id": "P11847", "verify": "https://www.youtube.com/watch?v=8uge23lt9Ss", "identity_confidence": "wrong_person"}
+{"person_id": "P11847", "verify": "https://www.youtube.com/watch?v=U30KfTuKvEw", "identity_confidence": "wrong_person"}
+{"person_id": "P11847", "verify": "https://www.youtube.com/watch?v=-m7lT2s3UvE", "identity_confidence": "low"}
+{"person_id": "P11847", "verify": "https://www.youtube.com/watch?v=WOba6XW9kZc", "identity_confidence": "low"}
+{"person_id": "P11847", "verify": "https://www.youtube.com/watch?v=kgx4HzRlyV8", "identity_confidence": "low"}
+{"person_id": "P11847", "verify": "https://www.youtube.com/watch?v=J3NRbEwaraY", "identity_confidence": "low"}
+{"person_id": "P11847", "verify": "https://www.youtube.com/watch?v=kexvfY6cTsg", "identity_confidence": "low"}
+{"person_id": "P11847", "verify": "https://www.youtube.com/watch?v=T1I1Et35l7M", "identity_confidence": "wrong_person"}
+{"person_id": "P11847", "verify": "https://www.youtube.com/watch?v=e_4ebhJHJHs", "identity_confidence": "low"}
+{"person_id": "P11847", "verify": "https://www.youtube.com/watch?v=43IDm1LXPvg", "identity_confidence": "low"}
+{"person_id": "P11847", "verify": "https://www.youtube.com/watch?v=6OtObfXrwO0", "identity_confidence": "low"}
+{"person_id": "P11847", "verify": "https://www.youtube.com/watch?v=RU1bVl6wk1U", "identity_confidence": "low"}
+{"person_id": "P11847", "verify": "https://www.youtube.com/watch?v=eGacrp8MQNs", "identity_confidence": "low"}
+{"person_id": "P11847", "type": "profile", "url": "https://beckersasc.com/asc-leaders/asc-leader-to-know-dr-gregory-george-of-surgcenter-development.html", "title": "ASC Leader to Know: Dr. Gregory George of SurgCenter Development", "outlet": "Becker's ASC Review", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "SurgCenter Development founding principal, the company whose founder the Mesoblast board release names", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P11847", "type": "profile", "url": "https://www.beckersasc.com/leadership/5-things-to-know-about-surgcenter-development-s-2-founding-principals-dr-gregory-george-sean-o-neal/", "title": "5 things to know about SurgCenter Development’s 2 Founding Principals - Dr. Gregory George & Sean O’Neal", "outlet": "Becker's ASC Review", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "names Dr. Gregory George as SurgCenter Development founding principal, same person as the Mesoblast director", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P11847", "type": "article_interview", "url": "https://www.beckersasc.com/asc-news/surgcenter-founder-joins-cellular-medicine-developer/", "title": "SurgCenter founder joins cellular medicine developer", "outlet": "Becker's ASC Review", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "SurgCenter founder joins Mesoblast board, matches card role as Mesoblast director", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P11847", "done": true, "categories_empty": ["podcast_episode", "video", "own_writing", "social", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english", "culture"], "notes": "Identity ties Gregory George to the Mesoblast board (largest shareholder, appointed Feb 2025) and to SurgCenter Development founding principal, from search snippets only; company, press-release and Becker's pages were blocked to curl and WebFetch, so none were opened. Searched: podcasts and guest episodes, YouTube (about 10 queries, nothing about him personally), interviews and profiles, keynote and fireside, op-eds and shareholder letters (none by him), earnings webcasts (not a speaker), LinkedIn, X and Instagram (none verified), Wikipedia (none), ProPublica name search (no foundation linked to him), philanthropy and gifts (none), second-degree search with his co-founder (profiles only), Spanish-language search (none), hobby angles on golf and boating, sailing and art, books and reading, and horses, cars and music (none). Screen items about other people with the same name were marked low or wrong_person. Mesoblast shareholding is business-only and not listed as ownership. No elected office, government post or party role found for him or his spouse."}
