@@ -103,3 +103,5 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P10194 | Mark Burnett | US Special Envoy to the UK (sitting); spouse Roma Downey (P10195) |
 | P10190 | Declan Ganley | founded and led Libertas party (2008-2010); early-1990s government economic adviser |
 | P10178 | Robert Wilson (Nelsons) | Chair of Creative Scotland board (public appointment) |
+| P10099 | Mykola Slotschewskyj (likely Mykola Zlochevsky) | former Ukrainian ecology minister; Burisma; legal issues. Skipped |
+| P10104 | Apurv Bagri | reported chair of The Royal Parks board, DFSA board member (public appointments, unverified) |
