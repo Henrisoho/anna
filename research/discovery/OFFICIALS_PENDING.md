@@ -39,3 +39,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P13588 | Amrit Sagar Mittal | former Vice-Chairman, Punjab State Planning Board (appointed) |
 | P13453 | Dan Goldman | sitting US Representative (elected) |
 | P13449 | Lord Glendonbrook (Michael Bishop) | appointed life peer in the House of Lords |
+| P13419 | Ewan Kirk | current UK MOD Director of Innovation (government post) |
