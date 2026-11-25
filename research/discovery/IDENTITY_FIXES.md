@@ -555,3 +555,5 @@ P13281 to P13297 (17 people: Wehrly, Roberts, Spokes, Short, Seybold, Warren, Sa
 - P10445 Michael Oliver: card says UK, engineering, no company. Agent matched Michael Roderick Oliver (Oliver Valves founder) by Wikipedia only, medium confidence. Confirm before outreach.
 
 - P10210 Tang Jun: card name 唐骏 (ex-Microsoft China) does not match Xiaohuanggou founder 唐军. Card merged two people. Skipped.
+
+- P10148 Andrey Borodin: ex-Bank of Moscow head, wanted in Russia on fraud charges, granted UK asylum. Reputational and sanctions-adjacent risk; Henri to decide. Hobbies: GT racing, polo.
