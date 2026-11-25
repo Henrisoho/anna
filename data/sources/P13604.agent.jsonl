@@ -1,0 +1,7 @@
+{"person_id": "P13604", "identity_fix": "deceased", "source_url": "https://www.dtnext.in/amp/story/news/business/ramco-ramasubrahmaneya-rajha-passes-away", "reason": "Obituary page dated 12 May 2017 reports the Ramco Group chairman named on the card passed away, so the card person is deceased"}
+{"person_id": "P13604", "verify": "https://www.youtube.com/watch?v=j-e1EDqhZHA", "exclude": "private_family"}
+{"person_id": "P13604", "verify": "https://www.youtube.com/watch?v=L4cgWIgG67Y", "identity_confidence": "low"}
+{"person_id": "P13604", "verify": "https://www.youtube.com/watch?v=vSxpVbB63Mk", "identity_confidence": "low"}
+{"person_id": "P13604", "verify": "https://www.youtube.com/watch?v=CwsVFhiIpS8", "identity_confidence": "low"}
+{"person_id": "P13604", "verify": "https://www.youtube.com/watch?v=Ggyht-hatXM", "identity_confidence": "low"}
+{"person_id": "P13604", "done": true, "categories_empty": [], "notes": "Identity check found the card person deceased (obituary page), so searching stopped; ran 10 YouTube helper queries and 2 web searches before that, plus one fetched obituary page. No further categories searched; no associates listed. Some screen items marked low and one school graduation speech excluded. No elected office, government post, party office or party founding seen in the obituary page read; no dedicated search run for this."}
