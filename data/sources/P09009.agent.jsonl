@@ -1,0 +1,36 @@
+{"person_id": "P09009", "identity_fix": "wikipedia_wrong", "wrong_url": "https://en.wikipedia.org/wiki/Chen_Feng_(businessman)", "reason": "page describes an airline and HNA Group co-founder; nothing on the page links him to Compass or financial software"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=inIienA8zDg", "identity_confidence": "wrong_person"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=zcpvD6fD2sk", "identity_confidence": "wrong_person"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=cy6vOake9Jo", "identity_confidence": "wrong_person"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=Pu7gkqTy_IA", "identity_confidence": "wrong_person"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=S3uVjKsL2XU", "identity_confidence": "wrong_person"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=-kbhZQeMc8k", "identity_confidence": "wrong_person"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=rmC13wctGWI", "identity_confidence": "wrong_person"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=4vmbjSwN0zA", "identity_confidence": "wrong_person"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=6EKvvbdmSys", "identity_confidence": "wrong_person"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=eNZARpVaqCU", "identity_confidence": "low"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=AQTw4AE86CM", "identity_confidence": "wrong_person"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=J0ajF82zM5s", "identity_confidence": "wrong_person"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=xUXAVVFdpLE", "identity_confidence": "wrong_person"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=DQ1FJG72-jc", "identity_confidence": "wrong_person"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=AfpX6LyomX0", "identity_confidence": "wrong_person"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=nc7Ftx_OHyI", "identity_confidence": "wrong_person"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=brbMmxE3esM", "identity_confidence": "wrong_person"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=ferneuUr_O4", "identity_confidence": "wrong_person"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=L_C7upRCncU", "identity_confidence": "low"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=l_-iY7kbJpw", "identity_confidence": "low"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=Ptqm48U05-A", "identity_confidence": "low"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=yfM3xZmuLMI", "identity_confidence": "wrong_person"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=Wyg09WdFjBw", "identity_confidence": "wrong_person"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=Y1duaTcMSfw", "identity_confidence": "wrong_person"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=rvvaWPuTKj8", "identity_confidence": "wrong_person"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=hMdZ-sLbOYw", "identity_confidence": "low"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=rx9ZjFmajuw", "identity_confidence": "wrong_person"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=AeKux3EwgSs", "identity_confidence": "wrong_person"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=CT8snKR5hr0", "identity_confidence": "wrong_person"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=yuSPqeVLwP4", "identity_confidence": "low"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=gBcAmcNL4Qs", "identity_confidence": "wrong_person"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=o_CubCU6s-4", "identity_confidence": "wrong_person"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=NarUktQci2E", "identity_confidence": "wrong_person"}
+{"person_id": "P09009", "verify": "https://www.youtube.com/watch?v=0vGjInA2vfw", "identity_confidence": "low"}
+{"person_id": "P09009", "done": true, "categories_empty": ["podcast_episode", "video", "article_interview", "profile", "op_ed", "book", "newsletter", "social_account", "earnings_call", "filing", "philanthropy", "ownership", "talk", "second_degree", "culture"], "notes": "Identity unresolved. Ran 5 WebSearch queries (English and Chinese, Compass founder, Beijing Compass Technology, Compass fintech CEO) and fetched the card Wikipedia page. The Compass company results name other people (founder Ming Sun, chairman Heng Dun, then Leng Xiaoxiang as acting chair) and none ties Chen Feng to Compass. The card Wikipedia page is about a different Chen Feng who co-founded an airline group, so it was not used. Per the identity rule, no sources, culture or associates were added and categories 1 to 11 were not searched beyond identity checks. Screen items were marked wrong_person or low because they show other people with the same name. No elected office, government post, party office or party founding found; no spouse information found."}
