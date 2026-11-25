@@ -1,0 +1,36 @@
+{"person_id": "P12127", "identity_fix": "wikipedia_wrong", "wrong_url": "https://en.wikipedia.org/wiki/Wang_Shi_(entrepreneur)", "reason": "linked page is for the China Vanke founder, a different company; the card company is Guangdong Biolight Meditech and no fetched page links the two people"}
+{"person_id": "P12127", "identity_fix": "card_wrong", "field": "age", "reason": "age 75 matches the China Vanke founder born 1951; no age found for the Biolight shareholder named on the card"}
+{"person_id": "P12127", "identity_fix": "card_wrong", "field": "education", "reason": "listed university matches the China Vanke founder's record; not found for the Biolight shareholder named on the card"}
+{"person_id": "P12127", "identity_fix": "card_wrong", "field": "current_role", "reason": "fetched cls.cn report describes Wang Shi as a concert-acting shareholder with 1.60 percent of Guangdong Biolight Meditech, acting with the actual controller, not a co-actual controller"}
+{"verify": "https://www.youtube.com/watch?v=j6M6HHYxz9U", "identity_confidence": "wrong_person", "person_id": "P12127"}
+{"verify": "https://www.youtube.com/watch?v=YNms7VYq6gU", "identity_confidence": "wrong_person", "person_id": "P12127"}
+{"verify": "https://www.youtube.com/watch?v=-_XhuFMfOP0", "identity_confidence": "wrong_person", "person_id": "P12127"}
+{"verify": "https://www.youtube.com/watch?v=2RSPnKbHZ2s", "identity_confidence": "wrong_person", "person_id": "P12127"}
+{"verify": "https://www.youtube.com/watch?v=JwK_TFNQtWg", "identity_confidence": "wrong_person", "person_id": "P12127"}
+{"verify": "https://www.youtube.com/watch?v=J68LSs565_A", "identity_confidence": "wrong_person", "person_id": "P12127"}
+{"verify": "https://www.youtube.com/watch?v=TmF7-V6vFJA", "identity_confidence": "wrong_person", "person_id": "P12127"}
+{"verify": "https://www.youtube.com/watch?v=RQmh5omAf8Y", "identity_confidence": "wrong_person", "person_id": "P12127"}
+{"verify": "https://www.youtube.com/watch?v=HbN72qFqYSU", "identity_confidence": "wrong_person", "person_id": "P12127"}
+{"verify": "https://www.youtube.com/watch?v=MGRBy6abSSA", "identity_confidence": "wrong_person", "person_id": "P12127"}
+{"verify": "https://www.youtube.com/watch?v=C1milz0k3Gk", "identity_confidence": "wrong_person", "person_id": "P12127"}
+{"verify": "https://www.youtube.com/watch?v=UMDqpVTqcn0", "identity_confidence": "wrong_person", "person_id": "P12127"}
+{"verify": "https://www.youtube.com/watch?v=jarUOzAsaa8", "identity_confidence": "wrong_person", "person_id": "P12127"}
+{"verify": "https://www.youtube.com/watch?v=nUwOVyeb4Ow", "identity_confidence": "wrong_person", "person_id": "P12127"}
+{"verify": "https://www.youtube.com/watch?v=sXdEZlWADrY", "identity_confidence": "wrong_person", "person_id": "P12127"}
+{"verify": "https://www.youtube.com/watch?v=DuAHz9YE-xQ", "identity_confidence": "wrong_person", "person_id": "P12127"}
+{"verify": "https://www.youtube.com/watch?v=ERT2UQ9yYqI", "identity_confidence": "wrong_person", "person_id": "P12127"}
+{"verify": "https://www.youtube.com/watch?v=4s3icFPW-Zs", "identity_confidence": "wrong_person", "person_id": "P12127"}
+{"verify": "https://www.youtube.com/watch?v=_7j_bEHimRA", "identity_confidence": "wrong_person", "person_id": "P12127"}
+{"verify": "https://www.youtube.com/watch?v=uOzO8a8rYwQ", "identity_confidence": "wrong_person", "person_id": "P12127"}
+{"verify": "https://www.youtube.com/watch?v=oAJf6Jy74e4", "identity_confidence": "low", "person_id": "P12127"}
+{"verify": "https://www.youtube.com/watch?v=pwGMyt3r1jA", "identity_confidence": "wrong_person", "person_id": "P12127"}
+{"verify": "https://www.youtube.com/watch?v=-BRHgA-ZhMg", "identity_confidence": "wrong_person", "person_id": "P12127"}
+{"verify": "https://www.youtube.com/watch?v=Bjcyis89en8", "identity_confidence": "wrong_person", "person_id": "P12127"}
+{"verify": "https://www.youtube.com/watch?v=8E7z_vK3A00", "identity_confidence": "wrong_person", "person_id": "P12127"}
+{"verify": "https://www.youtube.com/watch?v=ZH4dpKEeXRE", "identity_confidence": "wrong_person", "person_id": "P12127"}
+{"verify": "https://www.youtube.com/watch?v=5FkkizrYVYk", "identity_confidence": "wrong_person", "person_id": "P12127"}
+{"verify": "https://www.youtube.com/watch?v=-is4eHUFUYI", "identity_confidence": "wrong_person", "person_id": "P12127"}
+{"verify": "https://www.youtube.com/watch?v=7I-Pei9ErTo", "identity_confidence": "wrong_person", "person_id": "P12127"}
+{"verify": "https://www.youtube.com/watch?v=INoU9_rxojA", "identity_confidence": "wrong_person", "person_id": "P12127"}
+{"verify": "https://www.youtube.com/watch?v=98oYtzXUa-s", "identity_confidence": "wrong_person", "person_id": "P12127"}
+{"person_id": "P12127", "done": true, "categories_empty": ["1 podcast guest", "2 video interviews and conference talks", "3 written interviews and profiles", "4 own writing", "5 social accounts", "6 earnings calls (searched a 2026 briefing, no speaker tied to the card person)", "7 philanthropy", "8 ownership (only a 1.60 percent shareholding in filings and news summaries, not added)", "9 second-degree", "10 non-English (Chinese searches run, nothing tied)", "11 culture", "hobby angle (Chinese and English hobby, collection and reading searches)"], "notes": "Identity unresolved for the card person. The card's Wikipedia page, age and education match a different person with the same name (the China Vanke founder), while the company tie is only a shareholder listing for Guangdong Biolight Meditech (about 1.60 percent, acting with the actual controller, per a fetched cls.cn report). No biographical page links the two, so no sources were added for the card person and screen items are marked wrong_person or low. Identity fixes filed for the Wikipedia page, age, education and role. Searches run: about 22 web searches in Chinese and English (company controller, interviews, podcasts, video, hobbies, collections, reading, social accounts, shareholder meeting briefings, philanthropy, second-degree controller searches), about 10 YouTube helper queries in Chinese and English, all returning other people or unrelated titles. Office: no elected office, government post, party office or party founding found for the Biolight shareholder in searches run. Associates: none confirmed for the card person, so empty file."}
