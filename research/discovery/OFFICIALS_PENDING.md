@@ -70,3 +70,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P11941 | Stewart Bainum Jr | former Maryland House of Delegates and State Senate member (elected) |
 | P11936 | Steve Gibson | former Labour councillor (elected) |
 | P11923 | V K Mathews | past and present Kerala government-appointed board posts |
+| P11918 | Akshata Murty | spouse Rishi Sunak is a former UK Prime Minister and sitting MP |
