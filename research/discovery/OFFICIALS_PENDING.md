@@ -98,3 +98,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P10590 | Akshata Murty | spouse Rishi Sunak, former UK Prime Minister and sitting MP |
 | P10582 | Amitabh Bachchan | former Lok Sabha MP (1984-1987); spouse Jaya Bachchan is a Rajya Sabha MP |
 | P10449 | Frank Bisignano | US Social Security Commissioner and IRS CEO (sitting) |
+| P10362 | Jeremy Hosking | filed to found a political party (2019) and is a major political donor |
