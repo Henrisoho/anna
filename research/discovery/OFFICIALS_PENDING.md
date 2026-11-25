@@ -117,3 +117,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P09345 | Nicolai Tangen | appointed CEO of Norges Bank Investment Management (state sovereign fund) |
 | P09254 | A. Gary Klesch | US Treasury official post in the 1970s (per Wikipedia) |
 | P09252 | Paul B. Prager | possible past naval aide to the Navy Secretary (search summary only, unverified) |
+| P09225 | Peter M Bristow | possible past state lottery board seat (aggregator mention only, unverified) |
