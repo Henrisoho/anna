@@ -567,3 +567,5 @@ P13281 to P13297 (17 people: Wehrly, Roberts, Spokes, Short, Seybold, Warren, Sa
 - P09344 Derrick Smith (skipped as unresolved): very likely the Coolmore racing partner of Michael Tabor (P09045) and John Magnier, per the fetched Michael Tabor Wikipedia page. Un-skip and re-run with Coolmore and horse racing as the identity angle.
 
 - P09009 Chen Feng (card says Compass): the card's Wikipedia, age and education describe a different Chen Feng (airline group co-founder). Card may need a rebuild; skipped as unresolved.
+
+- P08949 Gerald Ronson: convicted in the 1990 Guinness share-trading case (well documented, including on his Wikipedia page). Reputational flag, same bucket as Tim Martin and Marciano; Henri to decide.

@@ -119,3 +119,5 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P09252 | Paul B. Prager | possible past naval aide to the Navy Secretary (search summary only, unverified) |
 | P09225 | Peter M Bristow | possible past state lottery board seat (aggregator mention only, unverified) |
 | P09138 | Liu Ruopeng | National People's Congress deputy and party member (per Wikipedia) |
+| P08949 | Gerald Ronson | Member, UK Holocaust Memorial Foundation (government-appointed body, per GOV.UK) |
+| P08953 | Wende Kotouc | seat on a public airport authority board (filing summaries; may be appointed) |
