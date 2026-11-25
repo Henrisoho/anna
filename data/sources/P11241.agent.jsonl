@@ -1,0 +1,28 @@
+{"person_id": "P11241", "type": "profile", "url": "https://fintool.com/app/research/companies/LPG/people/christina-tan", "title": "Christina Tan", "outlet": "Fintool", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "medium", "identity_reason": "board profile as independent director of Dorian LPG (card org term dorian)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P11241", "type": "profile", "url": "https://fintool.com/app/research/companies/PANL/people/christina-tan", "title": "Christina Tan", "outlet": "Fintool", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "medium", "identity_reason": "board profile tied to Pangaea Logistics Solutions (card org term pangaea)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P11241", "type": "profile", "url": "https://marketscreener.com/insider/CHRISTINA-TAN-A1UIRC", "title": "CHRISTINA TAN A1UIRC", "outlet": "MarketScreener", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "medium", "identity_reason": "insider profile listing Dorian LPG and M.T. Maritime Management roles (card org term dorian)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P11241", "identity_fix": "card_wrong", "field": "current_role", "reason": "search results (Pangaea press release snippets, Dec 2025) say Christina Tan resigned from the Pangaea board and was replaced by Eugene I. Davis; the card still lists her as a Pangaea independent director. Not verified on a fetched page."}
+{"person_id": "P11241", "verify": "https://www.youtube.com/watch?v=vHjZNLi1DKk", "identity_confidence": "low"}
+{"person_id": "P11241", "verify": "https://www.youtube.com/watch?v=ywu4a2C2Rak", "identity_confidence": "wrong_person"}
+{"person_id": "P11241", "verify": "https://www.youtube.com/watch?v=vpLMlf2Yf84", "identity_confidence": "wrong_person"}
+{"person_id": "P11241", "verify": "https://www.youtube.com/watch?v=Hg4RMMFCDAk", "identity_confidence": "wrong_person"}
+{"person_id": "P11241", "verify": "https://www.youtube.com/watch?v=y307MooqffE", "identity_confidence": "low"}
+{"person_id": "P11241", "verify": "https://www.youtube.com/watch?v=T8qnoVh7VZw", "identity_confidence": "wrong_person"}
+{"person_id": "P11241", "verify": "https://www.youtube.com/watch?v=fd7514Ym01E", "identity_confidence": "wrong_person"}
+{"person_id": "P11241", "verify": "https://www.youtube.com/watch?v=t7J5el1FMmI", "identity_confidence": "wrong_person"}
+{"person_id": "P11241", "verify": "https://www.youtube.com/watch?v=P9BJ9NGF3F0", "identity_confidence": "wrong_person"}
+{"person_id": "P11241", "verify": "https://www.youtube.com/watch?v=qS3an8lEUxs", "identity_confidence": "wrong_person"}
+{"person_id": "P11241", "verify": "https://www.youtube.com/watch?v=K7JXjmWE95A", "identity_confidence": "wrong_person"}
+{"person_id": "P11241", "verify": "https://www.youtube.com/watch?v=jrlHM3DZld4", "identity_confidence": "wrong_person"}
+{"person_id": "P11241", "verify": "https://www.youtube.com/watch?v=iQt4Eeg0fJg", "identity_confidence": "wrong_person"}
+{"person_id": "P11241", "verify": "https://www.youtube.com/watch?v=ro9X95gC0lU", "identity_confidence": "wrong_person"}
+{"person_id": "P11241", "verify": "https://www.youtube.com/watch?v=AP646asr3_8", "identity_confidence": "wrong_person"}
+{"person_id": "P11241", "verify": "https://www.youtube.com/watch?v=Yxa2KiycIYQ", "identity_confidence": "wrong_person"}
+{"person_id": "P11241", "verify": "https://www.youtube.com/watch?v=7Q0hvb4vgbA", "identity_confidence": "wrong_person"}
+{"person_id": "P11241", "verify": "https://www.youtube.com/watch?v=hx9GMfQGic8", "identity_confidence": "low"}
+{"person_id": "P11241", "verify": "https://www.youtube.com/watch?v=rx6ap1Dha88", "identity_confidence": "low"}
+{"person_id": "P11241", "verify": "https://www.youtube.com/watch?v=u26XwNENCqI", "identity_confidence": "wrong_person"}
+{"person_id": "P11241", "verify": "https://www.youtube.com/watch?v=yu1W8atB8vI", "identity_confidence": "wrong_person"}
+{"person_id": "P11241", "verify": "https://www.youtube.com/watch?v=qYULyOdzm3Y", "identity_confidence": "low"}
+{"person_id": "P11241", "verify": "https://www.youtube.com/watch?v=zwtB7c804ik", "identity_confidence": "wrong_person"}
+{"person_id": "P11241", "done": true, "categories_empty": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11"], "notes": "Identity: only aggregator profiles tie a Christina Tan to Dorian LPG (independent director since 2015 per summaries) and M.T. Maritime Management; the card's Pangaea role may be out of date. Searched about 19 web queries (board and shipping interviews, shipping podcasts, LPG podcasts, education, Northern Shipping Fund, favorite book, golf/sailing/art, marathon/travel, philanthropy, Wikipedia, LinkedIn, X/Instagram, Pangaea earnings calls, board bio) and 10+ YouTube helper queries (shipping, LPG, Pangaea, maritime interview, Dorian LPG, M.T. Maritime, keynote, fireside, podcast, women in shipping); no interview, podcast, talk, book, hobby, philanthropy, social account or culture reference found for this person. Most screen video items appear to belong to other people with the same name (verify wrong_person, or low where unclear). No Wikipedia page found. ProPublica name search returned no foundation. Some business sites were blocked from this sandbox. No elected office, government post or party role found for this person; spouse status not known from sources."}
