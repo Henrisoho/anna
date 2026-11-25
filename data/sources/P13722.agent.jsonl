@@ -1,0 +1,42 @@
+{"identity_fix": "wikipedia_wrong", "wrong_url": "https://en.wikipedia.org/wiki/Robert_B._Carter", "reason": "fetched page describes a FedEx executive, not the UK construction person on the card", "person_id": "P13722"}
+{"identity_fix": "card_wrong", "field": "education", "reason": "listed education matches the FedEx executive page, not a construction person; not confirmed for the card person", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=Dsc4VOwrGIo", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=l2gdlIs405s", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=T4q9G0Q_d5c", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=iHZ4VS1C2v0", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=tAsg2n6WGwg", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=c7MsA9RK-ko", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=__SD9HbhEQg", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=rgittlWUak4", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=fcbQ6BbUHRc", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=kCIE3CVjmAs", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=o-PzSDqtep4", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=sHtZMgawJbQ", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=lZnmghGSMLo", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=rSTdZvs8upI", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=HTWf119ebNc", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=31xFIziobGM", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=1UnCugBMWCY", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=dJkORWMH4Hg", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=oFwYumeUioI", "identity_confidence": "wrong_person", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=44HMj_iAaow", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=LIo-u601yCk", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=7KwhQzHye34", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=SJNN50YdVyI", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=DSpgIsbqf1k", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=zNykXUgygow", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=EdFTaplnP0c", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=NqVf0f9QsbE", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=ArkXhAEOZgg", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=fXFKJhUGNS8", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=mAWWWIOgrjM", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=stfRyXYGfFI", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=hnyI9WF8yqQ", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=6BV-bUXqALE", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=EgUntccaX-Y", "identity_confidence": "wrong_person", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=TJxSLyS9PZQ", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=wcVnOYfnFfE", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=-wR_WuOQ95k", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=AwEev_bnhGk", "identity_confidence": "low", "person_id": "P13722"}
+{"verify": "https://www.youtube.com/watch?v=AKf2nmdh-_E", "identity_confidence": "low", "person_id": "P13722"}
+{"person_id": "P13722", "done": true, "categories_empty": ["podcast", "video", "article_interview", "own_writing", "social_account", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english", "culture"], "notes": "Identity unresolved after 5 searches. Card Wikipedia page is a FedEx executive, not construction; card education matches that page. One UK construction candidate (a Norfolk construction group director named Robert Carter) appeared only in marketscreener-style profiles and is not tied to this card, so not added. Bowhunting channel items under the name are not tied to construction and are marked low. Items about other people with the same name are marked low or wrong_person. Categories were not searched further because the identity could not be tied to the card. No elected office, minister or party office found in sources for the card person; no spouse identified."}
