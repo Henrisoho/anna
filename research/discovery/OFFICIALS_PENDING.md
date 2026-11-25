@@ -75,3 +75,5 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P11858 | Lord Heseltine | former MP 1966-2001, former Deputy Prime Minister; life peer |
 | P11742 | Li Ruigang | past Shanghai government and party posts |
 | P11694 | Lord Zac Goldsmith | former MP and minister; life peer |
+| P11690 | Alasdair Locke | chairman of the Scottish Conservative Party since 2024 (party office) |
+| P11692 | Daniel P Amos | past SEC advisory committee seat |
