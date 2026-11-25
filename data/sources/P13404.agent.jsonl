@@ -1,0 +1,16 @@
+{"verify": "https://www.youtube.com/watch?v=2Mnw90ykm7Q", "identity_confidence": "wrong_person", "person_id": "P13404"}
+{"verify": "https://www.youtube.com/watch?v=9vYk1b3X4Ug", "identity_confidence": "wrong_person", "person_id": "P13404"}
+{"verify": "https://www.youtube.com/watch?v=Z7OgSFN8Sic", "identity_confidence": "wrong_person", "person_id": "P13404"}
+{"verify": "https://www.youtube.com/watch?v=4z1eBx0vFzI", "identity_confidence": "wrong_person", "person_id": "P13404"}
+{"verify": "https://www.youtube.com/watch?v=j07ibj-fT1A", "identity_confidence": "wrong_person", "person_id": "P13404"}
+{"verify": "https://www.youtube.com/watch?v=fIUjDx5AwAI", "identity_confidence": "wrong_person", "person_id": "P13404"}
+{"verify": "https://www.youtube.com/watch?v=ypii1RsIZzA", "identity_confidence": "wrong_person", "person_id": "P13404"}
+{"verify": "https://www.youtube.com/watch?v=6SxwM8y7oHc", "identity_confidence": "wrong_person", "person_id": "P13404"}
+{"verify": "https://www.youtube.com/watch?v=jznpwt2Gtug", "identity_confidence": "wrong_person", "person_id": "P13404"}
+{"verify": "https://www.youtube.com/watch?v=pJUqzhzBMig", "identity_confidence": "wrong_person", "person_id": "P13404"}
+{"verify": "https://www.youtube.com/watch?v=EGvO945D1dc", "identity_confidence": "wrong_person", "person_id": "P13404"}
+{"verify": "https://www.youtube.com/watch?v=n_DYZF0J2L4", "identity_confidence": "wrong_person", "person_id": "P13404"}
+{"verify": "https://www.youtube.com/watch?v=jHnTk3gf9Vg", "identity_confidence": "wrong_person", "person_id": "P13404"}
+{"verify": "https://www.youtube.com/watch?v=6hsWxsI-p2o", "identity_confidence": "wrong_person", "person_id": "P13404"}
+{"verify": "https://www.youtube.com/watch?v=UJPBhdoIdwk", "identity_confidence": "wrong_person", "person_id": "P13404"}
+{"person_id": "P13404", "done": true, "categories_empty": ["podcast_guest", "video", "written_interview", "own_writing", "social", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english", "culture"], "notes": "Identity unresolved. All 15 screen items are about other people named Andrew Leaver (a scientist and a marketing executive), so they are marked wrong_person and no sources were added. The card says pharmaceuticals with no company. Searches tied the name to a UK pharmaceutical company founder (business directory pages and one fetched 2014 news article), but no page found is an interview, talk or profile of that person, and that article is a wealth listing, so none was listed. Ran 16 web searches (identity, Clinigen, pharma CEO, founder board, Clinigen interview and podcast, Burton club sponsorship, Wikipedia, favourite book, LinkedIn, philanthropy, Sunday Times profile, trading updates, golf and classic cars, wine and art), about 10 YouTube helper queries, and a curl of one news page. Hobby-angle searches: 4 web searches (golf and sailing, sponsorship, favourite book, wine and art) plus YouTube golf and horse racing queries. Wikipedia: no page for this name found in search. ProPublica not run (no US tie). Elected office: none found for the person or spouse in the searches run."}
