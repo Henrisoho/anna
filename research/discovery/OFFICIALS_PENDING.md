@@ -105,3 +105,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P10178 | Robert Wilson (Nelsons) | Chair of Creative Scotland board (public appointment) |
 | P10099 | Mykola Slotschewskyj (likely Mykola Zlochevsky) | former Ukrainian ecology minister; Burisma; legal issues. Skipped |
 | P10104 | Apurv Bagri | reported chair of The Royal Parks board, DFSA board member (public appointments, unverified) |
+| P10021 | Stepan Chernovetskyi | former Kyiv city council member (2008, 2009) |
