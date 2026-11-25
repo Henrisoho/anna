@@ -24,3 +24,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P14496 | Richard Benyon (Baron Benyon) | former MP for Newbury, government minister, Lord Chamberlain |
 | P14473 | Maurice Saatchi (Baron Saatchi) | life peer, former Conservative Party joint chairman |
 | P14304 | Lord Farmer (Michael Farmer) | life peer, former Conservative Party co-treasurer |
+| P14170 | Duke of Rutland (David Manners) | hereditary Lords seat 1999, stood in Lords by-elections 2005-2016 |
