@@ -1,0 +1,31 @@
+{"person_id": "P12394", "verify": "https://www.youtube.com/watch?v=WpP4qLStjz4", "identity_confidence": "wrong_person"}
+{"person_id": "P12394", "verify": "https://www.youtube.com/watch?v=qcmDOfmuVMs", "identity_confidence": "wrong_person"}
+{"person_id": "P12394", "verify": "https://www.youtube.com/watch?v=ktZ97MLvsMc", "identity_confidence": "wrong_person"}
+{"person_id": "P12394", "verify": "https://www.youtube.com/watch?v=d1x5C9uuamQ", "identity_confidence": "wrong_person"}
+{"person_id": "P12394", "verify": "https://www.youtube.com/watch?v=21BQF4oyLPg", "identity_confidence": "wrong_person"}
+{"person_id": "P12394", "verify": "https://www.youtube.com/watch?v=-9V1W7jOArE", "identity_confidence": "wrong_person"}
+{"person_id": "P12394", "verify": "https://www.youtube.com/watch?v=Eazw6wZlr9E", "identity_confidence": "wrong_person"}
+{"person_id": "P12394", "verify": "https://www.youtube.com/watch?v=dJZcPE3IHC0", "identity_confidence": "wrong_person"}
+{"person_id": "P12394", "verify": "https://www.youtube.com/watch?v=I5uAvTRGnss", "identity_confidence": "wrong_person"}
+{"person_id": "P12394", "verify": "https://www.youtube.com/watch?v=7IoFKzxGE9Y", "identity_confidence": "wrong_person"}
+{"person_id": "P12394", "verify": "https://www.youtube.com/watch?v=EEdrJFSPiy4", "identity_confidence": "wrong_person"}
+{"person_id": "P12394", "verify": "https://www.youtube.com/watch?v=0BabD_ea38U", "identity_confidence": "wrong_person"}
+{"person_id": "P12394", "verify": "https://www.youtube.com/watch?v=T847KSjABRU", "identity_confidence": "wrong_person"}
+{"person_id": "P12394", "verify": "https://www.youtube.com/watch?v=6VCs89BZtiw", "identity_confidence": "wrong_person"}
+{"person_id": "P12394", "verify": "https://www.youtube.com/watch?v=_BfP--ph6b8", "identity_confidence": "wrong_person"}
+{"person_id": "P12394", "verify": "https://www.youtube.com/watch?v=oNY8F4_rEuA", "identity_confidence": "wrong_person"}
+{"person_id": "P12394", "verify": "https://www.youtube.com/watch?v=uuqYebkBPwQ", "identity_confidence": "wrong_person"}
+{"person_id": "P12394", "verify": "https://www.youtube.com/watch?v=NdGvM-Hwrgc", "identity_confidence": "wrong_person"}
+{"person_id": "P12394", "verify": "https://www.youtube.com/watch?v=N8EovwFq74s", "identity_confidence": "wrong_person"}
+{"person_id": "P12394", "verify": "https://www.youtube.com/watch?v=s9P2SI_1cLY", "identity_confidence": "wrong_person"}
+{"person_id": "P12394", "verify": "https://www.youtube.com/watch?v=U2aL88j9ZtY", "identity_confidence": "wrong_person"}
+{"person_id": "P12394", "verify": "https://www.youtube.com/watch?v=zCxh0mwU08Q", "identity_confidence": "low"}
+{"person_id": "P12394", "verify": "https://www.youtube.com/watch?v=nP21jSgTf80", "identity_confidence": "wrong_person"}
+{"person_id": "P12394", "verify": "https://www.youtube.com/watch?v=Z2eZ-hhe-cY", "identity_confidence": "wrong_person"}
+{"person_id": "P12394", "verify": "https://www.youtube.com/watch?v=doA3Do5i7D0", "identity_confidence": "low"}
+{"person_id": "P12394", "verify": "https://www.youtube.com/watch?v=vvC9ITKCzLk", "identity_confidence": "wrong_person"}
+{"person_id": "P12394", "verify": "https://www.youtube.com/watch?v=s8K2c1ma514", "identity_confidence": "wrong_person"}
+{"person_id": "P12394", "verify": "https://www.youtube.com/watch?v=OBa3zi3chAE", "identity_confidence": "low"}
+{"person_id": "P12394", "type": "profile", "url": "https://lanterncare.com/members/jeremy-green/", "title": "Jeremy Green - Lantern", "outlet": "Lantern", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "Lantern board page names Jeremy Green, Founder & Portfolio Manager, Redmile Group (card current_role)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P12394", "type": "article_interview", "url": "https://econotimes.com/Alder-BioPharmaceuticals-Appoints-Jeremy-Green-to-its-Board-of-Directors-1276677", "title": "Alder BioPharmaceuticals® Appoints Jeremy Green to its Board of Directors", "outlet": "EconoTimes", "date": "2018-04-26", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "press release names Jeremy Green, Founder and Portfolio Manager of Redmile Group, LLC (card current_role and source_of_wealth)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P12394", "done": true, "categories_empty": ["podcast_episode", "video", "talk", "own_writing", "social_account", "earnings_call", "philanthropy", "ownership", "second_degree", "culture"], "notes": "Identity: Founder and Portfolio Manager of Redmile Group confirmed on a fetched Lantern board page and a fetched 2018 Alder board press release; the card's TenPercentOwner holdings were not checked as sources. All 28 screen items belong to other Jeremy Greens (a musician and choreographer, a dermatologist, a football coach, a cannabis counsel and others) and are marked wrong_person, with three uncertain ones marked low. Searched: about 15 web queries (Redmile interviews and podcasts, Alder board, LinkedIn and X, book and film favourites, financial press, golf and sailing, art, wine, cars and horses, skiing, yachts and chess, ProPublica foundation, board letters, conference panels, earnings and investor days, Michael Lee second-degree, philanthropy); 10 YouTube helper queries returned only unrelated people. No personal LinkedIn or X URL was visible on a fetched page. No elected office, government or official post, party office or party founding found for this person; spouse not identified in any source."}

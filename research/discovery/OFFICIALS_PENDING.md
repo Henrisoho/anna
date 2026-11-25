@@ -61,3 +61,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P12481 | Paddy McKillen | honorary consular post for Vietnam (per Wikipedia) |
 | P12423 | Yao Ming | CPPCC member 2013-2018; chaired the Chinese Basketball Association 2017-2024 |
 | P12456 | Shen Jun (Qi Shi) | deputy to the 14th National People's Congress |
+| P12393 | Duke of Buccleuch | Lord Lieutenant 2016-2025; Chancellor of the Order of the Thistle |
