@@ -1,0 +1,33 @@
+{"person_id": "P11851", "type": "profile", "url": "https://edgewisetx.com/team/peter-thompson-m-d/", "title": "Peter Thompson, M.D.", "outlet": "Edgewise Therapeutics", "date": "", "length_sec": 0, "language": "en", "role": "about", "identity_confidence": "high", "identity_reason": "company leadership bio: Edgewise board member, OrbiMed partner, Corvus and Trubion co-founder; matches card company terms", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P11851", "type": "profile", "url": "https://ventures.yale.edu/node/3130", "title": "Peter Thompson | Yale Ventures", "outlet": "Yale Ventures", "date": "", "length_sec": 0, "language": "en", "role": "about", "identity_confidence": "high", "identity_reason": "bio: OrbiMed partner, Corvus and Edgewise director, matches card company terms", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P11851", "type": "article_interview", "url": "https://medcitynews.com/?p=67001", "title": "Main reason startups get rejected by venture capital: “Crappy teams”", "outlet": "MedCity News", "date": "2014-11-14", "length_sec": 0, "language": "en", "role": "appearance", "identity_confidence": "high", "identity_reason": "Peter Thompson, private equity partner at OrbiMed, quoted in a Q&A", "topics_hint": "", "found_by": "agent"}
+{"verify": "https://www.youtube.com/watch?v=VMxZ_NqjD-Y", "identity_confidence": "wrong_person", "person_id": "P11851"}
+{"verify": "https://www.youtube.com/watch?v=yfJMPFWSeME", "identity_confidence": "wrong_person", "person_id": "P11851"}
+{"verify": "https://www.youtube.com/watch?v=dUjr2Rt_r1A", "identity_confidence": "wrong_person", "person_id": "P11851"}
+{"verify": "https://www.youtube.com/watch?v=rbbh_xvzYO0", "identity_confidence": "wrong_person", "person_id": "P11851"}
+{"verify": "https://www.youtube.com/watch?v=o2SzqQ9gv_k", "identity_confidence": "wrong_person", "person_id": "P11851"}
+{"verify": "https://www.youtube.com/watch?v=SuNTZXPOD0M", "identity_confidence": "wrong_person", "person_id": "P11851"}
+{"verify": "https://www.youtube.com/watch?v=mqR_XfXJDQs", "identity_confidence": "wrong_person", "person_id": "P11851"}
+{"verify": "https://www.youtube.com/watch?v=qYU7pGnnd1k", "identity_confidence": "wrong_person", "person_id": "P11851"}
+{"verify": "https://www.youtube.com/watch?v=T1ThfMPrlJg", "identity_confidence": "wrong_person", "person_id": "P11851"}
+{"verify": "https://www.youtube.com/watch?v=OOvsMeV3290", "identity_confidence": "wrong_person", "person_id": "P11851"}
+{"verify": "https://www.youtube.com/watch?v=tc5uj4crDmY", "identity_confidence": "wrong_person", "person_id": "P11851"}
+{"verify": "https://www.youtube.com/watch?v=Jtlte3uXTKQ", "identity_confidence": "wrong_person", "person_id": "P11851"}
+{"verify": "https://www.youtube.com/watch?v=WwKjD53D7xA", "identity_confidence": "wrong_person", "person_id": "P11851"}
+{"verify": "https://www.youtube.com/watch?v=gZxyveczA08", "identity_confidence": "wrong_person", "person_id": "P11851"}
+{"verify": "https://www.youtube.com/watch?v=_vs0iIPfyFw", "identity_confidence": "wrong_person", "person_id": "P11851"}
+{"verify": "https://www.youtube.com/watch?v=pkN01T8Ohno", "identity_confidence": "wrong_person", "person_id": "P11851"}
+{"verify": "https://www.youtube.com/watch?v=rMx4otrQJbE", "identity_confidence": "wrong_person", "person_id": "P11851"}
+{"verify": "https://www.youtube.com/watch?v=bdMZIXKWl3Y", "identity_confidence": "wrong_person", "person_id": "P11851"}
+{"verify": "https://www.youtube.com/watch?v=4dCdzbaoDiY", "identity_confidence": "wrong_person", "person_id": "P11851"}
+{"verify": "https://www.youtube.com/watch?v=3jSp1LAsW28", "identity_confidence": "wrong_person", "person_id": "P11851"}
+{"verify": "https://www.youtube.com/watch?v=FTCA6246dkQ", "identity_confidence": "wrong_person", "person_id": "P11851"}
+{"verify": "https://www.youtube.com/watch?v=Czl5Sg7ltkE", "identity_confidence": "wrong_person", "person_id": "P11851"}
+{"verify": "https://www.youtube.com/watch?v=pr1meyy72Ls", "identity_confidence": "wrong_person", "person_id": "P11851"}
+{"verify": "https://www.youtube.com/watch?v=9wk91YKbGFI", "identity_confidence": "wrong_person", "person_id": "P11851"}
+{"verify": "https://www.youtube.com/watch?v=GB4zD2i_hu4", "identity_confidence": "wrong_person", "person_id": "P11851"}
+{"verify": "https://www.youtube.com/watch?v=vDxdHOnYnwo", "identity_confidence": "wrong_person", "person_id": "P11851"}
+{"verify": "https://www.youtube.com/watch?v=vrEi7Z3fdtw", "identity_confidence": "wrong_person", "person_id": "P11851"}
+{"verify": "https://www.youtube.com/watch?v=41RvGZWwP38", "identity_confidence": "wrong_person", "person_id": "P11851"}
+{"verify": "https://www.youtube.com/watch?v=D59yj8_RNe8", "identity_confidence": "wrong_person", "person_id": "P11851"}
+{"person_id": "P11851", "done": true, "categories_empty": ["podcast_episode", "video", "social_account", "philanthropy", "ownership", "op_ed", "culture"], "notes": "Identity: the card's company person (board member of several biotech companies, OrbiMed investment partner) is resolved through the Edgewise leadership bio, a Yale Ventures bio and a 2014 Q&A. All 29 screen channel items belong to a different person with the same name and have no tie to the company, so they are marked wrong_person and no sources from them were added. Podcasts: searched guest appearances, none found. Video: ten YouTube helper queries, none for this person. Social: searched LinkedIn, no account URL found. Philanthropy: ProPublica name search, no match. Ownership: only aggregator listings of stakes, not used. Op-eds: one co-signed 2023 policy letter and a news piece on a policy talk, skipped as policy-related. Culture: searched favourite book and reading angles, none found. Hobby angles searched: sports and outdoors, wine and art, and general, none found. Second-degree: searched company co-founder names, nothing that talks about this person was found. Earnings calls not searched. Elected office, government post, party office or party founding: none found for the person; spouse not identified in the searches."}

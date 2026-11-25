@@ -1,0 +1,6 @@
+[
+  {"name": "Jay-Z", "relation": "spouse_or_partner", "source_url": "https://en.wikipedia.org/wiki/Beyonc%C3%A9"},
+  {"name": "Tina Knowles", "relation": "family_public_figure", "source_url": "https://en.wikipedia.org/wiki/Beyonc%C3%A9"},
+  {"name": "Mathew Knowles", "relation": "family_public_figure", "source_url": "https://en.wikipedia.org/wiki/Beyonc%C3%A9"},
+  {"name": "Solange Knowles", "relation": "family_public_figure", "source_url": "https://en.wikipedia.org/wiki/Beyonc%C3%A9"}
+]
