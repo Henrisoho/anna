@@ -1,0 +1,35 @@
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=NUDxHB41dPQ", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=AN0RVFPIrQw", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=q_u-iafD6fM", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=Ga9wQrnqBQc", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=PSboYyFnQr4", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=z2JWfUIg8rw", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=wnI2NqhbY0s", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=zaRROZNYGoI", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=aRPR9rSFTAc", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=I9Ux7ntvDGo", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=1EBIOuH4YU8", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=GtPSNG60Idc", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=96IBP01OHN0", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=7gJhCuW8Txg", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=S3t0ZFb8haE", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=jOvWDlmufcw", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=qSQZV91QSwM", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=6Pb_bnxU3Fo", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=_euNKedLidE", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=3WjTo59rLps", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=vOJh9tMeteY", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=Pqd4tDFXdFA", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=qn5dGKqZxJs", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=is8JdyIRW7w", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=Da6E7Yo5Gt0", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=-C_Pzg2-d9k", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=aANVHXyLPzY", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=AJcoQCmpRE4", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=OpoT5XHMQmU", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=duzDJ15PzmM", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=QQWefYdN0Fw", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=U3ZryE2WeDA", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "verify": "https://www.youtube.com/watch?v=Q0mFoKT31c8", "identity_confidence": "wrong_person"}
+{"person_id": "P14207", "identity_fix": "deceased", "url": "https://en.wikipedia.org/wiki/Duncan_Davidson_(businessman)", "reason": "fetched Wikipedia page gives death date 2025-10-19 for the construction founder that the card describes"}
+{"person_id": "P14207", "done": true, "categories_empty": ["podcast", "video", "own_writing", "social", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english", "culture"], "notes": "Card (construction) matches Duncan Henry Davidson, a UK housebuilding founder who died in 2025 per the fetched Wikipedia page, so a deceased identity_fix was written and searching stopped; categories listed were not searched for that reason. All screen items are about a different, living Duncan Davidson (venture investor and photographer-type profiles) and are marked wrong_person. Identity searches found no other construction match. The fetched page shows no elected office, government post, party office or party founding; spouse not checked."}
