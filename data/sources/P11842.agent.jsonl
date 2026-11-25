@@ -1,0 +1,22 @@
+{"verify": "https://www.youtube.com/watch?v=jpYFrpMati4", "identity_confidence": "wrong_person", "person_id": "P11842"}
+{"verify": "https://www.youtube.com/watch?v=nZwCBOpGnzo", "identity_confidence": "wrong_person", "person_id": "P11842"}
+{"verify": "https://www.youtube.com/watch?v=JgEUV3Oib2Y", "identity_confidence": "wrong_person", "person_id": "P11842"}
+{"verify": "https://www.youtube.com/watch?v=guP5x6hg3BM", "identity_confidence": "wrong_person", "person_id": "P11842"}
+{"verify": "https://www.youtube.com/watch?v=9MPDEsNrdLg", "identity_confidence": "wrong_person", "person_id": "P11842"}
+{"verify": "https://www.youtube.com/watch?v=tlOD5arX-BM", "identity_confidence": "wrong_person", "person_id": "P11842"}
+{"verify": "https://www.youtube.com/watch?v=lZSq9ZkgAB0", "identity_confidence": "wrong_person", "person_id": "P11842"}
+{"verify": "https://www.youtube.com/watch?v=eLsHqSCxvq4", "identity_confidence": "wrong_person", "person_id": "P11842"}
+{"verify": "https://www.youtube.com/watch?v=6NU6VTUW968", "identity_confidence": "wrong_person", "person_id": "P11842"}
+{"verify": "https://www.youtube.com/watch?v=LpqPz2mpa08", "identity_confidence": "wrong_person", "person_id": "P11842"}
+{"verify": "https://www.youtube.com/watch?v=F3kWx-fxinw", "identity_confidence": "wrong_person", "person_id": "P11842"}
+{"verify": "https://www.youtube.com/watch?v=pRWSFb5dmHg", "identity_confidence": "low", "person_id": "P11842"}
+{"verify": "https://www.youtube.com/watch?v=95VsUffry6E", "identity_confidence": "wrong_person", "person_id": "P11842"}
+{"verify": "https://www.youtube.com/watch?v=xsa8Ldbqqok", "identity_confidence": "wrong_person", "person_id": "P11842"}
+{"verify": "https://www.youtube.com/watch?v=1f2lIrmEL7k", "identity_confidence": "wrong_person", "person_id": "P11842"}
+{"verify": "https://www.youtube.com/watch?v=Kqo5im-fXfE", "identity_confidence": "wrong_person", "person_id": "P11842"}
+{"verify": "https://www.youtube.com/watch?v=cOBVac1bFQA", "identity_confidence": "wrong_person", "person_id": "P11842"}
+{"verify": "https://www.youtube.com/watch?v=i6zDa8Z63Kw", "identity_confidence": "wrong_person", "person_id": "P11842"}
+{"verify": "https://www.youtube.com/watch?v=RTp270MzZj4", "identity_confidence": "wrong_person", "person_id": "P11842"}
+{"identity_fix": "wikipedia_right", "url": "https://en.wikipedia.org/wiki/Tony_Wilkinson_(businessman)", "person_id": "P11842"}
+{"type": "profile", "url": "https://en.wikipedia.org/wiki/Tony_Wilkinson_(businessman)", "title": "Tony Wilkinson (businessman)", "outlet": "Wikipedia", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Wilko co-owner and former chairman, born 1937 (retailing card, age 89)", "topics_hint": "", "person_id": "P11842", "speaker": "", "found_by": "agent"}
+{"person_id": "P11842", "done": true, "categories_empty": ["podcast", "video", "written_interview", "own_writing", "social", "earnings_call", "philanthropy", "ownership", "second_degree", "culture"], "notes": "Identity: wikipedia_check was no_summary; the Wikipedia page was fetched and confirms the Wilko co-owner and former chairman (born 1937), so the card page is kept and marked wikipedia_right. All other screen items are different people with the same name, marked wrong_person; one university honours video marked low. Searches run: Wilko interview, chairman interview, retirement press, Leicester charity and book, community fund, philanthropy, Sunday Times Rich List, golf/racing/car hobbies, Nottingham honorary degree list, podcast/speech, social accounts (none verified), 1997 Retail Week, about 12 YouTube helper queries. No interview in his own words, hobby or culture reference found. ProPublica not run (UK card). No elected office, government post, party office or party founding found; spouse not named on a fetched page."}
