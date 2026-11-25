@@ -83,3 +83,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P11445 | James Palumbo (Lord Palumbo) | life peer, House of Lords (Liberal Democrat) |
 | P11448 | Paul Ruddock | National Infrastructure Commission commissioner (2015-2016) |
 | P11431 | Vitaliy Antonov | honorary consul; advisory council seat (per Wikipedia) |
+| P11412 | Filya Zhebrovska | reported Kyiv district council member (2008) and 2002 parliamentary candidate (search summaries only) |
