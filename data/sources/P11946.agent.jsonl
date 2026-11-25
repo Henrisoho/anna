@@ -1,0 +1,12 @@
+{"person_id": "P11946", "identity_fix": "wikipedia_wrong", "wrong_url": "https://en.wikipedia.org/wiki/Edward_Atkin", "reason": "page is about the Avent (Philips AVENT) founder, not the Babycare company on the card; no fetched page links Babycare to him"}
+{"person_id": "P11946", "verify": "https://www.youtube.com/watch?v=WfmXQZKZkJI", "identity_confidence": "low", "found_by": "agent"}
+{"person_id": "P11946", "verify": "https://www.youtube.com/watch?v=BbCdvBdiY1Y", "identity_confidence": "low", "found_by": "agent"}
+{"person_id": "P11946", "verify": "https://www.youtube.com/watch?v=vlJzLzyBbyI", "identity_confidence": "low", "found_by": "agent"}
+{"person_id": "P11946", "verify": "https://www.youtube.com/watch?v=L249COHI1uA", "identity_confidence": "low", "found_by": "agent"}
+{"person_id": "P11946", "verify": "https://www.youtube.com/watch?v=OFtldswb-xg", "identity_confidence": "low", "found_by": "agent"}
+{"person_id": "P11946", "verify": "https://www.youtube.com/watch?v=0Mmrrd30HLM", "identity_confidence": "low", "found_by": "agent"}
+{"person_id": "P11946", "verify": "https://www.youtube.com/watch?v=ekDpwStyai8", "identity_confidence": "low", "found_by": "agent"}
+{"person_id": "P11946", "verify": "https://www.youtube.com/watch?v=_qL3Nmp-kvk", "identity_confidence": "low", "found_by": "agent"}
+{"person_id": "P11946", "verify": "https://www.youtube.com/watch?v=sbOBAHtmvIA", "identity_confidence": "low", "found_by": "agent"}
+{"person_id": "P11946", "verify": "https://www.youtube.com/watch?v=mGufx-IzdzA", "identity_confidence": "low", "found_by": "agent"}
+{"person_id": "P11946", "done": true, "categories_empty": ["written_interviews"], "notes": "Identity unresolved. The card says Babycare products, but the Wikipedia page and press found (5 searches plus a Wikipedia fetch) tie Edward Atkin to Avent (later Philips AVENT), and no fetched page links Babycare to him, so no sources were added under the card. The Wikipedia link on the card was flagged as wrong for the card company. The screen items (martial arts bout clips, airshow own-channel clips, a typing game) have no tie to the card and are marked low. Only identity searches were run; the other categories were not searched because identity is unresolved, so a top-up is needed once the company is confirmed."}

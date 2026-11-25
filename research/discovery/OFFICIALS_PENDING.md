@@ -66,3 +66,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P12199 | Huang Ming | deputy to the 10th and 11th National People's Congress |
 | P12215 | Fang Fenglei | former official at the Ministry of Foreign Trade and Economic Cooperation |
 | P12164 | Tony Fernandes | named head of Malaysia Stadium Corporation by a ministry in 2018 (government appointment) |
+| P11945 | David Byron Smith Jr | SEC staff posts 1996-2005 |
