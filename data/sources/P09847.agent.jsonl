@@ -1,0 +1,24 @@
+{"person_id": "P09847", "type": "profile", "url": "https://en.wikipedia.org/wiki/Anthony_Lyons", "title": "Anthony Lyons", "outlet": "Wikipedia", "date": "", "length_sec": 0, "language": "en", "role": "about", "identity_confidence": "high", "identity_reason": "Wikipedia page on British property investor, co-founder of Matterhorn Capital and chairman of Future Energy Solutions (matches card)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P09847", "type": "profile", "url": "https://www.thetimes.com/sunday-times-rich-list/profile/article/anthony-lyons-zp875hd8lp5", "title": "Anthony Lyons", "outlet": "The Sunday Times", "date": "", "length_sec": 0, "language": "en", "role": "about", "identity_confidence": "medium", "identity_reason": "Sunday Times Rich List profile titled with the name; cited on the Wikipedia page for the Matterhorn Capital co-founder; page is paywalled", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P09847", "verify": "https://www.youtube.com/watch?v=83tRh5wvsdg", "identity_confidence": "wrong_person"}
+{"person_id": "P09847", "verify": "https://www.youtube.com/watch?v=Btfc0V--nVc", "identity_confidence": "wrong_person"}
+{"person_id": "P09847", "verify": "https://www.youtube.com/watch?v=XfuETeUdQCY", "identity_confidence": "wrong_person"}
+{"person_id": "P09847", "verify": "https://www.youtube.com/watch?v=7_X10-r8ojc", "identity_confidence": "wrong_person"}
+{"person_id": "P09847", "verify": "https://www.youtube.com/watch?v=kgFqx-p-n0M", "identity_confidence": "wrong_person"}
+{"person_id": "P09847", "verify": "https://www.youtube.com/watch?v=kEJRfzfk4dU", "identity_confidence": "wrong_person"}
+{"person_id": "P09847", "verify": "https://www.youtube.com/watch?v=a_1EJeWFncA", "identity_confidence": "wrong_person"}
+{"person_id": "P09847", "verify": "https://www.youtube.com/watch?v=Ptw3MR0Bfr0", "identity_confidence": "wrong_person"}
+{"person_id": "P09847", "verify": "https://www.youtube.com/watch?v=-GfhWNhIldk", "identity_confidence": "wrong_person"}
+{"person_id": "P09847", "verify": "https://www.youtube.com/watch?v=JQ3crh-gjm4", "identity_confidence": "low"}
+{"person_id": "P09847", "verify": "https://www.youtube.com/watch?v=FWEecm3sTxE", "identity_confidence": "low"}
+{"person_id": "P09847", "verify": "https://www.youtube.com/watch?v=b3gzyMVYQ9g", "identity_confidence": "low"}
+{"person_id": "P09847", "verify": "https://www.youtube.com/watch?v=Iaiv-ms0xxg", "identity_confidence": "low"}
+{"person_id": "P09847", "verify": "https://www.youtube.com/watch?v=fZUECXw0Nbs", "identity_confidence": "low"}
+{"person_id": "P09847", "verify": "https://www.youtube.com/watch?v=ihY33Mgi1Os", "identity_confidence": "low"}
+{"person_id": "P09847", "verify": "https://www.youtube.com/watch?v=cBaXWqATdZ0", "identity_confidence": "low"}
+{"person_id": "P09847", "verify": "https://www.youtube.com/watch?v=7IOaC1uYwLA", "identity_confidence": "low"}
+{"person_id": "P09847", "verify": "https://www.youtube.com/watch?v=IosXH94lqpY", "identity_confidence": "low"}
+{"person_id": "P09847", "verify": "https://www.youtube.com/watch?v=Aj3vGX46u7A", "identity_confidence": "low"}
+{"person_id": "P09847", "verify": "https://www.youtube.com/watch?v=b8MmSFq5CFw", "identity_confidence": "low"}
+{"person_id": "P09847", "verify": "https://www.youtube.com/watch?v=bPLV-XVtQBM", "identity_confidence": "low"}
+{"person_id": "P09847", "done": true, "categories_empty": ["podcast", "social", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english", "culture"], "notes": "Identity: Wikipedia page (wikipedia_check ok) matches the card (co-founder of Matterhorn Capital, chairman of Future Energy Solutions); no card edit needed. Searches: 18 web searches (Matterhorn interview, Future Energy Solutions, podcast, same-name Your Property Network host, Simon Conway, Rich List, X/LinkedIn/Instagram, Conway interview, yacht, art/book, golf/polo/horses, classic cars, Bahamas interview, charity, German/French, investor day/earnings) and 10 YouTube helper queries in one call. Wikipedia raw fetched by curl after one 429 retry. Podcast guest category: only same-name hosts of a different media company were found, not tied to the card company, so excluded. Yacht results came from a net-worth site and an unfetchable yacht news page, so excluded. No verified social accounts or culture titles found. Neither the person nor a spouse was seen holding or having held elected office, a government post, a party office, or founding a party in the sources searched."}

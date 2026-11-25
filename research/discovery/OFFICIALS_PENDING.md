@@ -108,3 +108,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P10021 | Stepan Chernovetskyi | former Kyiv city council member (2008, 2009) |
 | P09933 | Ron Dennis | UK business ambassador (to 2019); DSIT non-executive director (2023-2024) |
 | P09883 | Fred Hu | Hong Kong government advisory committee and securities-regulator advisory seats (per bios) |
+| P09824 | Pang Qingnian | reported Zhejiang provincial people's congress deputy (search summary only) |
