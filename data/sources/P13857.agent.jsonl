@@ -1,0 +1,21 @@
+{"person_id": "P13857", "identity_fix": "card_wrong", "field": "source_of_wealth", "reason": "no construction company or role found in 5 searches for this name; search summaries tie the name to Irish whiskey distilling instead (not fetched, not used as a source)"}
+{"person_id": "P13857", "verify": "https://www.youtube.com/watch?v=3Gkf2OFNb2Q", "identity_confidence": "wrong_person"}
+{"person_id": "P13857", "verify": "https://www.youtube.com/watch?v=AZlblex0srU", "identity_confidence": "wrong_person"}
+{"person_id": "P13857", "verify": "https://www.youtube.com/watch?v=Qs1kR9FtjrU", "identity_confidence": "wrong_person"}
+{"person_id": "P13857", "verify": "https://www.youtube.com/watch?v=E8xPjPeW05U", "identity_confidence": "wrong_person"}
+{"person_id": "P13857", "verify": "https://www.youtube.com/watch?v=2HKFtG62BJ0", "identity_confidence": "wrong_person"}
+{"person_id": "P13857", "verify": "https://www.youtube.com/watch?v=gEY9P_OIWJA", "identity_confidence": "wrong_person"}
+{"person_id": "P13857", "verify": "https://www.youtube.com/watch?v=5xHjqdDFNgw", "identity_confidence": "wrong_person"}
+{"person_id": "P13857", "verify": "https://www.youtube.com/watch?v=Rnep9w4aVsM", "identity_confidence": "wrong_person"}
+{"person_id": "P13857", "verify": "https://www.youtube.com/watch?v=SqbvcQhtKQA", "identity_confidence": "wrong_person"}
+{"person_id": "P13857", "verify": "https://www.youtube.com/watch?v=wg1KiWh7C6k", "identity_confidence": "wrong_person"}
+{"person_id": "P13857", "verify": "https://www.youtube.com/watch?v=sKH4qrtJwtc", "identity_confidence": "wrong_person"}
+{"person_id": "P13857", "verify": "https://www.youtube.com/watch?v=wXxAShRNS1I", "identity_confidence": "wrong_person"}
+{"person_id": "P13857", "verify": "https://www.youtube.com/watch?v=Bkw_Sc0iVzI", "identity_confidence": "wrong_person"}
+{"person_id": "P13857", "verify": "https://www.youtube.com/watch?v=sMJ2o9zCdPw", "identity_confidence": "wrong_person"}
+{"person_id": "P13857", "verify": "https://www.youtube.com/watch?v=WjDrUkEEqUw", "identity_confidence": "wrong_person"}
+{"person_id": "P13857", "verify": "https://www.youtube.com/watch?v=a3W1JzWJ5Z4", "identity_confidence": "wrong_person"}
+{"person_id": "P13857", "verify": "https://www.youtube.com/watch?v=ZeP8__9GHPs", "identity_confidence": "wrong_person"}
+{"person_id": "P13857", "verify": "https://www.youtube.com/watch?v=dAA2tBftXmY", "identity_confidence": "wrong_person"}
+{"person_id": "P13857", "verify": "https://www.youtube.com/watch?v=4APmnEYMTTU", "identity_confidence": "wrong_person"}
+{"person_id": "P13857", "done": true, "categories_empty": ["podcast_guest", "video", "written_interview", "own_writing", "social_account", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english", "culture"], "notes": "Identity unresolved: card says construction (org_terms and source_of_wealth), but 5 identity searches (construction company, builder or contractor, a whiskey-industry query, Wikipedia, Ireland construction director) found no construction link. Summaries point to a different career (Irish whiskey distilling), which does not match the card, so none of those pages were added as sources. Stopped after the first 5 searches per the identity rule, so no category was searched and all are listed as unsearched for a later top-up if identity is confirmed. All 19 screen items marked wrong_person for the card. ProPublica not run (UK person). Political status: no elected office, government or party post, or party founding seen; no political search run. No spouse or associate added."}

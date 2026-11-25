@@ -1,0 +1,18 @@
+{"person_id": "P13858", "identity_fix": "card_wrong", "field": "source_of_wealth", "reason": "no construction link found in 5 searches; the fetched Wikipedia article for the name describes an American film editor and producer (David Lynch collaborator)"}
+{"person_id": "P13858", "verify": "https://www.youtube.com/watch?v=NqP9Mmgi-Bs", "identity_confidence": "wrong_person"}
+{"person_id": "P13858", "verify": "https://www.youtube.com/watch?v=d0rcDAmJkuo", "identity_confidence": "wrong_person"}
+{"person_id": "P13858", "verify": "https://www.youtube.com/watch?v=WkSc-RoPYfA", "identity_confidence": "wrong_person"}
+{"person_id": "P13858", "verify": "https://www.youtube.com/watch?v=38MFHb6zO9I", "identity_confidence": "wrong_person"}
+{"person_id": "P13858", "verify": "https://www.youtube.com/watch?v=oXr5Ok4na0k", "identity_confidence": "wrong_person"}
+{"person_id": "P13858", "verify": "https://www.youtube.com/watch?v=s9W3MMSy5zg", "identity_confidence": "wrong_person"}
+{"person_id": "P13858", "verify": "https://www.youtube.com/watch?v=ZfJ22kC62Co", "identity_confidence": "wrong_person"}
+{"person_id": "P13858", "verify": "https://www.youtube.com/watch?v=PYL-3m0kZd0", "identity_confidence": "wrong_person"}
+{"person_id": "P13858", "verify": "https://www.youtube.com/watch?v=qM5qVbg-dMg", "identity_confidence": "wrong_person"}
+{"person_id": "P13858", "verify": "https://www.youtube.com/watch?v=kvRyEWKFx-0", "identity_confidence": "wrong_person"}
+{"person_id": "P13858", "verify": "https://www.youtube.com/watch?v=Jt78o1hciSQ", "identity_confidence": "wrong_person"}
+{"person_id": "P13858", "verify": "https://www.youtube.com/watch?v=QJcaszS3G6A", "identity_confidence": "wrong_person"}
+{"person_id": "P13858", "verify": "https://www.youtube.com/watch?v=MZVYmS0Mw24", "identity_confidence": "wrong_person"}
+{"person_id": "P13858", "verify": "https://www.youtube.com/watch?v=VWm33VN2gZk", "identity_confidence": "wrong_person"}
+{"person_id": "P13858", "verify": "https://www.youtube.com/watch?v=taMRsmVkjsY", "identity_confidence": "wrong_person"}
+{"person_id": "P13858", "verify": "https://www.youtube.com/watch?v=Ikfi3llLMQc", "identity_confidence": "wrong_person"}
+{"person_id": "P13858", "done": true, "categories_empty": ["podcast_guest", "video", "written_interview", "own_writing", "social_account", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english", "culture"], "notes": "Identity unresolved: card says construction (org_terms and source_of_wealth), but 5 identity searches (construction company, director or builder, film editor query, Wikipedia, builders and groundworks company director) and a fetched Wikipedia article tie this name only to film (an American film editor and producer), with no construction company or role found. Stopped after the first 5 searches per the identity rule, so no category was searched and all are listed as unsearched for a later top-up if identity is confirmed. All 16 screen items marked wrong_person for the card. ProPublica not run (UK person). Political status: no elected office, government or party post, or party founding seen; no political search run. No spouse or associate added."}
