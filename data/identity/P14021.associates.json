@@ -1,0 +1,5 @@
+[
+  {"name": "Andrew Lloyd Webber", "relation": "business_partner", "source_url": "https://en.wikipedia.org/wiki/Tim_Rice"},
+  {"name": "Benny Andersson", "relation": "business_partner", "source_url": "https://en.wikipedia.org/wiki/Tim_Rice"},
+  {"name": "Björn Ulvaeus", "relation": "business_partner", "source_url": "https://en.wikipedia.org/wiki/Tim_Rice"}
+]
