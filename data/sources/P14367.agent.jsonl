@@ -1,0 +1,28 @@
+{"verify": "https://www.youtube.com/watch?v=ejqurhOS35g", "person_id": "P14367", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=nkuY9_OpggQ", "person_id": "P14367", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=U5_jtW7dGQY", "person_id": "P14367", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=QpCB1a9m6Ic", "person_id": "P14367", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=kTOxHDSq4RI", "person_id": "P14367", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=w0kRdsCuBoo", "person_id": "P14367", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=kI4RlbKpQEs", "person_id": "P14367", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=hDmd3a9uTD8", "person_id": "P14367", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=xNMbtfUX2ao", "person_id": "P14367", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=D34QlO_kg5g", "person_id": "P14367", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=ci1Wos_Lb60", "person_id": "P14367", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=dB_lHiaGwNY", "person_id": "P14367", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=-TS4X-yHVd0", "person_id": "P14367", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=Lz4KBV1lTjM", "person_id": "P14367", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=uuPt4RQxEPM", "person_id": "P14367", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=24-v2r_Y70M", "person_id": "P14367", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=2L53ctrcEfc", "person_id": "P14367", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=WxEsxHddrbc", "person_id": "P14367", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=OXa_NL2TCwI", "person_id": "P14367", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=utRL3gw-few", "person_id": "P14367", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=kDalnSQ1h4I", "person_id": "P14367", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=UQkoE-URB0k", "person_id": "P14367", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=ICi1KhIHYAs", "person_id": "P14367", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=AWjxBJqQoaw", "person_id": "P14367", "identity_confidence": "wrong_person"}
+{"person_id": "P14367", "type": "profile", "url": "https://brett.co.uk/about/a-word-from-our-chairman", "title": "A Word from our Chairman - Brett", "outlet": "Brett Group", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "medium", "identity_reason": "Brett Group chairman page; the site headlines Bill Brett as MPA chairman", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P14367", "type": "profile", "url": "https://aggbusiness.com/node/82603", "title": "Bill Brett takes over as MPA chairman", "outlet": "Aggregates Business", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "medium", "identity_reason": "trade news names Bill Brett, chairman of the Brett Group, as MPA chairman", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P14367", "type": "filing", "url": "https://find-and-update.company-information.service.gov.uk/company/00316788/officers", "title": "BRETT AGGREGATES LIMITED people - Find and update company information - GOV.UK", "outlet": "Companies House", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "medium", "identity_reason": "Companies House officer list shows William John Brett as a director of the quarrying arm", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P14367", "done": true, "categories_empty": ["podcast_episode", "video", "article_interview", "own_writing", "social", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english"], "notes": "UK person, so ProPublica not applicable. Identity: Brett Group chairman (quarrying arm Brett Aggregates); card matched through the Brett site headline Bill Brett Takes Over As MPA Chairman and a Companies House officer list showing William John Brett as a director. All 24 screen items were checked: the Boston photographer and other Bill Brett items are marked wrong_person or low. Searched podcast, video, written interview, op-ed, social, earnings, philanthropy, ownership and hobby angles (golf, sailing, yacht, collecting, classic cars, wine, art, reading, films); nothing personal found on a fetched page. Companies House PSC page was blocked (403). Brett Aggregates newsletter fetched but it does not name him. Trade association MPA chair (2013 to 2015) is an industry role, not elected office. No culture references found. Non-English not searched (English-language UK company). Elected office, government or official post, or party founding: none found."}
