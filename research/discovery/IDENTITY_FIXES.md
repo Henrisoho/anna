@@ -547,3 +547,5 @@ P13281 to P13297 (17 people: Wehrly, Roberts, Spokes, Short, Seybold, Warren, Sa
 - P11020 Rohan Murty: no office himself. Mother Sudha Murty is a Rajya Sabha MP and sister Akshata Murty is married to Rishi Sunak. Family is politically exposed; Henri to decide on approach.
 
 - P10899 Marc Murphy: card name is likely a misspelling of Mark Murphy, Micron EVP and CFO. Card Wikipedia URL points to the chef. Re-run as Mark Murphy (Micron CFO).
+
+- P10724 Sushil Parekh (Pidilite): only screen item is a YouTube video titled "Funeral Ceremony of Sushil Parekh". Likely deceased, not confirmed on a fetched page. Skipped.
