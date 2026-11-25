@@ -81,3 +81,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P11502 | Steven Mnuchin | former US Treasury Secretary (2017-2021) |
 | P11449 | Terry Smith | unsuccessful parliamentary candidate 1997 (not elected) |
 | P11445 | James Palumbo (Lord Palumbo) | life peer, House of Lords (Liberal Democrat) |
+| P11448 | Paul Ruddock | National Infrastructure Commission commissioner (2015-2016) |
