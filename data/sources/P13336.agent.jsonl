@@ -1,0 +1,15 @@
+{"verify": "https://www.youtube.com/watch?v=nZbMq7wGBCY", "identity_confidence": "low", "person_id": "P13336"}
+{"verify": "https://www.youtube.com/watch?v=S-emcqiEjgg", "identity_confidence": "wrong_person", "person_id": "P13336"}
+{"verify": "https://www.youtube.com/watch?v=xJXS8M2qhlE", "identity_confidence": "wrong_person", "person_id": "P13336"}
+{"verify": "https://www.youtube.com/watch?v=Y3h_EI76cM8", "identity_confidence": "wrong_person", "person_id": "P13336"}
+{"verify": "https://www.youtube.com/watch?v=kL-cYay2OKA", "identity_confidence": "wrong_person", "person_id": "P13336"}
+{"verify": "https://www.youtube.com/watch?v=YqK4B6nf0KE", "identity_confidence": "wrong_person", "person_id": "P13336"}
+{"verify": "https://www.youtube.com/watch?v=sVq5HuHcNVc", "identity_confidence": "wrong_person", "person_id": "P13336"}
+{"verify": "https://www.youtube.com/watch?v=obzp3NPIzyU", "identity_confidence": "wrong_person", "person_id": "P13336"}
+{"verify": "https://www.youtube.com/watch?v=TCmHP5u8CNg", "identity_confidence": "wrong_person", "person_id": "P13336"}
+{"verify": "https://www.youtube.com/watch?v=z4LTLwrJEyU", "identity_confidence": "wrong_person", "person_id": "P13336"}
+{"verify": "https://www.youtube.com/watch?v=_pByAgp1SNY", "identity_confidence": "wrong_person", "person_id": "P13336"}
+{"verify": "https://www.youtube.com/watch?v=32xC60AlMjs", "identity_confidence": "wrong_person", "person_id": "P13336"}
+{"verify": "https://www.youtube.com/watch?v=63sj81tBgn4", "identity_confidence": "wrong_person", "person_id": "P13336"}
+{"verify": "https://www.youtube.com/watch?v=Plxo7C_OsiQ", "identity_confidence": "wrong_person", "person_id": "P13336"}
+{"person_id": "P13336", "done": true, "categories_empty": ["podcast_episode", "book", "newsletter", "op_ed", "culture", "philanthropy", "social_account", "earnings_call"], "notes": "Identity: card company (Dixcy Textiles) tied to Prem Prakash Sikka by Crunchbase and a registry page, so the card person is kept. Thirteen screen videos are about an academic namesake and were marked wrong_person; the Salman ad clip was marked low. Searched: company and founder interviews (no interview with him found), LinkedIn, X and Instagram (no verified account), favourite book, movie and music, hobby angles (golf, cricket, tennis, cars, art, horses, wine, marathon, chess), trust and donation, YouTube helper with 12 queries. Not searched on the open web: op-ed, newsletter, and a podcast-specific web search (only a YouTube podcast query), so those are listed as unsearched. Private company, so no earnings calls. Elected office, government post, party office or founding a party: not searched; none seen for the card person. ProPublica not run (India-based). No associates confirmed on a fetched page, so the associates file is empty."}
