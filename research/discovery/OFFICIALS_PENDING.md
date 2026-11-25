@@ -58,3 +58,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P12499 | Lord Brownlow | Conservative Party Vice-Chairman 2017-2020; appointed life peer |
 | P12497 | Thomas E. Jorden | Colorado School of Mines trustee, appointed by the state governor |
 | P12483 | Viscount Astor | hereditary peer in the House of Lords until 2026; former government post |
+| P12481 | Paddy McKillen | honorary consular post for Vietnam (per Wikipedia) |
