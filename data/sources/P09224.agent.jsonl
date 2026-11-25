@@ -1,0 +1,2 @@
+{"person_id": "P09224", "identity_fix": "card_wrong", "field": "name", "reason": "Card name is an organization (a union and related group), not a single person; no person-level research was done for this card."}
+{"person_id": "P09224", "done": true, "categories_empty": [], "notes": "Card is an organization, not one person, so no searches or fetches were run and no sources were added. Elected office, government post, party office and party founding: not checked, since no person is on the card."}

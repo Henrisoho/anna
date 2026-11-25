@@ -561,3 +561,5 @@ P13281 to P13297 (17 people: Wehrly, Roberts, Spokes, Short, Seybold, Warren, Sa
 - P11096 Bruce Leeds (skipped as unresolved): he is Global Industrial vice chairman and brother of Richard Leeds (P10144), per the fetched associates for P10144. Un-skip and re-run with Global Industrial as the company.
 
 - P10028 Gautam Thapar: arrested in 2021 (ED, Yes Bank-linked loans case). Reputational and legal risk; Henri to decide. Hobby: golf.
+
+- P09219 Griffin Perry: father Rick Perry is a former Texas governor and US Energy Secretary and co-founded Fermi America with him. Politically exposed family, like Rohan Murty; Henri to decide.
