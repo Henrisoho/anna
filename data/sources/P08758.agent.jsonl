@@ -1,0 +1,10 @@
+{"person_id": "P08758", "verify": "https://www.youtube.com/watch?v=DSNBqpq4-sM", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P08758", "verify": "https://www.youtube.com/watch?v=Vj-qnnvt1v8", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P08758", "verify": "https://www.youtube.com/watch?v=CiWEWEzCEuA", "identity_confidence": "low"}
+{"person_id": "P08758", "verify": "https://www.youtube.com/watch?v=Sgjn1qr9zo8", "identity_confidence": "low"}
+{"person_id": "P08758", "verify": "https://www.youtube.com/watch?v=y0WbQFIzSw4", "identity_confidence": "low"}
+{"person_id": "P08758", "verify": "https://www.youtube.com/watch?v=uatYQxWnNhk", "exclude": "private_family"}
+{"person_id": "P08758", "verify": "https://www.youtube.com/watch?v=yUsy6IBIDjY", "exclude": "private_family"}
+{"person_id": "P08758", "verify": "https://www.youtube.com/watch?v=IwgqYJefvho", "exclude": "private_family"}
+{"person_id": "P08758", "verify": "https://www.youtube.com/watch?v=iaK29e84fzQ", "exclude": "private_family"}
+{"person_id": "P08758", "done": true, "categories_empty": ["podcast", "video", "written_interview", "own_writing", "social", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english", "culture"], "notes": "Identity unresolved; stopped after the first 5 web searches (building supplies; interview; podcast; builders merchant owner; building supplies company director UK), none tied a Timothy Guest to building supplies. The card names no company, so the closest names seen but unconfirmed are Timothy Steven Guest (director, John Guest International Ltd, pipe fittings) and Timothy Lawrence Peter Guest (director, Zoedale Ltd, Bedford); no sources added for them. YouTube helper run once with 5 queries (interview, building, keynote, podcast, golf). Categories were not searched after the identity stop, so they are listed as unsearched. Screen items set to low or wrong_person or excluded. No elected office, minister, public body, party or political founding seen in the results; no other check run."}
