@@ -1,0 +1,12 @@
+{"person_id": "P13940", "verify": "https://www.youtube.com/watch?v=IAI17UP21mw", "identity_confidence": "low"}
+{"person_id": "P13940", "verify": "https://www.youtube.com/watch?v=8n37PEsq_IU", "exclude": "private_family"}
+{"person_id": "P13940", "verify": "https://www.youtube.com/watch?v=qj9inorp8mk", "exclude": "private_family"}
+{"person_id": "P13940", "verify": "https://www.youtube.com/watch?v=rwU6-He7YYo", "exclude": "private_family"}
+{"person_id": "P13940", "verify": "https://www.youtube.com/watch?v=HEouOa7nUqg", "exclude": "private_family"}
+{"person_id": "P13940", "verify": "https://www.youtube.com/watch?v=IdDoBXqR1Hw", "identity_confidence": "low"}
+{"person_id": "P13940", "verify": "https://www.youtube.com/watch?v=WzcywEZGFDg", "identity_confidence": "low"}
+{"person_id": "P13940", "verify": "https://www.youtube.com/watch?v=T34yxwjSFJE", "identity_confidence": "low"}
+{"person_id": "P13940", "verify": "https://www.youtube.com/watch?v=8o7FCD9sdeM", "identity_confidence": "low"}
+{"person_id": "P13940", "verify": "https://www.youtube.com/watch?v=PjiL0gg9MMA", "identity_confidence": "low"}
+{"person_id": "P13940", "verify": "https://www.youtube.com/watch?v=Lzhqt4cLG8w", "identity_confidence": "low"}
+{"person_id": "P13940", "done": true, "categories_empty": ["podcast_guest", "video_interview", "written_interview", "own_writing", "social_account", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english", "culture"], "notes": "Identity unresolved: after 5 web searches (name with company, interview, LinkedIn and board, director or executive, company wiring unit) nothing tied this name to the card's company or to a role there. Stopped per the identity rule; the categories above were not searched. Only the YouTube helper ran (11 queries), which returned name matches in other fields and one university student clip, so the screen items are marked low or excluded as private_family. No sources added. No elected office, government post, party office or party founding seen; not verified for this person or spouse."}
