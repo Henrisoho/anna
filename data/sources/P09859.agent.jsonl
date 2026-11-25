@@ -1,0 +1,31 @@
+{"person_id": "P09859", "type": "profile", "url": "https://www.thecaterer.com/news/hotel/tim-and-kit-kemp", "title": "Tim and Kit Kemp", "outlet": "The Caterer", "date": "2005-05-12", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "profile names Tim Kemp as co-founder of Firmdale Hotels, property side (card company and role)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P09859", "type": "video", "url": "https://www.youtube.com/watch?v=pIm9GMCrcJM", "title": "Platinum Circle 2016: Tim and Kit Kemp, Firmdale Hotels", "outlet": "Hospitality Design magazine", "date": "", "language": "en", "length_sec": 485, "role": "appearance", "speaker": "", "identity_confidence": "high", "identity_reason": "video interview with a Firmdale Hotels co-founder (card company and role)", "topics_hint": "", "found_by": "agent"}
+{"verify": "https://www.youtube.com/watch?v=pV9h6W7qLgc", "person_id": "P09859", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=6x1KMuQx0X0", "person_id": "P09859", "role": "appearance", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=xZX8znNlf84", "person_id": "P09859", "role": "mention", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=R8WkefVItQg", "person_id": "P09859", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Js5lGxiqyAI", "person_id": "P09859", "role": "mention", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=qDslzyt1kh0", "person_id": "P09859", "role": "appearance", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=o4DVH9TeKJE", "person_id": "P09859", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=N0ERx9S6YAc", "person_id": "P09859", "role": "appearance", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=DlLHB4_M8Ws", "person_id": "P09859", "role": "own_channel", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=_MpoN77oV9w", "person_id": "P09859", "exclude": "private_family"}
+{"verify": "https://www.youtube.com/watch?v=f6SPuaBoC2Q", "person_id": "P09859", "exclude": "private_family"}
+{"verify": "https://www.youtube.com/watch?v=WA4CX5n4B8Q", "person_id": "P09859", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=F8McHbGEs_E", "person_id": "P09859", "role": "appearance", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=kcZ3_j7s6sc", "person_id": "P09859", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=hkxYC3XTxak", "person_id": "P09859", "role": "appearance", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=7M6m-ZEBUMM", "person_id": "P09859", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=q1GuVkoDCVo", "person_id": "P09859", "role": "mention", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=a5sstBxwB7g", "person_id": "P09859", "role": "own_channel", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=PE27ea7bLtM", "person_id": "P09859", "role": "own_channel", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=hbUhxQRkWoI", "person_id": "P09859", "role": "own_channel", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=rHqFypTnqF8", "person_id": "P09859", "role": "own_channel", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=jD7mZvYOJHQ", "person_id": "P09859", "role": "own_channel", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=YL57_tiPyHc", "person_id": "P09859", "role": "own_channel", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=QCe1jlVpd5s", "person_id": "P09859", "role": "own_channel", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=sJzfoobUZTk", "person_id": "P09859", "role": "own_channel", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=iht4vFK32yw", "person_id": "P09859", "role": "mention", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=0L4nbJnNibA", "person_id": "P09859", "role": "mention", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=_xzsXbXNCVE", "person_id": "P09859", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P09859", "done": true, "categories_empty": ["podcast", "social", "earnings_call", "ownership", "culture", "philanthropy"], "notes": "Identity: card company is Firmdale Hotels (co-founder and owner); a Wikipedia page on the Firmdale co-founder (fetched by curl) confirms the company link; no Tim Kemp Wikipedia page found, so wikipedia_url stays empty. Searched: 15 web searches (4 hobby-angle: art/cars/golf/sailing, favourite book/film/music, wine/horses/racing, weekend hobby; plus charity, what I am reading, speeches, social profiles), 11 YouTube helper queries, ProPublica skipped (UK person). Most screen items are other people with the same name (lecturer, rodeo, tour videos, unrelated channels), marked wrong_person or low; two items from a personal channel excluded as private_family. Only a 2005 profile and a 2016 Hospitality Design video interview found; no personal hobbies or culture seen for the person. Non-English (category 10) not searched (UK English-language person). Elected office, government, party roles or party founding: none seen for the person in sources read; co-founder sources seen show hotel and design work only."}
