@@ -559,3 +559,5 @@ P13281 to P13297 (17 people: Wehrly, Roberts, Spokes, Short, Seybold, Warren, Sa
 - P10148 Andrey Borodin: ex-Bank of Moscow head, wanted in Russia on fraud charges, granted UK asylum. Reputational and sanctions-adjacent risk; Henri to decide. Hobbies: GT racing, polo.
 
 - P11096 Bruce Leeds (skipped as unresolved): he is Global Industrial vice chairman and brother of Richard Leeds (P10144), per the fetched associates for P10144. Un-skip and re-run with Global Industrial as the company.
+
+- P10028 Gautam Thapar: arrested in 2021 (ED, Yes Bank-linked loans case). Reputational and legal risk; Henri to decide. Hobby: golf.

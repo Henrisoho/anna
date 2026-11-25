@@ -1,0 +1,25 @@
+{"person_id": "P10038", "identity_fix": "wikipedia_wrong", "wrong_url": "https://en.wikipedia.org/wiki/Chen_Ping_(Sun_TV)", "reason": "Fetched page is about the Hong Kong Sun TV chairman born 1955, not the Kinlong vice president"}
+{"person_id": "P10038", "identity_fix": "card_wrong", "field": "age", "reason": "Fetched Kinlong executive list gives the vice president 陈平 age 57 (born 1969); card age 71 comes from the wrong Wikipedia person"}
+{"person_id": "P10038", "type": "profile", "url": "https://quote.cfi.cn/ggyl/22749/002791.html", "title": "坚朗五金(002791)_高管一览_中财网", "outlet": "中财网", "date": "", "language": "zh", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "Fetched executive list for Guangdong Kinlong Hardware (002791) names 陈平, vice president and non-independent director since 2003 company tenure, matching the card company", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P10038", "verify": "https://www.youtube.com/watch?v=LFr2a_KkOx8", "identity_confidence": "wrong_person"}
+{"person_id": "P10038", "verify": "https://www.youtube.com/watch?v=SngesJuXNw0", "identity_confidence": "wrong_person"}
+{"person_id": "P10038", "verify": "https://www.youtube.com/watch?v=RT6yWJV_iwQ", "identity_confidence": "wrong_person"}
+{"person_id": "P10038", "verify": "https://www.youtube.com/watch?v=Xg4h9nlRVk4", "identity_confidence": "wrong_person"}
+{"person_id": "P10038", "verify": "https://www.youtube.com/watch?v=MUCd4a5ofBE", "identity_confidence": "wrong_person"}
+{"person_id": "P10038", "verify": "https://www.youtube.com/watch?v=ZTcvTCqRPtc", "identity_confidence": "wrong_person"}
+{"person_id": "P10038", "verify": "https://www.youtube.com/watch?v=EHqEabgMcwM", "identity_confidence": "wrong_person"}
+{"person_id": "P10038", "verify": "https://www.youtube.com/watch?v=XRTe1Q0J_cA", "identity_confidence": "wrong_person"}
+{"person_id": "P10038", "verify": "https://www.youtube.com/watch?v=9jLqgwvHyq8", "identity_confidence": "wrong_person"}
+{"person_id": "P10038", "verify": "https://www.youtube.com/watch?v=ip5ZE5vUMn8", "identity_confidence": "wrong_person"}
+{"person_id": "P10038", "verify": "https://www.youtube.com/watch?v=vP3MLB8wX8Q", "identity_confidence": "wrong_person"}
+{"person_id": "P10038", "verify": "https://www.youtube.com/watch?v=BTTZcw0Gg1U", "identity_confidence": "wrong_person"}
+{"person_id": "P10038", "verify": "https://www.youtube.com/watch?v=ikRrWgmxYYU", "identity_confidence": "wrong_person"}
+{"person_id": "P10038", "verify": "https://www.youtube.com/watch?v=GhM6HIdA-Xs", "identity_confidence": "wrong_person"}
+{"person_id": "P10038", "verify": "https://www.youtube.com/watch?v=U6B9W52KJ1U", "identity_confidence": "wrong_person"}
+{"person_id": "P10038", "verify": "https://www.youtube.com/watch?v=77RQqdKy3TI", "identity_confidence": "wrong_person"}
+{"person_id": "P10038", "verify": "https://www.youtube.com/watch?v=rRv6NXNVHdk", "identity_confidence": "wrong_person"}
+{"person_id": "P10038", "verify": "https://www.youtube.com/watch?v=UA05OaEIC84", "identity_confidence": "wrong_person"}
+{"person_id": "P10038", "verify": "https://www.youtube.com/watch?v=_j7SlogFu48", "identity_confidence": "wrong_person"}
+{"person_id": "P10038", "verify": "https://www.youtube.com/watch?v=1ge884egziY", "identity_confidence": "wrong_person"}
+{"person_id": "P10038", "verify": "https://www.youtube.com/watch?v=OVRSf1s8xqo", "identity_confidence": "low"}
+{"person_id": "P10038", "done": true, "categories_empty": ["podcast_guest", "video", "written_interview", "own_writing", "social_accounts", "earnings_call", "philanthropy", "ownership", "second_degree", "culture"], "notes": "Identity tied by a fetched Chinese executive list (quote.cfi.cn) to the Kinlong vice president; card Wikipedia page and age are wrong. Searched podcasts, interviews, speeches, LinkedIn, earnings calls, philanthropy, hobby and collection angles in English and Chinese, plus about 7 YouTube helper queries; nothing personal found. No spouse or cofounder named on a fetched page, so no second-degree search. Holds no elected office, government post or party office in any source read; none found for a spouse. Saved Sword of Coming, drama and other same-name screen items as wrong person."}
