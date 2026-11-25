@@ -45,3 +45,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P13245 | Mallika Srinivasan | chairs the Public Enterprises Selection Board (government post) |
 | P13207 | Lord Alli | appointed life peer in the House of Lords |
 | P13211 | Sharon Harel | spouse held a government-appointed advisory chair and stood for elected office |
+| P13210 | Sir Ronald Cohen | advisory roles to UK governments; stood twice as a party candidate (not elected) |
