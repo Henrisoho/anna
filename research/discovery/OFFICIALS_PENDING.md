@@ -71,3 +71,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P11936 | Steve Gibson | former Labour councillor (elected) |
 | P11923 | V K Mathews | past and present Kerala government-appointed board posts |
 | P11918 | Akshata Murty | spouse Rishi Sunak is a former UK Prime Minister and sitting MP |
+| P11862 | Amal Clooney | UK Special Envoy for Media Freedom 2019-2020 (government post) |
