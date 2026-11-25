@@ -31,3 +31,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P13943 | Challa Rajendra Prasad | Coffee Board of India member (several terms) and state finance corporation director, both appointed (minor) |
 | P13933 | Lord Fink (Stanley Fink) | life peer in the House of Lords; former Conservative Party treasurer |
 | P13902 | Dominic Ng | US-appointed chair of the APEC Business Advisory Council, 2022 (advisory, minor) |
+| P13855 | Lord Verjee (Rumi Verjee) | appointed life peer in the House of Lords (Liberal Democrat) |
