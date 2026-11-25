@@ -1,0 +1,13 @@
+{"identity_fix": "card_wrong", "person_id": "P13780", "field": "name", "reason": "fetched press coverage of the Newsmax investment names Sheikh Sultan bin Jassim Al Thani; the card name order is scrambled and the screen clips are about a different Sheikh with a similar name"}
+{"verify": "https://www.youtube.com/watch?v=S7ad5BMargI", "person_id": "P13780", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=kgjBvpgW6IU", "person_id": "P13780", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=vxxbLFKK8Ck", "person_id": "P13780", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=AsgLrIsL0wg", "person_id": "P13780", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=Ss4Rg9xmQUA", "person_id": "P13780", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=K3_rP4zAUN0", "person_id": "P13780", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=izvSMgS603w", "person_id": "P13780", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=IYCoasn_-eE", "person_id": "P13780", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=9TTMI0-pVm0", "person_id": "P13780", "exclude": "private_family"}
+{"verify": "https://www.youtube.com/watch?v=qduY3NlN2pY", "person_id": "P13780", "exclude": "private_family"}
+{"verify": "https://www.youtube.com/watch?v=t4G0n-DcqiQ", "person_id": "P13780", "exclude": "private_family"}
+{"person_id": "P13780", "done": true, "categories_empty": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11"], "notes": "Card name is scrambled. A fetched ICIJ article names the Newsmax investor as Sheikh Sultan bin Jassim Al Thani, a former government official (post not named), who invested through an investment firm he leads. That article is not listed because it is built on leaked documents and its main framing is outside the lane rules, so no ownership source was listed (category 8 empty). Searched: about 15 web searches (name, investor and fund, horses and racing, art collection, yacht, falconry and golf, favourite book or film, interview, podcast or speech, charity, social accounts, Wikipedia) and 10 YouTube helper queries. Categories 4, 6, 9 and 10 were not searched separately; no associate was found to search. The SEC 10-K and a law-firm announcement could not be read (blocked), so not used. Screen clips all show a different Sheikh with a similar name, marked wrong_person; two wedding clips and one family clip were excluded as private family. No elected office, minister or party office, or party founding found for this person or any spouse in the pages read."}
