@@ -1,0 +1,19 @@
+{"person_id": "P09558", "type": "profile", "url": "https://www.businesstoday.in/latest/corporate/story/who-is-jimmy-tata-ratan-tatas-younger-brother-noel-tatas-half-brother-trustee-tata-sons-shareholder-549028-2026-08-13", "title": "Who is Jimmy Tata? Ratan Tata’s younger brother, Noel Tata's half brother, trustee, Tata Sons shareholder", "outlet": "Business Today", "date": "2026-08-13", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "Trustee of Sir Ratan Tata Trust and Tata Sons shareholder, matches card source_of_wealth Tata Sons", "topics_hint": "squash", "found_by": "agent"}
+{"verify": "https://www.youtube.com/watch?v=etT7GHfZpaQ", "person_id": "P09558", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=D9gPMnjdKD4", "person_id": "P09558", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=Zuv9TZu1QUQ", "person_id": "P09558", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=WrHrFyCzNes", "person_id": "P09558", "role": "mention"}
+{"verify": "https://www.youtube.com/watch?v=kSyk6Yv7Jj0", "person_id": "P09558", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=-_DTzzt7Xeg", "person_id": "P09558", "exclude": "private_family"}
+{"verify": "https://www.youtube.com/watch?v=RuM9cfLdRnc", "person_id": "P09558", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=BK-h0M9h4aI", "person_id": "P09558", "role": "mention"}
+{"verify": "https://www.youtube.com/watch?v=XlcV59LOh-E", "person_id": "P09558", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=qbl9EtznY5k", "person_id": "P09558", "exclude": "private_family"}
+{"verify": "https://www.youtube.com/watch?v=3XKiIce1h7U", "person_id": "P09558", "exclude": "private_family"}
+{"verify": "https://www.youtube.com/watch?v=-qo5vqY1YkQ", "person_id": "P09558", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=m3w9gLLM_N0", "person_id": "P09558", "exclude": "private_family"}
+{"verify": "https://www.youtube.com/watch?v=rx3_CZQwrm8", "person_id": "P09558", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=VkP3OMfJlhA", "person_id": "P09558", "exclude": "home"}
+{"verify": "https://www.youtube.com/watch?v=o6StTr_TUHk", "person_id": "P09558", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=oxmGFGfTh9o", "person_id": "P09558", "exclude": "private_family"}
+{"person_id": "P09558", "done": true, "categories_empty": ["podcast", "video", "op_ed_book_newsletter", "social", "earnings_call", "filing", "philanthropy", "ownership", "second_degree", "non_english", "culture"], "notes": "Card org is Tata Sons; trusteeship and shareholding confirmed on the fetched Business Today profile. No standalone Wikipedia article (fetched the parent-family Wikipedia page, no interviews). Searches run: 16 web searches (about 5 hobby-angle: hobby, weekend/golf/cars, favourite book/reading, squash, passion) and 20 YouTube helper queries. ProPublica not applicable (non-US person). Podcast and social-account searches found nothing. Family-dispute, funeral, family-vlog and home-lifestyle screen items were not added: marked low, role-corrected or excluded. HDFC Bank items name a Jimmy Tata at a bank, not Tata Sons, so marked low. Elected office, government or party post, or party founding: none found for the person or spouse on fetched pages. No culture titles found."}
