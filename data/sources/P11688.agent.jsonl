@@ -1,0 +1,32 @@
+{"person_id": "P11688", "verify": "https://www.youtube.com/watch?v=rGOgEsU-_9c", "identity_confidence": "wrong_person"}
+{"person_id": "P11688", "verify": "https://www.youtube.com/watch?v=8zABp6esCjY", "identity_confidence": "wrong_person"}
+{"person_id": "P11688", "verify": "https://www.youtube.com/watch?v=Fi_3sQQPhbc", "identity_confidence": "wrong_person"}
+{"person_id": "P11688", "verify": "https://www.youtube.com/watch?v=WRybwaGNqSg", "identity_confidence": "wrong_person"}
+{"person_id": "P11688", "verify": "https://www.youtube.com/watch?v=iMJ5awTqQ0o", "identity_confidence": "wrong_person"}
+{"person_id": "P11688", "verify": "https://www.youtube.com/watch?v=kUvegDdaBAc", "identity_confidence": "wrong_person"}
+{"person_id": "P11688", "verify": "https://www.youtube.com/watch?v=ybVuiOnujdQ", "identity_confidence": "wrong_person"}
+{"person_id": "P11688", "verify": "https://www.youtube.com/watch?v=Bv--cPnXJtY", "identity_confidence": "wrong_person"}
+{"person_id": "P11688", "verify": "https://www.youtube.com/watch?v=DxqPSppMsJA", "identity_confidence": "wrong_person"}
+{"person_id": "P11688", "verify": "https://www.youtube.com/watch?v=PvyZ1xC-dy0", "identity_confidence": "wrong_person"}
+{"person_id": "P11688", "verify": "https://www.youtube.com/watch?v=xoC31IGTjLE", "identity_confidence": "wrong_person"}
+{"person_id": "P11688", "verify": "https://www.youtube.com/watch?v=TzzsgwEdiu8", "identity_confidence": "wrong_person"}
+{"person_id": "P11688", "verify": "https://www.youtube.com/watch?v=OYSJrRQtb0Q", "identity_confidence": "wrong_person"}
+{"person_id": "P11688", "verify": "https://www.youtube.com/watch?v=_3N_sU2atO4", "identity_confidence": "wrong_person"}
+{"person_id": "P11688", "verify": "https://www.youtube.com/watch?v=obJcAetVU6Y", "identity_confidence": "wrong_person"}
+{"person_id": "P11688", "verify": "https://www.youtube.com/watch?v=tJMGCAv5y-w", "identity_confidence": "wrong_person"}
+{"person_id": "P11688", "verify": "https://www.youtube.com/watch?v=rzHdLjQJ3SM", "identity_confidence": "wrong_person"}
+{"person_id": "P11688", "verify": "https://www.youtube.com/watch?v=qhSK5kCCrGE", "identity_confidence": "wrong_person"}
+{"person_id": "P11688", "verify": "https://www.youtube.com/watch?v=fKRqQM66AVM", "identity_confidence": "wrong_person"}
+{"person_id": "P11688", "verify": "https://www.youtube.com/watch?v=vjAcor-IAHI", "identity_confidence": "wrong_person"}
+{"person_id": "P11688", "verify": "https://www.youtube.com/watch?v=ENTDVAqCzQc", "identity_confidence": "wrong_person"}
+{"person_id": "P11688", "verify": "https://www.youtube.com/watch?v=CreiLimhJVc", "identity_confidence": "wrong_person"}
+{"person_id": "P11688", "verify": "https://www.youtube.com/watch?v=2TT7d6j8PfI", "identity_confidence": "wrong_person"}
+{"person_id": "P11688", "verify": "https://www.youtube.com/watch?v=oj-Vx9mmdpk", "identity_confidence": "wrong_person"}
+{"person_id": "P11688", "verify": "https://www.youtube.com/watch?v=eUenrBFCQP4", "identity_confidence": "low"}
+{"person_id": "P11688", "verify": "https://www.youtube.com/watch?v=rBax88D3t-s", "identity_confidence": "low"}
+{"person_id": "P11688", "verify": "https://www.youtube.com/watch?v=RJCM7EG802I", "identity_confidence": "low"}
+{"person_id": "P11688", "verify": "https://www.youtube.com/watch?v=w08Ptl7Le5c", "identity_confidence": "low"}
+{"person_id": "P11688", "type": "profile", "url": "https://www.multiflight.com/?p=732", "title": "Active since 1994", "outlet": "Multiflight", "date": "", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "Multiflight page names David Hood as Chairman and founder; Pace Micro Technology founder (card: Chairman, Multiflight)", "topics_hint": "aviation, helicopter flying, private jets", "found_by": "agent"}
+{"person_id": "P11688", "type": "ownership", "url": "https://www.businessairnews.com/mag_story.html?ident=106510", "title": "Multiflight invests in scanning", "outlet": "Business Air News", "date": "2004-06-15", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "medium", "identity_reason": "Article calls David Hood the company owner of Multiflight at Leeds-Bradford (card: Multiflight)", "topics_hint": "private jets (BBJ2 owned by company owner)", "found_by": "agent"}
+{"person_id": "P11688", "type": "profile", "url": "https://explore.saltairecollection.org/files/original/a50a93a6db02050d614ebc0a633c5ae7285fb267.pdf", "title": "PACE MICRO TECHNOLOGY LTD. A Summary History Of The Digital Revolution: Bradford, Salts Mill", "outlet": "Saltaire Collection", "date": "2021", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "History of Pace (electronics) with David Hood as founder and joint chief executive; Multiflight page confirms he founded Pace", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P11688", "done": true, "categories_empty": ["podcast_guest", "video_interview", "own_writing", "social", "earnings_call", "philanthropy", "second_degree", "non_english", "culture"], "notes": "Identity: Chairman of Multiflight and Pace founder confirmed on multiflight.com; no en.wikipedia page surfaced for this David Hood (Wikipedia search run, none found), so no raw fetch. ProPublica skipped (UK). Screen YouTube items are other David Hoods (musicians, academics, sports and gaming commentators) and were marked wrong_person or low. Searches run: identity, Multiflight/Pace history, Yorkshire Post and Telegraph and Argus, podcasts, LinkedIn, 10+ YouTube helper queries, own writing and favourite books, philanthropy and OBE, hobby angles (helicopter and aviation, Falcon jet, yachts and classic cars, sport), co-founder interviews, non-English (UK source base, nothing found). Culture: none tied to him. Elected office, government or party post: none found for him; spouse not identified."}
