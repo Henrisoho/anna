@@ -1,0 +1,21 @@
+{"person_id": "P10794", "verify": "https://www.youtube.com/watch?v=n8n4c3SJhBI", "identity_confidence": "low"}
+{"person_id": "P10794", "exclude": "private_family", "verify": "https://www.youtube.com/watch?v=Do1EI3u0PmY"}
+{"person_id": "P10794", "verify": "https://www.youtube.com/watch?v=sc2ubDmNPiA", "identity_confidence": "low"}
+{"person_id": "P10794", "verify": "https://www.youtube.com/watch?v=nyHlZboO7aI", "identity_confidence": "low"}
+{"person_id": "P10794", "verify": "https://www.youtube.com/watch?v=QiiXiK9NzPM", "identity_confidence": "low"}
+{"person_id": "P10794", "verify": "https://www.youtube.com/watch?v=ASrH2dUoKWc", "identity_confidence": "low"}
+{"person_id": "P10794", "verify": "https://www.youtube.com/watch?v=lwNNPKOg1Ec", "identity_confidence": "low"}
+{"person_id": "P10794", "verify": "https://www.youtube.com/watch?v=95sfPIZKG4I", "identity_confidence": "low"}
+{"person_id": "P10794", "verify": "https://www.youtube.com/watch?v=N8PM-Th7qbk", "identity_confidence": "low"}
+{"person_id": "P10794", "verify": "https://www.youtube.com/watch?v=w5jGolqcbN4", "identity_confidence": "low"}
+{"person_id": "P10794", "exclude": "private_family", "verify": "https://www.youtube.com/watch?v=0YXqas_oRMI"}
+{"person_id": "P10794", "verify": "https://www.youtube.com/watch?v=nZHOrabffmo", "identity_confidence": "low"}
+{"person_id": "P10794", "verify": "https://www.youtube.com/watch?v=pdzGVcL2uac", "identity_confidence": "low"}
+{"person_id": "P10794", "verify": "https://www.youtube.com/watch?v=Beb9235_ZR4", "identity_confidence": "low"}
+{"person_id": "P10794", "exclude": "private_family", "verify": "https://www.youtube.com/watch?v=6AYeTbMePtw"}
+{"person_id": "P10794", "verify": "https://www.youtube.com/watch?v=2RGWIP6C_9M", "identity_confidence": "low"}
+{"person_id": "P10794", "verify": "https://www.youtube.com/watch?v=FTNr_szAhxw", "identity_confidence": "low"}
+{"person_id": "P10794", "type": "article_interview", "url": "https://businessnewswales.com/?p=99521", "title": "Cardiff CEO Gets Major National Appointment", "outlet": "Business News Wales", "date": "2019-07-11", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "names Paul Eakin, UK CEO of Cardiff-based Pelican and Respond Healthcare, appointed to a BHTA joint chair", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P10794", "type": "article_interview", "url": "https://manufacturing-today.com/news/pelican-healthcare/", "title": "Patients are a virtue", "outlet": "Manufacturing Today", "date": "2020-08-20", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "quoted as Pelican Healthcare UK CEO Paul Eakin", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P10794", "type": "video", "url": "https://www.youtube.com/watch?v=hMQdgqwsQ-I", "title": "International business achievers", "outlet": "ron immink", "date": "", "language": "en", "length_sec": 220, "role": "about", "identity_confidence": "medium", "identity_reason": "description names Paul as Managing Director of Pelican Healthcare Ltd", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P10794", "done": true, "categories_empty": ["podcast_guest", "own_writing", "social_account", "philanthropy", "ownership", "second_degree", "culture"], "notes": "Identity tied via UK CEO / managing director role at Pelican Healthcare (medical products, part of a Northern Ireland medical supplies group) in a fetched Manufacturing Today profile and a fetched Business News Wales appointment article, plus a Companies House officer record (director of the group companies until 2022). Searched: identity and company checks, Wikipedia, interviews, Respond/Pelican podcasts (no episode with him found), BHTA, Cliffe acquisition, LinkedIn, Instagram/X, op-ed/column, hobbies (golf, rugby, sailing, cars, horses, collections, marathon, cycling, wine, art), favourite books/film/music, plus 10 YouTube helper queries. Screen items: unverified items kept low, and a few excluded under the private rule. Earnings calls: private group, not applicable. Culture: none named in a fetched page. Elected office, government post or party office: none seen in the sources I read. Identity is medium on the YouTube item only."}
