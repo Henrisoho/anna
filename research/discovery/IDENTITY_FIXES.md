@@ -571,3 +571,5 @@ P13281 to P13297 (17 people: Wehrly, Roberts, Spokes, Short, Seybold, Warren, Sa
 - P08949 Gerald Ronson: convicted in the 1990 Guinness share-trading case (well documented, including on his Wikipedia page). Reputational flag, same bucket as Tim Martin and Marciano; Henri to decide.
 
 - P08910 David Copperfield: subject of widely reported sexual misconduct allegations (2024 press investigations). Reputational flag, same bucket as Cosby; Henri to decide. Strong culture list already captured (9 books).
+
+- P08884 Adrian Binks (skipped as unresolved; card says only Business services): very likely the Argus Media chairman and CEO (owner of the commodity price-reporting firm). Un-skip and re-run with Argus Media as the company.

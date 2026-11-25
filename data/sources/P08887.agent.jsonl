@@ -1,0 +1,30 @@
+{"person_id": "P08887", "type": "talk", "url": "https://hedgefundalpha.com/stocks/ross-turner-sees-dcc-as-well-positioned-for-growth-in-europe/", "title": "Ross Turner Sees DCC As Well-Positioned For Growth In Europe", "outlet": "Hedge Fund Alpha", "date": "2013-10-31", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "Page says 'Ira Sohn London: Ross Turner, founder of Pelham Capital' (London hedge fund, matches card hedge fund)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P08887", "type": "article_interview", "url": "https://www.hedgeweek.com/pelham-capital-plans-revival-with-new-100m-backed-fund/", "title": "Pelham Capital plans revival with new $100m-backed fund", "outlet": "Hedgeweek", "date": "2026-03-31", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Article names founder Ross Turner of London hedge fund Pelham Capital (card hedge fund)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P08887", "type": "article_interview", "url": "https://www.hedgeweek.com/losses-prompt-investor-exodus-at-pelham-capital/", "title": "Losses prompt investor exodus at Pelham Capital", "outlet": "Hedgeweek", "date": "2023-10-10", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Article says Pelham Capital was founded by former Lansdowne Partners fund manager Ross Turner (card hedge fund)", "topics_hint": "", "found_by": "agent"}
+{"verify": "https://www.youtube.com/watch?v=GZSzVluqDmM", "identity_confidence": "wrong_person", "person_id": "P08887"}
+{"verify": "https://www.youtube.com/watch?v=ufF1nWPxIIQ", "identity_confidence": "wrong_person", "person_id": "P08887"}
+{"verify": "https://www.youtube.com/watch?v=WSatQso6Gyo", "identity_confidence": "low", "person_id": "P08887"}
+{"verify": "https://www.youtube.com/watch?v=D0koVZcofWs", "identity_confidence": "low", "person_id": "P08887"}
+{"verify": "https://www.youtube.com/watch?v=VPZyd85J8YE", "identity_confidence": "wrong_person", "person_id": "P08887"}
+{"verify": "https://www.youtube.com/watch?v=8WHS8dr6vwE", "identity_confidence": "wrong_person", "person_id": "P08887"}
+{"verify": "https://www.youtube.com/watch?v=hsLN_65_cOo", "identity_confidence": "wrong_person", "person_id": "P08887"}
+{"verify": "https://www.youtube.com/watch?v=Em05Et9djCw", "identity_confidence": "wrong_person", "person_id": "P08887"}
+{"verify": "https://www.youtube.com/watch?v=BjG6CPEHZQs", "identity_confidence": "wrong_person", "person_id": "P08887"}
+{"verify": "https://www.youtube.com/watch?v=sB5MQo10H8Q", "identity_confidence": "wrong_person", "person_id": "P08887"}
+{"verify": "https://www.youtube.com/watch?v=HUDGrjhjP0I", "identity_confidence": "wrong_person", "person_id": "P08887"}
+{"verify": "https://www.youtube.com/watch?v=7_9R2sFok-0", "identity_confidence": "wrong_person", "person_id": "P08887"}
+{"verify": "https://www.youtube.com/watch?v=fGGng1xgj_8", "identity_confidence": "wrong_person", "person_id": "P08887"}
+{"verify": "https://www.youtube.com/watch?v=g0h6BeWnYXI", "identity_confidence": "wrong_person", "person_id": "P08887"}
+{"verify": "https://www.youtube.com/watch?v=Qeft44uSo24", "identity_confidence": "low", "person_id": "P08887"}
+{"verify": "https://www.youtube.com/watch?v=8wJH87sU_6A", "identity_confidence": "wrong_person", "person_id": "P08887"}
+{"verify": "https://www.youtube.com/watch?v=YLFIHoROeMk", "identity_confidence": "wrong_person", "person_id": "P08887"}
+{"verify": "https://www.youtube.com/watch?v=TduGr6I6Yew", "identity_confidence": "wrong_person", "person_id": "P08887"}
+{"verify": "https://www.youtube.com/watch?v=fYy69BOYn8g", "identity_confidence": "wrong_person", "person_id": "P08887"}
+{"verify": "https://www.youtube.com/watch?v=qFYo69czZVg", "identity_confidence": "wrong_person", "person_id": "P08887"}
+{"verify": "https://www.youtube.com/watch?v=ILqMq-5dnzw", "identity_confidence": "wrong_person", "person_id": "P08887"}
+{"verify": "https://www.youtube.com/watch?v=pVfyIw5eoPw", "identity_confidence": "wrong_person", "person_id": "P08887"}
+{"verify": "https://www.youtube.com/watch?v=9Br7_T6rnEo", "identity_confidence": "low", "person_id": "P08887"}
+{"verify": "https://www.youtube.com/watch?v=eqVJth7GYW8", "identity_confidence": "wrong_person", "person_id": "P08887"}
+{"verify": "https://www.youtube.com/watch?v=KeyL42w4_0Q", "identity_confidence": "wrong_person", "person_id": "P08887"}
+{"verify": "https://www.youtube.com/watch?v=dgxVc3poK9o", "identity_confidence": "wrong_person", "person_id": "P08887"}
+{"person_id": "P08887", "done": true, "categories_empty": ["podcast_episode", "video", "social_account", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english", "culture_ref"], "notes": "Identity tied to Ross James Turner, founder of London hedge fund Pelham Capital (card hedge fund) via Hedgeweek and Hedge Fund Alpha pages. Searches run: 18 web searches (identity, Wikipedia, interview, podcast, Ira Sohn, LinkedIn, X and philanthropy, hobby angles incl. sailing/horses/art collection, favourite book, Nottingham alumni, Charles Cunningham second-degree) and 22 YouTube helper queries (Pelham, Lansdowne, Sohn, hedge fund keynote and fireside, golf, wine, collection). Only 2 web hobby-angle searches run, so hobby coverage is thin. No Wikipedia article found. Most screen YouTube items are a different Ross Turner (drummer, actor, comedian, other firms) and are flagged wrong_person or low. No personal social account, podcast guest slot, culture work or hobby found. Non-English search not run. ProPublica not applicable (UK). Earnings calls not applicable to a private fund; not separately searched. Associates not verified on a fetched page. No evidence he or spouse holds or has held elected office, government post, public body seat, party office or founded a party (spouse not researched)."}
