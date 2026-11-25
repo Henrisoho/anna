@@ -55,3 +55,5 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P12793 | Vasyl Khmelnytsky | former People's Deputy of Ukraine (1998-2002, 2006-2014) |
 | P12511 | SP Oswal | past government-appointed advisory and committee posts (per Vardhman leadership page) |
 | P12505 | Jared Polis | sitting Governor of Colorado (elected) |
+| P12499 | Lord Brownlow | Conservative Party Vice-Chairman 2017-2020; appointed life peer |
+| P12497 | Thomas E. Jorden | Colorado School of Mines trustee, appointed by the state governor |
