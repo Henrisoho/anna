@@ -1,0 +1,9 @@
+{"person_id": "P13824", "verify": "https://www.youtube.com/watch?v=VGgrQhVIfZI", "role": "mention", "identity_confidence": "low"}
+{"person_id": "P13824", "verify": "https://www.youtube.com/watch?v=_uZnn_K0JYo", "role": "mention", "identity_confidence": "low"}
+{"person_id": "P13824", "verify": "https://www.youtube.com/watch?v=JgzYUbUN5tM", "role": "mention", "identity_confidence": "low"}
+{"person_id": "P13824", "verify": "https://www.youtube.com/watch?v=tDSWSDSUdnc", "role": "mention", "identity_confidence": "low"}
+{"person_id": "P13824", "verify": "https://www.youtube.com/watch?v=Ih7M7W92sI8", "role": "mention", "identity_confidence": "low"}
+{"person_id": "P13824", "verify": "https://www.youtube.com/watch?v=6aGzMDmNokY", "role": "mention", "identity_confidence": "low"}
+{"person_id": "P13824", "verify": "https://www.youtube.com/watch?v=YK6c33Md_dg", "role": "mention", "identity_confidence": "low"}
+{"person_id": "P13824", "verify": "https://www.youtube.com/watch?v=3fDEc0vEYM8", "role": "mention", "identity_confidence": "low"}
+{"person_id": "P13824", "done": true, "categories_empty": ["written_interview"], "notes": "Identity unresolved: the card has no company, role, or wikipedia_url, and the first 5 web searches (Wikipedia, interview, business, Forbes, registry-style queries) gave only name-level matches to a Slovak businessman, with no fetched page tying a specific person to a company or role; no card fix was possible. Screen items were all marked low and no new sources were added. Stopped after 5 searches under the identity rule, so podcast, video, social, philanthropy, ownership, culture and hobby categories were not searched. Office check: search snippets report that this person held a past state-secretary government post and had party ties in the 1990s (unverified snippets); spouse not searched. No Wikipedia page confirmed."}
