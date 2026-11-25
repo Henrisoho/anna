@@ -1,0 +1,27 @@
+{"person_id": "P11026", "identity_fix": "wikipedia_right", "url": "https://en.wikipedia.org/wiki/James_Hay_(entrepreneur)"}
+{"person_id": "P11026", "type": "profile", "url": "https://en.wikipedia.org/wiki/James_Hay_(entrepreneur)", "title": "James Hay (entrepreneur)", "outlet": "Wikipedia", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "founder and chairman of JMH Group (Dubai), Strathclyde chemistry graduate, racehorse owner; card role matches", "topics_hint": "horse racing, thoroughbred ownership", "found_by": "agent"}
+{"person_id": "P11026", "type": "article_interview", "url": "https://ccercle.com/in-conversation-with-fitri-and-james-hay-racings-golden-couple/", "title": "In conversation with Fitri and James Hay Racing’s Golden Couple", "outlet": "Ccercle", "date": "2019-12-26", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "joint interview with James Hay, JMH Group chairman, and his wife, racing owner", "topics_hint": "horse racing, thoroughbred breeding, hunting, shooting, fishing, golf, rugby, soccer", "found_by": "agent"}
+{"person_id": "P11026", "type": "article_interview", "url": "https://www.thoroughbredracing.com/articles/5861", "title": "‘UK racing is in a terrible mess - we have been moving most of our horses into America’ - interview with Dr Jim Hay", "outlet": "Thoroughbred Racing", "date": "", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "interview with Dr Jim Hay, Glasgow-born owner based in Dubai with racehorses in UK, Dubai and US", "topics_hint": "horse racing, thoroughbred breeding", "found_by": "agent"}
+{"person_id": "P11026", "verify": "https://www.youtube.com/watch?v=UmJA6QcYg18", "role": "appearance", "identity_confidence": "high", "topics_hint": "horse racing"}
+{"person_id": "P11026", "verify": "https://www.youtube.com/watch?v=h4Q4X-WvfkA", "identity_confidence": "wrong_person"}
+{"person_id": "P11026", "verify": "https://www.youtube.com/watch?v=0Hw3B4kq-p0", "identity_confidence": "wrong_person"}
+{"person_id": "P11026", "verify": "https://www.youtube.com/watch?v=wWIxrAWXoFk", "identity_confidence": "wrong_person"}
+{"person_id": "P11026", "verify": "https://www.youtube.com/watch?v=7eamOvEnpu8", "identity_confidence": "wrong_person"}
+{"person_id": "P11026", "verify": "https://www.youtube.com/watch?v=j_3LtvXuEl4", "identity_confidence": "wrong_person"}
+{"person_id": "P11026", "verify": "https://www.youtube.com/watch?v=j0krgcPe8OU", "identity_confidence": "wrong_person"}
+{"person_id": "P11026", "verify": "https://www.youtube.com/watch?v=PrNLjQhIJOA", "identity_confidence": "wrong_person"}
+{"person_id": "P11026", "verify": "https://www.youtube.com/watch?v=3lwlANNJWdI", "identity_confidence": "wrong_person"}
+{"person_id": "P11026", "verify": "https://www.youtube.com/watch?v=nZTMRGeT4rw", "identity_confidence": "wrong_person"}
+{"person_id": "P11026", "verify": "https://www.youtube.com/watch?v=bU_hENhQpTw", "identity_confidence": "wrong_person"}
+{"person_id": "P11026", "verify": "https://www.youtube.com/watch?v=GlCqADwO1b0", "identity_confidence": "wrong_person"}
+{"person_id": "P11026", "verify": "https://www.youtube.com/watch?v=Wv-hqKEqgPs", "identity_confidence": "wrong_person"}
+{"person_id": "P11026", "verify": "https://www.youtube.com/watch?v=B8YLK9dzQ-M", "identity_confidence": "wrong_person"}
+{"person_id": "P11026", "verify": "https://www.youtube.com/watch?v=pyCtSzwxYzk", "identity_confidence": "low"}
+{"person_id": "P11026", "verify": "https://www.youtube.com/watch?v=raD6Fb_GsHM", "identity_confidence": "low"}
+{"person_id": "P11026", "verify": "https://www.youtube.com/watch?v=SjUljLzLtf0", "identity_confidence": "low"}
+{"person_id": "P11026", "verify": "https://www.youtube.com/watch?v=Yza2Mj0TmaA", "identity_confidence": "low"}
+{"person_id": "P11026", "verify": "https://www.youtube.com/watch?v=N65lKJkpQe8", "identity_confidence": "low"}
+{"person_id": "P11026", "verify": "https://www.youtube.com/watch?v=mjAR0jd7YCA", "identity_confidence": "low"}
+{"person_id": "P11026", "verify": "https://www.youtube.com/watch?v=TFk6d8bWCBg", "identity_confidence": "low"}
+{"person_id": "P11026", "verify": "https://www.youtube.com/watch?v=QSFw3uvtzCM", "identity_confidence": "low"}
+{"person_id": "P11026", "done": true, "categories_empty": ["1 podcasts", "2 video", "4 own writing", "5 social", "6 earnings", "9 second-degree", "10 non-English", "11 culture"], "notes": "Identity: Wikipedia page fetched and matches the card (JMH Group founder and chairman, racehorse owner); the card had no Wikipedia URL, so a wikipedia_right fix was added. Two interviews fetched or seen (Ccercle fetched; Thoroughbred Racing seen in search only, site not reachable). Screen items: most are other people with the same name and are marked wrong_person or low; the FanDuel clip is confirmed as the person. Searches run: 18 web (identity, JMH and chairman, interviews, podcast, books and films, hobbies (hunting, shooting, golf, fishing), whisky and art, Strathclyde award and donation, Racing Post, social accounts, filings, spouse and manager second-degree, Arabic-language query) and 14 YouTube helper queries. Non-US, so no ProPublica search. Office: no elected office, government post, party office or party founding found in the searches run for the person or spouse. Culture: no titled works found."}
