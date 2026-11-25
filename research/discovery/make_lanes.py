@@ -30,7 +30,8 @@ if a.order == "asc":
     rows.sort(key=lambda r: (nwmap.get(r["person_id"]) or 0, -float(r["media_footprint"])))
 else:
     rows.sort(key=lambda r: -float(r["media_footprint"]))
-start = max([int(f[-7:-4]) for f in glob.glob(f"{d}/lane_[0-9][0-9][0-9].txt")] + [-1]) + 1
+import re
+start = max([int(m.group(1)) for f in glob.glob(f"{d}/lane_*.txt") if (m := re.fullmatch(r"lane_(\d+)\.txt", f.split("/")[-1]))] + [-1]) + 1
 made = []
 for i in range(a.n):
     chunk = rows[i * a.k:(i + 1) * a.k]
