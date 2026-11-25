@@ -1,0 +1,20 @@
+{"person_id": "P13830", "verify": "https://www.youtube.com/watch?v=noxphBUpo1k", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P13830", "verify": "https://www.youtube.com/watch?v=74oFoFOE08E", "role": "mention", "identity_confidence": "low"}
+{"person_id": "P13830", "verify": "https://www.youtube.com/watch?v=fJeYKEa_Xn8", "role": "mention", "identity_confidence": "low"}
+{"person_id": "P13830", "verify": "https://www.youtube.com/watch?v=SmrMeK3Nm0U", "role": "mention", "identity_confidence": "low"}
+{"person_id": "P13830", "verify": "https://www.youtube.com/watch?v=SVfPhDaNqAM", "role": "mention", "identity_confidence": "low"}
+{"person_id": "P13830", "verify": "https://www.youtube.com/watch?v=kNLZzCLgmdc", "role": "mention", "identity_confidence": "low"}
+{"person_id": "P13830", "verify": "https://www.youtube.com/watch?v=97xZ0lJPXLs", "role": "mention", "identity_confidence": "low"}
+{"person_id": "P13830", "verify": "https://www.youtube.com/watch?v=dLUq5JQImFs", "role": "mention", "identity_confidence": "low"}
+{"person_id": "P13830", "verify": "https://www.youtube.com/watch?v=j-ENl9hVG_A", "role": "mention", "identity_confidence": "low"}
+{"person_id": "P13830", "verify": "https://www.youtube.com/watch?v=LT3xaajlcTI", "role": "mention", "identity_confidence": "low"}
+{"person_id": "P13830", "verify": "https://www.youtube.com/watch?v=S6E5Zj8Pdn8", "exclude": "private_family"}
+{"person_id": "P13830", "verify": "https://www.youtube.com/watch?v=q7P0aTxeTiw", "role": "mention", "identity_confidence": "low"}
+{"person_id": "P13830", "verify": "https://www.youtube.com/watch?v=On3MDRYKKhA", "role": "mention", "identity_confidence": "low"}
+{"person_id": "P13830", "verify": "https://www.youtube.com/watch?v=958HGjNcrYk", "role": "appearance", "identity_confidence": "low"}
+{"person_id": "P13830", "verify": "https://www.youtube.com/watch?v=y7a0TDerf6s", "role": "mention", "identity_confidence": "low"}
+{"person_id": "P13830", "verify": "https://www.youtube.com/watch?v=WsDrARm3Fx4", "role": "mention", "identity_confidence": "low"}
+{"person_id": "P13830", "verify": "https://www.youtube.com/watch?v=ChNug9VHCL0", "role": "mention", "identity_confidence": "low"}
+{"person_id": "P13830", "verify": "https://www.youtube.com/watch?v=wXSH1rC-w0g", "role": "mention", "identity_confidence": "low"}
+{"person_id": "P13830", "verify": "https://www.youtube.com/watch?v=HFOqtQhVmX4", "role": "mention", "identity_confidence": "low"}
+{"person_id": "P13830", "done": true, "categories_empty": ["podcast_guest", "video_interview", "written_profile", "own_writing", "social", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english", "culture", "hobby_angle"], "notes": "Identity unresolved. Card says fishing with no company name and no Wikipedia URL. Ran 5 web searches (fishing Scotland, fishing business interview, fishing company in the north-east, fishing tackle or angling, Wikipedia disambiguation). Results mentioned a Robert Tait in a Scottish fishing business, but no fetched page tied him to the card, so nothing was added. Per the stop rule, no YouTube, social, culture or second-degree searching was done; those categories are listed as unsearched. Screen items are mostly other people with the same name, marked low or wrong_person; one community video is excluded as a private event. No elected office, government post, party office or party founding found in the searches run, for him or any spouse."}
