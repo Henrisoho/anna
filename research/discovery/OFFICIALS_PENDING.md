@@ -68,3 +68,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P12164 | Tony Fernandes | named head of Malaysia Stadium Corporation by a ministry in 2018 (government appointment) |
 | P11945 | David Byron Smith Jr | SEC staff posts 1996-2005 |
 | P11941 | Stewart Bainum Jr | former Maryland House of Delegates and State Senate member (elected) |
+| P11936 | Steve Gibson | former Labour councillor (elected) |

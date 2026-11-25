@@ -1,0 +1,17 @@
+{"person_id": "P11938", "verify": "https://www.youtube.com/watch?v=eUjc1NgDvk0", "identity_confidence": "low"}
+{"person_id": "P11938", "verify": "https://www.youtube.com/watch?v=6pcsyMIfpck", "identity_confidence": "low"}
+{"person_id": "P11938", "verify": "https://www.youtube.com/watch?v=uCuUpFZiqkY", "identity_confidence": "low"}
+{"person_id": "P11938", "verify": "https://www.youtube.com/watch?v=e6bwy4n80p8", "identity_confidence": "low"}
+{"person_id": "P11938", "verify": "https://www.youtube.com/watch?v=BMUdgSESSBs", "identity_confidence": "low"}
+{"person_id": "P11938", "verify": "https://www.youtube.com/watch?v=H87hO_1qmEw", "identity_confidence": "low"}
+{"person_id": "P11938", "verify": "https://www.youtube.com/watch?v=aPp0HscDLDk", "identity_confidence": "low"}
+{"person_id": "P11938", "verify": "https://www.youtube.com/watch?v=Mp1ow7Gh6vs", "identity_confidence": "low"}
+{"person_id": "P11938", "verify": "https://www.youtube.com/watch?v=u5SUmayhIKg", "identity_confidence": "low"}
+{"person_id": "P11938", "verify": "https://www.youtube.com/watch?v=9SUGdeA57VI", "identity_confidence": "low"}
+{"person_id": "P11938", "verify": "https://www.youtube.com/watch?v=VB5bjXAaFe4", "identity_confidence": "low"}
+{"person_id": "P11938", "verify": "https://www.youtube.com/watch?v=oPo5IlWDpfg", "identity_confidence": "low"}
+{"person_id": "P11938", "verify": "https://www.youtube.com/watch?v=fJoL0fhIKXU", "identity_confidence": "low"}
+{"person_id": "P11938", "verify": "https://www.youtube.com/watch?v=UJaaLrEdmEI", "identity_confidence": "low"}
+{"person_id": "P11938", "verify": "https://www.youtube.com/watch?v=-_xSAQlNfMs", "identity_confidence": "low"}
+{"person_id": "P11938", "verify": "https://www.youtube.com/watch?v=buiOzUXlFms", "identity_confidence": "low"}
+{"person_id": "P11938", "done": true, "categories_empty": ["podcast_guest", "video", "article_interview", "op_ed", "social", "earnings_call", "philanthropy", "ownership", "second_degree", "culture"], "notes": "Identity unresolved: the card has no company, org term or role, and the name matches several business people (a US software company founder and a real estate software CEO), so the stop rule applied after 4 web searches and 1 YouTube helper run (12 queries). Tried: company and founder searches, Wikipedia search (no English article found), a Slovak-language interview search, and the card Wikidata link (host not reachable). No source added; all screen items marked low. Elected office: none seen in the titles or snippets read; not verified further."}
