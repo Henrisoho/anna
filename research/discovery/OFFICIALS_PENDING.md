@@ -114,3 +114,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P09562 | Lord (David) Sainsbury | life peer; former Minister of Science and Innovation (1998-2006) |
 | P09559 | Ajay Singh (SpiceJet) | Wikipedia describes a government advisory and officer-level post (unverified elsewhere) |
 | P09545 | Michelle Bunch | spouse Gordy Bunch held an elected township board post |
+| P09345 | Nicolai Tangen | appointed CEO of Norges Bank Investment Management (state sovereign fund) |
