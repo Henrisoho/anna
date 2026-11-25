@@ -64,3 +64,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P12393 | Duke of Buccleuch | Lord Lieutenant 2016-2025; Chancellor of the Order of the Thistle |
 | P12372 | Corbin J Robertson Jr | former University of Houston System regent (state-appointed board) |
 | P12199 | Huang Ming | deputy to the 10th and 11th National People's Congress |
+| P12215 | Fang Fenglei | former official at the Ministry of Foreign Trade and Economic Cooperation |
