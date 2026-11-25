@@ -59,3 +59,5 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P12497 | Thomas E. Jorden | Colorado School of Mines trustee, appointed by the state governor |
 | P12483 | Viscount Astor | hereditary peer in the House of Lords until 2026; former government post |
 | P12481 | Paddy McKillen | honorary consular post for Vietnam (per Wikipedia) |
+| P12423 | Yao Ming | CPPCC member 2013-2018; chaired the Chinese Basketball Association 2017-2024 |
+| P12456 | Shen Jun (Qi Shi) | deputy to the 14th National People's Congress |
