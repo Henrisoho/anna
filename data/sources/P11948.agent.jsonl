@@ -1,0 +1,18 @@
+{"verify": "https://www.youtube.com/watch?v=MaAEZmqx0zU", "identity_confidence": "low", "person_id": "P11948"}
+{"verify": "https://www.youtube.com/watch?v=n-AYKm4WhFc", "identity_confidence": "wrong_person", "person_id": "P11948"}
+{"verify": "https://www.youtube.com/watch?v=uF9f2xoKwnY", "identity_confidence": "low", "person_id": "P11948"}
+{"verify": "https://www.youtube.com/watch?v=_ONEpduuIcs", "identity_confidence": "wrong_person", "person_id": "P11948"}
+{"verify": "https://www.youtube.com/watch?v=BU0aiKBKQ3M", "identity_confidence": "low", "person_id": "P11948"}
+{"verify": "https://www.youtube.com/watch?v=OPsTM1Do4Us", "identity_confidence": "wrong_person", "person_id": "P11948"}
+{"verify": "https://www.youtube.com/watch?v=s5OU4U_CPSw", "identity_confidence": "wrong_person", "person_id": "P11948"}
+{"verify": "https://www.youtube.com/watch?v=dep5QysHAOY", "identity_confidence": "wrong_person", "person_id": "P11948"}
+{"verify": "https://www.youtube.com/watch?v=8iTgXg2rnSY", "identity_confidence": "wrong_person", "person_id": "P11948"}
+{"verify": "https://www.youtube.com/watch?v=9-IlYxiBb90", "identity_confidence": "wrong_person", "person_id": "P11948"}
+{"verify": "https://www.youtube.com/watch?v=UVaqpelu8Pw", "identity_confidence": "wrong_person", "person_id": "P11948"}
+{"verify": "https://www.youtube.com/watch?v=jVQ0VziCU_o", "identity_confidence": "low", "person_id": "P11948"}
+{"verify": "https://www.youtube.com/watch?v=7_j3gWhgCeg", "identity_confidence": "low", "person_id": "P11948"}
+{"verify": "https://www.youtube.com/watch?v=XHt5sc1QQbQ", "identity_confidence": "wrong_person", "person_id": "P11948"}
+{"verify": "https://www.youtube.com/watch?v=m365Whzwb7s", "identity_confidence": "low", "person_id": "P11948"}
+{"verify": "https://www.youtube.com/watch?v=0U1ancrxxQg", "identity_confidence": "low", "person_id": "P11948"}
+{"verify": "https://www.youtube.com/watch?v=5jVtouTdLS4", "identity_confidence": "wrong_person", "person_id": "P11948"}
+{"person_id": "P11948", "done": true, "categories_empty": ["podcast_guest", "video_interview", "written_interview", "own_writing", "social_accounts", "earnings_call", "philanthropy", "ownership", "culture_11"], "notes": "Identity: the card names no firm, only a UK hedge fund role. Fetched pages (a 2011 City AM news item and the Brevan Howard Wikipedia article) tie a James Vernon to a UK hedge fund as a co-founder; the match is medium, and no source with him speaking at length was found, so no new sources were added. Searches run: 16 web searches (identity, interview, Wikipedia, favorite book, podcast guest, hobby and collection, charity or trustee, LinkedIn, co-founder interview, art or sports ownership, keynote, Credit Suisse background, investor letter or op-ed) and 10 YouTube helper queries. LinkedIn, X and Instagram not verified. ProPublica not run (UK person). Non-English not searched (no home-language lead). Elected office, government post, party office or party founding: none seen on fetched pages; spouse not identified. Associates: two co-founders named on the fetched Wikipedia article. Screen items with other people of the same name were marked wrong_person or low."}
