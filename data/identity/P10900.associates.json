@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Mo Constantine",
+  "relation": "spouse_or_partner",
+  "source_url": "https://en.wikipedia.org/wiki/Mark_Constantine"
+ },
+ {
+  "name": "Arnoud van den Berg",
+  "relation": "cofounder",
+  "source_url": "https://soundapproach.co.uk/pages/meet-the-team"
+ },
+ {
+  "name": "Magnus Robb",
+  "relation": "cofounder",
+  "source_url": "https://soundapproach.co.uk/pages/meet-the-team"
+ },
+ {
+  "name": "Jeff Osment",
+  "relation": "biographer",
+  "source_url": "https://en.wikipedia.org/wiki/Mark_Constantine"
+ }
+]
