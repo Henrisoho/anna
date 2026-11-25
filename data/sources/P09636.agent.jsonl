@@ -1,0 +1,15 @@
+{"person_id": "P09636", "verify": "https://www.youtube.com/watch?v=mFQFUxpwiXU", "exclude": "private_family"}
+{"person_id": "P09636", "verify": "https://www.youtube.com/watch?v=KF5_Wj1Q2S4", "identity_confidence": "wrong_person"}
+{"person_id": "P09636", "verify": "https://www.youtube.com/watch?v=iKeK70GX_Ao", "identity_confidence": "wrong_person"}
+{"person_id": "P09636", "verify": "https://www.youtube.com/watch?v=pOqEKG4Fx3s", "identity_confidence": "wrong_person"}
+{"person_id": "P09636", "verify": "https://www.youtube.com/watch?v=8v9qgzrfa2Q", "identity_confidence": "low"}
+{"person_id": "P09636", "verify": "https://www.youtube.com/watch?v=M_q8ARfUHdg", "identity_confidence": "low"}
+{"person_id": "P09636", "verify": "https://www.youtube.com/watch?v=6fGDe3IT-_I", "identity_confidence": "low"}
+{"person_id": "P09636", "verify": "https://www.youtube.com/watch?v=6FrrLosd6Qk", "identity_confidence": "low"}
+{"person_id": "P09636", "verify": "https://www.youtube.com/watch?v=eG9bOTE6WHI", "identity_confidence": "low"}
+{"person_id": "P09636", "verify": "https://www.youtube.com/watch?v=_5ToSv53TXU", "identity_confidence": "low"}
+{"person_id": "P09636", "verify": "https://www.youtube.com/watch?v=fq7zxh79aVc", "identity_confidence": "low"}
+{"person_id": "P09636", "verify": "https://www.youtube.com/watch?v=GzNN8dpeIL8", "identity_confidence": "low"}
+{"person_id": "P09636", "verify": "https://www.youtube.com/watch?v=MeWJV9k7OK4", "identity_confidence": "low"}
+{"person_id": "P09636", "verify": "https://www.youtube.com/watch?v=pUHFg2XuAcQ", "identity_confidence": "low"}
+{"person_id": "P09636", "done": true, "categories_empty": ["podcast_guest", "video"], "notes": "Identity unresolved: the card company Bramden Investments is tied to a Dan Craddock only by a Crunchbase summary seen in search results (page not fetchable, not confirmed by any fetched page); a Dan Craddock linked to Vannin Capital is a different company and no fetched page joins the two; many other Dan Craddocks (marketing, HR, inventory, dog bar) appear. Per the identity rule I stopped after 7 web searches and 6 YouTube helper queries (podcast, interview, entrepreneur, Isle of Man, Bramden, investor, keynote). No new sources or culture lines added; screen items downgraded to low or wrong_person; one family cover video excluded as private_family. Podcast and video categories searched only through YouTube with no match; written interview, social, philanthropy, ownership, second-degree, culture and non-English not searched because identity is unresolved. No ProPublica search, no associates (none named on a fetched page). No elected office, government or party role found for the identity. Sources that can be verified later need a fetched tie to Bramden Investments."}
