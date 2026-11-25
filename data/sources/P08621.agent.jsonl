@@ -1,0 +1,31 @@
+{"person_id": "P08621", "verify": "https://www.youtube.com/watch?v=38SOct2TWNE", "identity_confidence": "wrong_person"}
+{"person_id": "P08621", "verify": "https://www.youtube.com/watch?v=Ozipf13jRr4", "identity_confidence": "wrong_person"}
+{"person_id": "P08621", "verify": "https://www.youtube.com/watch?v=KuU82i3hi8c", "identity_confidence": "wrong_person"}
+{"person_id": "P08621", "verify": "https://www.youtube.com/watch?v=oMxpXhOUTEQ", "identity_confidence": "wrong_person"}
+{"person_id": "P08621", "verify": "https://www.youtube.com/watch?v=zGwkVz69zsw", "identity_confidence": "wrong_person"}
+{"person_id": "P08621", "verify": "https://www.youtube.com/watch?v=6Afts2DcX0Q", "identity_confidence": "wrong_person"}
+{"person_id": "P08621", "verify": "https://www.youtube.com/watch?v=3HJS1VzhtHg", "identity_confidence": "wrong_person"}
+{"person_id": "P08621", "verify": "https://www.youtube.com/watch?v=VGWjkwIUUR4", "identity_confidence": "wrong_person"}
+{"person_id": "P08621", "verify": "https://www.youtube.com/watch?v=kSBQ2YKs42I", "identity_confidence": "wrong_person"}
+{"person_id": "P08621", "verify": "https://www.youtube.com/watch?v=re5ojdlGtIE", "identity_confidence": "wrong_person"}
+{"person_id": "P08621", "verify": "https://www.youtube.com/watch?v=w44P0A6yjr0", "identity_confidence": "wrong_person"}
+{"person_id": "P08621", "verify": "https://www.youtube.com/watch?v=bHSSNAz4Eec", "identity_confidence": "wrong_person"}
+{"person_id": "P08621", "verify": "https://www.youtube.com/watch?v=TXiG10Q00hE", "identity_confidence": "wrong_person"}
+{"person_id": "P08621", "verify": "https://www.youtube.com/watch?v=kjQ1BqTRTNk", "identity_confidence": "wrong_person"}
+{"person_id": "P08621", "verify": "https://www.youtube.com/watch?v=AeYu7fQlQds", "identity_confidence": "wrong_person"}
+{"person_id": "P08621", "verify": "https://www.youtube.com/watch?v=rWJZvnsbw7E", "identity_confidence": "wrong_person"}
+{"person_id": "P08621", "verify": "https://www.youtube.com/watch?v=1-o2UQK-E24", "identity_confidence": "wrong_person"}
+{"person_id": "P08621", "verify": "https://www.youtube.com/watch?v=Sb0v9AZUohE", "identity_confidence": "wrong_person"}
+{"person_id": "P08621", "verify": "https://www.youtube.com/watch?v=JXnx3AogAyU", "identity_confidence": "wrong_person"}
+{"person_id": "P08621", "verify": "https://www.youtube.com/watch?v=cxdNNhqV5Qk", "identity_confidence": "wrong_person"}
+{"person_id": "P08621", "verify": "https://www.youtube.com/watch?v=K13_sWm_gZw", "identity_confidence": "wrong_person"}
+{"person_id": "P08621", "verify": "https://www.youtube.com/watch?v=yALFjJKH_ZY", "identity_confidence": "wrong_person"}
+{"person_id": "P08621", "verify": "https://www.youtube.com/watch?v=Nv7j2z9vgGA", "identity_confidence": "wrong_person"}
+{"person_id": "P08621", "verify": "https://www.youtube.com/watch?v=y6K2hZIa9VI", "identity_confidence": "wrong_person"}
+{"person_id": "P08621", "verify": "https://www.youtube.com/watch?v=U4ELMQCq4YM", "identity_confidence": "wrong_person"}
+{"person_id": "P08621", "verify": "https://www.youtube.com/watch?v=xlSeyE0iiWQ", "identity_confidence": "wrong_person"}
+{"person_id": "P08621", "verify": "https://www.youtube.com/watch?v=k9K_QIneLo4", "identity_confidence": "wrong_person"}
+{"person_id": "P08621", "verify": "https://www.youtube.com/watch?v=uDrta6xinAo", "identity_confidence": "wrong_person"}
+{"person_id": "P08621", "type": "book", "url": "https://books.apple.com/au/book/building-a-billion/id436143055", "title": "Building a Billion", "outlet": "Apple Books", "date": "", "language": "en", "length_sec": 0, "role": "own_writing", "identity_confidence": "medium", "identity_reason": "Autobiography of the McCarthy & Stone co-founder John McCarthy (named in a fetched leaseholder article)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P08621", "type": "profile", "url": "https://www.building.co.uk/news/mccarthy-turned-down-chair-of-churchill-/3038848.article", "title": "McCarthy turned down chair of Churchill", "outlet": "Building", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "medium", "identity_reason": "John McCarthy, co-founder of McCarthy & Stone (Wikipedia company page fetched)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P08621", "done": true, "categories_empty": ["1 podcast guest", "2 video or interview", "5 social accounts", "6 earnings calls", "7 personal philanthropy", "8 ownership", "9 second-degree", "10 non-English", "11 culture"], "notes": "Identity: card matched to John McCarthy, co-founder of McCarthy & Stone (fetched Wikipedia company page names him, chairman after 1991); no personal web, podcast, video or social presence found. Existing screen items are other people with the same name (UFC referee, computer scientist, pastor, others) and are marked wrong_person. Searches: 17 web searches and 15 YouTube helper queries (hobby angles yacht, sailing, diving, golf: no personal hit; only a book blurb and a Building article summary, not fetched). Building and some book pages could not be fetched (blocked host), so no hobby text was used. Bill Stone (co-founder) has died, so no associates listed. No ProPublica search (UK person); foundation found is a company charity, not personal. Elected office, government post, public body seat, party office or party founding: none found in searches."}
