@@ -1,0 +1,16 @@
+{"person_id": "P08735", "identity_fix": "card_wrong", "field": "name", "reason": "Card names a family rather than one person; the card is meant for a person tied to European Metal Recycling (EMR) and Ausurus Group. No searches run on this card."}
+{"person_id": "P08735", "verify": "https://www.youtube.com/watch?v=4QyO-jPL6OA", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P08735", "verify": "https://www.youtube.com/watch?v=k92DciuSL74", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P08735", "verify": "https://www.youtube.com/watch?v=rrpg7p7a-7M", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P08735", "verify": "https://www.youtube.com/watch?v=_gO8DcYS9A4", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P08735", "verify": "https://www.youtube.com/watch?v=RAWGOt4HseM", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P08735", "verify": "https://www.youtube.com/watch?v=Z0w0_HrBCv4", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P08735", "verify": "https://www.youtube.com/watch?v=IXsqhJM9N98", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P08735", "verify": "https://www.youtube.com/watch?v=C2mh9Jxl3h8", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P08735", "verify": "https://www.youtube.com/watch?v=IOoPrLG1G1A", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P08735", "verify": "https://www.youtube.com/watch?v=7HzyMnIjXWk", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P08735", "verify": "https://www.youtube.com/watch?v=1bFhBLQ5kq0", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P08735", "verify": "https://www.youtube.com/watch?v=lFCRbbpXRqQ", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P08735", "verify": "https://www.youtube.com/watch?v=y5S064autME", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P08735", "verify": "https://www.youtube.com/watch?v=_yYyNK17iH0", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P08735", "done": true, "categories_empty": ["podcast_guest", "video", "written_interview", "own_writing", "social", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english", "culture"], "notes": "Card is a family name, not one person (card_wrong on name). Not searched: searching stopped per the family-card rule. The 14 screen items all concern other people with the same surname, so they are marked wrong_person. No associates added."}
