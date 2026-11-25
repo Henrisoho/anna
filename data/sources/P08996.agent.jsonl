@@ -1,0 +1,32 @@
+{"person_id": "P08996", "type": "profile", "url": "https://en.wikipedia.org/wiki/Mark_Fenwick", "title": "Mark Fenwick", "outlet": "Wikipedia", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "Wikipedia page on the fifth-generation family member who ran the department store chain (card source_of_wealth Department stores), born May 1948 matching card age 78", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P08996", "identity_fix": "wikipedia_right", "url": "https://en.wikipedia.org/wiki/Mark_Fenwick"}
+{"person_id": "P08996", "type": "philanthropy", "url": "https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/327037/trustees", "title": "Trustees A W AND C S FENWICK CHARITABLE TRUST", "outlet": "Register of Charities, Charity Commission", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "low", "identity_reason": "Mark Fenwick listed as trustee of a Fenwick family charitable trust; name match only, no page ties this trustee to the department store chairman", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P08996", "verify": "https://www.youtube.com/watch?v=pQkSjFGPTes", "identity_confidence": "low"}
+{"person_id": "P08996", "verify": "https://www.youtube.com/watch?v=iM2CB2MaIgU", "identity_confidence": "low"}
+{"person_id": "P08996", "verify": "https://www.youtube.com/watch?v=ygIEtSMmfyI", "identity_confidence": "low"}
+{"person_id": "P08996", "verify": "https://www.youtube.com/watch?v=b-WC2cIJxSw", "identity_confidence": "wrong_person"}
+{"person_id": "P08996", "verify": "https://www.youtube.com/watch?v=jz6PYKoq3Tg", "identity_confidence": "wrong_person"}
+{"person_id": "P08996", "verify": "https://www.youtube.com/watch?v=ckF3PPDlnYw", "identity_confidence": "low"}
+{"person_id": "P08996", "verify": "https://www.youtube.com/watch?v=LkfHBHJq2oI", "identity_confidence": "wrong_person"}
+{"person_id": "P08996", "verify": "https://www.youtube.com/watch?v=s_w8m7CB5SQ", "identity_confidence": "low"}
+{"person_id": "P08996", "verify": "https://www.youtube.com/watch?v=myEdCyhl_r8", "identity_confidence": "wrong_person"}
+{"person_id": "P08996", "verify": "https://www.youtube.com/watch?v=cvK0DKpFN1k", "identity_confidence": "wrong_person"}
+{"person_id": "P08996", "verify": "https://www.youtube.com/watch?v=T_NSMqgJn3E", "identity_confidence": "wrong_person"}
+{"person_id": "P08996", "verify": "https://www.youtube.com/watch?v=GkuAeWMhnOM", "identity_confidence": "low"}
+{"person_id": "P08996", "verify": "https://www.youtube.com/watch?v=kkOD1fVDHok", "identity_confidence": "low"}
+{"person_id": "P08996", "verify": "https://www.youtube.com/watch?v=ibIF5LE9y74", "identity_confidence": "wrong_person"}
+{"person_id": "P08996", "verify": "https://www.youtube.com/watch?v=SXgkxu5dmso", "identity_confidence": "wrong_person"}
+{"person_id": "P08996", "verify": "https://www.youtube.com/watch?v=n6dUN2aFVnU", "identity_confidence": "low"}
+{"person_id": "P08996", "verify": "https://www.youtube.com/watch?v=11fngA7PAkE", "identity_confidence": "wrong_person"}
+{"person_id": "P08996", "verify": "https://www.youtube.com/watch?v=JsoN8vYnzcY", "identity_confidence": "wrong_person"}
+{"person_id": "P08996", "verify": "https://www.youtube.com/watch?v=ks_-QQdwd3o", "identity_confidence": "wrong_person"}
+{"person_id": "P08996", "verify": "https://www.youtube.com/watch?v=pwlDzxJ5OKQ", "identity_confidence": "wrong_person"}
+{"person_id": "P08996", "verify": "https://www.youtube.com/watch?v=Ry_2LoaetxY", "identity_confidence": "wrong_person"}
+{"person_id": "P08996", "exclude": "private_family", "verify": "https://www.youtube.com/watch?v=s6Swgw459J8"}
+{"person_id": "P08996", "verify": "https://www.youtube.com/watch?v=VTKFhBpdyGM", "identity_confidence": "low"}
+{"person_id": "P08996", "verify": "https://www.youtube.com/watch?v=mlWh8MAHQjw", "identity_confidence": "wrong_person"}
+{"person_id": "P08996", "verify": "https://www.youtube.com/watch?v=xrVfWCBw8r0", "identity_confidence": "low"}
+{"person_id": "P08996", "verify": "https://www.youtube.com/watch?v=T9ycTCmPcME", "identity_confidence": "wrong_person"}
+{"person_id": "P08996", "verify": "https://www.youtube.com/watch?v=24k2PEb-hiw", "identity_confidence": "wrong_person"}
+{"person_id": "P08996", "verify": "https://www.youtube.com/watch?v=ltqlJEfBj2U", "identity_confidence": "wrong_person"}
+{"person_id": "P08996", "done": true, "categories_empty": ["podcast", "video", "own_writing", "social", "earnings_call", "ownership", "second_degree", "non_english", "culture"], "notes": "Card person is the department store family member (UK, music manager); Wikipedia page confirmed same person and is the only profile found. Searches run: 18 web searches (chairman/Wikipedia, Roger Waters and music-manager interviews, Roxy Music, family and Newcastle, favourite book/film/music, EG audition, X, LinkedIn, Instagram, art/golf/sailing/wine, The Wall, Telegraph dividend, racing/cricket/football, podcast/keynote/panel, op-ed/blog, annual report, German interview) and 2 YouTube helper calls with 14 queries. Nothing new found for podcasts, video, own writing, social accounts, earnings calls, ownership, second-degree or culture; screen items that are other people with the same name marked wrong_person. ProPublica not run (UK person). Charity Commission trustee listing found, low confidence. No elected office, government post, party office or party founding seen on the fetched page; spouse not identified."}
