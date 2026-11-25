@@ -126,3 +126,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P08852 | Oleksandr Yaroslavskyi | former Verkhovna Rada deputy (2002 to 2006) |
 | P08761 | David Ross (Carphone Warehouse) | life peer; former National Portrait Gallery trustee and chair (government-appointed) |
 | P08748 | Zhang Guoxi | member of the 11th CPPCC National Committee (per Wikipedia); possible NPC deputy terms (unverified) |
+| P08692 | David Ricks (Eli Lilly) | Purdue University Board of Trustees (governor-appointed public body) |
