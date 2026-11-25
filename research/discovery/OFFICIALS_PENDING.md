@@ -78,3 +78,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P11690 | Alasdair Locke | chairman of the Scottish Conservative Party since 2024 (party office) |
 | P11692 | Daniel P Amos | past SEC advisory committee seat |
 | P11513 | Chirag Patel | Legal Services Corporation board (presidentially appointed), unconfirmed |
+| P11502 | Steven Mnuchin | former US Treasury Secretary (2017-2021) |
