@@ -25,35 +25,40 @@
 {"person_id": "P14684", "type": "video", "url": "https://www.youtube.com/watch?v=Dilpbd72F9E", "title": "Ajay Bijli Speaks On The Division Between Theatre And OTT | Business Today Exclusive", "outlet": "India Today", "date": "", "language": "en", "length_sec": 251, "role": "appearance", "identity_confidence": "high", "identity_reason": "named as PVR MD or PVR INOX MD on video title", "topics_hint": "", "found_by": "agent"}
 {"person_id": "P14684", "type": "philanthropy", "url": "https://www.youtube.com/watch?v=O66XcIkcRkg", "title": "(UNCUT) Salman Khan & Ajay Bijli, MD PVR Cinemas, Associate For New Initiative For 'Being Human'", "outlet": "Complete Bollywood", "date": "", "language": "en", "length_sec": 1340, "role": "appearance", "identity_confidence": "medium", "identity_reason": "named as MD PVR Cinemas on video title", "topics_hint": "", "found_by": "agent"}
 {"person_id": "P14684", "identity_fix": "wikipedia_right", "url": "https://en.wikipedia.org/wiki/Ajay_Bijli", "reason": "card had no Wikipedia URL; page describes PVR INOX managing director"}
-{"verify": "https://podcasts.apple.com/us/podcast/ep-8-wtf-is-going-on-in-the-world-of-content-w/id1821810331?i=1000713707170&uo=4", "role": "appearance"}
-{"verify": "https://podcasts.apple.com/us/podcast/ep-8-wtf-is-going-on-in-the-world-of-content-w/id1677107935?i=1000624436462&uo=4", "role": "appearance"}
-{"verify": "https://podcasts.apple.com/us/podcast/cinemacon-2023-universal-and-disney-preview-diverse/id1503252246?i=1000610847621&uo=4", "role": "appearance"}
-{"verify": "https://podcasts.apple.com/us/podcast/ajay-bijli-on-indias-cinema-boom-and-pvr-inox-growth/id1790160696?i=1000770963488&uo=4", "role": "appearance"}
-{"verify": "https://podcasts.apple.com/us/podcast/reinventing-for-the-future-q-a-with-pvrs-ajay-bijli/id1583563410?i=1000533630927&uo=4", "role": "appearance"}
-{"verify": "https://podcasts.apple.com/us/podcast/podcast-episode04-how-pvr-inox-makes-cinema-profitable/id1867982265?i=1000744811065&uo=4", "role": "appearance"}
-{"verify": "https://www.youtube.com/watch?v=HA6N2SdTu78", "role": "appearance"}
-{"verify": "https://www.youtube.com/watch?v=hNV6urpwrk8", "role": "appearance"}
-{"verify": "https://www.youtube.com/watch?v=1_70pNOeiEo", "topics_hint": "music, singing"}
-{"verify": "https://www.youtube.com/watch?v=_S34bkhtc5U", "identity_confidence": "low"}
-{"verify": "https://www.youtube.com/watch?v=o3hut-Ao_LY", "identity_confidence": "low"}
-{"verify": "https://www.youtube.com/watch?v=342QLaEOZu4", "identity_confidence": "low"}
-{"verify": "https://www.youtube.com/watch?v=uDkie79je60", "identity_confidence": "low"}
-{"verify": "https://www.youtube.com/watch?v=-3GkEHJ1EDg", "identity_confidence": "low"}
-{"verify": "https://www.youtube.com/watch?v=jCK5mUftMA8", "identity_confidence": "low"}
-{"verify": "https://www.youtube.com/watch?v=ny9rKP4zhgY", "identity_confidence": "low"}
-{"verify": "https://www.youtube.com/watch?v=PpBw98a1uzk", "topics_hint": "music, singing"}
-{"verify": "https://www.youtube.com/watch?v=-Bbv53GNY6c", "role": "appearance"}
-{"verify": "https://www.youtube.com/watch?v=nwciERJDWls", "identity_confidence": "low"}
-{"verify": "https://www.youtube.com/watch?v=8tH0pwIMd90", "role": "appearance"}
-{"verify": "https://www.youtube.com/watch?v=0khNh7FVhgs", "topics_hint": "music, singing"}
-{"verify": "https://www.youtube.com/watch?v=BnmVo9svrN0", "role": "appearance"}
-{"verify": "https://www.youtube.com/watch?v=kkQc529QZ7I", "role": "appearance"}
-{"verify": "https://www.youtube.com/watch?v=U7n4kvLUOTo", "role": "appearance"}
-{"verify": "https://www.youtube.com/watch?v=CX8lfOGtGx8", "role": "appearance"}
-{"verify": "https://www.youtube.com/watch?v=7B28f8Y56AE", "role": "appearance"}
-{"verify": "https://www.youtube.com/watch?v=Sjm_WX5-16I", "role": "appearance"}
-{"verify": "https://www.youtube.com/watch?v=hUWkjBrhRVU", "role": "appearance"}
-{"verify": "https://www.youtube.com/watch?v=Z9RtP5pMvTk", "role": "appearance"}
-{"verify": "https://www.youtube.com/watch?v=Am63D7iCkNA", "role": "appearance"}
-{"verify": "https://www.youtube.com/watch?v=hUWkjBrhRVU", "role": "appearance", "topics_hint": "music, singing"}
+{"person_id": "P14684", "verify": "https://podcasts.apple.com/us/podcast/ep-8-wtf-is-going-on-in-the-world-of-content-w/id1821810331?i=1000713707170&uo=4", "role": "appearance"}
+{"person_id": "P14684", "verify": "https://podcasts.apple.com/us/podcast/ep-8-wtf-is-going-on-in-the-world-of-content-w/id1677107935?i=1000624436462&uo=4", "role": "appearance"}
+{"person_id": "P14684", "verify": "https://podcasts.apple.com/us/podcast/cinemacon-2023-universal-and-disney-preview-diverse/id1503252246?i=1000610847621&uo=4", "role": "appearance"}
+{"person_id": "P14684", "verify": "https://podcasts.apple.com/us/podcast/ajay-bijli-on-indias-cinema-boom-and-pvr-inox-growth/id1790160696?i=1000770963488&uo=4", "role": "appearance"}
+{"person_id": "P14684", "verify": "https://podcasts.apple.com/us/podcast/reinventing-for-the-future-q-a-with-pvrs-ajay-bijli/id1583563410?i=1000533630927&uo=4", "role": "appearance"}
+{"person_id": "P14684", "verify": "https://podcasts.apple.com/us/podcast/podcast-episode04-how-pvr-inox-makes-cinema-profitable/id1867982265?i=1000744811065&uo=4", "role": "appearance"}
+{"person_id": "P14684", "verify": "https://www.youtube.com/watch?v=HA6N2SdTu78", "role": "appearance"}
+{"person_id": "P14684", "verify": "https://www.youtube.com/watch?v=hNV6urpwrk8", "role": "appearance"}
+{"person_id": "P14684", "verify": "https://www.youtube.com/watch?v=1_70pNOeiEo", "topics_hint": "music, singing"}
+{"person_id": "P14684", "verify": "https://www.youtube.com/watch?v=_S34bkhtc5U", "identity_confidence": "low"}
+{"person_id": "P14684", "verify": "https://www.youtube.com/watch?v=o3hut-Ao_LY", "identity_confidence": "low"}
+{"person_id": "P14684", "verify": "https://www.youtube.com/watch?v=342QLaEOZu4", "identity_confidence": "low"}
+{"person_id": "P14684", "verify": "https://www.youtube.com/watch?v=uDkie79je60", "identity_confidence": "low"}
+{"person_id": "P14684", "verify": "https://www.youtube.com/watch?v=-3GkEHJ1EDg", "identity_confidence": "low"}
+{"person_id": "P14684", "verify": "https://www.youtube.com/watch?v=jCK5mUftMA8", "identity_confidence": "low"}
+{"person_id": "P14684", "verify": "https://www.youtube.com/watch?v=ny9rKP4zhgY", "identity_confidence": "low"}
+{"person_id": "P14684", "verify": "https://www.youtube.com/watch?v=PpBw98a1uzk", "topics_hint": "music, singing"}
+{"person_id": "P14684", "verify": "https://www.youtube.com/watch?v=-Bbv53GNY6c", "role": "appearance"}
+{"person_id": "P14684", "verify": "https://www.youtube.com/watch?v=nwciERJDWls", "identity_confidence": "low"}
+{"person_id": "P14684", "verify": "https://www.youtube.com/watch?v=8tH0pwIMd90", "role": "appearance"}
+{"person_id": "P14684", "verify": "https://www.youtube.com/watch?v=0khNh7FVhgs", "topics_hint": "music, singing"}
+{"person_id": "P14684", "verify": "https://www.youtube.com/watch?v=BnmVo9svrN0", "role": "appearance"}
+{"person_id": "P14684", "verify": "https://www.youtube.com/watch?v=kkQc529QZ7I", "role": "appearance"}
+{"person_id": "P14684", "verify": "https://www.youtube.com/watch?v=U7n4kvLUOTo", "role": "appearance"}
+{"person_id": "P14684", "verify": "https://www.youtube.com/watch?v=CX8lfOGtGx8", "role": "appearance"}
+{"person_id": "P14684", "verify": "https://www.youtube.com/watch?v=7B28f8Y56AE", "role": "appearance"}
+{"person_id": "P14684", "verify": "https://www.youtube.com/watch?v=Sjm_WX5-16I", "role": "appearance"}
+{"person_id": "P14684", "verify": "https://www.youtube.com/watch?v=hUWkjBrhRVU", "role": "appearance"}
+{"person_id": "P14684", "verify": "https://www.youtube.com/watch?v=Z9RtP5pMvTk", "role": "appearance"}
+{"person_id": "P14684", "verify": "https://www.youtube.com/watch?v=Am63D7iCkNA", "role": "appearance"}
+{"person_id": "P14684", "verify": "https://www.youtube.com/watch?v=hUWkjBrhRVU", "role": "appearance", "topics_hint": "music, singing"}
 {"person_id": "P14684", "done": true, "categories_empty": ["social", "ownership"], "notes": "Card matches Ajay Bijli, managing director of PVR INOX (formerly PVR founder); own music (Random Order band, debut EP On Another Note) confirmed by PTI and other pages. Devotional-framed own-channel songs and one Shemaroo item are marked low (religious framing); not added. Samsung Newsroom movie-picks page (topic: movies) listed as a source but could not be fetched (news.samsung.com unreachable), so no culture titles were recorded. Culture: no fetched work titles, so none listed. Associates: a family relation appeared only in search snippets, not on a fetched page, so the associates file is empty. Social: no verified accounts found in search. Ownership: searched cars/sports/hobby angles, none found. Earnings: PVR INOX earnings-call transcripts appear in search as NSE PDFs with file-name titles, so not listed. Searches covered interviews, podcasts, Wikipedia, favourites, music, Hindi, LinkedIn/X, CSR (PVR Nest, no URL), keynotes, business-standard profile, earnings. Spouse or self: no elected office, government minister or post, or party founding found."}
+{"person_id": "P14684", "type": "article_interview", "url": "https://rollingstoneindia.com/ajay-bijli-random-order-dont-let-the-sun-go-down-on-me/amp", "title": "Hear Multiplex Entrepreneur Ajay Bijli Take on a Pop Classic with 'Don't Let The Sun Go Down On Me'", "outlet": "Rolling Stone India", "date": "2022-04-23", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "founder of PVR Cinemas and band Random Order leader (card PVR)", "topics_hint": "music, singing, rock band", "found_by": "agent"}
+{"person_id": "P14684", "type": "article_interview", "url": "https://www.businesstoday.in/latest/corporate/story/meet-ajay-bijli-no-not-just-pvrs-boss-but-also-a-passionate-singer-330001-2022-04-16", "title": "Meet Ajay Bijli: No, not just PVR's boss, but also a passionate singer", "outlet": "Business Today", "date": "2022-04-16", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "chairman and MD of PVR Ltd (card PVR)", "topics_hint": "music, singing, voice lessons", "found_by": "agent"}
+{"person_id": "P14684", "type": "article_interview", "url": "https://www.deccanherald.com/entertainment/from-multiplex-mogul-to-singer-life-comes-full-circle-for-pvr-inox-chief-ajay-bijli-2828776", "title": "From Multiplex Mogul To Singer: Life Comes Full Circle For PVR INOX Chief Ajay Bijli", "outlet": "Deccan Herald", "date": "2023-12-29", "language": "en", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "PVR INOX managing director (card PVR)", "topics_hint": "music, singing, college band", "found_by": "agent"}
+{"person_id": "P14684", "culture_ref": {"work": "Don't Let the Sun Go Down on Me", "creator": "Elton John (duet version with George Michael; lyrics by Bernie Taupin)", "medium": "music", "how": "favorite", "detail": "Random Order's first music video, a cover tribute to medical workers; Business Today says he has sung it since childhood", "quote": "the light at the end of the tunnel", "first_person": true, "source_url": "https://rollingstoneindia.com/ajay-bijli-random-order-dont-let-the-sun-go-down-on-me/amp", "identity_confidence": "high"}}
+{"person_id": "P14684", "done": true, "categories_empty": [], "notes": "Top-up culture pass. Samsung Newsroom movie-picks page still unreachable (DNS failure in WebFetch, connection reset in curl), so its film list is not recorded. Found one named song he covers and calls meaningful (Elton John, Don't Let the Sun Go Down on Me) on Rolling Stone India and Business Today; no favourite books or films found in fetched pages. Several Indian outlets (Hollywood Reporter India, Bollywood Hungama, Business Standard) did not resolve in WebFetch. Own band tracks, devotional songs and artist-only names (Richard Marx, Def Leppard, Genesis, Amit Trivedi) not listed as works. Hobby: singing and rock band covers, learning voice from a teacher."}
