@@ -95,3 +95,5 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P10728 | Olga Polizzi | former elected local councillor (Westminster); spouse William Shawcross held UK public appointment roles |
 | P10729 | Marquess of Salisbury | former MP, Leader of the House of Lords, government posts |
 | P10721 | Rohini Nilekani | spouse Nandan Nilekani was UIDAI chairman (cabinet rank) and a 2014 Lok Sabha candidate |
+| P10590 | Akshata Murty | spouse Rishi Sunak, former UK Prime Minister and sitting MP |
+| P10582 | Amitabh Bachchan | former Lok Sabha MP (1984-1987); spouse Jaya Bachchan is a Rajya Sabha MP |
