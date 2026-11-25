@@ -1,0 +1,17 @@
+{"person_id": "P14097", "verify": "https://www.youtube.com/watch?v=8xpzPgUUmhY", "role": "appearance", "identity_confidence": "low"}
+{"person_id": "P14097", "verify": "https://www.youtube.com/watch?v=GwBjwMwWUm8", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P14097", "verify": "https://www.youtube.com/watch?v=LWKduOIXQ4k", "identity_confidence": "low"}
+{"person_id": "P14097", "verify": "https://www.youtube.com/watch?v=gq6WOcPF46k", "exclude": "private_family"}
+{"person_id": "P14097", "verify": "https://www.youtube.com/watch?v=CLEfq9-7NPU", "identity_confidence": "low"}
+{"person_id": "P14097", "verify": "https://www.youtube.com/watch?v=vYx1SGE-_EE", "identity_confidence": "low"}
+{"person_id": "P14097", "verify": "https://www.youtube.com/watch?v=7YcGCJy0tPc", "identity_confidence": "low"}
+{"person_id": "P14097", "verify": "https://www.youtube.com/watch?v=h8JcWKa3aH4", "identity_confidence": "low"}
+{"person_id": "P14097", "verify": "https://www.youtube.com/watch?v=NSx28GHkZOs", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P14097", "verify": "https://www.youtube.com/watch?v=cQDTtzSvf6U", "identity_confidence": "low"}
+{"person_id": "P14097", "verify": "https://www.youtube.com/watch?v=BXAASWwphfE", "identity_confidence": "low"}
+{"person_id": "P14097", "verify": "https://www.youtube.com/watch?v=zcUpBgKNQGc", "identity_confidence": "low"}
+{"person_id": "P14097", "verify": "https://www.youtube.com/watch?v=M_R_SoPntSQ", "identity_confidence": "low"}
+{"person_id": "P14097", "verify": "https://www.youtube.com/watch?v=EFvir5bgyVU", "identity_confidence": "low"}
+{"person_id": "P14097", "verify": "https://www.youtube.com/watch?v=1kg7zME2gpo", "identity_confidence": "low"}
+{"person_id": "P14097", "verify": "https://www.youtube.com/watch?v=_PUPEM-g1cE", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P14097", "done": true, "categories_empty": ["podcast_episode", "video", "article_interview", "profile", "op_ed", "social_account", "earnings_call", "filing", "philanthropy", "ownership", "second_degree", "culture"], "notes": "Identity unresolved. Stopped after the first 5 searches per rule: queries for a UK pharmaceutical chief executive, founder, director and Wikipedia, plus a pharma-director query and a Thornton Pharmaceuticals query, found no Jonathan Thornton tied to pharmaceuticals (only unrelated Thorntons, none in pharma). Two further searches (a Companies House query and a local business-support query) also tied nothing. No sources added. Screen items were checked against the card: most are unrelated or unconfirmed, marked low or wrong_person; one youth sports clip excluded as private_family. Categories were not searched after identity failed, so they are listed as empty only for the top-up pass. Wikipedia: none found for this name. ProPublica not run (country UK). Elected office, government post, party office or party founding: none found in the searches run."}
