@@ -1,0 +1,31 @@
+{"person_id": "P11077", "type": "talk", "url": "https://www.youtube.com/watch?v=EmktPbyrGf8", "title": "Jan Hruska - Sophos", "outlet": "s.i.", "date": "", "length_sec": 181, "language": "en", "role": "appearance", "identity_confidence": "high", "identity_reason": "Security Summit 2006 speech by Sophos chief executive named Jan Hruska", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P11077", "type": "op_ed", "url": "https://hed0x.github.io/vdat-2000.2-html/html/epfutur3.htm", "title": "The Future of Computer Viruses", "outlet": "Sophos Plc", "date": "1998", "length_sec": 0, "language": "en", "role": "own_writing", "identity_confidence": "high", "identity_reason": "paper by Dr. Jan Hruska of Sophos Plc, Oxford company co-founder", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P11077", "type": "profile", "url": "https://grahamcluley.com/sophos-early-years/", "title": "Sophos: the early years", "outlet": "Graham Cluley", "date": "2010-11-04", "length_sec": 0, "language": "en", "role": "about", "identity_confidence": "high", "identity_reason": "article on the Sophos co-founders Jan Hruska and Peter Lammer", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P11077", "type": "ownership", "url": "https://en.wikipedia.org/wiki/Virus_Bulletin", "title": "Virus Bulletin - Wikipedia", "outlet": "Wikipedia", "date": "", "length_sec": 0, "language": "en", "role": "about", "identity_confidence": "high", "identity_reason": "states Virus Bulletin was co-founded and is owned by Jan Hruska and Peter Lammer, Sophos co-founders", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P11077", "verify": "https://www.youtube.com/watch?v=n5SeafKv_M0", "role": "appearance", "identity_confidence": "high"}
+{"person_id": "P11077", "verify": "https://www.youtube.com/watch?v=4FwwFB1Grk4", "identity_confidence": "wrong_person"}
+{"person_id": "P11077", "verify": "https://www.youtube.com/watch?v=Wh16iSq7EVs", "identity_confidence": "wrong_person"}
+{"person_id": "P11077", "verify": "https://www.youtube.com/watch?v=A5921QA6k4U", "identity_confidence": "wrong_person"}
+{"person_id": "P11077", "verify": "https://www.youtube.com/watch?v=KG8XGBV8xLQ", "identity_confidence": "wrong_person"}
+{"person_id": "P11077", "verify": "https://www.youtube.com/watch?v=8HzoCqjIbPM", "identity_confidence": "wrong_person"}
+{"person_id": "P11077", "verify": "https://www.youtube.com/watch?v=Tbmx50sspPs", "identity_confidence": "wrong_person"}
+{"person_id": "P11077", "verify": "https://www.youtube.com/watch?v=EnqovRizGQw", "identity_confidence": "wrong_person"}
+{"person_id": "P11077", "verify": "https://www.youtube.com/watch?v=uVJSq-EMVDs", "identity_confidence": "wrong_person"}
+{"person_id": "P11077", "verify": "https://www.youtube.com/watch?v=FKaSkqYqIOs", "identity_confidence": "wrong_person"}
+{"person_id": "P11077", "verify": "https://www.youtube.com/watch?v=1qpHO-9Oq1A", "identity_confidence": "wrong_person"}
+{"person_id": "P11077", "verify": "https://www.youtube.com/watch?v=ElwwhJ9osqI", "identity_confidence": "wrong_person"}
+{"person_id": "P11077", "verify": "https://www.youtube.com/watch?v=wS5y9MKHLRU", "identity_confidence": "wrong_person"}
+{"person_id": "P11077", "verify": "https://www.youtube.com/watch?v=wLzwtjRiMl8", "identity_confidence": "wrong_person"}
+{"person_id": "P11077", "verify": "https://www.youtube.com/watch?v=ytt8tl-9EOc", "identity_confidence": "wrong_person"}
+{"person_id": "P11077", "verify": "https://www.youtube.com/watch?v=-_nJLtnRzNQ", "identity_confidence": "wrong_person"}
+{"person_id": "P11077", "verify": "https://www.youtube.com/watch?v=kL8iNCaU2i0", "identity_confidence": "wrong_person"}
+{"person_id": "P11077", "verify": "https://www.youtube.com/watch?v=jcOFlaHuY_E", "identity_confidence": "wrong_person"}
+{"person_id": "P11077", "verify": "https://www.youtube.com/watch?v=-b6mAAtI5-Q", "identity_confidence": "wrong_person"}
+{"person_id": "P11077", "verify": "https://www.youtube.com/watch?v=_4RuA35045E", "identity_confidence": "wrong_person"}
+{"person_id": "P11077", "verify": "https://www.youtube.com/watch?v=DzbSxUPiPdo", "identity_confidence": "wrong_person"}
+{"person_id": "P11077", "verify": "https://www.youtube.com/watch?v=woEemKpyz2k", "identity_confidence": "wrong_person"}
+{"person_id": "P11077", "verify": "https://www.youtube.com/watch?v=-lzL9U9H9YI", "identity_confidence": "wrong_person"}
+{"person_id": "P11077", "verify": "https://www.youtube.com/watch?v=3b9dtO0EV30", "identity_confidence": "wrong_person"}
+{"person_id": "P11077", "verify": "https://www.youtube.com/watch?v=s7-8y9GPyj8", "identity_confidence": "wrong_person"}
+{"person_id": "P11077", "verify": "https://www.youtube.com/watch?v=q8D157cD9KY", "identity_confidence": "wrong_person"}
+{"person_id": "P11077", "done": true, "categories_empty": ["podcast", "culture", "social_account", "philanthropy", "earnings_call"], "notes": "Ran 16 web searches (identity, Sophos founders, Wikipedia, interviews, podcasts, books and reading, hobby angles covering sport, music, chess, wine, golf and sailing, social accounts, philanthropy, Virus Bulletin ownership, angel investing) and 13 YouTube helper queries. Many screen items belong to other people with the same name (singers, hockey and sport figures, a Czech telecom executive) and are marked wrong_person. Culture: none found. Social: no verified personal account found. Philanthropy: nothing found. Identity: Sophos co-founder matches the card; no standalone Wikipedia article for him found. Elected office, minister or party post, or party founding: none found for him or his spouse."}

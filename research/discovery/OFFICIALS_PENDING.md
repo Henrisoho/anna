@@ -88,3 +88,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P11258 | Graham Tuckwell | former adviser, Australian Department of the Prime Minister and Cabinet |
 | P11101 | Nigel Wray | reported former Conservative Party treasurer (search snippet only) |
 | P11093 | Alan Armstrong | US Senator for Oklahoma (appointed 2026, fills Mullin seat through year end) |
+| P11079 | Miguel Galuccio | CEO of state oil company YPF 2012-2016 (state company, government appointee) |
