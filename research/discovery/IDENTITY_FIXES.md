@@ -553,3 +553,5 @@ P13281 to P13297 (17 people: Wehrly, Roberts, Spokes, Short, Seybold, Warren, Sa
 - P10636 Paul A. Friedman: the former Incyte CEO is very likely the same person (Madrigal co-founder and longtime CEO, Prelude chair). Agent did not merge without a linking page. Top-up should search Incyte plus Madrigal together.
 
 - P10445 Michael Oliver: card says UK, engineering, no company. Agent matched Michael Roderick Oliver (Oliver Valves founder) by Wikipedia only, medium confidence. Confirm before outreach.
+
+- P10210 Tang Jun: card name 唐骏 (ex-Microsoft China) does not match Xiaohuanggou founder 唐军. Card merged two people. Skipped.
