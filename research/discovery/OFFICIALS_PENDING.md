@@ -28,3 +28,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P14118 | Lochlann Quinn | chaired ESB, an Irish state utility board (appointed, minor) |
 | P14064 | Sunil Kanoria | past Planning Commission member, honorary consul of Spain in Kolkata |
 | P14049 | Peter Dubens | political donor, party advisory-board role per Wikipedia (minor) |
+| P13943 | Challa Rajendra Prasad | Coffee Board of India member (several terms) and state finance corporation director, both appointed (minor) |
