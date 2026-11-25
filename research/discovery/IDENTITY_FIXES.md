@@ -539,3 +539,5 @@ P13281 to P13297 (17 people: Wehrly, Roberts, Spokes, Short, Seybold, Warren, Sa
 - P11414 Alan Gibbs: card says UK, Industry, no company. Searches return the New Zealand businessman (Gibbs Amphibians, Gibbs Farm). Likely the same person; needs a company term on the card before re-running.
 
 - P11227 Bill Cosby: paused (sexual assault conviction, later overturned; heavy reputational risk). Sources kept; Henri to confirm skip.
+
+- P11111 Gene Yoon: card wealth is a Neptune 10% owner who looks like the Bregal Sagemount managing partner, not the Fila Korea chairman on Wikipedia. Low confidence; card age and education fit Fila. Needs Henri or a filing check.

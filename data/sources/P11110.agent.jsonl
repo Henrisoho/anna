@@ -1,0 +1,28 @@
+{"person_id": "P11110", "verify": "https://www.youtube.com/watch?v=9xMUvFbZMAY", "identity_confidence": "wrong_person"}
+{"person_id": "P11110", "verify": "https://www.youtube.com/watch?v=Vcr06zeoeaM", "identity_confidence": "wrong_person"}
+{"person_id": "P11110", "verify": "https://www.youtube.com/watch?v=rB7u6PodSv8", "identity_confidence": "wrong_person"}
+{"person_id": "P11110", "verify": "https://www.youtube.com/watch?v=xqzlsRk21iQ", "identity_confidence": "wrong_person"}
+{"person_id": "P11110", "verify": "https://www.youtube.com/watch?v=cYljenkwj8c", "identity_confidence": "wrong_person"}
+{"person_id": "P11110", "verify": "https://www.youtube.com/watch?v=38LlozkDqIQ", "identity_confidence": "wrong_person"}
+{"person_id": "P11110", "verify": "https://www.youtube.com/watch?v=XtujfNA6Vgw", "identity_confidence": "wrong_person"}
+{"person_id": "P11110", "verify": "https://www.youtube.com/watch?v=AIyPfoiLJ10", "identity_confidence": "wrong_person"}
+{"person_id": "P11110", "verify": "https://www.youtube.com/watch?v=6yUWkIZA7-8", "identity_confidence": "wrong_person"}
+{"person_id": "P11110", "verify": "https://www.youtube.com/watch?v=xaBzYiQ97l4", "identity_confidence": "wrong_person"}
+{"person_id": "P11110", "verify": "https://www.youtube.com/watch?v=3qXwd0NgxVM", "identity_confidence": "wrong_person"}
+{"person_id": "P11110", "verify": "https://www.youtube.com/watch?v=G_RvXQt_fB0", "identity_confidence": "wrong_person"}
+{"person_id": "P11110", "verify": "https://www.youtube.com/watch?v=wNh0-f2h7Fc", "identity_confidence": "wrong_person"}
+{"person_id": "P11110", "verify": "https://www.youtube.com/watch?v=l9cRtr7YEEk", "identity_confidence": "wrong_person"}
+{"person_id": "P11110", "verify": "https://www.youtube.com/watch?v=eT6sd2_2lSg", "identity_confidence": "wrong_person"}
+{"person_id": "P11110", "verify": "https://www.youtube.com/watch?v=kJ_yedIwSjA", "identity_confidence": "wrong_person"}
+{"person_id": "P11110", "verify": "https://www.youtube.com/watch?v=gTItQRUSkEQ", "identity_confidence": "wrong_person"}
+{"person_id": "P11110", "verify": "https://www.youtube.com/watch?v=u-eGgAEH6KU", "identity_confidence": "wrong_person"}
+{"person_id": "P11110", "verify": "https://www.youtube.com/watch?v=cOycRRZfSBs", "identity_confidence": "wrong_person"}
+{"person_id": "P11110", "verify": "https://www.youtube.com/watch?v=jG2ezjxOfT0", "identity_confidence": "wrong_person"}
+{"person_id": "P11110", "verify": "https://www.youtube.com/watch?v=Y5kTPvL1P-Y", "identity_confidence": "low"}
+{"person_id": "P11110", "verify": "https://www.youtube.com/watch?v=cjoBGNrMGeM", "identity_confidence": "low"}
+{"person_id": "P11110", "verify": "https://www.youtube.com/watch?v=KHH8CeZa2DI", "identity_confidence": "low"}
+{"person_id": "P11110", "verify": "https://www.youtube.com/watch?v=1_wBhu3QmIs", "identity_confidence": "low"}
+{"person_id": "P11110", "verify": "https://www.youtube.com/watch?v=GR53GUqMoqw", "identity_confidence": "low"}
+{"person_id": "P11110", "type": "ownership", "url": "https://www.hevercastle.co.uk/visit/hever-castle/owners/guthrie/", "title": "Guthrie – 20th and 21st centuries", "outlet": "Hever Castle", "date": "", "length_sec": 0, "language": "en", "role": "about", "identity_confidence": "medium", "identity_reason": "Page says John Guthrie, chartered surveyor, chairs Broadland Properties (founded 1950); Companies House lists a John Guthrie as active director of that company", "topics_hint": "historic castle ownership, sporting estates, Tudor portrait collection", "found_by": "agent"}
+{"person_id": "P11110", "type": "profile", "url": "https://thescarboroughnews.co.uk/news/people/scarborough-businessman-john-guthrie-on-the-sunday-times-rich-list-heres-how-much-he-is-worth-850397", "title": "Scarborough businessman John Guthrie on The Sunday Times Rich List: here's how much he is worth", "outlet": "Scarborough News", "date": "", "length_sec": 0, "language": "en", "role": "about", "identity_confidence": "medium", "identity_reason": "Scarborough businessman who runs the property group Broadland Properties, matching the card's property source of wealth; page not readable in this sandbox, so details come from search summary", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P11110", "done": true, "categories_empty": ["podcasts", "video", "own_writing", "social", "earnings_call", "philanthropy", "second_degree", "non_english", "culture"], "notes": "Identity: the common name matched through search to a UK property businessman (chairman or director of a family property group; card says Property, UK). Companies House officer record and a fetched estate-owner page support the property role; age and first name not confirmed on fetched pages. Most screen YouTube items are other people with the same name (novelist, football club, audiobooks, boxing, religious, testimonials) and are marked wrong_person; five own-channel or uncertain items are marked low. Searched: 19 web queries (identity, property role, Rich List, OBE and charity, rugby club, interviews, sporting estate, art, LinkedIn, Instagram or X, podcast, horse racing or golf, annual report, author or op-ed, Polish-language), 13 YouTube helper queries, no ProPublica (UK person). Several results (UK News, Bridlington Free Press, powerbase) were blocked to fetch in this sandbox; the UK News item is listed from its search result only. No wiki page surfaced for this person. No associates confirmed on fetched pages. No culture titles found. No elected office, government post, party office or party founding found in the searches run."}
