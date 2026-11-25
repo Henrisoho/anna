@@ -109,3 +109,5 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P09933 | Ron Dennis | UK business ambassador (to 2019); DSIT non-executive director (2023-2024) |
 | P09883 | Fred Hu | Hong Kong government advisory committee and securities-regulator advisory seats (per bios) |
 | P09824 | Pang Qingnian | reported Zhejiang provincial people's congress deputy (search summary only) |
+| P09779 | Wilbur Ross | former US Commerce Secretary (2017-2021); party office per Wikipedia |
+| P09776 | Scott T. Ford | appointed state university board seat (2024) |
