@@ -569,3 +569,5 @@ P13281 to P13297 (17 people: Wehrly, Roberts, Spokes, Short, Seybold, Warren, Sa
 - P09009 Chen Feng (card says Compass): the card's Wikipedia, age and education describe a different Chen Feng (airline group co-founder). Card may need a rebuild; skipped as unresolved.
 
 - P08949 Gerald Ronson: convicted in the 1990 Guinness share-trading case (well documented, including on his Wikipedia page). Reputational flag, same bucket as Tim Martin and Marciano; Henri to decide.
+
+- P08910 David Copperfield: subject of widely reported sexual misconduct allegations (2024 press investigations). Reputational flag, same bucket as Cosby; Henri to decide. Strong culture list already captured (9 books).
