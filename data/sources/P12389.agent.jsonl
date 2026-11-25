@@ -1,0 +1,26 @@
+{"person_id": "P12389", "type": "talk", "url": "https://www.youtube.com/watch?v=oZ7GrGil_fY", "title": "Mugavari Agri Students Meet 2023 - Speech by Mr. R. Rajendran", "outlet": "Mugavari Foundation", "date": "", "language": "en", "length_sec": 277, "role": "appearance", "identity_confidence": "high", "identity_reason": "description names Mr. R. Rajendran, Managing Director of Rasi Seeds, Coimbatore", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P12389", "type": "second_degree", "url": "https://biospectrumindia.com/news/95/2815/cotton-king.html", "title": "Cotton King", "outlet": "BioSpectrum", "date": "", "language": "en", "length_sec": 0, "role": "second_degree", "speaker": "Muthu Gounder Ramasami", "identity_confidence": "medium", "identity_reason": "founder interview that names the person as executive director of Rasi Seeds", "topics_hint": "", "found_by": "agent"}
+{"verify": "https://www.youtube.com/watch?v=gWy7sAscdf4", "identity_confidence": "low", "person_id": "P12389"}
+{"verify": "https://www.youtube.com/watch?v=N7WZDqaWMTg", "identity_confidence": "low", "person_id": "P12389"}
+{"verify": "https://www.youtube.com/watch?v=jx4bKEPqT3Y", "identity_confidence": "low", "person_id": "P12389"}
+{"verify": "https://www.youtube.com/watch?v=3EueOuOO_y4", "identity_confidence": "low", "person_id": "P12389"}
+{"verify": "https://www.youtube.com/watch?v=3BQ0LPH-61k", "identity_confidence": "wrong_person", "person_id": "P12389"}
+{"verify": "https://www.youtube.com/watch?v=r-0PNu7qhRA", "identity_confidence": "wrong_person", "person_id": "P12389"}
+{"verify": "https://www.youtube.com/watch?v=_B2AjYRWYpk", "identity_confidence": "low", "person_id": "P12389"}
+{"verify": "https://www.youtube.com/watch?v=Nop0O6F3LEk", "identity_confidence": "wrong_person", "person_id": "P12389"}
+{"verify": "https://www.youtube.com/watch?v=1p_WAg54sGY", "identity_confidence": "low", "person_id": "P12389"}
+{"verify": "https://www.youtube.com/watch?v=IkrhWqUtsxw", "identity_confidence": "wrong_person", "person_id": "P12389"}
+{"verify": "https://www.youtube.com/watch?v=0mu7-kcDPw8", "identity_confidence": "wrong_person", "person_id": "P12389"}
+{"verify": "https://www.youtube.com/watch?v=ts8WELfXnRw", "identity_confidence": "low", "person_id": "P12389"}
+{"verify": "https://www.youtube.com/watch?v=RQZ01MzePj8", "identity_confidence": "wrong_person", "person_id": "P12389"}
+{"verify": "https://www.youtube.com/watch?v=HlYMftKL5Ag", "identity_confidence": "low", "person_id": "P12389"}
+{"verify": "https://www.youtube.com/watch?v=XBoA_SgNM8k", "identity_confidence": "low", "person_id": "P12389"}
+{"verify": "https://www.youtube.com/watch?v=jreYKC_Qgz0", "identity_confidence": "wrong_person", "person_id": "P12389"}
+{"verify": "https://www.youtube.com/watch?v=ysAooflwSZY", "identity_confidence": "wrong_person", "person_id": "P12389"}
+{"verify": "https://www.youtube.com/watch?v=7js6FdZeE3U", "identity_confidence": "wrong_person", "person_id": "P12389"}
+{"verify": "https://www.youtube.com/watch?v=n925sTK_p-o", "identity_confidence": "low", "person_id": "P12389"}
+{"verify": "https://www.youtube.com/watch?v=NqXUF7hHulM", "identity_confidence": "wrong_person", "person_id": "P12389"}
+{"verify": "https://www.youtube.com/watch?v=guurw1_kNBI", "identity_confidence": "wrong_person", "person_id": "P12389"}
+{"verify": "https://www.youtube.com/watch?v=j5GxKHFgrNs", "identity_confidence": "wrong_person", "person_id": "P12389"}
+{"verify": "https://www.youtube.com/watch?v=cB6gNwKIyw0", "identity_confidence": "low", "person_id": "P12389"}
+{"person_id": "P12389", "done": true, "categories_empty": ["social_account", "earnings_call", "filing", "philanthropy", "ownership", "own_writing", "culture"], "notes": "Ran 19 web searches (identity, interview, podcast, awards and talks, hobbies, favourite book, social accounts, golf and cricket, car collection, music, Tamil-language search, charity and foundation, annual report, opinion column) and 10 YouTube helper queries. The company's own website could not be fetched in this sandbox, so the identity tie rests on search results and a fetched 2006-era trade profile. No social accounts found. No personal foundation or trust found, only company CSR pages. No filings or earnings calls for the person. No books or works named by the person found. Hobbies not found. Elected office, government post, party office or party founding for the person or spouse: none found in searches."}

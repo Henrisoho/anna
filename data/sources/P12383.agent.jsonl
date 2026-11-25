@@ -1,0 +1,16 @@
+{"person_id": "P12383", "type": "talk", "url": "https://www.youtube.com/watch?v=JhC3Z4KGcg0", "title": "Address by Sophie Ahmed", "outlet": "Project Kheliya", "date": "", "language": "en", "length_sec": 980, "role": "appearance", "identity_confidence": "low", "identity_reason": "same name only; no fetched page ties this speaker to the card's company", "topics_hint": "", "found_by": "agent"}
+{"verify": "https://www.youtube.com/watch?v=HRHXcMV82MQ", "identity_confidence": "wrong_person", "person_id": "P12383"}
+{"verify": "https://www.youtube.com/watch?v=QDeUCN41LlI", "identity_confidence": "wrong_person", "person_id": "P12383"}
+{"verify": "https://www.youtube.com/watch?v=hJRQS_E-s0I", "identity_confidence": "low", "person_id": "P12383"}
+{"verify": "https://www.youtube.com/watch?v=VeQVyFGH38Q", "identity_confidence": "low", "person_id": "P12383"}
+{"verify": "https://www.youtube.com/watch?v=jHmwcCyK2lg", "identity_confidence": "low", "person_id": "P12383"}
+{"verify": "https://www.youtube.com/watch?v=QdrJUD0Loqo", "exclude": "private_family", "person_id": "P12383"}
+{"verify": "https://www.youtube.com/watch?v=Mq-TysPwkjA", "identity_confidence": "low", "person_id": "P12383"}
+{"verify": "https://www.youtube.com/watch?v=6zqfTYXV2VI", "identity_confidence": "wrong_person", "person_id": "P12383"}
+{"verify": "https://www.youtube.com/watch?v=HbKnkK2zBgg", "identity_confidence": "wrong_person", "person_id": "P12383"}
+{"verify": "https://www.youtube.com/watch?v=hyP8SlGkxmo", "identity_confidence": "low", "person_id": "P12383"}
+{"verify": "https://www.youtube.com/watch?v=KI0CuykuCDA", "identity_confidence": "wrong_person", "person_id": "P12383"}
+{"verify": "https://www.youtube.com/watch?v=_TBuN7VMEnQ", "identity_confidence": "wrong_person", "person_id": "P12383"}
+{"verify": "https://www.youtube.com/watch?v=6GY_TLcaqkQ", "identity_confidence": "wrong_person", "person_id": "P12383"}
+{"verify": "https://www.youtube.com/watch?v=-JEieirQXNY", "identity_confidence": "wrong_person", "person_id": "P12383"}
+{"person_id": "P12383", "done": true, "categories_empty": ["podcast_episode", "social_account", "earnings_call", "filing", "philanthropy", "ownership", "own_writing", "culture", "profile", "second_degree"], "notes": "Ran 16 web searches (identity, interview, podcast, hobbies, art, travel and sports angles, favourite books, named-after works, social accounts, philanthropy, AGM speeches, shareholding, Hindi-language search) and 10 YouTube helper queries. The screen's Sophie Ahmed items are almost all a different person (events-technology, UK radio, Uganda, audiobook), so they are marked wrong_person. No podcast, interview, profile or own writing where this person speaks was found. Person is tied to the company only by shareholding and promoter-group listings, which are not speech sources. Elected office, government post, party office or party founding for the person or spouse: none found in searches."}
