@@ -1,0 +1,2 @@
+{"person_id": "P14022", "identity_fix": "card_wrong", "field": "name", "reason": "Card names a family group rather than one person, so it cannot be matched to a single person's public sources; no further searching per the identity rule"}
+{"person_id": "P14022", "done": true, "categories_empty": [], "notes": "Family card (not one person), so identity_fix card_wrong on name was written and no searching or verify lines were done, per the identity rule. Screen items were not reviewed. Nothing searched, so categories_empty is left empty to avoid a top-up pass on a family group."}
