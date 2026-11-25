@@ -97,3 +97,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P10721 | Rohini Nilekani | spouse Nandan Nilekani was UIDAI chairman (cabinet rank) and a 2014 Lok Sabha candidate |
 | P10590 | Akshata Murty | spouse Rishi Sunak, former UK Prime Minister and sitting MP |
 | P10582 | Amitabh Bachchan | former Lok Sabha MP (1984-1987); spouse Jaya Bachchan is a Rajya Sabha MP |
+| P10449 | Frank Bisignano | US Social Security Commissioner and IRS CEO (sitting) |
