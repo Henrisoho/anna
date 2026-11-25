@@ -115,3 +115,5 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P09559 | Ajay Singh (SpiceJet) | Wikipedia describes a government advisory and officer-level post (unverified elsewhere) |
 | P09545 | Michelle Bunch | spouse Gordy Bunch held an elected township board post |
 | P09345 | Nicolai Tangen | appointed CEO of Norges Bank Investment Management (state sovereign fund) |
+| P09254 | A. Gary Klesch | US Treasury official post in the 1970s (per Wikipedia) |
+| P09252 | Paul B. Prager | possible past naval aide to the Navy Secretary (search summary only, unverified) |
