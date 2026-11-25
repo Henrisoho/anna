@@ -1,0 +1,19 @@
+{"person_id": "P12800", "identity_fix": "card_wrong", "field": "source_of_wealth", "reason": "Fetched Envestnet board page lists no Christian Asmar, and a fetched Panabee quote page identifies Christian A. Asmar as co-founder of Impactive Capital joining the Marriott Vacations Worldwide board, not a WEX or Envestnet director"}
+{"verify": "https://www.youtube.com/watch?v=s81Udz46hN8", "identity_confidence": "low", "person_id": "P12800"}
+{"verify": "https://www.youtube.com/watch?v=KfX9fP0Jn7I", "identity_confidence": "low", "person_id": "P12800"}
+{"verify": "https://www.youtube.com/watch?v=tNT24zL3F4o", "identity_confidence": "low", "person_id": "P12800"}
+{"verify": "https://www.youtube.com/watch?v=7iR4mzQSbY4", "identity_confidence": "low", "person_id": "P12800"}
+{"verify": "https://www.youtube.com/watch?v=0bEpTo2l5-U", "identity_confidence": "low", "person_id": "P12800"}
+{"verify": "https://www.youtube.com/watch?v=6-4rnsy3QYg", "identity_confidence": "low", "person_id": "P12800"}
+{"verify": "https://www.youtube.com/watch?v=-e60vkMYWSs", "identity_confidence": "low", "person_id": "P12800"}
+{"verify": "https://www.youtube.com/watch?v=0Ajq3Zat-RA", "identity_confidence": "low", "person_id": "P12800"}
+{"verify": "https://www.youtube.com/watch?v=Wos9BT2mVDA", "identity_confidence": "low", "person_id": "P12800"}
+{"verify": "https://www.youtube.com/watch?v=iGYkLYJudFc", "identity_confidence": "low", "person_id": "P12800"}
+{"verify": "https://www.youtube.com/watch?v=eL4fq_QUArI", "exclude": "private_family", "person_id": "P12800"}
+{"verify": "https://www.youtube.com/watch?v=onbZFxOhch8", "identity_confidence": "low", "person_id": "P12800"}
+{"verify": "https://www.youtube.com/watch?v=KqvM6o5m71U", "identity_confidence": "low", "person_id": "P12800"}
+{"verify": "https://www.youtube.com/watch?v=eg54Wj00J54", "identity_confidence": "low", "person_id": "P12800"}
+{"verify": "https://www.youtube.com/watch?v=q5PBuMPJi3c", "identity_confidence": "low", "person_id": "P12800"}
+{"verify": "https://www.youtube.com/watch?v=AIP3eIpXxLw", "identity_confidence": "low", "person_id": "P12800"}
+{"verify": "https://www.youtube.com/watch?v=oF4-ET9wmPA", "identity_confidence": "low", "person_id": "P12800"}
+{"person_id": "P12800", "done": true, "categories_empty": ["podcast_episode", "video", "article_interview", "profile", "op_ed", "newsletter", "social_account", "earnings_call", "filing", "philanthropy", "ownership", "second_degree", "culture"], "notes": "Identity unresolved for the card's company and role. Searched: WEX and Envestnet director roles (3 searches, plus fetched Envestnet board page, which lists no Christian Asmar; WEX proxy page blocked), Impactive Capital co-founder interviews (fetched only a Marriott Vacations quote page for a different board seat). No source added for the card person, so no category was searched further. The screen gaming and vlog channel items under this name have no tie to the card person and are marked low. Spouse not researched. No elected office, government post, party office or party founding found in searches run."}
