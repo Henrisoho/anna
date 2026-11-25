@@ -1,0 +1,21 @@
+{"person_id": "P12515", "identity_fix": "card_wrong", "field": "source_of_wealth", "reason": "Five searches found name-matched pages describing a different person (founder of a non-profit organisation); no fetched page links this person to PI Industries"}
+{"person_id": "P12515", "verify": "https://www.youtube.com/watch?v=7R5YhHpLFdU", "identity_confidence": "wrong_person"}
+{"person_id": "P12515", "verify": "https://www.youtube.com/watch?v=c5n6tqZqXRU", "identity_confidence": "wrong_person"}
+{"person_id": "P12515", "verify": "https://www.youtube.com/watch?v=xh4NZv_CBwg", "identity_confidence": "wrong_person"}
+{"person_id": "P12515", "verify": "https://www.youtube.com/watch?v=BKC_XRnQbQI", "identity_confidence": "wrong_person"}
+{"person_id": "P12515", "verify": "https://www.youtube.com/watch?v=CKBWI9RDZ0o", "identity_confidence": "wrong_person"}
+{"person_id": "P12515", "verify": "https://www.youtube.com/watch?v=W3kO3VxgC2U", "identity_confidence": "wrong_person"}
+{"person_id": "P12515", "verify": "https://www.youtube.com/watch?v=xJU4T1EGjk4", "identity_confidence": "wrong_person"}
+{"person_id": "P12515", "verify": "https://www.youtube.com/watch?v=eMWEuyEM4Vk", "identity_confidence": "wrong_person"}
+{"person_id": "P12515", "verify": "https://www.youtube.com/watch?v=dlgvVV6ZM-I", "identity_confidence": "wrong_person"}
+{"person_id": "P12515", "verify": "https://www.youtube.com/watch?v=pvkZ1EgeyKo", "identity_confidence": "wrong_person"}
+{"person_id": "P12515", "verify": "https://www.youtube.com/watch?v=sM2rt4bNoZs", "identity_confidence": "wrong_person"}
+{"person_id": "P12515", "verify": "https://www.youtube.com/watch?v=Tew499tevuk", "identity_confidence": "wrong_person"}
+{"person_id": "P12515", "verify": "https://www.youtube.com/watch?v=8aq37kThcdc", "identity_confidence": "wrong_person"}
+{"person_id": "P12515", "verify": "https://www.youtube.com/watch?v=kKB7Z8yx8Cs", "identity_confidence": "wrong_person"}
+{"person_id": "P12515", "verify": "https://www.youtube.com/watch?v=NA5a-UtC8jw", "identity_confidence": "wrong_person"}
+{"person_id": "P12515", "verify": "https://www.youtube.com/watch?v=I-MU0xQsJWY", "identity_confidence": "wrong_person"}
+{"person_id": "P12515", "verify": "https://www.youtube.com/watch?v=mPRD4_hDS-E", "identity_confidence": "wrong_person"}
+{"person_id": "P12515", "verify": "https://www.youtube.com/watch?v=Z71G5LW9umE", "identity_confidence": "wrong_person"}
+{"person_id": "P12515", "verify": "https://www.youtube.com/watch?v=XBqh0M7oa-8", "identity_confidence": "wrong_person"}
+{"person_id": "P12515", "done": true, "categories_empty": ["1 podcast", "2 video", "3 written interview", "4 own writing", "5 social", "6 earnings call", "7 philanthropy", "8 ownership", "9 second-degree", "10 non-English", "11 culture"], "notes": "Identity unresolved after 5 web searches: the name-matched pages describe a different person and organisation from the card's company, and no fetched page links them to PI Industries. No sources added and categories not searched. Screen items marked wrong_person. Elected office, government or official post, party office or party founding: none seen in the pages found; not searched further. Spouse not identified."}

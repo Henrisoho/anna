@@ -1,0 +1,8 @@
+{"person_id": "P12512", "identity_fix": "deceased", "url": "https://indiaeducationdiary.in/crystal-crop-protection-limited-launches-scholarship-program-worth-rs-33-lakhs-for-the-1st-year-empowering-girl-students-in-agriculture-studies/", "reason": "Fetched company news page (dated May 10, 2024) describes the card person as deceased"}
+{"person_id": "P12512", "verify": "https://www.youtube.com/watch?v=9dCqfPSyUuk", "identity_confidence": "low"}
+{"person_id": "P12512", "verify": "https://www.youtube.com/watch?v=wH29EdFmJeM", "identity_confidence": "low"}
+{"person_id": "P12512", "exclude": "private_family", "verify": "https://www.youtube.com/watch?v=IzmM7rP5Xzk"}
+{"person_id": "P12512", "exclude": "private_family", "verify": "https://www.youtube.com/watch?v=dA7xhUcClYg"}
+{"person_id": "P12512", "verify": "https://www.youtube.com/watch?v=Q58sgfWMcZs", "identity_confidence": "low"}
+{"person_id": "P12512", "exclude": "private_family", "verify": "https://www.youtube.com/watch?v=KNt5L22IycY"}
+{"person_id": "P12512", "done": true, "categories_empty": ["1 podcast", "2 video", "3 written interview", "4 own writing", "5 social", "6 earnings call", "7 philanthropy", "8 ownership", "9 second-degree", "10 non-English", "11 culture"], "notes": "Identity fix: a fetched company news page describes the card person as deceased, so searching stopped after one web search and two page reads. No categories searched and no sources added. Screen items marked low or excluded. Elected office, government or official post, party office or party founding: not searched."}
