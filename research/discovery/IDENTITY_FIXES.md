@@ -535,3 +535,5 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 ## Farallon group cards (need Henri's call)
 
 P13281 to P13297 (17 people: Wehrly, Roberts, Spokes, Short, Seybold, Warren, Saito, Patel, Dapice, Gehani, Dreyfuss, Kim, Giauque, Linn, Luo, Fried, Dunn) all come from the SEC insider list as "Lantheus Holdings - Other" with the same $270.9M each. They are Farallon Capital partners and staff who sign the Farallon group's Lantheus filings. The $270.9M is the group's joint stake, copied onto every member, not personal wealth, and the card company (Lantheus) is wrong. Discovery agents could not tie them to Lantheus, so all 17 are paused in skip_ids.txt. If wanted, re-run the senior ones (e.g. Fried, Giauque, Spokes, Wehrly) as Farallon Capital managing partners with no net worth figure. The NextDecade group (P15004 to P15007, $137.2M each) has the same pattern.
+
+- P11414 Alan Gibbs: card says UK, Industry, no company. Searches return the New Zealand businessman (Gibbs Amphibians, Gibbs Farm). Likely the same person; needs a company term on the card before re-running.
