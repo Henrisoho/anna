@@ -531,3 +531,7 @@ Wrong Wikipedia links are removed automatically. Everything below needs a human 
 | P21309 | Jack Hidary | wikipedia_right | {"url": "https://en.wikipedia.org/wiki/Jack_Hidary", "reason": "card check no_summary; page confirmed as the SandboxAQ CEO"} |
 | P21878 | Parag Agrawal | wikipedia_right | {"person_id": "P21878", "url": "https://en.wikipedia.org/wiki/Parag_Agrawal", "reason": "Raw page confirms Twitter CEO who founded Parallel Web Systems, IIT Bombay and Stanford; matches card"} |
 | P22076 | Matt Clifford | card_wrong | {"field": "age", "reason": "Wikipedia gives birth month November 1985 only; card age 41 may be 40 depending on birthday"} |
+
+## Farallon group cards (need Henri's call)
+
+P13281 to P13297 (17 people: Wehrly, Roberts, Spokes, Short, Seybold, Warren, Saito, Patel, Dapice, Gehani, Dreyfuss, Kim, Giauque, Linn, Luo, Fried, Dunn) all come from the SEC insider list as "Lantheus Holdings - Other" with the same $270.9M each. They are Farallon Capital partners and staff who sign the Farallon group's Lantheus filings. The $270.9M is the group's joint stake, copied onto every member, not personal wealth, and the card company (Lantheus) is wrong. Discovery agents could not tie them to Lantheus, so all 17 are paused in skip_ids.txt. If wanted, re-run the senior ones (e.g. Fried, Giauque, Spokes, Wehrly) as Farallon Capital managing partners with no net worth figure. The NextDecade group (P15004 to P15007, $137.2M each) has the same pattern.
