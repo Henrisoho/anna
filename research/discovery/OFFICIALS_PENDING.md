@@ -46,3 +46,5 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P13207 | Lord Alli | appointed life peer in the House of Lords |
 | P13211 | Sharon Harel | spouse held a government-appointed advisory chair and stood for elected office |
 | P13210 | Sir Ronald Cohen | advisory roles to UK governments; stood twice as a party candidate (not elected) |
+| P12987 | Vitaliy Haiduk | former NSDC secretary, Minister of Fuel and Energy, Deputy PM (Ukraine) |
+| P12989 | Valeriy Khoroshkovskyi | former elected and government posts (Ukraine) |
