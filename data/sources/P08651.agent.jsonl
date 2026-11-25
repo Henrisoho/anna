@@ -1,0 +1,16 @@
+{"person_id": "P08651", "verify": "https://www.youtube.com/watch?v=YyHWiG13k9M", "role": "mention", "identity_confidence": "low"}
+{"person_id": "P08651", "verify": "https://www.youtube.com/watch?v=aHxKbyS38Bk", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P08651", "verify": "https://www.youtube.com/watch?v=NlYzVoLg5Bg", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P08651", "verify": "https://www.youtube.com/watch?v=La9X-ULJlaU", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P08651", "verify": "https://www.youtube.com/watch?v=cpshbUER1K4", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P08651", "verify": "https://www.youtube.com/watch?v=aOaX19Yzi0E", "role": "mention", "identity_confidence": "low"}
+{"person_id": "P08651", "verify": "https://www.youtube.com/watch?v=sJDkw11MvBk", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P08651", "verify": "https://www.youtube.com/watch?v=E7_3k4kT9eU", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P08651", "verify": "https://www.youtube.com/watch?v=UxPFdJShFVo", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P08651", "verify": "https://www.youtube.com/watch?v=c4Y_w0jJtis", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P08651", "verify": "https://www.youtube.com/watch?v=6104xmW3NjU", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P08651", "verify": "https://www.youtube.com/watch?v=q6m-CpZJoeI", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P08651", "verify": "https://www.youtube.com/watch?v=Y1_XTWua67k", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P08651", "verify": "https://www.youtube.com/watch?v=InYWofn79pk", "role": "appearance", "identity_confidence": "low"}
+{"person_id": "P08651", "verify": "https://www.youtube.com/watch?v=mFht5diQ8Do", "role": "mention", "identity_confidence": "wrong_person"}
+{"person_id": "P08651", "done": true, "categories_empty": ["1 podcast", "2 video", "3 written", "4 own writing", "5 social", "6 earnings_call", "7 philanthropy", "8 ownership", "9 second_degree", "10 non_english", "11 culture"], "notes": "Identity unresolved. The card gives only UK and property, with no company or role. Five web searches (property developer, property investor interview, Companies House director or chairman, UK landlord or portfolio, British property tycoon) found no UK property person with this name. Most screen items are other people named Bill or Will and were marked wrong_person; generic title matches were marked low. Stopped after the identity searches, so no categories were searched (listed as unsearched for a later top-up). Elected office, government post, public body seat or party office: not determined, no evidence found."}
