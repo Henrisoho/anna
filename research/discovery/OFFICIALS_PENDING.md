@@ -121,3 +121,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P09138 | Liu Ruopeng | National People's Congress deputy and party member (per Wikipedia) |
 | P08949 | Gerald Ronson | Member, UK Holocaust Memorial Foundation (government-appointed body, per GOV.UK) |
 | P08953 | Wende Kotouc | seat on a public airport authority board (filing summaries; may be appointed) |
+| P08950 | Sir Martin Franklin | Antigua and Barbuda Special Economic Envoy from 2015 (per Wikipedia) |

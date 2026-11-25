@@ -1,0 +1,28 @@
+{"person_id": "P08945", "verify": "https://www.youtube.com/watch?v=QA3FOm5pEmk", "identity_confidence": "wrong_person"}
+{"person_id": "P08945", "verify": "https://www.youtube.com/watch?v=ZSZ5zQylPqU", "identity_confidence": "wrong_person"}
+{"person_id": "P08945", "verify": "https://www.youtube.com/watch?v=x0DUx6XhiM0", "identity_confidence": "wrong_person"}
+{"person_id": "P08945", "verify": "https://www.youtube.com/watch?v=d46XSnRtPTY", "identity_confidence": "wrong_person"}
+{"person_id": "P08945", "verify": "https://www.youtube.com/watch?v=NUlbVyy1c_U", "identity_confidence": "wrong_person"}
+{"person_id": "P08945", "verify": "https://www.youtube.com/watch?v=CjzAPMY4v2U", "identity_confidence": "wrong_person"}
+{"person_id": "P08945", "verify": "https://www.youtube.com/watch?v=7nKO0WDFyus", "identity_confidence": "wrong_person"}
+{"person_id": "P08945", "verify": "https://www.youtube.com/watch?v=ftApY8vrdYs", "identity_confidence": "wrong_person"}
+{"person_id": "P08945", "verify": "https://www.youtube.com/watch?v=TA0Y_h07__A", "identity_confidence": "wrong_person"}
+{"person_id": "P08945", "verify": "https://www.youtube.com/watch?v=V3PKIAbcH9c", "identity_confidence": "wrong_person"}
+{"person_id": "P08945", "verify": "https://www.youtube.com/watch?v=vm0emJ4WWg0", "identity_confidence": "wrong_person"}
+{"person_id": "P08945", "verify": "https://www.youtube.com/watch?v=xz4zWbccMOw", "identity_confidence": "wrong_person"}
+{"person_id": "P08945", "verify": "https://www.youtube.com/watch?v=JdYxy82pqac", "identity_confidence": "wrong_person"}
+{"person_id": "P08945", "verify": "https://www.youtube.com/watch?v=VyGfNHU6eR0", "identity_confidence": "wrong_person"}
+{"person_id": "P08945", "verify": "https://www.youtube.com/watch?v=aJkKDsFPgAE", "identity_confidence": "wrong_person"}
+{"person_id": "P08945", "verify": "https://www.youtube.com/watch?v=SFaxHXVNoOA", "identity_confidence": "wrong_person"}
+{"person_id": "P08945", "verify": "https://www.youtube.com/watch?v=W7K4UFJRlvY", "identity_confidence": "wrong_person"}
+{"person_id": "P08945", "verify": "https://www.youtube.com/watch?v=JqsG9HRR3o8", "identity_confidence": "wrong_person"}
+{"person_id": "P08945", "verify": "https://www.youtube.com/watch?v=EXIPiIldAIA", "identity_confidence": "wrong_person"}
+{"person_id": "P08945", "verify": "https://www.youtube.com/watch?v=EofEsiYKzXQ", "identity_confidence": "wrong_person"}
+{"person_id": "P08945", "verify": "https://www.youtube.com/watch?v=Fb9jCusj3LU", "identity_confidence": "wrong_person"}
+{"person_id": "P08945", "verify": "https://www.youtube.com/watch?v=xYzzHqYCdrM", "identity_confidence": "low"}
+{"person_id": "P08945", "verify": "https://www.youtube.com/watch?v=TAe_ch-Tsio", "identity_confidence": "wrong_person"}
+{"person_id": "P08945", "verify": "https://www.youtube.com/watch?v=XVC4GAqVDAI", "identity_confidence": "wrong_person"}
+{"person_id": "P08945", "identity_fix": "wikipedia_wrong", "wrong_url": "https://en.wikipedia.org/wiki/Yu_Dong", "reason": "fetched page is Yu Dong, Bona Film Group film producer and distributor, not the Cubic Sensor and Instrument director on the card"}
+{"person_id": "P08945", "identity_fix": "card_wrong", "field": "age", "reason": "age 55 matches the Bona film producer on the Wikipedia page; the Cubic-linked person was not verified, so the age is unconfirmed"}
+{"person_id": "P08945", "identity_fix": "card_wrong", "field": "education", "reason": "Beijing Film Academy matches the Bona film producer on the Wikipedia page, not a source for the Cubic-linked person"}
+{"person_id": "P08945", "done": true, "categories_empty": ["podcast_episode", "video", "article_interview", "profile", "op_ed", "social_account", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english", "culture"], "notes": "Identity unresolved. 5 WebSearch calls (Cubic Sensor director, Wikipedia, Chinese-language company search, Youhui Investment, Wuhan Dashan Precision Furnace) and 1 YouTube helper call with 3 queries; stopped under the identity rule. Only snippet-level hints link a Yu Dong to Cubic Sensor and Instrument (not fetched; the company profile page fetched lists no Yu Dong among key executives). The Wikipedia page on the card is a film producer, not a match. All 24 existing screen items are other people with the same name (or songs/dramas) and are marked wrong_person or low. No elected office, government post, party office or party founding was found for the card person; the spouse was not researched. Culture, social, podcast, and other categories not searched for the card person."}
