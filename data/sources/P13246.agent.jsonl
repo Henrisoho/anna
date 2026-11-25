@@ -1,0 +1,15 @@
+{"person_id": "P13246", "identity_fix": "wikipedia_wrong", "wrong_url": "https://en.wikipedia.org/wiki/Lakshmi_Narayanan", "reason": "Page describes a Cognizant co-founder and former CEO (Cognizant board and NASSCOM roles), not the Amalgamations director on the card"}
+{"person_id": "P13246", "identity_fix": "card_wrong", "field": "education", "reason": "Education on the card matches the Cognizant co-founder page, not the Amalgamations person; no source for the card's person's education found"}
+{"person_id": "P13246", "identity_fix": "card_wrong", "field": "age", "reason": "Age on the card matches the Cognizant co-founder page (born 1953); no source for the Amalgamations person's age found"}
+{"person_id": "P13246", "verify": "https://www.youtube.com/watch?v=maHWJAyjGtc", "identity_confidence": "wrong_person"}
+{"person_id": "P13246", "verify": "https://www.youtube.com/watch?v=ZJ9tj4aSK7M", "identity_confidence": "low"}
+{"person_id": "P13246", "verify": "https://www.youtube.com/watch?v=SafYnIhpW6A", "identity_confidence": "low"}
+{"person_id": "P13246", "verify": "https://www.youtube.com/watch?v=ju7MFooAH_g", "identity_confidence": "low"}
+{"person_id": "P13246", "verify": "https://www.youtube.com/watch?v=YwgPhXpYQu4", "identity_confidence": "low"}
+{"person_id": "P13246", "verify": "https://www.youtube.com/watch?v=vGzYef0s_kY", "identity_confidence": "low"}
+{"person_id": "P13246", "verify": "https://www.youtube.com/watch?v=8YUAgyXZLbQ", "identity_confidence": "low"}
+{"person_id": "P13246", "verify": "https://www.youtube.com/watch?v=eSis8RECPlM", "identity_confidence": "low"}
+{"person_id": "P13246", "verify": "https://www.youtube.com/watch?v=takZ31NUVik", "identity_confidence": "low"}
+{"person_id": "P13246", "verify": "https://www.youtube.com/watch?v=tOw20FsjF_g", "identity_confidence": "low"}
+{"person_id": "P13246", "verify": "https://www.youtube.com/watch?v=yHWErpVuJn0", "identity_confidence": "low"}
+{"person_id": "P13246", "done": true, "categories_empty": ["1 podcast", "2 video", "3 written", "4 own writing", "5 social", "6 earnings", "7 philanthropy", "8 ownership", "9 second-degree", "10 non-English", "11 culture"], "notes": "Identity unresolved. Five web searches and YouTube queries on the name with the card's company (Amalgamations, Repco, T. Stanes, Chennai) found no interview or speech by a person tied to Amalgamations; the only tie is registry aggregator pages listing a director with that name, which are not sources. The card's Wikipedia page and its age and education match a different Lakshmi Narayanan (a Cognizant co-founder), so those are flagged. The screen items were not tied to the card's company and are marked low, and one Cognizant item is marked wrong_person. Searching stopped after the first five searches as the rule requires, so the categories are unsearched. No search on elected office or government posts was run for the card's person."}
