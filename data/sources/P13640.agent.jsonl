@@ -1,0 +1,27 @@
+{"person_id": "P13640", "identity_fix": "wikipedia_wrong", "wrong_url": "https://en.wikipedia.org/wiki/Shane_Bugbee", "reason": "page describes an artist, publisher and filmmaker, not a car sales or property businessman"}
+{"verify": "https://www.youtube.com/watch?v=8J0KyWabrII", "identity_confidence": "wrong_person", "person_id": "P13640"}
+{"verify": "https://www.youtube.com/watch?v=TcBu06qV9FA", "identity_confidence": "wrong_person", "person_id": "P13640"}
+{"verify": "https://www.youtube.com/watch?v=CM6PpU92v3Y", "identity_confidence": "wrong_person", "person_id": "P13640"}
+{"verify": "https://www.youtube.com/watch?v=Te5LpwNBAew", "identity_confidence": "wrong_person", "person_id": "P13640"}
+{"verify": "https://www.youtube.com/watch?v=6JxdsU0aFnM", "identity_confidence": "low", "person_id": "P13640"}
+{"verify": "https://www.youtube.com/watch?v=i4lLSPlENJU", "identity_confidence": "low", "person_id": "P13640"}
+{"verify": "https://www.youtube.com/watch?v=b6p1zGNH65s", "identity_confidence": "low", "person_id": "P13640"}
+{"verify": "https://www.youtube.com/watch?v=TRZBvnTYMRE", "identity_confidence": "low", "person_id": "P13640"}
+{"verify": "https://www.youtube.com/watch?v=uLbrqaIa-jI", "identity_confidence": "wrong_person", "person_id": "P13640"}
+{"verify": "https://www.youtube.com/watch?v=uT4Isxo-UmI", "identity_confidence": "wrong_person", "person_id": "P13640"}
+{"verify": "https://www.youtube.com/watch?v=RZH6k57UJMI", "identity_confidence": "wrong_person", "person_id": "P13640"}
+{"verify": "https://www.youtube.com/watch?v=-F7E5LFQAxw", "identity_confidence": "wrong_person", "person_id": "P13640"}
+{"verify": "https://www.youtube.com/watch?v=RLes2sjiSM0", "identity_confidence": "low", "person_id": "P13640"}
+{"verify": "https://www.youtube.com/watch?v=rx2njqMDP4Y", "identity_confidence": "low", "person_id": "P13640"}
+{"verify": "https://www.youtube.com/watch?v=QOWFEhGrtek", "identity_confidence": "low", "person_id": "P13640"}
+{"verify": "https://www.youtube.com/watch?v=pzR0SYVr6jg", "identity_confidence": "wrong_person", "person_id": "P13640"}
+{"verify": "https://www.youtube.com/watch?v=0UPduzI5EXs", "identity_confidence": "low", "person_id": "P13640"}
+{"verify": "https://www.youtube.com/watch?v=rXs7Nx8n5fU", "identity_confidence": "wrong_person", "person_id": "P13640"}
+{"verify": "https://x.com/shanebugbee", "identity_confidence": "wrong_person", "person_id": "P13640"}
+{"verify": "https://www.linkedin.com/in/shane-bugbee-129439a/", "identity_confidence": "wrong_person", "person_id": "P13640"}
+{"verify": "https://www.linkedin.com/in/shanebugbee/", "identity_confidence": "wrong_person", "person_id": "P13640"}
+{"verify": "https://www.instagram.com/shanebugbee/", "identity_confidence": "wrong_person", "person_id": "P13640"}
+{"verify": "https://www.facebook.com/shanebugbee", "identity_confidence": "wrong_person", "person_id": "P13640"}
+{"verify": "http://shanebugbee.com/", "identity_confidence": "wrong_person", "person_id": "P13640"}
+{"verify": "http://www.mikehuntsonfire.com/", "identity_confidence": "wrong_person", "person_id": "P13640"}
+{"person_id": "P13640", "done": true, "categories_empty": ["podcast", "video", "written_interview", "own_writing", "social", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english", "culture"], "notes": "Identity unresolved: after 5 web searches no source tied a Michael Hunt in car sales or property (UK) to the card. The card's Wikipedia and Wikidata point to an artist and publisher (Shane Bugbee), so those were flagged wrong and not used. Existing screen items were marked wrong_person or low for that reason; none was used as a source. Searching was stopped per the identity rule, so the other categories were not searched. Elected office, government post, party office or party founding: not determined for this person or spouse because identity is unresolved; no such role appeared in the five searches."}
