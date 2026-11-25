@@ -111,3 +111,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P09824 | Pang Qingnian | reported Zhejiang provincial people's congress deputy (search summary only) |
 | P09779 | Wilbur Ross | former US Commerce Secretary (2017-2021); party office per Wikipedia |
 | P09776 | Scott T. Ford | appointed state university board seat (2024) |
+| P09562 | Lord (David) Sainsbury | life peer; former Minister of Science and Innovation (1998-2006) |
