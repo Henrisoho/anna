@@ -1,0 +1,4 @@
+[
+ {"name": "Brian May", "relation": "business_partner", "source_url": "https://en.wikipedia.org/wiki/John_Deacon"},
+ {"name": "Roger Taylor", "relation": "business_partner", "source_url": "https://en.wikipedia.org/wiki/John_Deacon"}
+]
