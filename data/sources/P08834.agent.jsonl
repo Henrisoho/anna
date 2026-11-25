@@ -1,0 +1,41 @@
+{"person_id": "P08834", "identity_fix": "wikipedia_wrong", "wrong_url": "https://en.wikipedia.org/wiki/Jason_Chen_(businessman)", "reason": "Page is about Acer Inc. chairman and CEO Chen Chun-shen, not the Test Research chairman"}
+{"person_id": "P08834", "identity_fix": "card_wrong", "field": "education", "reason": "Education on card matches the Acer CEO page; no fetched source ties it to the Test Research chairman"}
+{"person_id": "P08834", "identity_fix": "card_wrong", "field": "age", "reason": "Age 66 comes from the name-matched Acer CEO page (born 1961); not confirmed for the Test Research chairman"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=xxIr3dbOJxU", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=NRHHNPuEn5Y", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=7lmVQJ01aBc", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=0Sifbpy398Y", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=fwgzYNYoqPY", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=YKeo2JJmitI", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=_dz9BoXkfnQ", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=N_dqcxr5dpM", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=oS5wKPJXi6k", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=IbPwAF6Iiwk", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=BD67Op7O6OM", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=hby9QUbGnJo", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=QkXV6jUR898", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=auM0KEWYGUM", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=Q0jdGTa_7Mk", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=DzPetEzG_n0", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=8ekcL3Xtn_A", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=6kfvM1YNXKo", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=lNlODQwgQ4M", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=_v8R2YEMFcM", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=oCBKhbRdZOI", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=EUTo-E_9r1E", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=mHevHem1F6A", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=g7Wa5DG98pE", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=p1332xgvd-E", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=ZHFmoB_PZVo", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=JhNK6OMv1o0", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=TzL0tPgY6B8", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=5c3f_vEbQzg", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=3hHSjYEYDXQ", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=k5glFCNUiWw", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=qUr0o_odul8", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=GJ8Y-kDumEg", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "verify": "https://www.youtube.com/watch?v=tF4Z-vcfc6Q", "identity_confidence": "wrong_person"}
+{"person_id": "P08834", "type": "article_interview", "url": "https://www.bnext.com.tw/article/5152/BN-ARTICLE-5152", "title": "科技輕巧風潮的新贏家", "outlet": "數位時代", "date": "2004-09-01", "language": "zh", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "high", "identity_reason": "Test Research (德律) chairman and general manager 陳玠源 quoted; company founder", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P08834", "type": "article_interview", "url": "https://www.businesstoday.com.tw/article/category/80393/post/200103150014/", "title": "德律科技稱霸華文市場", "outlet": "今周刊", "date": "2001-03-15", "language": "zh", "length_sec": 0, "role": "appearance", "speaker": "", "identity_confidence": "high", "identity_reason": "Test Research (德律) general manager 陳玠源 quoted and profiled", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P08834", "type": "profile", "url": "https://www.wnie.online/tri-chairman-named-in-harvard-business-reviews-2026-taiwan-top-100-best-performing-business-leaders/", "title": "TRI Chairman Named in Harvard Business Review’s “2026 Taiwan Top 100 Best-Performing Business Leaders”", "outlet": "What's New in Electronics", "date": "2026-08-19", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "medium", "identity_reason": "Founder and chairman of Test Research (card company); English first name not on this page", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P08834", "done": true, "categories_empty": ["podcast_episode", "video", "own_writing", "social_account", "earnings_call", "philanthropy", "ownership", "second_degree", "culture"], "notes": "Card person is Test Research (TRI) founder and chairman, Taipei. Card Wikipedia page and most screen items (about 34 music or news clips) are a different Jason Chen; all marked wrong_person. Searches run: 19 web searches (name and Chinese name with Test Research, Acer confusion checks, education, press, speeches, hobby angles: favorite book, golf, marathon, collection, film and music, podcast, philanthropy, own writing, social accounts, cofounder) and 11 YouTube helper queries. Found two Chinese-language feature articles and one company press release. No culture titles, hobbies, verified social accounts, podcasts or associates were found. Earnings call coverage found only quoted the CFO, not the chairman. Ownership figure seen only in a search summary, not fetched. Associates file is empty. Office status: the person holds chairmanship of a listed company (TWSE 3030); no elected office, government post, public body seat or party office seen."}
