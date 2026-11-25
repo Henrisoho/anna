@@ -541,3 +541,5 @@ P13281 to P13297 (17 people: Wehrly, Roberts, Spokes, Short, Seybold, Warren, Sa
 - P11227 Bill Cosby: paused (sexual assault conviction, later overturned; heavy reputational risk). Sources kept; Henri to confirm skip.
 
 - P11111 Gene Yoon: card wealth is a Neptune 10% owner who looks like the Bregal Sagemount managing partner, not the Fila Korea chairman on Wikipedia. Low confidence; card age and education fit Fila. Needs Henri or a filing check.
+
+- P11091 Jeffrey Aronson: card ties him to Garrett Motion. Likely the Centerbridge Partners co-founder (Centerbridge is a large Garrett holder). Re-run as Centerbridge co-founder if Henri agrees.
