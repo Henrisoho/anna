@@ -1,0 +1,3 @@
+{"person_id": "P11937", "identity_fix": "card_wrong", "field": "name", "reason": "The card names a family ('The Walduck family'), not one person; the card is for a family-owned hotel group, so no single person can be researched."}
+{"person_id": "P11937", "verify": "https://www.youtube.com/watch?v=i9aGnFrzXhA", "identity_confidence": "wrong_person"}
+{"person_id": "P11937", "done": true, "categories_empty": [], "notes": "Card is a family and not one person (card_wrong on name). No further searching was done per the family-card rule. The one screen item is about an unrelated public matter and is marked wrong_person."}
