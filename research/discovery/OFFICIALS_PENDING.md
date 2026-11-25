@@ -51,3 +51,5 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P12951 | Wang Xiaochuan | screen titles suggest CPPCC membership (national advisory body), unverified |
 | P12802 | Adam Portnoy | honorary consul general of Bulgaria (per Pioneer Institute bio) |
 | P12796 | Phebe Novakovic | former Defense Department and CIA official posts |
+| P12735 | Liu Chuanzhi | deputy to the 9th and 10th National People's Congress; party congress delegate |
+| P12793 | Vasyl Khmelnytsky | former People's Deputy of Ukraine (1998-2002, 2006-2014) |
