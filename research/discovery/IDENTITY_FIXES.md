@@ -549,3 +549,5 @@ P13281 to P13297 (17 people: Wehrly, Roberts, Spokes, Short, Seybold, Warren, Sa
 - P10899 Marc Murphy: card name is likely a misspelling of Mark Murphy, Micron EVP and CFO. Card Wikipedia URL points to the chef. Re-run as Mark Murphy (Micron CFO).
 
 - P10724 Sushil Parekh (Pidilite): only screen item is a YouTube video titled "Funeral Ceremony of Sushil Parekh". Likely deceased, not confirmed on a fetched page. Skipped.
+
+- P10636 Paul A. Friedman: the former Incyte CEO is very likely the same person (Madrigal co-founder and longtime CEO, Prelude chair). Agent did not merge without a linking page. Top-up should search Incyte plus Madrigal together.

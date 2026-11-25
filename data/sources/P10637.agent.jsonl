@@ -1,0 +1,29 @@
+{"verify": "https://www.youtube.com/watch?v=P2NHfrw_Y5s", "person_id": "P10637", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=J8i82uwWg9M", "person_id": "P10637", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=9zcthZLgqI4", "person_id": "P10637", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=ZSlKrudEB3w", "person_id": "P10637", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=r86CMN0U7zM", "person_id": "P10637", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=GYKmG3gbA-Q", "person_id": "P10637", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=_pEDedDf7RQ", "person_id": "P10637", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=E6hoSjnHm1Q", "person_id": "P10637", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=e3UlIvk4qp8", "person_id": "P10637", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=q--wVuwL-go", "person_id": "P10637", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=yKlMG_Jx-b0", "person_id": "P10637", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=0pbhzwBZtkE", "person_id": "P10637", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=ejLWC79fjcE", "person_id": "P10637", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=Ft5J0AVjZVQ", "person_id": "P10637", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=Yyk23xvSgFs", "person_id": "P10637", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=81Bt8M9JiJE", "person_id": "P10637", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=D_poH8xbGX8", "person_id": "P10637", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=wvavlLQtF6k", "person_id": "P10637", "identity_confidence": "wrong_person"}
+{"verify": "https://www.youtube.com/watch?v=t3WYPXXk3fE", "person_id": "P10637", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=q9RqZf7vbx4", "person_id": "P10637", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=4GhRTvEL3qw", "person_id": "P10637", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=xA1XSAkDMTA", "person_id": "P10637", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=ZHu_ssqeYxk", "person_id": "P10637", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=4ux8YGVmXA0", "person_id": "P10637", "identity_confidence": "low"}
+{"verify": "https://www.youtube.com/watch?v=9vhhUj5snz8", "person_id": "P10637", "identity_confidence": "low"}
+{"person_id": "P10637", "type": "filing", "url": "https://www.sec.gov/Archives/edgar/data/75362/000119312524072684/d48036ddef14a.htm", "title": "PACCAR INC - Form DEF 14A - FY2024", "outlet": "SEC EDGAR", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "PACCAR proxy listing John M. Pigott as director since 2009 and partner at Beta Business Ventures (search summary)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P10637", "type": "filing", "url": "https://www.sec.gov/Archives/edgar/data/0000075362/000119312513109022/d470453ddef14a.htm", "title": "PACCAR INC - Form DEF 14A - FY2013", "outlet": "SEC EDGAR", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "PACCAR proxy with director background for John M. Pigott (search summary)", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P10637", "type": "profile", "url": "https://paccar.com/about-us/board-of-directors/", "title": "Director Bios", "outlet": "PACCAR Inc", "date": "", "language": "en", "length_sec": 0, "role": "about", "identity_confidence": "medium", "identity_reason": "PACCAR board of directors page; page not readable in fetch, director listing seen in search summary", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P10637", "done": true, "categories_empty": ["podcast_episode", "video", "talk", "article_interview", "op_ed", "newsletter", "social_account", "earnings_call", "philanthropy", "ownership", "second_degree", "culture"], "notes": "Identity tied to PACCAR director via search summaries of SEC proxies and the PACCAR board page; PACCAR, MarketScreener, Crunchbase and fund-data pages could not be fetched (blocked), so the tie rests on search summaries. Searched YouTube (10 queries: PACCAR, Beta Business Ventures, interview, podcast, keynote, horse racing, golf, favourite book, natural resources, board and company) and about 16 web searches (identity, interviews, art and yachting hobby, philanthropy, social profiles, earnings calls, podcasts, books, horses, ownership, op-eds). ProPublica search for the name returned no foundation. No interviews, podcasts, talks, books, hobbies or culture references tied to this director were found. Most screen items are other people with the same name (chess, surgery, equine veterinary, coffee company, token exchange, a 1954 radio item) and were marked wrong_person or low. Neither he nor a spouse was found to hold or have held elected office, a government minister or official post, a party office, or to have founded a political party, based on the pages read. One screen item on political commentary was marked low."}
