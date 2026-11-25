@@ -1,0 +1,42 @@
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=R-LUQaWFU2I", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=8cA7TeCU50I", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=80L1ftdOphQ", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=C6l5p20yxwE", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=AnBpf86HHR0", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=UYsshW0f74s", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=0_DtmMMzxXM", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=qlBlwo4coqo", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=kGGYNq_grRM", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=S2FlzGvGIjY", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=-la5WxuQWUY", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=oVbOTJ-sExY", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=eKpEnbLHppw", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=DVs3JMAioJo", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=Njyh5SbyzuI", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=NP10TdUU_4E", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=yyLeQ5atXDg", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=3V9vjFfFSHE", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=50xyRGsB70o", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=DnOcLxzJzIg", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=oAstxzV97Q8", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=jJ8NgWx14S0", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=nO28dP1qBtA", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=7bWBLH_fY2c", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=ZOSquALXu-A", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=mTnhrNHnP_4", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=6-2Ov_GtUW8", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=RQv_asxjP3c", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=elqDxnoK-98", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=-8gRDcMt42I", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=n6n4zmGgaH0", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=zaKO-Xqb1B0", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=nd3XmZ_5VLw", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=SIsEb0mxvZE", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=oQa7uNdRlGc", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=QK5agNmNdR0", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=KoI4ZRQHjts", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "verify": "https://www.youtube.com/watch?v=0JMKXg5XMyE", "identity_confidence": "wrong_person"}
+{"person_id": "P10899", "identity_fix": "wikipedia_wrong", "wrong_url": "https://en.wikipedia.org/wiki/Marc_Murphy_(chef)", "reason": "Fetched page is an American restaurateur and chef, not the Micron finance executive on the card"}
+{"person_id": "P10899", "identity_fix": "card_wrong", "field": "education", "reason": "Culinary school listed matches the chef page, not a Micron finance executive"}
+{"person_id": "P10899", "identity_fix": "card_wrong", "field": "current_role", "reason": "No fetched page ties a Marc Murphy to Micron; the Micron EVP and CFO found in searches is listed under a different first-name spelling, which was not added"}
+{"person_id": "P10899", "done": true, "categories_empty": ["podcast_episode", "video", "article_interview", "profile", "op_ed", "book", "newsletter", "social_account", "earnings_call", "philanthropy", "ownership", "second_degree", "non_english", "culture"], "notes": "Identity unresolved: after five searches no page tied a Marc Murphy to Micron; the Micron EVP and CFO found is listed under a different first-name spelling, which was not added. The card's Wikipedia page is a chef, so it was marked wrong. All 38 screen YouTube items are about other people with this name (chef, AFL footballer and similar), marked wrong_person. Category searches were stopped at the identity check, so no categories were searched for this person. No elected office, government post or party office was seen for this name."}
