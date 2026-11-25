@@ -92,5 +92,5 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P11019 | Kamal Khetan | honorary consul of Jordan in Mumbai |
 | P10903 | Mel Gibson | US special ambassador to Hollywood (2025, informal envoy role) |
 | P10787 | Sudha Murty | nominated member, Rajya Sabha (sitting) |
-| P10728 | Olga Polizzi | former elected local councillor (Westminster) |
+| P10728 | Olga Polizzi | former elected local councillor (Westminster); spouse William Shawcross held UK public appointment roles |
 | P10729 | Marquess of Salisbury | former MP, Leader of the House of Lords, government posts |
