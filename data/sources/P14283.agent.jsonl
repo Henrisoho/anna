@@ -1,0 +1,23 @@
+{"person_id": "P14283", "verify": "https://www.youtube.com/watch?v=eQtL4ez1F3U", "identity_confidence": "wrong_person"}
+{"person_id": "P14283", "verify": "https://www.youtube.com/watch?v=kFXxoLTZT-o", "identity_confidence": "wrong_person"}
+{"person_id": "P14283", "verify": "https://www.youtube.com/watch?v=HH5uLpcoEiM", "identity_confidence": "wrong_person"}
+{"person_id": "P14283", "verify": "https://www.youtube.com/watch?v=RXUPvxYy4_Q", "exclude": "private_family"}
+{"person_id": "P14283", "verify": "https://www.youtube.com/watch?v=u-ygl7s4Mzk", "identity_confidence": "wrong_person"}
+{"person_id": "P14283", "verify": "https://www.youtube.com/watch?v=9Gn2GN4607c", "exclude": "private_family"}
+{"person_id": "P14283", "verify": "https://www.youtube.com/watch?v=sG5RCQmUs5A", "exclude": "private_family"}
+{"person_id": "P14283", "verify": "https://www.youtube.com/watch?v=ogMSz6vpNzs", "identity_confidence": "wrong_person"}
+{"person_id": "P14283", "verify": "https://www.youtube.com/watch?v=T4s6-2kHlsI", "identity_confidence": "wrong_person"}
+{"person_id": "P14283", "verify": "https://www.youtube.com/watch?v=VLKpAsIAXFo", "identity_confidence": "wrong_person"}
+{"person_id": "P14283", "verify": "https://www.youtube.com/watch?v=G9-RwbD4t5I", "identity_confidence": "wrong_person"}
+{"person_id": "P14283", "verify": "https://www.youtube.com/watch?v=Vvp7qGQyPSo", "identity_confidence": "wrong_person"}
+{"person_id": "P14283", "verify": "https://www.youtube.com/watch?v=lYvQ9wGngx8", "identity_confidence": "wrong_person"}
+{"person_id": "P14283", "verify": "https://www.youtube.com/watch?v=0zsJh6UJOXI", "exclude": "private_family"}
+{"person_id": "P14283", "verify": "https://www.youtube.com/watch?v=kJofhVTcda0", "identity_confidence": "wrong_person"}
+{"person_id": "P14283", "verify": "https://www.youtube.com/watch?v=qhObSu07oRo", "identity_confidence": "wrong_person"}
+{"person_id": "P14283", "verify": "https://www.youtube.com/watch?v=Zw6IEroXsjI", "identity_confidence": "wrong_person"}
+{"person_id": "P14283", "verify": "https://www.youtube.com/watch?v=WWWaL7LglC0", "identity_confidence": "wrong_person"}
+{"person_id": "P14283", "verify": "https://www.youtube.com/watch?v=RE40Xv6Mdhk", "identity_confidence": "wrong_person"}
+{"person_id": "P14283", "verify": "https://www.youtube.com/watch?v=JvZoSs4cdzE", "identity_confidence": "wrong_person"}
+{"person_id": "P14283", "verify": "https://www.youtube.com/watch?v=qftoY3ov3fg", "identity_confidence": "wrong_person"}
+{"person_id": "P14283", "type": "philanthropy", "url": "https://www.thewavegroup.com/csr.php", "title": "Wave Group CSR - The Ponty Chadha Foundation", "outlet": "Wave Group", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "Wave Group CSR page names Mrs. Jatinder Kaur Chadha as the person who set up the Ponty Chadha Foundation", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P14283", "done": true, "categories_empty": ["podcast_guest", "video_interview", "written_interview_profile", "own_writing", "social_accounts", "earnings_call", "second_degree", "non_english", "culture"], "notes": "Identity unresolved for the screen items: every screen item is a Punjabi actress with the same name and is marked wrong_person; 4 family-event items (a wedding, an engagement ceremony and a family interview) are excluded. Card person tied only via the company CSR page (philanthropy line) and corporate director listings (not added as sources). Searches: 16 web searches (incl. Punjabi-script search), 10 YouTube queries in one helper call, the company CSR page fetched by curl, Wikipedia page of the late spouse fetched by curl (no role of hers and no office held by spouse found), no dedicated Wikipedia page for the card person, ProPublica not applicable (India). Foundation YouTube clips show events, not her speaking, so not added. No verified social account. No interviews, books or favourite-culture statements found. No hobby signal found (golf, horse, art and cooking searches empty). Associates: spouse is deceased and children are not listed. Elected office, government post, party office or party founded: none found for the person or spouse in sources read."}
