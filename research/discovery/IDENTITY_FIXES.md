@@ -589,3 +589,5 @@ P13281 to P13297 (17 people: Wehrly, Roberts, Spokes, Short, Seybold, Warren, Sa
 - P08437 Fang Yi (card: RemeGen, Canada): no page ties this name to RemeGen; the co-founder and CEO is Jianmin Fang. Card name may be a romanization or a different family member; skipped as unresolved.
 
 - P08414 Leszek Czarnecki (Getin Holding): widely reported Polish criminal proceedings and the Getin Noble Bank resolution. Reputational and legal flag; Henri to decide. Hobby hooks found: diving (Dos Ojos) and Sky Tower.
+
+- P09448 Abdul Bhatti (cash and carry, UK): unresolved. Closest match is Abdul Khalique Bhatti, former Bestway director, reportedly died early 2025 (trade press); link to the card not confirmed, so no deceased override written.
