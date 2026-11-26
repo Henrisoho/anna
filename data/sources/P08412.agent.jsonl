@@ -1,0 +1,2 @@
+{"person_id": "P08412", "identity_fix": "card_wrong", "field": "name", "reason": "Card names a family (the Murphy family) rather than one person, so no individual could be tied to the card"}
+{"person_id": "P08412", "done": true, "categories_empty": [], "notes": "Card names a family, not one person, so no searching was done per the card rule; identity card_wrong on name added. Office check not assessed because no individual is identified."}
