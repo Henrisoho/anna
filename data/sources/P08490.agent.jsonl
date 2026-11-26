@@ -1,0 +1,15 @@
+{"person_id": "P08490", "verify": "https://www.youtube.com/watch?v=q7P1ipB3Wvw", "identity_confidence": "wrong_person"}
+{"person_id": "P08490", "verify": "https://www.youtube.com/watch?v=StljIPYDO7o", "identity_confidence": "wrong_person"}
+{"person_id": "P08490", "verify": "https://www.youtube.com/watch?v=ckXRONtAgX8", "identity_confidence": "wrong_person"}
+{"person_id": "P08490", "verify": "https://www.youtube.com/watch?v=itLAbj24Jss", "identity_confidence": "low"}
+{"person_id": "P08490", "verify": "https://www.youtube.com/watch?v=6PtCNrzTTLg", "identity_confidence": "wrong_person"}
+{"person_id": "P08490", "verify": "https://www.youtube.com/watch?v=Z0Fv6fUTZas", "identity_confidence": "wrong_person"}
+{"person_id": "P08490", "verify": "https://www.youtube.com/watch?v=WKaecgFWXvQ", "identity_confidence": "low"}
+{"person_id": "P08490", "verify": "https://www.youtube.com/watch?v=bzdRUx8PhY8", "identity_confidence": "wrong_person"}
+{"person_id": "P08490", "verify": "https://www.youtube.com/watch?v=VLGNOdcEgSU", "identity_confidence": "wrong_person"}
+{"person_id": "P08490", "verify": "https://www.youtube.com/watch?v=Fzy6DzmavEI", "identity_confidence": "wrong_person"}
+{"person_id": "P08490", "verify": "https://www.youtube.com/watch?v=ray2vL2dvaU", "identity_confidence": "wrong_person"}
+{"person_id": "P08490", "verify": "https://www.youtube.com/watch?v=uZwVEdknXH4", "identity_confidence": "wrong_person"}
+{"person_id": "P08490", "verify": "https://www.youtube.com/watch?v=gjptkLjWe04", "identity_confidence": "wrong_person"}
+{"person_id": "P08490", "verify": "https://www.youtube.com/watch?v=ctl0WjAtA5U", "identity_confidence": "wrong_person"}
+{"person_id": "P08490", "done": true, "categories_empty": ["podcast_episode", "video", "article_interview", "profile", "op_ed", "book", "newsletter", "social_account", "earnings_call", "philanthropy", "ownership", "second_degree", "culture"], "notes": "Identity: card role (co-ultimate controller of a listed Chinese chip company) is supported by a fetched 2026 annual-report PDF that names natural persons as ultimate controllers, but no page where this person speaks or is profiled was found, so no source was added. All 14 screen items are other people with the same name; they are marked wrong_person, and two channels that carry the name are marked low. Searches run: 18 web searches (English and Chinese: interview, podcast, LinkedIn, X and Instagram, op-ed, favorite book, hobby and weekend angles, philanthropy, shareholding, earnings briefing, second-degree interview search, Wikipedia search with no en.wikipedia page found) and 10 YouTube helper queries (Chinese and English). ProPublica not run because the card lists a Chinese company and no US foundation link. No elected office, government post, public body seat or party office was found in the pages read; no dedicated search was run for this."}

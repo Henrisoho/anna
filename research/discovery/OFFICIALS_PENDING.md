@@ -130,3 +130,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P08618 | Charles Sirois | co-founded the Coalition Avenir Quebec party (2011, per Wikipedia) |
 | P08516 | May Makhzoumi | spouse Fouad Makhzoumi is an MP; she sits on the National Commission for Lebanese Women (government-appointed) |
 | P08513 | Rostam Aziz | former MP (Igunga, 1994 to 2011) and former ruling-party national treasurer |
+| P08489 | Hu Weiwu (Loongson) | delegate to the 20th Party Congress (per done notes) |
