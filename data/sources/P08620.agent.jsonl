@@ -1,0 +1,12 @@
+{"person_id": "P08620", "identity_fix": "card_wrong", "field": "name", "reason": "card describes the brothers and father who run Churchill Living (a family business), not one person named Spencer Clinton"}
+{"person_id": "P08620", "verify": "https://www.youtube.com/watch?v=RwzwkTBX3Xc", "exclude": "private_family"}
+{"person_id": "P08620", "verify": "https://www.youtube.com/watch?v=zuiYk5Lxc4s", "identity_confidence": "wrong_person"}
+{"person_id": "P08620", "verify": "https://www.youtube.com/watch?v=4aqKg76qHJc", "exclude": "private_family"}
+{"person_id": "P08620", "verify": "https://www.youtube.com/watch?v=3X_PIdrsds0", "exclude": "private_family"}
+{"person_id": "P08620", "verify": "https://www.youtube.com/watch?v=RmXqi2UgsF4", "exclude": "private_family"}
+{"person_id": "P08620", "verify": "https://www.youtube.com/watch?v=O-gpBn5o2u4", "identity_confidence": "wrong_person"}
+{"person_id": "P08620", "verify": "https://www.youtube.com/watch?v=InD8p19QJYI", "exclude": "private_family"}
+{"person_id": "P08620", "verify": "https://www.youtube.com/watch?v=8wanBJVyU6c", "identity_confidence": "wrong_person"}
+{"person_id": "P08620", "verify": "https://www.youtube.com/watch?v=D7apHBFdJOQ", "identity_confidence": "wrong_person"}
+{"person_id": "P08620", "verify": "https://www.youtube.com/watch?v=pwOfX6H6d-g", "identity_confidence": "wrong_person"}
+{"person_id": "P08620", "done": true, "categories_empty": [], "notes": "Identity card is not one person: its role text describes the brothers and father who run a retirement-living company, and the name on the card does not match them. Per the card_wrong rule no web searches were run and no new sources added. Screen items look like unrelated youth-sport and scouting videos: youth sports and youth group items dropped as private_family, the rest marked wrong_person. Categories not searched, so none are marked empty. Spouse and public office: not checked."}
