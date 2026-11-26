@@ -1,0 +1,21 @@
+{"person_id": "P08399", "verify": "https://www.youtube.com/watch?v=YDDGk4nwD30", "identity_confidence": "wrong_person"}
+{"person_id": "P08399", "verify": "https://www.youtube.com/watch?v=BhbZrqLMQkw", "identity_confidence": "wrong_person"}
+{"person_id": "P08399", "verify": "https://www.youtube.com/watch?v=wrg3HRmLVMM", "identity_confidence": "wrong_person"}
+{"person_id": "P08399", "verify": "https://www.youtube.com/watch?v=nSAPX1eUdUg", "identity_confidence": "wrong_person"}
+{"person_id": "P08399", "verify": "https://www.youtube.com/watch?v=2GlLewia_YQ", "identity_confidence": "wrong_person"}
+{"person_id": "P08399", "verify": "https://www.youtube.com/watch?v=d1EJfF7UiPo", "identity_confidence": "wrong_person"}
+{"person_id": "P08399", "verify": "https://www.youtube.com/watch?v=dmnWWZ2_biI", "identity_confidence": "wrong_person"}
+{"person_id": "P08399", "verify": "https://www.youtube.com/watch?v=o7IB8tkcFn8", "identity_confidence": "wrong_person"}
+{"person_id": "P08399", "verify": "https://www.youtube.com/watch?v=lYsA7VkTrUo", "identity_confidence": "wrong_person"}
+{"person_id": "P08399", "verify": "https://www.youtube.com/watch?v=Z14JnUQAz8g", "identity_confidence": "wrong_person"}
+{"person_id": "P08399", "verify": "https://www.youtube.com/watch?v=iTD3t295QRo", "identity_confidence": "wrong_person"}
+{"person_id": "P08399", "verify": "https://www.youtube.com/watch?v=h916eDJCWWg", "identity_confidence": "wrong_person"}
+{"person_id": "P08399", "verify": "https://www.youtube.com/watch?v=otQ1Drx_Pj0", "identity_confidence": "wrong_person"}
+{"person_id": "P08399", "verify": "https://www.youtube.com/watch?v=OQ_pETiuSuM", "identity_confidence": "wrong_person"}
+{"person_id": "P08399", "verify": "https://www.youtube.com/watch?v=BV8jQzFjKK8", "identity_confidence": "low"}
+{"person_id": "P08399", "verify": "https://www.linkedin.com/in/ming-zhou-57010147/", "identity_confidence": "low"}
+{"person_id": "P08399", "type": "article_interview", "url": "https://finance.huanqiu.com/article/4PlMfmdl1jO", "title": "科创板第600家公司上市 强一股份十年攻坚打破垄断", "outlet": "finance.huanqiu.com", "date": "", "language": "zh", "length_sec": 0, "role": "appearance", "identity_confidence": "high", "identity_reason": "article: chairman 周明 of 强一股份 (MaxOne) interviewed by a securities newspaper", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P08399", "identity_fix": "wikipedia_wrong", "wrong_url": "https://en.wikipedia.org/wiki/Zhou_Ming_(linguist)", "reason": "describes a computer scientist and linguist with a Harbin doctorate, not the MaxOne chairman"}
+{"person_id": "P08399", "identity_fix": "card_wrong", "field": "education", "reason": "company executive listing gives a bachelor's degree (本科) with no university named; card's two universities come from the wrong Wikipedia page"}
+{"person_id": "P08399", "identity_fix": "card_wrong", "field": "age", "reason": "company executive listing shows age 53, card says 54"}
+{"person_id": "P08399", "done": true, "categories_empty": ["podcast", "video", "own_writing", "social", "earnings_call", "philanthropy", "ownership", "second_degree", "culture"], "notes": "Card's Wikipedia page is a different computer scientist (wikipedia_wrong). Identity tied to the MaxOne (强一股份) chairman through one fetched Chinese interview and a fetched stock-listing executive page (used for the card_wrong education and age fixes). 16 web searches in Chinese and English (founder, interview, education, hobbies x2, books and films, keynote, video, LinkedIn, podcast, roadshow, philanthropy, social accounts) and 11 YouTube helper queries. No hobby, book, film or named-work source found. ProPublica not run (China-based). Social: LinkedIn only from the screen (Wikidata), not verified, marked low. Associates: none with a permitted relation on a fetched page, so associates file is empty. Office: company chairman and legal representative of a listed company; no elected office, government minister or official post, public-body seat or party office found; spouse not checked. Screen items about other people with the same name marked wrong_person or low."}
