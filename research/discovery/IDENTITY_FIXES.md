@@ -583,3 +583,5 @@ P13281 to P13297 (17 people: Wehrly, Roberts, Spokes, Short, Seybold, Warren, Sa
 - P08652 Richard Ainscough (skipped as unresolved; card names no company): very likely chairman and group CEO of Network Space Holdings. Un-skip and re-run with that company.
 
 - P08514 Lawrence Jones (UKFast founder): subject of widely reported criminal proceedings on serious sexual offences (UK press). Reputational and legal flag; recommend skip, same bucket as Cosby. Henri to decide. P08515 Gail Jones (UKFast co-founder) is linked; Henri to decide on her as well.
+
+- P08452 Lord Vestey (card: Meat, no company): the agent matched the 3rd Baron Vestey, who died in 2021. The title passed to his son, the 4th Baron, who is likely the current card holder. Skipped for now with no deceased override; re-run against the 4th Baron if wanted.
