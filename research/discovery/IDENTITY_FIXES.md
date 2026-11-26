@@ -581,3 +581,5 @@ P13281 to P13297 (17 people: Wehrly, Roberts, Spokes, Short, Seybold, Warren, Sa
 - P08691 Miroslav Trnka (skipped as unresolved; card names no company): very likely an ESET co-founder, like P08764 Peter Pasko. Un-skip both and re-run with ESET as the company.
 
 - P08652 Richard Ainscough (skipped as unresolved; card names no company): very likely chairman and group CEO of Network Space Holdings. Un-skip and re-run with that company.
+
+- P08514 Lawrence Jones (UKFast founder): subject of widely reported criminal proceedings on serious sexual offences (UK press). Reputational and legal flag; recommend skip, same bucket as Cosby. Henri to decide. P08515 Gail Jones (UKFast co-founder) is linked; Henri to decide on her as well.
