@@ -128,3 +128,5 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P08748 | Zhang Guoxi | member of the 11th CPPCC National Committee (per Wikipedia); possible NPC deputy terms (unverified) |
 | P08692 | David Ricks (Eli Lilly) | Purdue University Board of Trustees (governor-appointed public body) |
 | P08618 | Charles Sirois | co-founded the Coalition Avenir Quebec party (2011, per Wikipedia) |
+| P08516 | May Makhzoumi | spouse Fouad Makhzoumi is an MP; she sits on the National Commission for Lebanese Women (government-appointed) |
+| P08513 | Rostam Aziz | former MP (Igunga, 1994 to 2011) and former ruling-party national treasurer |
