@@ -585,3 +585,5 @@ P13281 to P13297 (17 people: Wehrly, Roberts, Spokes, Short, Seybold, Warren, Sa
 - P08514 Lawrence Jones (UKFast founder): subject of widely reported criminal proceedings on serious sexual offences (UK press). Reputational and legal flag; recommend skip, same bucket as Cosby. Henri to decide. P08515 Gail Jones (UKFast co-founder) is linked; Henri to decide on her as well.
 
 - P08452 Lord Vestey (card: Meat, no company): the agent matched the 3rd Baron Vestey, who died in 2021. The title passed to his son, the 4th Baron, who is likely the current card holder. Skipped for now with no deceased override; re-run against the 4th Baron if wanted.
+
+- P08437 Fang Yi (card: RemeGen, Canada): no page ties this name to RemeGen; the co-founder and CEO is Jianmin Fang. Card name may be a romanization or a different family member; skipped as unresolved.
