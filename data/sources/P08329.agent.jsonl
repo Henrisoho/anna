@@ -1,0 +1,17 @@
+{"person_id": "P08329", "verify": "https://www.youtube.com/watch?v=Q_xot9xSEhw", "identity_confidence": "low"}
+{"person_id": "P08329", "verify": "https://www.youtube.com/watch?v=draq2BVAjLs", "identity_confidence": "wrong_person"}
+{"person_id": "P08329", "verify": "https://www.youtube.com/watch?v=U-OO7Ir9edE", "identity_confidence": "wrong_person"}
+{"person_id": "P08329", "verify": "https://www.youtube.com/watch?v=nTrpvCjHju4", "identity_confidence": "low"}
+{"person_id": "P08329", "verify": "https://www.youtube.com/watch?v=107Dbme17uE", "identity_confidence": "low"}
+{"person_id": "P08329", "verify": "https://www.youtube.com/watch?v=FrjxZiuArkM", "identity_confidence": "low"}
+{"person_id": "P08329", "verify": "https://www.youtube.com/watch?v=SMbgNCqGc7g", "identity_confidence": "low"}
+{"person_id": "P08329", "verify": "https://www.youtube.com/watch?v=fntTPQHWQdE", "identity_confidence": "low"}
+{"person_id": "P08329", "verify": "https://www.youtube.com/watch?v=Clae59O3cX4", "identity_confidence": "low"}
+{"person_id": "P08329", "verify": "https://www.youtube.com/watch?v=k3f8Y-ygM_0", "identity_confidence": "low"}
+{"person_id": "P08329", "verify": "https://www.youtube.com/watch?v=S4QzqxNzSlc", "identity_confidence": "low"}
+{"person_id": "P08329", "verify": "https://www.youtube.com/watch?v=LcL2rSerOpU", "identity_confidence": "low"}
+{"person_id": "P08329", "verify": "https://www.youtube.com/watch?v=_RGgVAD5TAo", "identity_confidence": "low"}
+{"person_id": "P08329", "verify": "https://www.youtube.com/watch?v=iTRScOvdwLU", "identity_confidence": "low"}
+{"person_id": "P08329", "verify": "https://www.youtube.com/watch?v=mcGhxOGfgI0", "identity_confidence": "low"}
+{"person_id": "P08329", "identity_fix": "deceased", "url": "https://en.wikipedia.org/wiki/Bob_Ingham", "reason": "Wikipedia gives death 22 September 2020; card matches Bob Ingham of the Inghams poultry business (agribusiness, Australia)"}
+{"person_id": "P08329", "done": true, "categories_empty": ["podcast_episode", "video", "article_interview", "own_writing", "social_account", "earnings_call", "philanthropy", "ownership", "culture"], "notes": "Identity fix: the card person matches Bob Ingham, poultry and agribusiness businessman, who died in 2020 per Wikipedia, so searching stopped after the deceased check. Searched 5 web queries for identity only (agribusiness, interview, Wikipedia, chairman, company name) and fetched the Wikipedia page via curl. Categories listed as empty were not searched because the person is deceased. Screen items were checked by title only; the car accident and property items are other people, and the rest are unrelated personal channels with no tie, marked low. No sources or culture titles were added. No elected office, government post, public body seat, party office or party founding was found in the page read; spouse not identified."}
