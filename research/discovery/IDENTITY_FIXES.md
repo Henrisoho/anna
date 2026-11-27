@@ -616,3 +616,5 @@ P13281 to P13297 (17 people: Wehrly, Roberts, Spokes, Short, Seybold, Warren, Sa
 - P08086 Thongma Vijitpongpun (card names no company): unresolved by rule; he is the Pruksa Real Estate / Pruksa Holding founder. Re-run with that company.
 
 - P08081 Takao Kobayashi (cosmetics): unresolved; the only candidate (a cosmetics holding-company director) writes the name with different kanji (孝雄 vs card 高雄). Card kanji may be wrong; Henri to check.
+
+- P08073 Kwok Keung Ho (card names no company): unresolved; aggregator snippets suggest chairman and CEO of Austar Lifesciences (Hong Kong). Re-run with that company if wanted.
