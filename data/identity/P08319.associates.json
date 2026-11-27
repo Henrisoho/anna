@@ -1,0 +1,5 @@
+[
+  {"name": "Monty Moran", "relation": "business_partner", "source_url": "https://en.wikipedia.org/wiki/Steve_Ells"},
+  {"name": "Bobby Stuckey", "relation": "business_partner", "source_url": "https://www.colorado.edu/coloradan/steve-ells"},
+  {"name": "Lachlan Mackinnon-Patterson", "relation": "business_partner", "source_url": "https://www.colorado.edu/coloradan/steve-ells"}
+]
