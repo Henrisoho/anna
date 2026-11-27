@@ -600,3 +600,5 @@ P13281 to P13297 (17 people: Wehrly, Roberts, Spokes, Short, Seybold, Warren, Sa
 
 - P08321 Maky Zanganeh (Summit Therapeutics): several sources (ASCO Post, memoir release, Forbes Argentina) frame her story around surviving cancer. Personal health is off-limits for hooks; use them only for business and memoir context.
 - P08326 Tulay Kazanci (card names no company): unresolved; notes point to a board seat at a large Turkish energy holding. Skipped.
+
+- P08316 Shu An (card: machinery, Suzhou): unresolved; insider listings suggest CEO or chairman of SLAC Precision Equipment. Re-run with that company if wanted.
