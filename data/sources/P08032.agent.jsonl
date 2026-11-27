@@ -1,0 +1,29 @@
+{"person_id": "P08032", "verify": "https://www.youtube.com/watch?v=3hWXnkl0oA8", "identity_confidence": "wrong_person"}
+{"person_id": "P08032", "verify": "https://www.youtube.com/watch?v=FpRncthYvLc", "identity_confidence": "wrong_person"}
+{"person_id": "P08032", "verify": "https://www.youtube.com/watch?v=4N40jNGqYWw", "identity_confidence": "wrong_person"}
+{"person_id": "P08032", "verify": "https://www.youtube.com/watch?v=sOGI_UVt70w", "identity_confidence": "wrong_person"}
+{"person_id": "P08032", "verify": "https://www.youtube.com/watch?v=agEcpCfTmNM", "identity_confidence": "low"}
+{"person_id": "P08032", "verify": "https://www.youtube.com/watch?v=29d5KGPZI1E", "identity_confidence": "low"}
+{"person_id": "P08032", "verify": "https://www.youtube.com/watch?v=cKwsnEeUxmE", "identity_confidence": "wrong_person"}
+{"person_id": "P08032", "verify": "https://www.youtube.com/watch?v=XIGI4VhP-WQ", "identity_confidence": "low"}
+{"person_id": "P08032", "verify": "https://www.youtube.com/watch?v=oXjAKYhP3MY", "identity_confidence": "wrong_person"}
+{"person_id": "P08032", "verify": "https://www.youtube.com/watch?v=P7_En0bnv-o", "identity_confidence": "low"}
+{"person_id": "P08032", "verify": "https://www.youtube.com/watch?v=rVwxDAEKHWc", "identity_confidence": "wrong_person"}
+{"person_id": "P08032", "verify": "https://www.youtube.com/watch?v=GYEoKETEA_4", "identity_confidence": "wrong_person"}
+{"person_id": "P08032", "verify": "https://www.youtube.com/watch?v=AwPoIq3bgAw", "identity_confidence": "wrong_person"}
+{"person_id": "P08032", "verify": "https://www.youtube.com/watch?v=AwscqD_PRv0", "identity_confidence": "wrong_person"}
+{"person_id": "P08032", "verify": "https://www.youtube.com/watch?v=y4talJS6PRc", "identity_confidence": "wrong_person"}
+{"person_id": "P08032", "verify": "https://www.youtube.com/watch?v=FleFbETMGKk", "identity_confidence": "wrong_person"}
+{"person_id": "P08032", "verify": "https://www.youtube.com/watch?v=WSC3FFV6QOI", "identity_confidence": "wrong_person"}
+{"person_id": "P08032", "verify": "https://www.youtube.com/watch?v=sHnMvhvSbq0", "identity_confidence": "wrong_person"}
+{"person_id": "P08032", "verify": "https://www.youtube.com/watch?v=Jc1SpspVR9E", "identity_confidence": "wrong_person"}
+{"person_id": "P08032", "verify": "https://www.youtube.com/watch?v=zGhwpMEVOXE", "identity_confidence": "wrong_person"}
+{"person_id": "P08032", "verify": "https://www.youtube.com/watch?v=836hXvIPnjE", "identity_confidence": "low"}
+{"person_id": "P08032", "verify": "https://www.youtube.com/watch?v=zRd065cInLc", "identity_confidence": "wrong_person"}
+{"person_id": "P08032", "verify": "https://www.youtube.com/watch?v=AV0okqQa-pk", "identity_confidence": "wrong_person"}
+{"person_id": "P08032", "verify": "https://www.youtube.com/watch?v=GsF4g5dRWzc", "identity_confidence": "wrong_person"}
+{"person_id": "P08032", "verify": "https://www.youtube.com/watch?v=DewH1KCq1B0", "identity_confidence": "low"}
+{"person_id": "P08032", "verify": "https://www.youtube.com/watch?v=BMJBXwmDjAE", "identity_confidence": "wrong_person"}
+{"person_id": "P08032", "verify": "https://www.youtube.com/watch?v=CTiNFQLsWMo", "identity_confidence": "low"}
+{"person_id": "P08032", "type": "profile", "url": "https://www.jornalopcao.com.br/colunas-e-blogs/imprensa/mulher-assume-o-comando-da-redacao-do-maior-jornal-do-brasil-137022/", "title": "Mulher assume o comando da redação do maior jornal do Brasil", "outlet": "Jornal Opção", "date": "2018-09-13", "language": "pt", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "high", "identity_reason": "article names Maria Cristina Frias as the head of the Folha de S.Paulo newsroom in 2018, economics specialist", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P08032", "done": true, "categories_empty": ["podcast_episode", "video", "own_writing", "social", "earnings_call", "philanthropy", "ownership", "second_degree", "culture"], "notes": "Identity: card 'Maria Frias' tied to Maria Cristina Frias, Folha de S.Paulo newsroom head in 2018 (fetched Jornal Opção article dated 2018-09-13); no Wikipedia article for her was found (the search returned other people). Searched: 15 web searches (identity x3, interview, books/culture, Wikipedia, podcast/palestra, LinkedIn, Instagram/X, op-ed, hobby arts/sports, associate interview, philanthropy, billionaire lists, horses/travel) and 21 YouTube helper queries (interview, Folha, journalist, palestra, TV, economics, conference, podcast, hobby angles, PagSeguro, earnings call, foundation, book). Most results were other people or unrelated coverage and were not used. Screen items: most are other people with the same name (wrong_person); four uncertain items marked low. Earnings calls and philanthropy: nothing found; ProPublica not run (Brazil-based). Social: no verified account found. Office: no elected office, government post, public body seat or party office found, and no party founded; spouse not identified."}
