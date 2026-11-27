@@ -138,3 +138,5 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P08205 | Taichiro Motoe (Bengo4.com) | House of Councillors member 2016 to 2022; parliamentary vice-minister 2020 |
 | P08199 | Thomas Bradbury (Smith Douglas Homes) | University System of Georgia Board of Regents, appointed 2022 (search results only) |
 | P08152 | Yuriy Kosiuk (MHP) | Deputy Head of the Presidential Administration and presidential adviser, 2014 (per Wikipedia) |
+| P08144 | Sir Peter Rigby (Rigby Group) | Deputy Lieutenant of the West Midlands (Crown appointment, per Wikipedia) |
+| P08143 | Maria Grace Uy (Converge ICT) | spouse Dennis Anthony Uy appointed a government special envoy in 2023 (per his Wikipedia page) |
