@@ -606,3 +606,5 @@ P13281 to P13297 (17 people: Wehrly, Roberts, Spokes, Short, Seybold, Warren, Sa
 - P08311 Wu Jinzi and P09211 Wu Jingzi (lane 1347) are both cards for the Ascletis founder (吴劲梓). Duplicate cards; merge.
 
 - P08198 Bui Thanh Nhon (Novaland): screen items carry legal and rumour framing (marked low). Possible legal flag; Henri to check before outreach.
+
+- P08150 Shradha Agarwal (Outcome Health co-founder): widely reported US federal fraud conviction (2023) with co-founder Rishi Shah. Legal flag; recommend skip, Henri to decide.
