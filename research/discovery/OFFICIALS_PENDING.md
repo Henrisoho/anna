@@ -141,3 +141,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P08144 | Sir Peter Rigby (Rigby Group) | Deputy Lieutenant of the West Midlands (Crown appointment, per Wikipedia) |
 | P08143 | Maria Grace Uy (Converge ICT) | spouse Dennis Anthony Uy appointed a government special envoy in 2023 (per his Wikipedia page) |
 | P08134 | Jerry Ng (Bank Jago) | former deputy chairman of a government bank-restructuring agency (per UVA McIntire write-up) |
+| P08092 | Ramachandra Galla (Amara Raja) | spouse Aruna Kumari Galla is a former Andhra Pradesh minister and legislator |

@@ -610,3 +610,5 @@ P13281 to P13297 (17 people: Wehrly, Roberts, Spokes, Short, Seybold, Warren, Sa
 - P08150 Shradha Agarwal (Outcome Health co-founder): widely reported US federal fraud conviction (2023) with co-founder Rishi Shah. Legal flag; recommend skip, Henri to decide.
 
 - P08126 Jose Elias and P09347 Jose Elias Navarro (lane 1337) are both cards for the Audax Renovables chairman. Duplicate cards; merge.
+
+- P08095 Shi Xu (Singapore, technology; card names no company): unresolved; most likely Nanofilm Technologies founder and executive chairman. Re-run with that company if wanted.
