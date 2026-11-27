@@ -143,3 +143,5 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P08134 | Jerry Ng (Bank Jago) | former deputy chairman of a government bank-restructuring agency (per UVA McIntire write-up) |
 | P08092 | Ramachandra Galla (Amara Raja) | spouse Aruna Kumari Galla is a former Andhra Pradesh minister and legislator |
 | P08077 | Kevin Plank (Under Armour) | member of a presidential manufacturing advisory council until 2017 (government-appointed body) |
+| P08044 | Hary Tanoesoedibjo (MNC Group) | founded and chaired Partai Perindo (2015 to 2024); ran for the House in 2024, not elected |
+| P08037 | Serhiy Tihipko | former Ukrainian MP, minister and deputy prime minister, central bank governor, and party leader (per Wikipedia) |
