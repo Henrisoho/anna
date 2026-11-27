@@ -597,3 +597,6 @@ P13281 to P13297 (17 people: Wehrly, Roberts, Spokes, Short, Seybold, Warren, Sa
 - P08344 Christopher Brown (card names no company): unresolved. Name-only leads: Christopher Herbert Brown, non-executive director of Harvey Norman (education differs from card). Skipped.
 
 - P08335 James Martin (ejection seats): matched to James William Martin, a current Martin-Baker director. The card may instead mean the founder of the same name (died 1981). Medium identity; top-up queued.
+
+- P08321 Maky Zanganeh (Summit Therapeutics): several sources (ASCO Post, memoir release, Forbes Argentina) frame her story around surviving cancer. Personal health is off-limits for hooks; use them only for business and memoir context.
+- P08326 Tulay Kazanci (card names no company): unresolved; notes point to a board seat at a large Turkish energy holding. Skipped.
