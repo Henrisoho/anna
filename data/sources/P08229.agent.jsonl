@@ -1,0 +1,26 @@
+{"person_id": "P08229", "identity_fix": "wikipedia_wrong", "wrong_url": "https://en.wikipedia.org/wiki/Wu_Ying", "reason": "page is a different person with the same name, not the Yangling Metron controlling shareholder"}
+{"person_id": "P08229", "type": "filing", "url": "https://pdf.dfcfw.com/pdf/H2_AN202411181640941995_1.pdf", "title": "关于公司董事长辞职的公告", "outlet": "杨凌美畅新材料股份有限公司 (300861)", "date": "2024-11-18", "language": "zh", "length_sec": 0, "role": "about", "identity_confidence": "high", "identity_reason": "Wu Ying (吴英) resigned as chairman of Yangling Metron (杨凌美畅), states he holds 49.60% and remains controlling shareholder and actual controller", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P08229", "verify": "https://www.youtube.com/watch?v=BNFI0vBukdo", "identity_confidence": "wrong_person"}
+{"person_id": "P08229", "verify": "https://www.youtube.com/watch?v=2bnBDH9f6oQ", "identity_confidence": "wrong_person"}
+{"person_id": "P08229", "verify": "https://www.youtube.com/watch?v=SayY-I1KDYw", "identity_confidence": "wrong_person"}
+{"person_id": "P08229", "verify": "https://www.youtube.com/watch?v=oMM11YTw-vY", "identity_confidence": "wrong_person"}
+{"person_id": "P08229", "verify": "https://www.youtube.com/watch?v=3he6E-eZjEM", "identity_confidence": "wrong_person"}
+{"person_id": "P08229", "verify": "https://www.youtube.com/watch?v=Y18sTuexaTo", "identity_confidence": "wrong_person"}
+{"person_id": "P08229", "verify": "https://www.youtube.com/watch?v=2JCRwg1kEKg", "identity_confidence": "wrong_person"}
+{"person_id": "P08229", "verify": "https://www.youtube.com/watch?v=nsO0H_KyuLA", "identity_confidence": "wrong_person"}
+{"person_id": "P08229", "verify": "https://www.youtube.com/watch?v=XA-nI5G1h3c", "identity_confidence": "wrong_person"}
+{"person_id": "P08229", "verify": "https://www.youtube.com/watch?v=t1rEW0ZnhnM", "identity_confidence": "wrong_person"}
+{"person_id": "P08229", "verify": "https://www.youtube.com/watch?v=nRXdBry9hTU", "identity_confidence": "wrong_person"}
+{"person_id": "P08229", "verify": "https://www.youtube.com/watch?v=Cu3YjHIBvnQ", "identity_confidence": "wrong_person"}
+{"person_id": "P08229", "verify": "https://www.youtube.com/watch?v=AH2j5J9v4pk", "identity_confidence": "wrong_person"}
+{"person_id": "P08229", "verify": "https://www.youtube.com/watch?v=Cs-muHvAvv4", "identity_confidence": "wrong_person"}
+{"person_id": "P08229", "verify": "https://www.youtube.com/watch?v=ZO-rS3QzZAg", "identity_confidence": "low"}
+{"person_id": "P08229", "verify": "https://www.youtube.com/watch?v=Pphkno4tJAA", "identity_confidence": "wrong_person"}
+{"person_id": "P08229", "verify": "https://www.youtube.com/watch?v=Rc3EZ-wGgMQ", "identity_confidence": "wrong_person"}
+{"person_id": "P08229", "verify": "https://www.youtube.com/watch?v=wj_LOvTXfCE", "identity_confidence": "wrong_person"}
+{"person_id": "P08229", "verify": "https://www.youtube.com/watch?v=Iar5ftKtINY", "identity_confidence": "wrong_person"}
+{"person_id": "P08229", "verify": "https://www.youtube.com/watch?v=l8fBBfW4e_A", "identity_confidence": "wrong_person"}
+{"person_id": "P08229", "verify": "https://www.youtube.com/watch?v=v6TnVa92aVg", "identity_confidence": "wrong_person"}
+{"person_id": "P08229", "verify": "https://www.youtube.com/watch?v=viDUPJbBqNU", "identity_confidence": "wrong_person"}
+{"person_id": "P08229", "verify": "https://www.youtube.com/watch?v=o2XiHl-QuB0", "identity_confidence": "wrong_person"}
+{"person_id": "P08229", "done": true, "categories_empty": ["podcast_episode", "video", "article_interview", "op_ed", "social_account", "earnings_call", "philanthropy", "second_degree", "culture"], "notes": "Card 'Wu Ying' matches the Yangling Metron (杨凌美畅, 300861) controlling shareholder via a Nov 2024 chairman resignation filing (kept). The card Wikipedia page is a different Wu Ying (flagged). Searches: 16 web searches (Chinese and English) plus 2 curl or WebFetch attempts on Wikipedia, cninfo, MarketScreener and SimplyWallSt (blocked or failed). YouTube helper: 15 queries, all returned unrelated people. Podcast, interviews, own writing, social accounts (none verified), 2025-2026 earnings briefings (chairman there is a different person), philanthropy (none found), hobbies (none found), culture (none found), second-degree (no associate with a stated relation found, so associates list is empty). Elected office, government post, public body seat, party office or party founding: none found for the person; spouse not identified. Identity remains tied by company and role only."}
