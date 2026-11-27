@@ -602,3 +602,5 @@ P13281 to P13297 (17 people: Wehrly, Roberts, Spokes, Short, Seybold, Warren, Sa
 - P08326 Tulay Kazanci (card names no company): unresolved; notes point to a board seat at a large Turkish energy holding. Skipped.
 
 - P08316 Shu An (card: machinery, Suzhou): unresolved; insider listings suggest CEO or chairman of SLAC Precision Equipment. Re-run with that company if wanted.
+
+- P08311 Wu Jinzi and P09211 Wu Jingzi (lane 1347) are both cards for the Ascletis founder (吴劲梓). Duplicate cards; merge.
