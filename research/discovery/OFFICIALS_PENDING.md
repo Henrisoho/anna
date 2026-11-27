@@ -142,3 +142,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P08143 | Maria Grace Uy (Converge ICT) | spouse Dennis Anthony Uy appointed a government special envoy in 2023 (per his Wikipedia page) |
 | P08134 | Jerry Ng (Bank Jago) | former deputy chairman of a government bank-restructuring agency (per UVA McIntire write-up) |
 | P08092 | Ramachandra Galla (Amara Raja) | spouse Aruna Kumari Galla is a former Andhra Pradesh minister and legislator |
+| P08077 | Kevin Plank (Under Armour) | member of a presidential manufacturing advisory council until 2017 (government-appointed body) |
