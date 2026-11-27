@@ -135,3 +135,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P08340 | Oguz Tezmen | former member of Turkey's 21st Parliament and Minister of Transport and Communications (per Wikipedia) |
 | P08314 | Caroline Cochran (DeWitte), Oklo | former member of a US DOE advisory committee; spouse Jacob DeWitte reportedly on a presidential advisory council (unverified) |
 | P08309 | Robert Haas (Levi Strauss) | White House Fellow 1968 to 1969 (per Wikipedia); no elected office |
+| P08205 | Taichiro Motoe (Bengo4.com) | House of Councillors member 2016 to 2022; parliamentary vice-minister 2020 |
