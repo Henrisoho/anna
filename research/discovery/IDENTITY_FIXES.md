@@ -593,3 +593,5 @@ P13281 to P13297 (17 people: Wehrly, Roberts, Spokes, Short, Seybold, Warren, Sa
 - P09448 Abdul Bhatti (cash and carry, UK): unresolved. Closest match is Abdul Khalique Bhatti, former Bestway director, reportedly died early 2025 (trade press); link to the card not confirmed, so no deceased override written.
 
 - P08387 Emre Tezmen (Turkey): 18 screen items concern a fund investigation (Turkish press). Possible legal flag; Henri to decide.
+
+- P08344 Christopher Brown (card names no company): unresolved. Name-only leads: Christopher Herbert Brown, non-executive director of Harvey Norman (education differs from card). Skipped.

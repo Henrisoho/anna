@@ -132,3 +132,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P08513 | Rostam Aziz | former MP (Igunga, 1994 to 2011) and former ruling-party national treasurer |
 | P08489 | Hu Weiwu (Loongson) | delegate to the 20th Party Congress (per done notes) |
 | P08388 | Viscount Rothermere (Daily Mail and General Trust) | hereditary peer; House of Lords seat per done notes |
+| P08340 | Oguz Tezmen | former member of Turkey's 21st Parliament and Minister of Transport and Communications (per Wikipedia) |
