@@ -595,3 +595,5 @@ P13281 to P13297 (17 people: Wehrly, Roberts, Spokes, Short, Seybold, Warren, Sa
 - P08387 Emre Tezmen (Turkey): 18 screen items concern a fund investigation (Turkish press). Possible legal flag; Henri to decide.
 
 - P08344 Christopher Brown (card names no company): unresolved. Name-only leads: Christopher Herbert Brown, non-executive director of Harvey Norman (education differs from card). Skipped.
+
+- P08335 James Martin (ejection seats): matched to James William Martin, a current Martin-Baker director. The card may instead mean the founder of the same name (died 1981). Medium identity; top-up queued.

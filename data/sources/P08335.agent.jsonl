@@ -1,0 +1,27 @@
+{"person_id": "P08335", "verify": "https://www.youtube.com/watch?v=-5dLU2tMj-o", "identity_confidence": "wrong_person"}
+{"person_id": "P08335", "verify": "https://www.youtube.com/watch?v=_APNrC9Gnis", "identity_confidence": "wrong_person"}
+{"person_id": "P08335", "verify": "https://www.youtube.com/watch?v=Ys5Uxy7qjmY", "identity_confidence": "wrong_person"}
+{"person_id": "P08335", "verify": "https://www.youtube.com/watch?v=5avytoi5G4k", "identity_confidence": "wrong_person"}
+{"person_id": "P08335", "verify": "https://www.youtube.com/watch?v=xoSOh6_XdJY", "identity_confidence": "wrong_person"}
+{"person_id": "P08335", "verify": "https://www.youtube.com/watch?v=cka4UQdZ7Uo", "identity_confidence": "wrong_person"}
+{"person_id": "P08335", "verify": "https://www.youtube.com/watch?v=M9WIpeYgF4o", "identity_confidence": "wrong_person"}
+{"person_id": "P08335", "verify": "https://www.youtube.com/watch?v=ciOXf8tFzbY", "identity_confidence": "wrong_person"}
+{"person_id": "P08335", "verify": "https://www.youtube.com/watch?v=U924MUNd0b0", "identity_confidence": "wrong_person"}
+{"person_id": "P08335", "verify": "https://www.youtube.com/watch?v=ExO_vCathKI", "identity_confidence": "wrong_person"}
+{"person_id": "P08335", "verify": "https://www.youtube.com/watch?v=9_i66tcCbHw", "identity_confidence": "wrong_person"}
+{"person_id": "P08335", "verify": "https://www.youtube.com/watch?v=0bZSbYnbmIo", "identity_confidence": "wrong_person"}
+{"person_id": "P08335", "verify": "https://www.youtube.com/watch?v=E1tKyj4hMYQ", "identity_confidence": "wrong_person"}
+{"person_id": "P08335", "verify": "https://www.youtube.com/watch?v=RRrS1l5-w7I", "identity_confidence": "wrong_person"}
+{"person_id": "P08335", "verify": "https://www.youtube.com/watch?v=KAew7t6-rsM", "identity_confidence": "wrong_person"}
+{"person_id": "P08335", "verify": "https://www.youtube.com/watch?v=3GA6atJ-19w", "identity_confidence": "wrong_person"}
+{"person_id": "P08335", "verify": "https://www.youtube.com/watch?v=1p9Hx43P5yE", "identity_confidence": "wrong_person"}
+{"person_id": "P08335", "verify": "https://www.youtube.com/watch?v=618ljM823nQ", "identity_confidence": "wrong_person"}
+{"person_id": "P08335", "verify": "https://www.youtube.com/watch?v=mIYhWiCqNv8", "identity_confidence": "wrong_person"}
+{"person_id": "P08335", "verify": "https://www.youtube.com/watch?v=y34usgNUEws", "identity_confidence": "wrong_person"}
+{"person_id": "P08335", "verify": "https://www.youtube.com/watch?v=wU_rmafrfuA", "identity_confidence": "wrong_person"}
+{"person_id": "P08335", "verify": "https://www.youtube.com/watch?v=fIy_uZQqrg4", "identity_confidence": "wrong_person"}
+{"person_id": "P08335", "verify": "https://www.youtube.com/watch?v=tS72tzSD908", "identity_confidence": "wrong_person"}
+{"person_id": "P08335", "verify": "https://www.youtube.com/watch?v=mSbP-slj8QE", "identity_confidence": "wrong_person"}
+{"person_id": "P08335", "type": "profile", "url": "https://martin-baker.com/about-us/", "title": "About Us - Martin-Baker", "outlet": "Martin-Baker", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "medium", "identity_reason": "company About Us page lists James W. Martin on the board of directors of the ejection seat maker", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P08335", "type": "filing", "url": "https://find-and-update.company-information.service.gov.uk/company/00868042/officers", "title": "MARTIN-BAKER AIRCRAFT COMPANY LIMITED people - Find and update company information - GOV.UK", "outlet": "Companies House", "date": "", "language": "en", "length_sec": 0, "role": "about", "speaker": "", "identity_confidence": "medium", "identity_reason": "active director named James William Martin of the ejection seat maker", "topics_hint": "", "found_by": "agent"}
+{"person_id": "P08335", "done": true, "categories_empty": ["podcast_episode", "video_interview", "culture", "own_writing", "social_account", "earnings_call", "philanthropy", "ownership", "hobby"], "notes": "Card is for ejection seats (Martin-Baker). All 24 screen items are other people with the same name (a TV chef and others) and are marked wrong_person. Identity tied to James William Martin, active director of Martin-Baker, via the company About Us page and the Companies House officer list; an earlier company founder with the same name is not treated as the card person. Searched 16 web queries (identity x4, board, interview, podcast/video, Queen's Award, LinkedIn/X, Instagram/Wikipedia, vintage aircraft, golf/shooting, collection, favourite book/film, second-degree John Martin interview, Flight magazine, op-ed/charity) and 10 YouTube helper queries (company and test videos did not name him). Wikipedia Martin-Baker page fetched via curl; no person-level Wikipedia page for the card person. Non-US, so no ProPublica search. No podcasts, interviews, culture titles, hobbies or verified social accounts found. No elected office, government post, public body seat, party office or party founding found for him in the pages read; spouse not identified."}
