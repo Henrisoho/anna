@@ -134,3 +134,4 @@ People who hold or held public office. Skip or keep: Henri to decide. Politics s
 | P08388 | Viscount Rothermere (Daily Mail and General Trust) | hereditary peer; House of Lords seat per done notes |
 | P08340 | Oguz Tezmen | former member of Turkey's 21st Parliament and Minister of Transport and Communications (per Wikipedia) |
 | P08314 | Caroline Cochran (DeWitte), Oklo | former member of a US DOE advisory committee; spouse Jacob DeWitte reportedly on a presidential advisory council (unverified) |
+| P08309 | Robert Haas (Levi Strauss) | White House Fellow 1968 to 1969 (per Wikipedia); no elected office |
