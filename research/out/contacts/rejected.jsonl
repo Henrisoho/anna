@@ -20,3 +20,4 @@
 {"id": "P19018", "value": "support@ethoslife.com", "source_url": "https://www.ethoslife.com/leadership/", "reason": "email not on source page", "lane": "research/out/contacts/lane_124.jsonl"}
 {"id": "P22002", "value": "press@sarvam.ai", "source_url": "https://www.sarvam.ai/contact-us", "reason": "email not on source page", "lane": "research/out/contacts/lane_182.jsonl"}
 {"id": "P21957", "value": "press@anaconda.com", "source_url": "https://www.anaconda.com/newsroom/anaconda-boosts-development-tool-performance-with-new-alliance", "reason": "email not on source page", "lane": "research/out/contacts/lane_181.jsonl"}
+{"id": "P14002", "value": "contact@stannah.co.uk", "source_url": "https://stannahlifts.co.uk/contact-us/sales-enquiries", "reason": "email not on source page", "lane": "research/out/contacts/lane_202.jsonl"}
