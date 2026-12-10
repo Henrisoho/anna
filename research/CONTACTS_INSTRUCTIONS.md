@@ -43,6 +43,7 @@ form, never sign up for anything.
    a published one exists, even for directors, retirees still on a board, or investors; say so in `notes`.
 6. `pr_agency`: a published PR firm contact for them or the company.
 7. `contact_form`: URL of an official contact or press-inquiry form (family office, foundation or company).
+8. `company_email`: a general company inbox (info@, contact@) printed on the company site, only if nothing better.
 
 Search ideas: "<name> family office", "<name> foundation contact", "<name> LinkedIn", "<name> X account",
 "<company> investor relations email", "<company> press contact", "<name> personal website". For Chinese, Japanese
