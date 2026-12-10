@@ -30,3 +30,5 @@
 {"id": "P06040", "value": "media@ldc.com", "source_url": "https://www.ldc.com/contact/", "reason": "email not on source page", "lane": "research/out/contacts/lane_248.jsonl"}
 {"id": "P05759", "value": "smarda@graphiteindia.com", "source_url": "https://nsearchives.nseindia.com/corporate/GILKOLKATA_08072026181500_20260808_GIL_BRSR.pdf", "reason": "email not on source page", "lane": "research/out/contacts/lane_252.jsonl"}
 {"id": "P05092", "value": "press@neura-robotics.com", "source_url": "https://neura-robotics.com/press/", "reason": "email not on source page", "lane": "research/out/contacts/lane_265.jsonl"}
+{"id": "P03091", "value": "louis.proisy@dassault-aviation.com", "source_url": "https://www.dassault-aviation.com/en/group/press/press-kits/2025-annual-results/", "reason": "email not on source page", "lane": "research/out/contacts/lane_304.jsonl"}
+{"id": "P03091", "value": "stephane.fort@dassault-aviation.com", "source_url": "https://www.dassault-aviation.com/en/group/press/press-kits/2025-annual-results/", "reason": "email not on source page", "lane": "research/out/contacts/lane_304.jsonl"}
