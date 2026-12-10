@@ -372,3 +372,5 @@ research/out/contacts/lane_r013.jsonl
 research/out/contacts/lane_r011.jsonl
 research/out/contacts/lane_r007.jsonl
 research/out/contacts/lane_r010.jsonl
+research/out/contacts/lane_secleads.jsonl
+research/out/contacts/lane_r012.jsonl
