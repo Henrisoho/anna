@@ -249,3 +249,4 @@ research/out/contacts/lane_244.jsonl
 research/out/contacts/lane_249.jsonl
 research/out/contacts/lane_243.jsonl
 research/out/contacts/lane_246.jsonl
+research/out/contacts/lane_248.jsonl
