@@ -23,3 +23,4 @@
 {"id": "P14002", "value": "contact@stannah.co.uk", "source_url": "https://stannahlifts.co.uk/contact-us/sales-enquiries", "reason": "email not on source page", "lane": "research/out/contacts/lane_202.jsonl"}
 {"id": "P13186", "value": "investors@jbhunt.com", "source_url": "https://investor.jbhunt.com/news/2026/01-27-2026-213022737", "reason": "email not on source page", "lane": "research/out/contacts/lane_206.jsonl"}
 {"id": "P07437", "value": "media@ldc.com", "source_url": "https://www.ldc.com/contact/", "reason": "email not on source page", "lane": "research/out/contacts/lane_218.jsonl"}
+{"id": "P06881", "value": "press@team.blue", "source_url": "https://press.team.blue/160508-ceo-jonas-dhaenens-crowned-ict-personality-of-the-year", "reason": "email not on source page", "lane": "research/out/contacts/lane_235.jsonl"}
