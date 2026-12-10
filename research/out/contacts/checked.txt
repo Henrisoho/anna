@@ -306,3 +306,4 @@ research/out/contacts/lane_299.jsonl
 research/out/contacts/lane_302.jsonl
 research/out/contacts/lane_305.jsonl
 research/out/contacts/lane_304.jsonl
+research/out/contacts/lane_306.jsonl
