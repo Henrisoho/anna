@@ -16,7 +16,10 @@ import time
 import urllib.request
 
 UA = {"User-Agent": "research-bot admin@example.org"}
-OUT = "research/out/contacts/lane_sec.jsonl"
+# optional slicing for parallel runs: sec_ir_harvest.py <max_people> <slice> <n_slices>
+SLICE = int(sys.argv[2]) if len(sys.argv) > 2 else None
+NSL = int(sys.argv[3]) if len(sys.argv) > 3 else 1
+OUT = "research/out/contacts/lane_sec.jsonl" if SLICE is None else f"research/out/contacts/lane_sec{SLICE}.jsonl"
 CACHE = "research/tmp/sec_harvest"
 os.makedirs(CACHE, exist_ok=True)
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
@@ -28,7 +31,7 @@ def get(url, binary=False):
     key = os.path.join(CACHE, re.sub(r"[^A-Za-z0-9]+", "_", url)[-180:])
     if os.path.exists(key):
         return open(key, encoding="utf-8", errors="ignore").read()
-    wait = 0.13 - (time.time() - last[0])
+    wait = (0.13 * NSL) - (time.time() - last[0])
     if wait > 0:
         time.sleep(wait)
     last[0] = time.time()
@@ -99,14 +102,16 @@ def company_emails(cik):
 
 
 done = set()
-if os.path.exists(OUT):
-    done = {json.loads(l)["id"] for l in open(OUT, encoding="utf-8")}
+for f in glob.glob("research/out/contacts/lane_sec*.jsonl"):
+    done |= {json.loads(l)["id"] for l in open(f, encoding="utf-8")}
 people = []
 for f in sorted(glob.glob("research/lanes/contacts/lane_*.jsonl")):
     for line in open(f, encoding="utf-8"):
         p = json.loads(line)
         if p["sec_insider_companies"] and p["id"] not in done:
             people.append(p)
+if SLICE is not None:
+    people = [p for p in people if int(p["id"][1:]) % NSL == SLICE]
 people = people[:MAX]
 comp_cache, hits = {}, 0
 with open(OUT, "a", encoding="utf-8") as out:
