@@ -13,3 +13,4 @@
 {"id": "P13771", "value": "enquiries@montanaro.co.uk", "source_url": "https://montanaro.co.uk/contact/", "reason": "email not on source page", "lane": "research/out/contacts/lane_061.jsonl"}
 {"id": "P13419", "value": "contact@turner-kirk.org", "source_url": "https://turner-kirk.org/about/dr-ewan-kirk", "reason": "email not on source page", "lane": "research/out/contacts/lane_068.jsonl"}
 {"id": "P13419", "value": "media@turner-kirk.org", "source_url": "https://turner-kirk.org/about/dr-ewan-kirk", "reason": "email not on source page", "lane": "research/out/contacts/lane_068.jsonl"}
+{"id": "P13449", "value": "jo.furlong@btconnect.com", "source_url": "https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/297627/contact-information", "reason": "third-party personal address (charity administrator), not the person's route", "lane": "research/out/contacts/lane_067.jsonl"}
