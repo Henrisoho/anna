@@ -25,3 +25,4 @@
 {"id": "P07437", "value": "media@ldc.com", "source_url": "https://www.ldc.com/contact/", "reason": "email not on source page", "lane": "research/out/contacts/lane_218.jsonl"}
 {"id": "P06881", "value": "press@team.blue", "source_url": "https://press.team.blue/160508-ceo-jonas-dhaenens-crowned-ict-personality-of-the-year", "reason": "email not on source page", "lane": "research/out/contacts/lane_235.jsonl"}
 {"id": "P06742", "value": "investor.relations@campari.com", "source_url": "https://www.camparigroup.com/en/page/investors/contacts", "reason": "email not on source page", "lane": "research/out/contacts/lane_241.jsonl"}
+{"id": "P06473", "value": "presse@draexlmaier.com", "source_url": "https://www.draexlmaier.com/fileadmin/Corporate/Home/04_News/Press_Information/Press_Information_EN_2026.pdf", "reason": "email not on source page", "lane": "research/out/contacts/lane_242.jsonl"}
