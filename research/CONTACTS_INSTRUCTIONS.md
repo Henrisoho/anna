@@ -56,7 +56,9 @@ Aim for at least 2 contacts per person, with at least one direct route (personal
 account, family office or foundation) when one exists, plus one company route (IR or press email, contact form).
 
 ## Hard rules
-- No guessed or pattern-constructed emails (first.last@company.com). Only emails you saw published on a page.
+- No guessed or pattern-constructed emails (first.last@company.com). Only emails you saw published on a page,
+  in the raw page text (curl or scripts/page_emails.py). A WebFetch summary alone is not enough: summaries can
+  invent addresses. If only a summary shows it, leave it out and say so in notes.
 - No email-finder or enrichment tools, data brokers, leaked or breach data, people-search sites
   (RocketReach, ZoomInfo, Apollo, Lusha, ContactOut, Signalhire and similar are all off-limits, including their
   public preview pages).
