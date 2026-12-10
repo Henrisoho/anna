@@ -75,6 +75,11 @@ for f in files:
                              f"{user} (at) {dom}", f"{user} at {dom}", f"{user}&#64;{dom}", f"{user}%40{dom}"]
                 import html as _html
                 p2 = _html.unescape(p)
+                # PDFs often drop unmapped fi/fl/ff ligature glyphs (sofi.com -> "so .com")
+                for lig in ("ffi", "ffl", "fi", "fl", "ff"):
+                    if lig in v.lower():
+                        spellings.append(v.lower().replace(lig, " "))
+                        spellings.append(v.lower().replace(lig, ""))
                 if not any(s in p or s in p2 for s in spellings) and not re.search(re.escape(user) + r"\W{0,7}at\W{0,7}" + re.escape(dom.split(".")[0]), p):
                     reason = "email not on source page"
             if reason:
