@@ -3,3 +3,5 @@
 {"id": "P16731", "value": "info@dakotagoldcorp.com", "source_url": "https://dakotagoldcorp.com/investor-info/news/dakota-gold-corp-announces-leadership-transition/", "reason": "email not on source page", "lane": "research/out/contacts/lane_018.jsonl"}
 {"id": "P16716", "value": "IRARES@aresmgmt.com", "source_url": "https://ir.ares.com/faq-other/contact", "reason": "email not on source page", "lane": "research/out/contacts/lane_018.jsonl"}
 {"id": "P16716", "value": "media@aresmgmt.com", "source_url": "https://ir.ares.com/faq-other/contact", "reason": "email not on source page", "lane": "research/out/contacts/lane_018.jsonl"}
+{"id": "P16625", "value": "ir@kraftheinz.com", "source_url": "https://ir.kraftheinzcompany.com/contact-us", "reason": "email not on source page", "lane": "research/out/contacts/lane_020.jsonl"}
+{"id": "P16625", "value": "media@kraftheinz.com", "source_url": "https://ir.kraftheinzcompany.com/contact-us", "reason": "email not on source page", "lane": "research/out/contacts/lane_020.jsonl"}

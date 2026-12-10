@@ -20,6 +20,8 @@ form, never sign up for anything.
 
 ## Tools
 - Web search: load with ToolSearch (`select:WebSearch`), `mode: "standard"`. Also WebFetch if available.
+- `python3 scripts/page_emails.py <url>` lists every email printed on a page, decoding Cloudflare-protected ones
+  (those count as printed on the page).
 - `curl -sL --max-time 20 <url>` works for reading pages (strip HTML with `python3 -c` or `sed`).
 - Budget: about 3 to 6 searches or fetches per person. Move on rather than stall. Speed matters.
 - Web search is scarce: all agents share about 200 searches per turn. Use AT MOST 15 web searches for your whole
