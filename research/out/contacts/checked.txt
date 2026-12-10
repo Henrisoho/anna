@@ -54,3 +54,6 @@ research/out/contacts/lane_054.jsonl
 research/out/contacts/lane_055.jsonl
 research/out/contacts/lane_051.jsonl
 research/out/contacts/lane_058.jsonl
+research/out/contacts/lane_041.jsonl
+research/out/contacts/lane_052.jsonl
+research/out/contacts/lane_057.jsonl
