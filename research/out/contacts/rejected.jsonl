@@ -1,2 +1,5 @@
 {"id": "P17726", "value": "info@dakotagoldcorp.com", "source_url": "https://dakotagoldcorp.com/contact-us/", "reason": "email not on source page", "lane": "research/out/contacts/lane_001.jsonl"}
 {"id": "P17489", "value": "investor@libertymedia.com", "source_url": "https://www.libertymedia.com/contact", "reason": "email not on source page", "lane": "research/out/contacts/lane_006.jsonl"}
+{"id": "P16731", "value": "info@dakotagoldcorp.com", "source_url": "https://dakotagoldcorp.com/investor-info/news/dakota-gold-corp-announces-leadership-transition/", "reason": "email not on source page", "lane": "research/out/contacts/lane_018.jsonl"}
+{"id": "P16716", "value": "IRARES@aresmgmt.com", "source_url": "https://ir.ares.com/faq-other/contact", "reason": "email not on source page", "lane": "research/out/contacts/lane_018.jsonl"}
+{"id": "P16716", "value": "media@aresmgmt.com", "source_url": "https://ir.ares.com/faq-other/contact", "reason": "email not on source page", "lane": "research/out/contacts/lane_018.jsonl"}
