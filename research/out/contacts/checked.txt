@@ -360,3 +360,5 @@ research/out/contacts/lane_356.jsonl
 research/out/contacts/lane_358.jsonl
 research/out/contacts/lane_357.jsonl
 research/out/contacts/lane_r002.jsonl
+research/out/contacts/lane_r001.jsonl
+research/out/contacts/lane_r003.jsonl
