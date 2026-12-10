@@ -18,3 +18,4 @@
 {"id": "P10775", "value": "investorrelations@technipfmc.com", "source_url": "https://www.technipfmc.com/en/investors/contacts-and-subscriptions/", "reason": "email not on source page", "lane": "research/out/contacts/lane_083.jsonl"}
 {"id": "P10775", "value": "InvestorRelations@TechnipFMC.com", "source_url": "https://www.technipfmc.com/en/contact/", "reason": "email not on source page", "lane": "research/out/contacts/lane_083.jsonl"}
 {"id": "P19018", "value": "support@ethoslife.com", "source_url": "https://www.ethoslife.com/leadership/", "reason": "email not on source page", "lane": "research/out/contacts/lane_124.jsonl"}
+{"id": "P22002", "value": "press@sarvam.ai", "source_url": "https://www.sarvam.ai/contact-us", "reason": "email not on source page", "lane": "research/out/contacts/lane_182.jsonl"}
