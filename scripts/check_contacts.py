@@ -73,7 +73,9 @@ for f in files:
                 user, _, dom = v.lower().partition("@")
                 spellings = [v.lower(), f"{user}[at]{dom}", f"{user} [at] {dom}", f"{user}(at){dom}",
                              f"{user} (at) {dom}", f"{user} at {dom}", f"{user}&#64;{dom}", f"{user}%40{dom}"]
-                if not any(s in p for s in spellings) and not re.search(re.escape(user) + r"\W{0,7}at\W{0,7}" + re.escape(dom.split(".")[0]), p):
+                import html as _html
+                p2 = _html.unescape(p)
+                if not any(s in p or s in p2 for s in spellings) and not re.search(re.escape(user) + r"\W{0,7}at\W{0,7}" + re.escape(dom.split(".")[0]), p):
                     reason = "email not on source page"
             if reason:
                 stats["rejected"] += 1
