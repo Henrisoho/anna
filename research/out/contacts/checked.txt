@@ -28,3 +28,6 @@ research/out/contacts/lane_028.jsonl
 research/out/contacts/lane_026.jsonl
 research/out/contacts/lane_027.jsonl
 research/out/contacts/lane_030.jsonl
+research/out/contacts/lane_025.jsonl
+research/out/contacts/lane_032.jsonl
+research/out/contacts/lane_034.jsonl
