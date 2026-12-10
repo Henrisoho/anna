@@ -8,3 +8,5 @@
 {"id": "P16508", "value": "email@arbor.com", "source_url": "http://ir.arbor.com/", "reason": "placeholder email", "lane": "research/out/contacts/lane_022.jsonl"}
 {"id": "P16986", "value": "David.Blumberg@transunion.com", "source_url": "https://newsroom.transunion.com/transunion-to-present-at-upcoming-investor-conferences-in-chicago-and-new-york/", "reason": "email not on source page", "lane": "research/out/contacts/lane_014.jsonl"}
 {"id": "P16386", "value": "ir@k12.com", "source_url": "https://investors.stridelearning.com/investors/default.aspx", "reason": "email not on source page", "lane": "research/out/contacts/lane_023.jsonl"}
+{"id": "P15793", "value": "karen.samples@tdsinc.com", "source_url": "https://s206.q4cdn.com/566645195/files/doc_news/2026/Jul/31/Q2-26-Earnings-Media-Advisory.pdf", "reason": "email not on source page", "lane": "research/out/contacts/lane_031.jsonl"}
+{"id": "P15771", "value": "press@meta.com", "source_url": "https://about.meta.com/news/", "reason": "email not on source page", "lane": "research/out/contacts/lane_031.jsonl"}
