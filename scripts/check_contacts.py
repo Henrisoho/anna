@@ -25,11 +25,19 @@ files = sys.argv[1:] or [f for f in sorted(glob.glob(f"{OUT}/lane_*.jsonl")) if 
 cache = {}
 
 
+def cfdecode(h):
+    k = int(h[:2], 16)
+    return "".join(chr(int(h[i:i + 2], 16) ^ k) for i in range(2, len(h), 2))
+
+
 def page(url):
     if url not in cache:
         try:
-            cache[url] = subprocess.run(["curl", "-sL", "--max-time", "20", "-A", "Mozilla/5.0", url],
-                                        capture_output=True, timeout=30).stdout.decode("utf-8", "ignore").lower()
+            out = subprocess.run(["curl", "-sL", "--max-time", "20", "-A", "Mozilla/5.0", "-w", "\n%{http_code}", url],
+                                 capture_output=True, timeout=30).stdout.decode("utf-8", "ignore")
+            body, _, code = out.rpartition("\n")
+            # blocked or failed pages count as unverified, not rejected
+            cache[url] = (body + " " + " ".join(cfdecode(h) for h in re.findall(r'data-cfemail="([0-9a-f]+)"', body))).lower() if code.strip() == "200" else ""
         except Exception:
             cache[url] = ""
     return cache[url]

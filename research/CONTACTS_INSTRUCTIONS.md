@@ -22,6 +22,14 @@ form, never sign up for anything.
 - Web search: load with ToolSearch (`select:WebSearch`), `mode: "standard"`. Also WebFetch if available.
 - `curl -sL --max-time 20 <url>` works for reading pages (strip HTML with `python3 -c` or `sed`).
 - Budget: about 3 to 6 searches or fetches per person. Move on rather than stall. Speed matters.
+- Web search is scarce: all agents share about 200 searches per turn. Use AT MOST 15 web searches for your whole
+  lane, and only for people where free routes fail. WebFetch and curl are free and unlimited: read the person's
+  Wikipedia page (its infobox and external links give the company website), known_urls, and the company site's
+  investor relations, contact, press or newsroom pages (follow links from the homepage; do not type guessed paths).
+- Earlier rule (about 20 searches): Save searches: use `curl` on known_urls, the Wikipedia
+  page and the company's own IR / contact / press pages before searching. If the search budget runs out, do NOT
+  write lines for people you have not researched; stop and reply `contacts lane <NNN>: PAUSED, <n> left`.
+  You will be sent a message to continue, which resets the budget.
 
 ## What to look for, best first
 1. `personal_email`: only if the person published it themselves (own site, own public post, own book page).
