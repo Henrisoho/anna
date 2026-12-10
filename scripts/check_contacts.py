@@ -36,6 +36,13 @@ def page(url):
             out = subprocess.run(["curl", "-sL", "--max-time", "20", "-A", "Mozilla/5.0", "-w", "\n%{http_code}", url],
                                  capture_output=True, timeout=30).stdout.decode("utf-8", "ignore")
             body, _, code = out.rpartition("\n")
+            if body.startswith("%PDF") or url.lower().split("?")[0].endswith(".pdf"):
+                raw = subprocess.run(["curl", "-sL", "--max-time", "40", "-A", "Mozilla/5.0", url], capture_output=True, timeout=60).stdout
+                if raw.startswith(b"%PDF"):
+                    body = subprocess.run(["pdftotext", "-q", "-", "-"], input=raw, capture_output=True, timeout=120).stdout.decode("utf-8", "ignore")
+                    code = "200" if body.strip() else "0"
+                else:
+                    code = "0"
             # blocked or failed pages count as unverified, not rejected
             cache[url] = (body + " " + " ".join(cfdecode(h) for h in re.findall(r'data-cfemail="([0-9a-f]+)"', body))).lower() if code.strip() == "200" else ""
         except Exception:
