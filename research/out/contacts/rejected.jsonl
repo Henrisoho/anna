@@ -28,3 +28,4 @@
 {"id": "P06473", "value": "presse@draexlmaier.com", "source_url": "https://www.draexlmaier.com/fileadmin/Corporate/Home/04_News/Press_Information/Press_Information_EN_2026.pdf", "reason": "email not on source page", "lane": "research/out/contacts/lane_242.jsonl"}
 {"id": "P06039", "value": "media@ldc.com", "source_url": "https://www.ldc.com/contact/", "reason": "email not on source page", "lane": "research/out/contacts/lane_248.jsonl"}
 {"id": "P06040", "value": "media@ldc.com", "source_url": "https://www.ldc.com/contact/", "reason": "email not on source page", "lane": "research/out/contacts/lane_248.jsonl"}
+{"id": "P05759", "value": "smarda@graphiteindia.com", "source_url": "https://nsearchives.nseindia.com/corporate/GILKOLKATA_08072026181500_20260808_GIL_BRSR.pdf", "reason": "email not on source page", "lane": "research/out/contacts/lane_252.jsonl"}
