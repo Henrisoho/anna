@@ -89,3 +89,6 @@ research/out/contacts/lane_085.jsonl
 research/out/contacts/lane_086.jsonl
 research/out/contacts/lane_088.jsonl
 research/out/contacts/lane_087.jsonl
+research/out/contacts/lane_089.jsonl
+research/out/contacts/lane_091.jsonl
+research/out/contacts/lane_092.jsonl
