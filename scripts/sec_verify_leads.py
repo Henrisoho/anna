@@ -21,7 +21,7 @@ import urllib.request
 UA = {"User-Agent": "research-bot admin@example.org"}
 OUT = "research/out/contacts/lane_secleads.jsonl"
 EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}")
-LEFT = re.compile(r"\b(left|former|formerly|no longer|departed|retired|stepped down|resigned|ex-)\b", re.I)
+LEFT = re.compile(r"\b(left|former|formerly|no longer|departed|retired|stepped down|resigned|ex-|acquired|delisted|defunct|ceased|merged|wound down|bankrupt)\b", re.I)
 FREE = ("gmail.", "yahoo.", "hotmail.", "outlook.", "icloud.", "aol.", "proton", "qq.com", "163.com")
 ROLE_IR = re.compile(r"(^|[._-])(ir|investor|investors|investorrelations|investor[._-]?relations|shareholder)", re.I)
 ROLE_PR = re.compile(r"(^|[._-])(press|media|pr|news|comms|communications|corpcomm|mediarelations|publicrelations)", re.I)
