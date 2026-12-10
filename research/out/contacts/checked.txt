@@ -7,3 +7,4 @@ research/out/contacts/lane_001.jsonl
 research/out/contacts/lane_002.jsonl
 research/out/contacts/lane_003.jsonl
 research/out/contacts/lane_010.jsonl
+research/out/contacts/lane_006.jsonl
