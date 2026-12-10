@@ -56,6 +56,8 @@ for f in files:
             reason = ""
             if any(b in src.lower() or b in v.lower() for b in BANNED):
                 reason = "banned host"
+            elif re.match(r"(email|name|firstname|first\.last|yourname|user|someone|xxx)@", v.lower()) or "example." in v.lower():
+                reason = "placeholder email"
             elif "@" in v and not v.startswith("@") and "email" in (x.get("type") or ""):
                 p = page(src)
                 if not p:

@@ -16,3 +16,6 @@ research/out/contacts/lane_018.jsonl
 research/out/contacts/lane_008.jsonl
 research/out/contacts/lane_020.jsonl
 research/out/contacts/lane_013.jsonl
+research/out/contacts/lane_019.jsonl
+research/out/contacts/lane_016.jsonl
+research/out/contacts/lane_022.jsonl
