@@ -3,3 +3,7 @@ research/out/contacts/lane_000.jsonl
 research/out/contacts/lane_005.jsonl
 research/out/contacts/lane_007.jsonl
 research/out/contacts/lane_004.jsonl
+research/out/contacts/lane_001.jsonl
+research/out/contacts/lane_002.jsonl
+research/out/contacts/lane_003.jsonl
+research/out/contacts/lane_010.jsonl

@@ -37,8 +37,10 @@ form, never sign up for anything.
 3. `linkedin`, `x`, `instagram`, `substack`, `podcast`: their OWN verified or clearly official accounts.
    A LinkedIn profile counts if name, company and role match the card.
 4. `official_website`: their own personal site, or their family office / foundation / holding company site.
-5. `press_email` / `ir_email`: the main company's published press or investor-relations email
-   (use the company they lead or control).
+5. `press_email` / `ir_email`: the main company's published press or investor-relations email. Use the company
+   they lead or control; for a director or ten-percent owner, use the company whose board they sit on (a published
+   board / corporate secretary contact is even better: type `office_email`). Always record one company route when
+   a published one exists, even for directors, retirees still on a board, or investors; say so in `notes`.
 6. `pr_agency`: a published PR firm contact for them or the company.
 7. `contact_form`: URL of an official contact or press-inquiry form (family office, foundation or company).
 
