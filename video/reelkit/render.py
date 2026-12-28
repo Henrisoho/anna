@@ -61,12 +61,12 @@ def write_captions(path, words, cap, width, height):
 
 DV_RATE = "30000/1001"
 
-# Measured against real camcorder reels: soft and clean with no grain, windows blown out, dark interiors,
+# Measured against real camcorder reels: soft and clean with no grain, exposed low with dark interiors,
 # muted slightly cool colour, smeared chroma, and a faint sharpening edge added by the camera.
 HANDICAM = [
-    "format=gbrp,split[pic][lit];[lit]curves=all='0/0 0.8/0 1/1',gblur=sigma=7:sigmaV=5[glow];"
-    "[pic][glow]blend=all_mode=screen:all_opacity=0.35",
-    "curves=all='0/0 0.12/0.05 0.35/0.27 0.6/0.6 0.82/0.93 0.93/1 1/1'",
+    "format=gbrp,split[pic][lit];[lit]curves=all='0/0 0.9/0 1/1',gblur=sigma=7:sigmaV=5[glow];"
+    "[pic][glow]blend=all_mode=screen:all_opacity=0.15",
+    "curves=all='0/0 0.15/0.05 0.4/0.21 0.6/0.37 0.8/0.59 0.92/0.79 1/0.94'",
     "curves=r='0/0 0.5/0.485 1/0.985':g='0/0.004 0.5/0.503 1/1':b='0/0.01 0.5/0.52 1/1'",
     "eq=saturation=0.68", "format=yuv444p", "gblur=sigma=1.1:sigmaV=0.65:planes=1",
     "gblur=sigma=2.2:sigmaV=0.8:planes=6", "unsharp=7:3:0.55:3:3:0",
