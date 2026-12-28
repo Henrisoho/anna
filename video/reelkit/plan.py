@@ -1,5 +1,4 @@
 """Turn clips plus a style into an edit list (plain JSON that can be edited by hand before rendering)."""
-import math
 from itertools import cycle
 
 PAUSE = 0.45  # silences longer than this are cut out of talking clips
@@ -31,14 +30,63 @@ def split_run(run, words, length):
     yield start, end
 
 
-def snap(t, beats, limit):
-    if not beats:
-        return t
-    near = min(beats, key=lambda b: abs(b - t))
-    return near if abs(near - t) <= limit else t
+def best_start(clip, seconds, used=()):
+    """Start of the strongest window of this length that does not overlap footage already used."""
+    options = []
+    last = max(0.0, clip["duration"] - seconds)
+    scores = clip.get("moments") or []
+    for t, _ in scores or [(0.0, 0)]:
+        t = min(t, last)
+        if any(t < b and t + seconds > a for a, b in used):
+            continue
+        inside = [s for x, s in scores if t <= x <= t + seconds]
+        edge = 0.15 if len(scores) > 10 and (t < 0.4 or t > last - 0.4) else 0  # starting and stopping the camera
+        options.append((sum(inside) / len(inside) - edge if inside else 0, -t))
+    return -max(options)[1] if options else None
 
 
-def make_plan(clips, style, music=None, beats=(), duration=None):
+def montage(clips, style, beats, duration):
+    """Every clip in filming order, cut on beats and half beats. Yields (clip, start, first frame, frames)."""
+    fps, base = style["fps"], style["shot_lengths"] or [0.5]
+    grid = sorted({*beats, *((a + b) / 2 for a, b in zip(beats, beats[1:]))}) if len(beats) > 1 else []
+    cuts, lengths = [0.0], cycle([min(max(x, 0.25), 1.2) for x in base])
+    needed = len(clips) + 1
+    while (len(cuts) < needed) if duration is None else (cuts[-1] < duration - 0.2):
+        want = cuts[-1] + next(lengths)
+        later = [g for g in grid if g > cuts[-1] + 0.2]
+        if grid and not later:
+            break  # out of music
+        cuts.append(min(later, key=lambda g: abs(g - want)) if later else want)
+    if duration is None and len(cuts) > 2:  # hold the last shot, as the references do
+        later = [g for g in beats if g >= cuts[-2] + 0.9]
+        cuts[-1] = later[0] if later else max(cuts[-1], cuts[-2] + (0 if grid else 1.0))
+    count = len(cuts) - 1
+    if count < len(clips):
+        order = [clips[i * len(clips) // count] for i in range(count)]
+    else:  # more shots than clips: longer clips get the extra ones, and filming order is kept
+        shots = [1] * len(clips)
+        for _ in range(count - len(clips)):
+            i = max(range(len(clips)), key=lambda j: clips[j]["duration"] / (shots[j] + 1))
+            shots[i] += 1
+        order = [c for c, n in zip(clips, shots) for _ in range(n)]
+    frames = [round(c * fps) for c in cuts]
+    i = 0
+    while i < count:
+        n = sum(1 for c in order[i:] if c is order[i])
+        used, picks = [], []
+        for k in range(i, i + n):
+            seconds = (frames[k + 1] - frames[k]) / fps
+            start = best_start(order[i], seconds, used)
+            if start is None:  # nothing unused left in this clip, so repeat its best moment
+                start = best_start(order[i], seconds)
+            used.append((start, start + seconds))
+            picks.append(start)
+        for k, start in zip(range(i, i + n), sorted(picks)):
+            yield order[k], start, frames[k], frames[k + 1] - frames[k]
+        i += n
+
+
+def make_plan(clips, style, music=None, beats=(), duration=None, music_start=0.0):
     """clips: list of dicts with path, duration, colour, words."""
     if not clips:
         raise ValueError("no clips to edit")
@@ -48,38 +96,27 @@ def make_plan(clips, style, music=None, beats=(), duration=None):
 
     def add(clip, start, frames):
         nonlocal at
+        if start + frames / fps > clip["duration"] + 0.1:
+            print(f"WARNING: {clip['path']} is shorter than its shot at {at / fps:.1f}s, so its last frame will freeze")
         segments.append({"src": clip["path"], "start": round(start, 3), "frames": frames, "at": at,
-                         "zoom_per_s": style["zoom_per_s"], "colour": clip["colour"]})
+                         "zoom_per_s": style["zoom_per_s"], "colour": clip["colour"], "x": 0.5, "y": 0.5})
         at += frames
 
     talking = [c for c in clips if c["words"]]
-    if talking and not music:
+    if talking and not music and style["mode"] == "talking":
         for clip in talking:
             for run in speech_runs(clip["words"], clip["duration"]):
                 for a, b in split_run(run, clip["words"], next(lengths)):
                     if at / fps < target:
                         add(clip, a, max(1, round((b - a) * fps)))
     else:
-        snapping = bool(beats) and (style["cuts_on_beat"] is None or style["cuts_on_beat"] >= 0.4)
-        used = {id(c): 0.0 for c in clips}
-        while at / fps < target - 0.1:
-            clip = min(clips, key=lambda c: used[id(c)] / c["duration"])
-            length, now = next(lengths), at / fps
-            end = now + length
-            if snapping:
-                end = snap(end, [b for b in beats if b > now + 0.15], max(0.3, length / 2))
-            end = min(end, target)
-            start = used[id(clip)]
-            left = clip["duration"] - start
-            if left < 0.2:
-                break  # every clip is used up; stop rather than repeat footage
-            frames = min(math.floor(left * fps), max(1, round(end * fps) - at))
+        for clip, start, first, frames in montage(clips, style, list(beats), duration):
+            assert first == at
             add(clip, start, frames)
-            used[id(clip)] = start + frames / fps
     return {"style": style["name"], "width": style["width"], "height": style["height"], "fps": fps,
-            "music": music, "colour": style["colour"], "colour_strength": style["colour_strength"],
-            "captions": style["captions"], "segments": segments,
-            "words": [] if music else place_words(segments, clips, fps)}
+            "music": music, "music_start": round(music_start, 3), "colour": style["colour"], "colour_strength": style["colour_strength"],
+            "captions": style["captions"], "look": style.get("look"), "segments": segments,
+            "words": [] if music or style["mode"] != "talking" else place_words(segments, clips, fps)}
 
 
 def place_words(segments, clips, fps):

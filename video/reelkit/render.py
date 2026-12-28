@@ -7,7 +7,7 @@ from pathlib import Path
 import cv2
 import numpy as np
 
-from .media import probe, run
+from .media import probe, run, sdr_filter
 
 
 def write_lut(path, source, target, strength, size=17):
@@ -19,6 +19,8 @@ def write_lut(path, source, target, strength, size=17):
     b, g, r = np.meshgrid(axis, axis, axis, indexing="ij")  # .cube order: red changes fastest
     rgb = np.stack([r, g, b], -1).reshape(-1, 1, 3)
     lab = cv2.cvtColor(rgb, cv2.COLOR_RGB2LAB)
+    # Keep day looking like day and night like night: borrow only a little of the reference's brightness.
+    mt = np.array([ms[0] + np.clip(mt[0] - ms[0], -8, 8), mt[1], mt[2]])
     moved = (lab - ms) * np.clip(st / np.maximum(ss, 1e-3), 0.7, 1.4) + mt
     out = cv2.cvtColor((lab + (moved - lab) * strength).astype(np.float32), cv2.COLOR_LAB2RGB)
     rows = "\n".join("%.5f %.5f %.5f" % tuple(x) for x in np.clip(out, 0, 1).reshape(-1, 3))
@@ -57,17 +59,23 @@ def write_captions(path, words, cap, width, height):
     Path(path).write_text("\n".join(lines) + "\n")
 
 
-def segment_filter(seg, plan, lut):
+def segment_filter(seg, plan, lut, hdr=False):
     w, h, fps = plan["width"], plan["height"], plan["fps"]
     seconds, z = seg["frames"] / fps, seg["zoom_per_s"]
-    chain = [f"fps={fps}", f"scale={w}:{h}:force_original_aspect_ratio=increase", f"crop={w}:{h}"]
+    chain = [f"fps={fps}", f"scale={w}:{h}:force_original_aspect_ratio=increase", f"crop={w}:{h}:(iw-ow)*{seg.get('x', 0.5)}:(ih-oh)*{seg.get('y', 0.5)}"]
     if abs(z) >= 0.005:
         # A pull-out starts enlarged and settles at 1, so the frame is always covered.
         expr = f"1+{z:.5f}*t" if z > 0 else f"1+{-z:.5f}*max({seconds:.4f}-t\\,0)"
         chain += [f"scale=w='2*ceil({w}*({expr})/2)':h='2*ceil({h}*({expr})/2)':eval=frame", f"crop={w}:{h}"]
     if lut:
         chain.append(f"lut3d=file={lut}")
-    return ",".join([*chain, "setsar=1", "format=yuv420p"])
+    if plan.get("look") == "digicam":
+        # What the references measure as: 480p softness, smeared fine detail, sharpening halos,
+        # crushed blacks, blown highlights, and only a little noise.
+        chain += [f"scale={480 if w <= h else 640}:-2:flags=area", "hqdn3d=3:2:4:3", "unsharp=5:5:1.4:3:3:0",
+                  "curves=all='0/0 0.07/0.01 0.3/0.26 0.7/0.76 0.92/1 1/1'", "noise=alls=5:allf=t",
+                  f"scale={w}:{h}:flags=bicubic"]
+    return sdr_filter(hdr) + ",".join([*chain, "setsar=1", "format=yuv420p"])
 
 
 def render(plan, output):
@@ -76,7 +84,8 @@ def render(plan, output):
     output, fps = Path(output).resolve(), plan["fps"]
     output.parent.mkdir(parents=True, exist_ok=True)
     total = sum(s["frames"] for s in plan["segments"]) / fps
-    has_audio = {s["src"]: probe(s["src"])["has_audio"] for s in plan["segments"]}
+    info = {src: probe(src) for src in {s["src"] for s in plan["segments"]}}
+    has_audio = {src: i["has_audio"] for src, i in info.items()}
     with tempfile.TemporaryDirectory(prefix="reelkit") as tmp:
         tmp = Path(tmp)
 
@@ -90,7 +99,7 @@ def render(plan, output):
             if not has_audio[s["src"]]:
                 cmd += ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo"]
             run([*cmd, "-map", "0:v:0", "-map", "0:a:0" if has_audio[s["src"]] else "1:a:0",
-                 "-vf", segment_filter(s, plan, lut) + ",tpad=stop_mode=clone:stop_duration=1",
+                 "-vf", segment_filter(s, plan, lut, info[s["src"]]["hdr"]) + ",tpad=stop_mode=clone:stop_duration=1",
                  "-af", f"aresample=48000,apad,atrim=0:{seconds:.6f}",
                  "-frames:v", s["frames"], "-c:v", "libx264", "-preset", "veryfast", "-crf", "16",
                  "-c:a", "pcm_s16le", "-ac", "2", dst])
@@ -101,7 +110,7 @@ def render(plan, output):
         (tmp / "list.txt").write_text("".join(f"file '{p}'\n" for p in parts))
         cmd = ["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", tmp / "list.txt"]
         if plan["music"]:
-            cmd += ["-i", plan["music"]]
+            cmd += ["-ss", plan.get("music_start", 0), "-i", plan["music"]]
         if plan["words"] and plan["captions"]["enabled"]:
             write_captions(tmp / "c.ass", plan["words"], plan["captions"], plan["width"], plan["height"])
             cmd += ["-vf", f"ass={tmp / 'c.ass'}"]

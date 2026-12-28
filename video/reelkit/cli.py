@@ -5,7 +5,7 @@ import tempfile
 from pathlib import Path
 
 from . import media
-from .analyze import analyze, find_beats
+from .analyze import analyze, find_beats, find_drop
 from .plan import make_plan
 from .render import render
 from .style import build_style
@@ -21,7 +21,7 @@ def save(path, data):
 
 
 def learn(a):
-    videos = media.list_videos(a.videos)
+    videos = [v for p in a.videos or [ROOT / "references"] for v in media.list_videos(p)]
     if not videos:
         raise SystemExit(f"no videos in {a.videos}")
     results = []
@@ -38,14 +38,27 @@ def plan(a):
     style = json.loads((ROOT / "styles" / f"{a.style}.json").read_text())
     clips = []
     for v in media.list_videos(a.clips):
-        r = analyze(v, a.whisper_model, speech=not a.music)
+        r = analyze(v, a.whisper_model, speech=style["mode"] == "talking" and not a.music)
         clips.append({"path": str(v.resolve()), "duration": r["duration"], "colour": r["colour"],
+                      "moments": r["moments"], "filmed": r["filmed"],
                       "words": r["transcript"]["words"]})
-    beats = []
+    undated = [c["path"] for c in clips if c["filmed"] is None]
+    if undated:
+        print("WARNING: no filming time, placed last by name:", *undated, sep="\n  ")
+    clips.sort(key=lambda c: (c["filmed"] is None, c["filmed"] or 0, c["path"]))
+    if a.size:
+        style["width"], style["height"] = {"9:16": (1080, 1920), "4:5": (1080, 1350)}[a.size]
+    beats, start = [], a.music_start or 0.0
     if a.music:
         with tempfile.TemporaryDirectory() as tmp:
-            beats = find_beats(media.extract_audio(a.music, Path(tmp) / "m.wav"))[1]
-    result = make_plan(clips, style, str(Path(a.music).resolve()) if a.music else None, beats, a.duration)
+            wav = media.extract_audio(a.music, Path(tmp) / "m.wav")
+            beats = find_beats(wav)[1]
+            if a.music_start is None:
+                # Like the references: a moment of build-up, then the drop. Begin exactly on a beat.
+                lead = max(0.0, find_drop(wav) - 1.5)
+                start = min(beats, key=lambda b: abs(b - lead)) if beats and lead else 0.0
+            beats = [b - start for b in beats if b >= start - 0.01]
+    result = make_plan(clips, style, str(Path(a.music).resolve()) if a.music else None, beats, a.duration, start)
     path = ROOT / "output" / f"{a.name}.plan.json"
     save(path, result)
     return path
@@ -59,7 +72,7 @@ def main(argv=None):
     f.add_argument("--cookies")
     s = sub.add_parser("learn", help="turn reference videos into a style")
     s.add_argument("name")
-    s.add_argument("videos", nargs="?", default=ROOT / "references")
+    s.add_argument("videos", nargs="*", help="files or folders, default references/")
     r = sub.add_parser("render", help="render an edit list")
     r.add_argument("plan")
     r.add_argument("output")
@@ -68,7 +81,9 @@ def main(argv=None):
         e.add_argument("style")
         e.add_argument("clips", nargs="?", default=ROOT / "inbox")
         e.add_argument("--music")
-        e.add_argument("--duration", type=float)
+        e.add_argument("--music-start", type=float, help="seconds into the song; default finds the drop")
+        e.add_argument("--duration", type=float, help="default: long enough to use every clip once")
+        e.add_argument("--size", choices=["9:16", "4:5"])
         e.add_argument("--name", default="edit")
         e.add_argument("--whisper-model", default="small")
     s.add_argument("--whisper-model", default="small")

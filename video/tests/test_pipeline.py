@@ -3,7 +3,7 @@ import numpy as np
 import pytest
 
 from reelkit.analyze import analyze, find_beats, transcribe
-from reelkit.media import extract_audio, probe, run
+from reelkit.media import extract_audio, filmed_at, probe, run
 from reelkit.plan import make_plan
 from reelkit.render import render
 from reelkit.style import build_style
@@ -47,16 +47,18 @@ def test_finds_cuts_and_beats(media_dir):
 
 def test_montage_end_to_end(media_dir, tmp_path):
     style = build_style("t", [analyze(media_dir / "ref.mp4", speech=False)])
-    style.update(width=360, height=640, zoom_per_s=0.05)
+    assert (style["mode"], style["width"], style["height"]) == ("montage", 1080, 1920)
+    style.update(width=360, height=640, zoom_per_s=0.05, look="digicam")
     clips = [{**analyze(media_dir / n, speech=False), "path": str(media_dir / n), "words": []} for n in ("a.mp4", "b.mp4")]
     _, beats = find_beats(extract_audio(media_dir / "music.wav", tmp_path / "m.wav"))
-    plan = make_plan(clips, style, str(media_dir / "music.wav"), beats)
+    plan = make_plan(clips, style, str(media_dir / "music.wav"), beats, duration=6)
     assert {s["src"] for s in plan["segments"]} == {c["path"] for c in clips}
+    grid = beats + [(a + b) / 2 for a, b in zip(beats, beats[1:])]
     for s in plan["segments"][1:]:
-        assert min(abs(s["at"] / 30 - b) for b in beats) < 0.04
+        assert min(abs(s["at"] / 30 - b) for b in grid) < 0.04
     info = probe(render(plan, tmp_path / "out.mp4"))
     assert (info["width"], info["height"], info["has_audio"]) == (360, 640, True)
-    assert info["duration"] == pytest.approx(style["duration"], abs=0.1)
+    assert info["duration"] == pytest.approx(6, abs=0.4)
 
 
 def words(*times):
@@ -66,7 +68,8 @@ def words(*times):
 def test_talking_clip_drops_pause_and_keeps_words(media_dir, tmp_path):
     w = words((0.5, 0.8), (0.9, 1.3), (1.4, 1.8), (3.5, 3.9), (4.0, 4.4))
     clip = {"path": str(media_dir / "b.mp4"), "duration": 5.0, "colour": None, "words": w}
-    style = {**build_style("t", [analyze(media_dir / "ref.mp4", speech=False)]), "width": 360, "height": 640}
+    style = {**build_style("t", [analyze(media_dir / "ref.mp4", speech=False)]),
+             "width": 360, "height": 640, "mode": "talking"}
     plan = make_plan([clip], style, duration=10)
     assert [x["text"] for x in plan["words"]] == ["w0", "w1", "w2", "w3", "w4"]
     length = sum(s["frames"] for s in plan["segments"]) / 30
@@ -97,3 +100,30 @@ def test_transcribes_real_speech(tmp_path):
          "-ar", "22050", wav])
     got = " ".join(w["text"] for w in transcribe(wav)["words"]).lower()
     assert "best moments" in got
+
+
+def test_black_bars_do_not_count_as_picture(media_dir, tmp_path):
+    run(["ffmpeg", "-v", "error", "-i", media_dir / "a.mp4", "-vf", "scale=360:-2,pad=360:640:0:(oh-ih)/2",
+         tmp_path / "bars.mp4"])
+    assert analyze(tmp_path / "bars.mp4", speech=False)["aspect"] == pytest.approx(16 / 9, rel=0.05)
+
+
+def test_montage_uses_every_clip_once_in_order():
+    clips = [{"path": f"{i}.mp4", "duration": 4.0, "colour": None, "words": [],
+              "moments": [[t / 5, float(t == 10)] for t in range(20)]} for i in range(9)]
+    style = {"name": "t", "fps": 30, "width": 1080, "height": 1920, "duration": 5, "mode": "montage", "zoom_per_s": 0,
+             "shot_lengths": [0.4, 0.5], "colour": None, "colour_strength": 0, "captions": {}}
+    beats = [i * 0.46 for i in range(60)]
+    segments = make_plan(clips, style, "m.mp3", beats)["segments"]
+    assert [s["src"] for s in segments] == [c["path"] for c in clips]
+    assert all(s["start"] <= 2.0 <= s["start"] + s["frames"] / 30 for s in segments)  # the best moment is in shot
+    assert segments[-1]["frames"] >= 27
+    longer = make_plan(clips, style, "m.mp3", beats, duration=12)["segments"]
+    order = [int(s["src"][0]) for s in longer]
+    assert order == sorted(order) and set(order) == set(range(9))
+
+
+def test_filming_time():
+    phone = {"creation_time": "2026-12-20T18:00:00Z", "com.apple.quicktime.creationdate": "2026-12-20T09:59:00-0800"}
+    assert filmed_at("x.mov", phone) == filmed_at("20261220_175900.mp4", {})
+    assert filmed_at("x.mp4", {"creation_time": "1970-01-01T00:00:00Z"}) is None
