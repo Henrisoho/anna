@@ -1,0 +1,26 @@
+[project]
+name = "reelkit"
+version = "0.1.0"
+description = "Learn the editing style of reference reels and apply it to your own clips"
+requires-python = ">=3.11"
+dependencies = [
+  "yt-dlp",
+  "scenedetect>=0.7",
+  "faster-whisper>=1.2",
+  "librosa>=0.11",
+  "soundfile",
+  "numpy",
+]
+
+[project.scripts]
+reelkit = "reelkit.cli:main"
+
+[dependency-groups]
+dev = ["pytest", "pytest-xdist"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
