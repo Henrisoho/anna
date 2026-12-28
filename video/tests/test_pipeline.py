@@ -2,9 +2,9 @@ import cv2
 import numpy as np
 import pytest
 
-from reelkit.analyze import analyze, find_beats, transcribe
+from reelkit.analyze import analyze, find_accents, find_beats, transcribe
 from reelkit.media import extract_audio, filmed_at, probe, run
-from reelkit.plan import make_plan
+from reelkit.plan import cuts_on_hits, make_plan
 from reelkit.render import render
 from reelkit.style import build_style
 
@@ -89,6 +89,25 @@ def test_talking_clip_drops_pause_and_keeps_words(media_dir, tmp_path):
     assert diff[:300].max() < 60
 
 
+def test_cuts_land_on_the_planned_frame(tmp_path):
+    """Shots alternate dark and light, so every cut in the finished file can be read back exactly."""
+    for name, shade in (("d", "black"), ("l", "white")):
+        run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", f"color={shade}:s=320x180:r=30", "-f", "lavfi", "-i",
+             "sine=300", "-t", "3", "-pix_fmt", "yuv420p", tmp_path / f"{name}.mp4"])
+    segments, at = [], 0
+    for i, n in enumerate([11, 17, 10, 13, 23, 11, 19, 14, 10, 17, 11, 13, 29, 10, 11, 16, 13, 10, 19, 25]):
+        segments.append({"src": str(tmp_path / f"{'dl'[i % 2]}.mp4"), "start": 0.2, "frames": n, "at": at,
+                         "zoom_per_s": 0, "colour": None})
+        at += n
+    plan = {"width": 180, "height": 320, "fps": 30, "music": None, "colour": None, "colour_strength": 0,
+            "captions": {"enabled": False}, "words": [], "segments": segments}
+    cap, light = cv2.VideoCapture(str(render(plan, tmp_path / "o.mp4"))), []
+    while (got := cap.read())[0]:
+        light.append(got[1].mean() > 128)
+    assert len(light) == at
+    assert [i for i in range(1, at) if light[i] != light[i - 1]] == [s["at"] for s in segments[1:]]
+
+
 def test_no_clips_is_an_error():
     with pytest.raises(ValueError):
         make_plan([], {})
@@ -127,3 +146,16 @@ def test_filming_time():
     phone = {"creation_time": "2026-12-20T18:00:00Z", "com.apple.quicktime.creationdate": "2026-12-20T09:59:00-0800"}
     assert filmed_at("x.mov", phone) == filmed_at("20261220_175900.mp4", {})
     assert filmed_at("x.mp4", {"creation_time": "1970-01-01T00:00:00Z"}) is None
+
+
+def test_cuts_follow_uneven_hits(tmp_path):
+    import soundfile
+    hits, sr = [0.5, 0.86, 1.4, 1.95, 2.3, 3.0, 3.5, 4.1], 22050
+    y, t = np.zeros(sr * 5, np.float32), np.arange(2000) / sr
+    for h in hits:
+        y[int(h * sr):int(h * sr) + 2000] += np.sin(2 * np.pi * 70 * t) * np.exp(-t * 25)
+    soundfile.write(tmp_path / "k.wav", y, sr)
+    accents = find_accents(tmp_path / "k.wav")
+    cuts = cuts_on_hits(accents, [0.5], 6, last=0.8)
+    assert len(cuts) == 7
+    assert all(min(abs(c - h) for h in hits) < 0.03 for c in cuts[1:])

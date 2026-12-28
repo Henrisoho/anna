@@ -27,6 +27,24 @@ def find_beats(wav):
     return float(np.atleast_1d(tempo)[0]), [float(b) for b in beats]
 
 
+def find_accents(wav):
+    """Audible drum hits as (time, strength 0 to 1). Unlike a beat grid this follows syncopated kicks."""
+    import librosa
+    y, sr = librosa.load(wav, sr=22050)
+    hop = 128
+    power = np.abs(librosa.stft(y, n_fft=1024, hop_length=hop)) ** 2
+    freq = librosa.fft_frequencies(sr=sr, n_fft=1024)
+
+    def flux(band):
+        e = power[band].sum(0)
+        rise = np.maximum(np.diff(np.log1p(1000 * e / max(e.max(), 1e-9)), prepend=0.0), 0)
+        return rise / max(np.percentile(rise, 99), 1e-9)
+    env = flux(freq < 120) + 0.5 * flux(freq > 1500)  # kicks first, then claps and hats
+    times = librosa.util.peak_pick(env, pre_max=12, post_max=12, pre_avg=30, post_avg=30, delta=0.15, wait=12)
+    top = np.percentile(env[times], 90) if len(times) else 1
+    return [(float(t * hop / sr), float(min(env[t] / top, 1))) for t in times]
+
+
 def find_drop(wav):
     """Where the music kicks in: the biggest jump in loudness that is then sustained."""
     import librosa

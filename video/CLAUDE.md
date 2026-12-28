@@ -25,6 +25,8 @@ uv run pytest -n 3
   before its drop unless `--music-start` is given. Clip audio is dropped.
 * The strongest moment of each clip is chosen by sharpness, exposure and movement. This knows nothing about content,
   so look at the clips and correct `start` in the plan where a better moment exists.
+* For a finished edit, choose the shots by hand: look at every clip, then use `plan_shots` in `reelkit/plan.py` with
+  `find_accents`. It cuts on real drum hits, which matters for syncopated songs where a beat grid misses the kicks.
 * Framing: `x` and `y` per segment in the plan (0 to 1, 0.5 is centre) move the crop. Set them so the subject is in frame.
 * `look: "digicam"` in a style gives 480p softness, sharpening halos, crushed blacks, blown highlights and light noise.
 * `--size 9:16` or `4:5` overrides the style's size.

@@ -58,7 +58,7 @@ def filmed_at(path, tags):
 
 def sdr_filter(hdr):
     """Convert iPhone style HDR to normal colour; without this it renders grey and washed out."""
-    return ("zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=mobius:desat=0,"
+    return ("zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=mobius:desat=0,"
             "zscale=t=bt709:m=bt709:r=tv,format=yuv420p,") if hdr else ""
 
 
@@ -69,7 +69,7 @@ def extract_audio(src, dst, rate=22050):
 
 def make_proxy(src, dst, hdr=False):
     """Small copy with frequent keyframes: far faster to scan and seek than a 1440p60 original."""
-    run(["ffmpeg", "-v", "error", "-y", "-i", src, "-an", "-vf", sdr_filter(hdr) + "scale=360:-2,setsar=1", "-c:v", "libx264",
+    run(["ffmpeg", "-v", "error", "-y", "-i", src, "-an", "-vf", "scale=360:-2," + sdr_filter(hdr) + "setsar=1", "-c:v", "libx264",
          "-preset", "ultrafast", "-crf", "18", "-g", "10", "-pix_fmt", "yuv420p", dst])
     return dst
 

@@ -60,22 +60,31 @@ def write_captions(path, words, cap, width, height):
 
 
 def segment_filter(seg, plan, lut, hdr=False):
-    w, h, fps = plan["width"], plan["height"], plan["fps"]
+    out_w, out_h, fps = plan["width"], plan["height"], plan["fps"]
+    digicam = plan.get("look") == "digicam"
+    # The digicam look is made at 480p and enlarged at the end, which is also much faster.
+    shrink = 480 / min(out_w, out_h) if digicam else 1
+    w, h = (2 * round(x * shrink / 2) for x in (out_w, out_h))
     seconds, z = seg["frames"] / fps, seg["zoom_per_s"]
-    chain = [f"fps={fps}", f"scale={w}:{h}:force_original_aspect_ratio=increase", f"crop={w}:{h}:(iw-ow)*{seg.get('x', 0.5)}:(ih-oh)*{seg.get('y', 0.5)}"]
+    chain = [f"fps={fps}", f"scale={w}:{h}:force_original_aspect_ratio=increase:flags=area",
+             f"crop={w}:{h}:(iw-ow)*{seg.get('x', 0.5)}:(ih-oh)*{seg.get('y', 0.5)}"]
+    if hdr:
+        chain.append(sdr_filter(True).rstrip(","))
+    if seg.get("gamma", 1) != 1:
+        chain.append(f"eq=gamma={seg['gamma']}")
     if abs(z) >= 0.005:
         # A pull-out starts enlarged and settles at 1, so the frame is always covered.
         expr = f"1+{z:.5f}*t" if z > 0 else f"1+{-z:.5f}*max({seconds:.4f}-t\\,0)"
         chain += [f"scale=w='2*ceil({w}*({expr})/2)':h='2*ceil({h}*({expr})/2)':eval=frame", f"crop={w}:{h}"]
     if lut:
         chain.append(f"lut3d=file={lut}")
-    if plan.get("look") == "digicam":
-        # What the references measure as: 480p softness, smeared fine detail, sharpening halos,
-        # crushed blacks, blown highlights, and only a little noise.
-        chain += [f"scale={480 if w <= h else 640}:-2:flags=area", "hqdn3d=3:2:4:3", "unsharp=5:5:1.4:3:3:0",
-                  "curves=all='0/0 0.07/0.01 0.3/0.26 0.7/0.76 0.92/1 1/1'", "noise=alls=5:allf=t",
-                  f"scale={w}:{h}:flags=bicubic"]
-    return sdr_filter(hdr) + ",".join([*chain, "setsar=1", "format=yuv420p"])
+    if digicam:
+        # What the references measure as: smeared fine detail, sharpening halos, crushed blacks,
+        # clipped highlights, muted colour, and only a little noise.
+        chain += ["hqdn3d=3:2:4:3", "unsharp=5:5:1.4:3:3:0",
+                  "curves=all='0/0 0.07/0.01 0.3/0.26 0.7/0.72 0.95/0.98 1/1'", "eq=saturation=0.85",
+                  "noise=alls=6:allf=t", f"scale={out_w}:{out_h}:flags=bicubic"]
+    return ",".join([*chain, "setsar=1", "format=yuv420p"])
 
 
 def render(plan, output):
@@ -91,33 +100,41 @@ def render(plan, output):
 
         def one(job):
             i, s = job
-            lut, dst, seconds = None, tmp / f"{i:04d}.mkv", s["frames"] / fps
+            lut, dst = None, tmp / f"{i:04d}.mkv"
+            # Whole samples counted from the start of the edit, so audio and picture cannot drift apart.
+            samples = round((s["at"] + s["frames"]) * 48000 / fps) - round(s["at"] * 48000 / fps)
             if plan["colour"] and s["colour"] and plan["colour_strength"] > 0:
                 lut = tmp / f"{i:04d}.cube"
                 write_lut(lut, s["colour"], plan["colour"], plan["colour_strength"])
             cmd = ["ffmpeg", "-v", "error", "-y", "-ss", s["start"], "-i", s["src"]]
             if not has_audio[s["src"]]:
                 cmd += ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo"]
-            run([*cmd, "-map", "0:v:0", "-map", "0:a:0" if has_audio[s["src"]] else "1:a:0",
+            run([*cmd, "-map", "0:v:0",
                  "-vf", segment_filter(s, plan, lut, info[s["src"]]["hdr"]) + ",tpad=stop_mode=clone:stop_duration=1",
-                 "-af", f"aresample=48000,apad,atrim=0:{seconds:.6f}",
                  "-frames:v", s["frames"], "-c:v", "libx264", "-preset", "veryfast", "-crf", "16",
-                 "-c:a", "pcm_s16le", "-ac", "2", dst])
+                 dst, "-map", "0:a:0" if has_audio[s["src"]] else "1:a:0",
+                 "-af", f"aresample=48000,apad,atrim=end_sample={samples}", "-c:a", "pcm_s16le", "-ac", "2",
+                 dst.with_suffix(".wav")])
             return dst
 
         with ThreadPoolExecutor(max(1, (os.cpu_count() or 2) // 2)) as pool:
             parts = list(pool.map(one, enumerate(plan["segments"])))
-        (tmp / "list.txt").write_text("".join(f"file '{p}'\n" for p in parts))
-        cmd = ["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", tmp / "list.txt"]
+        # Picture and sound are joined separately: joined together, each small length mismatch delays the next cut.
+        for name, files in (("v.txt", parts), ("a.txt", [p.with_suffix(".wav") for p in parts])):
+            (tmp / name).write_text("".join(f"file '{f}'\n" for f in files))
+        cmd = ["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", tmp / "v.txt"]
         if plan["music"]:
             cmd += ["-ss", plan.get("music_start", 0), "-i", plan["music"]]
+        else:
+            cmd += ["-f", "concat", "-safe", "0", "-i", tmp / "a.txt"]
+        video = [f"setpts=N/({fps}*TB)"]
         if plan["words"] and plan["captions"]["enabled"]:
             write_captions(tmp / "c.ass", plan["words"], plan["captions"], plan["width"], plan["height"])
-            cmd += ["-vf", f"ass={tmp / 'c.ass'}"]
+            video.append(f"ass={tmp / 'c.ass'}")
         audio = f"apad,atrim=0:{total:.6f},loudnorm=I=-14:TP=-1.5:LRA=11"
         if plan["music"]:
             audio += f",afade=t=out:st={max(0, total - 0.6):.3f}:d=0.6"
-        run([*cmd, "-map", "0:v", "-map", "1:a:0" if plan["music"] else "0:a", "-af", audio, "-t", f"{total:.6f}",
-             "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
+        run([*cmd, "-map", "0:v", "-map", "1:a:0", "-vf", ",".join(video), "-af", audio, "-t", f"{total:.6f}",
+             "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-maxrate", "16M", "-bufsize", "32M", "-pix_fmt", "yuv420p",
              "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", output])
     return output
