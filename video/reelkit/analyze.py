@@ -28,9 +28,12 @@ def find_beats(wav):
 
 
 def transcribe(wav, model="small"):
+    import librosa
     from faster_whisper import WhisperModel
+    # Pass samples, not a path: faster-whisper 1.2.1's own loader fails with PyAV 19.
+    audio, _ = librosa.load(wav, sr=16000)
     segments, info = WhisperModel(model, device="cpu", compute_type="int8").transcribe(
-        str(wav), word_timestamps=True, vad_filter=True)
+        audio, word_timestamps=True, vad_filter=True)
     words = [{"text": w.word.strip(), "start": float(w.start), "end": float(w.end)}
              for s in segments for w in (s.words or [])]
     return {"language": info.language, "words": words}

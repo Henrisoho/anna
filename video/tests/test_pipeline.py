@@ -1,0 +1,99 @@
+import cv2
+import numpy as np
+import pytest
+
+from reelkit.analyze import analyze, find_beats, transcribe
+from reelkit.media import extract_audio, probe, run
+from reelkit.plan import make_plan
+from reelkit.render import render
+from reelkit.style import build_style
+
+
+def click_track(path, seconds, bpm=120):
+    import soundfile
+    sr = 22050
+    y = np.zeros(int(sr * seconds), np.float32)
+    t = np.arange(int(sr * 0.05)) / sr
+    click = np.sin(2 * np.pi * 1000 * t) * np.exp(-t * 60)
+    for b in np.arange(0, seconds - 0.1, 60 / bpm):
+        i = int(b * sr)
+        y[i:i + len(click)] += click * 0.8
+    soundfile.write(path, y, sr)
+
+
+@pytest.fixture(scope="module")
+def media_dir(tmp_path_factory):
+    """A reference with hard cuts every second on a 120 bpm track, and two raw clips, one of them silent."""
+    d = tmp_path_factory.mktemp("media")
+    click_track(d / "music.wav", 8)
+    sources = ["testsrc2", "smptebars", "mandelbrot", "rgbtestsrc", "testsrc", "yuvtestsrc"]
+    inputs = [x for s in sources for x in ("-f", "lavfi", "-t", "1", "-i", f"{s}=s=360x640:r=30")]
+    joined = "".join(f"[{i}:v]format=yuv420p,setsar=1[v{i}];" for i in range(6))
+    joined += "".join(f"[v{i}]" for i in range(6)) + "concat=n=6:v=1[v]"
+    run(["ffmpeg", "-v", "error", "-y", *inputs, "-i", d / "music.wav", "-filter_complex", joined,
+         "-map", "[v]", "-map", "6:a", "-shortest", d / "ref.mp4"])
+    run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "testsrc2=s=640x360:r=25:d=5", "-pix_fmt", "yuv420p", d / "a.mp4"])
+    run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "mandelbrot=s=360x640:r=30", "-f", "lavfi", "-i", "sine=440",
+         "-t", "5", "-pix_fmt", "yuv420p", d / "b.mp4"])
+    return d
+
+
+def test_finds_cuts_and_beats(media_dir):
+    r = analyze(media_dir / "ref.mp4", speech=False)
+    assert [s["start"] for s in r["shots"]] == pytest.approx([0, 1, 2, 3, 4, 5], abs=0.05)
+    assert r["tempo"] == pytest.approx(120, rel=0.05)
+    assert r["cuts_on_beat"] >= 0.8
+
+
+def test_montage_end_to_end(media_dir, tmp_path):
+    style = build_style("t", [analyze(media_dir / "ref.mp4", speech=False)])
+    style.update(width=360, height=640, zoom_per_s=0.05)
+    clips = [{**analyze(media_dir / n, speech=False), "path": str(media_dir / n), "words": []} for n in ("a.mp4", "b.mp4")]
+    _, beats = find_beats(extract_audio(media_dir / "music.wav", tmp_path / "m.wav"))
+    plan = make_plan(clips, style, str(media_dir / "music.wav"), beats)
+    assert {s["src"] for s in plan["segments"]} == {c["path"] for c in clips}
+    for s in plan["segments"][1:]:
+        assert min(abs(s["at"] / 30 - b) for b in beats) < 0.04
+    info = probe(render(plan, tmp_path / "out.mp4"))
+    assert (info["width"], info["height"], info["has_audio"]) == (360, 640, True)
+    assert info["duration"] == pytest.approx(style["duration"], abs=0.1)
+
+
+def words(*times):
+    return [{"text": f"w{i}", "start": a, "end": b} for i, (a, b) in enumerate(times)]
+
+
+def test_talking_clip_drops_pause_and_keeps_words(media_dir, tmp_path):
+    w = words((0.5, 0.8), (0.9, 1.3), (1.4, 1.8), (3.5, 3.9), (4.0, 4.4))
+    clip = {"path": str(media_dir / "b.mp4"), "duration": 5.0, "colour": None, "words": w}
+    style = {**build_style("t", [analyze(media_dir / "ref.mp4", speech=False)]), "width": 360, "height": 640}
+    plan = make_plan([clip], style, duration=10)
+    assert [x["text"] for x in plan["words"]] == ["w0", "w1", "w2", "w3", "w4"]
+    length = sum(s["frames"] for s in plan["segments"]) / 30
+    assert length < 3
+    out = render(plan, tmp_path / "talk.mp4")
+    assert probe(out)["duration"] == pytest.approx(length, abs=0.1)
+    # Captions: the caption band must differ from a render without them.
+    plan["captions"]["enabled"] = False
+    bare = render(plan, tmp_path / "bare.mp4")
+
+    def frame(p):
+        cap = cv2.VideoCapture(str(p))
+        cap.set(cv2.CAP_PROP_POS_FRAMES, 10)
+        return cap.read()[1].astype(int)
+    diff = np.abs(frame(out) - frame(bare)).max(axis=(1, 2))
+    assert diff[430:490].max() > 100
+    assert diff[:300].max() < 60
+
+
+def test_no_clips_is_an_error():
+    with pytest.raises(ValueError):
+        make_plan([], {})
+
+
+def test_transcribes_real_speech(tmp_path):
+    wav = tmp_path / "s.wav"
+    run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "flite=text='I find the best moments every week.':voice=slt",
+         "-ar", "22050", wav])
+    got = " ".join(w["text"] for w in transcribe(wav)["words"]).lower()
+    assert "best moments" in got
