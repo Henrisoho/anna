@@ -59,15 +59,29 @@ def write_captions(path, words, cap, width, height):
     Path(path).write_text("\n".join(lines) + "\n")
 
 
+DV_RATE = "30000/1001"
+
+# Measured against real camcorder reels: soft and clean with no grain, windows blown out, dark interiors,
+# muted slightly cool colour, smeared chroma, and a faint sharpening edge added by the camera.
+HANDICAM = [
+    "format=gbrp,split[pic][lit];[lit]curves=all='0/0 0.8/0 1/1',gblur=sigma=7:sigmaV=5[glow];"
+    "[pic][glow]blend=all_mode=screen:all_opacity=0.35",
+    "curves=all='0/0 0.12/0.05 0.35/0.27 0.6/0.6 0.82/0.93 0.93/1 1/1'",
+    "curves=r='0/0 0.5/0.485 1/0.985':g='0/0.004 0.5/0.503 1/1':b='0/0.01 0.5/0.52 1/1'",
+    "eq=saturation=0.68", "format=yuv444p", "gblur=sigma=1.1:sigmaV=0.65:planes=1",
+    "gblur=sigma=2.2:sigmaV=0.8:planes=6", "unsharp=7:3:0.55:3:3:0",
+]
+
+
 def segment_filter(seg, plan, lut, hdr=False):
-    out_w, out_h, fps = plan["width"], plan["height"], plan["fps"]
-    digicam = plan.get("look") == "digicam"
-    # The digicam look is made at 480p and enlarged at the end, which is also much faster.
-    shrink = 480 / min(out_w, out_h) if digicam else 1
-    w, h = (2 * round(x * shrink / 2) for x in (out_w, out_h))
+    w, h, fps = plan["width"], plan["height"], plan["fps"]
     seconds, z = seg["frames"] / fps, seg["zoom_per_s"]
-    chain = [f"fps={fps}", f"scale={w}:{h}:force_original_aspect_ratio=increase:flags=area",
+    handicam = plan.get("look") == "handicam"
+    chain = [f"fps={fps}", f"scale={w}:{h}:force_original_aspect_ratio=increase",
              f"crop={w}:{h}:(iw-ow)*{seg.get('x', 0.5)}:(ih-oh)*{seg.get('y', 0.5)}"]
+    if handicam:
+        chain.append("scale=720:480:flags=area")  # DV frame; stretched back to shape after the tape step
+        w, h = 720, 480
     if hdr:
         chain.append(sdr_filter(True).rstrip(","))
     if seg.get("gamma", 1) != 1:
@@ -78,13 +92,9 @@ def segment_filter(seg, plan, lut, hdr=False):
         chain += [f"scale=w='2*ceil({w}*({expr})/2)':h='2*ceil({h}*({expr})/2)':eval=frame", f"crop={w}:{h}"]
     if lut:
         chain.append(f"lut3d=file={lut}")
-    if digicam:
-        # What the references measure as: smeared fine detail, sharpening halos, crushed blacks,
-        # clipped highlights, muted colour, and only a little noise.
-        chain += ["hqdn3d=3:2:4:3", "unsharp=5:5:1.4:3:3:0",
-                  "curves=all='0/0 0.07/0.01 0.3/0.26 0.7/0.72 0.95/0.98 1/1'", "eq=saturation=0.85",
-                  "noise=alls=6:allf=t", f"scale={out_w}:{out_h}:flags=bicubic"]
-    return ",".join([*chain, "setsar=1", "format=yuv420p"])
+    if handicam:
+        chain += HANDICAM
+    return ",".join([*chain, "setsar=1", "format=yuv420p" if not handicam else "format=yuv411p"])
 
 
 def render(plan, output):
@@ -98,6 +108,12 @@ def render(plan, output):
     with tempfile.TemporaryDirectory(prefix="reelkit") as tmp:
         tmp = Path(tmp)
 
+        handicam = plan.get("look") == "handicam"
+        # Handicam shots really go through the MiniDV tape format. It only runs at 29.97 frames per second, so frames
+        # are relabelled going in and back to the edit's rate on joining; none are added or dropped.
+        codec = ["-c:v", "dvvideo", "-r", DV_RATE] if handicam else ["-c:v", "libx264", "-preset", "veryfast", "-crf", "16"]
+        retime = f",setpts=N/({DV_RATE}*TB)" if handicam else ""
+
         def one(job):
             i, s = job
             lut, dst = None, tmp / f"{i:04d}.mkv"
@@ -110,8 +126,8 @@ def render(plan, output):
             if not has_audio[s["src"]]:
                 cmd += ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo"]
             run([*cmd, "-map", "0:v:0",
-                 "-vf", segment_filter(s, plan, lut, info[s["src"]]["hdr"]) + ",tpad=stop_mode=clone:stop_duration=1",
-                 "-frames:v", s["frames"], "-c:v", "libx264", "-preset", "veryfast", "-crf", "16",
+                 "-vf", segment_filter(s, plan, lut, info[s["src"]]["hdr"]) + ",tpad=stop_mode=clone:stop_duration=1" + retime,
+                 "-frames:v", s["frames"], *codec,
                  dst, "-map", "0:a:0" if has_audio[s["src"]] else "1:a:0",
                  "-af", f"aresample=48000,apad,atrim=end_sample={samples}", "-c:a", "pcm_s16le", "-ac", "2",
                  dst.with_suffix(".wav")])
@@ -128,6 +144,8 @@ def render(plan, output):
         else:
             cmd += ["-f", "concat", "-safe", "0", "-i", tmp / "a.txt"]
         video = [f"setpts=N/({fps}*TB)"]
+        if handicam:
+            video.append(f"scale={plan['width']}:{plan['height']}:flags=bicubic,setsar=1")
         if plan["words"] and plan["captions"]["enabled"]:
             write_captions(tmp / "c.ass", plan["words"], plan["captions"], plan["width"], plan["height"])
             video.append(f"ass={tmp / 'c.ass'}")
@@ -135,6 +153,6 @@ def render(plan, output):
         if plan["music"]:
             audio += f",afade=t=out:st={max(0, total - 0.6):.3f}:d=0.6"
         run([*cmd, "-map", "0:v", "-map", "1:a:0", "-vf", ",".join(video), "-af", audio, "-t", f"{total:.6f}",
-             "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-maxrate", "16M", "-bufsize", "32M", "-pix_fmt", "yuv420p",
+             "-r", fps, "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-maxrate", "16M", "-bufsize", "32M", "-pix_fmt", "yuv420p",
              "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", output])
     return output

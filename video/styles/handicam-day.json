@@ -1,13 +1,13 @@
 {
-  "name": "digicam-day",
+  "name": "handicam-day",
   "sources": [
     "DheSUfGONU0.mp4",
     "DhOtKj6hfyD.mp4",
     "DgMyI-Vx2d_.mp4",
     "DhMdKeso7uw.mp4"
   ],
-  "width": 1080,
-  "height": 1920,
+  "width": 1920,
+  "height": 1080,
   "fps": 30,
   "duration": 13.28,
   "shot_lengths": [
@@ -123,9 +123,9 @@
       8.71
     ]
   },
-  "colour_strength": 0.35,
+  "colour_strength": 0,
   "mode": "montage",
-  "look": "digicam",
+  "look": "handicam",
   "captions": {
     "enabled": false,
     "font": "Inter",
@@ -136,5 +136,5 @@
     "words": 3,
     "uppercase": false
   },
-  "notes": "Day-in-my-life montage shot on a cheap digicam. Hard cuts only, about 0.4 to 0.5 s per shot, one idea per shot. Mix: point of view (hands, steering wheel, phone screens), people candid or mirror shots, wide establishing shots, objects and details. Handheld movement comes from the footage, not from added zooms. Often runs from day into night. No captions; one reel shows a camera date stamp in yellow on a few shots. Vertical by request, the references themselves are landscape: two reels are 4:3, two are about 16:9. Set by hand: size, zoom, look, colour strength, captions off. Look: 480p softness with sharpening halos, crushed blacks, blown highlights, muted colour, light noise. Music: 96 to 152 bpm, bass heavy; most start quieter for about 1.5 s, then drop. Last shot is often held about 1 s."
+  "notes": "Day-in-my-life montage shot on a cheap camcorder. Hard cuts only, about 0.4 to 0.5 s per shot, one idea per shot. Mix: point of view (hands, steering wheel, phone screens), people candid or mirror shots, wide establishing shots, objects and details. Handheld movement comes from the footage, not from added zooms. Often runs from day into night. No captions; one reel shows a camera date stamp in yellow on a few shots. Two reels are 4:3, two are about 16:9. Set by hand: size, zoom, look, colour strength, captions off. Look: standard definition softness, no grain at all, blown windows, dark interiors, muted cool colour. Do not add grain or strong sharpening; both were tried and rejected. Music: 96 to 152 bpm, bass heavy. Last shot is often held about 1 s."
 }

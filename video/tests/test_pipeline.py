@@ -48,7 +48,7 @@ def test_finds_cuts_and_beats(media_dir):
 def test_montage_end_to_end(media_dir, tmp_path):
     style = build_style("t", [analyze(media_dir / "ref.mp4", speech=False)])
     assert (style["mode"], style["width"], style["height"]) == ("montage", 1080, 1920)
-    style.update(width=360, height=640, zoom_per_s=0.05, look="digicam")
+    style.update(width=360, height=640, zoom_per_s=0.05, look="handicam")
     clips = [{**analyze(media_dir / n, speech=False), "path": str(media_dir / n), "words": []} for n in ("a.mp4", "b.mp4")]
     _, beats = find_beats(extract_audio(media_dir / "music.wav", tmp_path / "m.wav"))
     plan = make_plan(clips, style, str(media_dir / "music.wav"), beats, duration=6)
@@ -89,7 +89,8 @@ def test_talking_clip_drops_pause_and_keeps_words(media_dir, tmp_path):
     assert diff[:300].max() < 60
 
 
-def test_cuts_land_on_the_planned_frame(tmp_path):
+@pytest.mark.parametrize("look", [None, "handicam"])
+def test_cuts_land_on_the_planned_frame(tmp_path, look):
     """Shots alternate dark and light, so every cut in the finished file can be read back exactly."""
     for name, shade in (("d", "black"), ("l", "white")):
         run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", f"color={shade}:s=320x180:r=30", "-f", "lavfi", "-i",
@@ -100,7 +101,7 @@ def test_cuts_land_on_the_planned_frame(tmp_path):
                          "zoom_per_s": 0, "colour": None})
         at += n
     plan = {"width": 180, "height": 320, "fps": 30, "music": None, "colour": None, "colour_strength": 0,
-            "captions": {"enabled": False}, "words": [], "segments": segments}
+            "captions": {"enabled": False}, "words": [], "segments": segments, "look": look}
     cap, light = cv2.VideoCapture(str(render(plan, tmp_path / "o.mp4"))), []
     while (got := cap.read())[0]:
         light.append(got[1].mean() > 128)
