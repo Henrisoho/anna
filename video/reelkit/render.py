@@ -1,5 +1,6 @@
 """Render an edit list with FFmpeg: reframe, zoom, colour match, captions, music."""
 import os
+import subprocess
 import tempfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -7,6 +8,7 @@ from pathlib import Path
 import cv2
 import numpy as np
 
+from .camcorder import Camcorder
 from .media import probe, run, sdr_filter
 
 
@@ -59,29 +61,37 @@ def write_captions(path, words, cap, width, height):
     Path(path).write_text("\n".join(lines) + "\n")
 
 
-DV_RATE = "30000/1001"
-
-# Measured against real camcorder reels: soft and clean with no grain, exposed low with dark interiors,
-# muted slightly cool colour, smeared chroma, and a faint sharpening edge added by the camera.
-HANDICAM = [
-    "format=gbrp,split[pic][lit];[lit]curves=all='0/0 0.9/0 1/1',gblur=sigma=7:sigmaV=5[glow];"
-    "[pic][glow]blend=all_mode=screen:all_opacity=0.15",
-    "curves=all='0/0 0.15/0.05 0.4/0.21 0.6/0.37 0.8/0.59 0.92/0.79 1/0.94'",
-    "curves=r='0/0 0.5/0.485 1/0.985':g='0/0.004 0.5/0.503 1/1':b='0/0.01 0.5/0.52 1/1'",
-    "eq=saturation=0.68", "format=yuv444p", "gblur=sigma=1.1:sigmaV=0.65:planes=1",
-    "gblur=sigma=2.2:sigmaV=0.8:planes=6", "unsharp=7:3:0.55:3:3:0",
-]
+def camcorder_shot(seg, plan, hdr, dst):
+    """Develop one shot through the camcorder model, then record it the way the camera does: 17 Mbps interlaced
+    H.264 carrying progressive frames (its PF30 mode)."""
+    w, h, fps = plan["width"], plan["height"], plan["fps"]
+    chain = [f"fps={fps}", f"scale={w}:{h}:force_original_aspect_ratio=increase" + (":in_color_matrix=bt2020" if hdr else ""),
+             f"crop={w}:{h}:(iw-ow)*{seg.get('x', 0.5)}:(ih-oh)*{seg.get('y', 0.5)}",
+             "tpad=stop_mode=clone:stop_duration=1", "format=rgb48le"]
+    read = subprocess.Popen([str(c) for c in ["ffmpeg", "-v", "error", "-ss", seg["start"], "-i", seg["src"], "-map", "0:v:0", "-vf",
+                             ",".join(chain), "-frames:v", seg["frames"], "-f", "rawvideo", "-"]], stdout=subprocess.PIPE)
+    write = subprocess.Popen([str(c) for c in ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{w}x{h}",
+                              "-r", fps, "-i", "-", "-vf", "scale=out_color_matrix=bt709:out_range=tv,setfield=tff,format=yuv420p",
+                              "-c:v", "libx264", "-preset", "veryfast", "-flags", "+ildct+ilme", "-g", "15", "-bf", "2",
+                              "-b:v", "16M", "-maxrate", "17M", "-bufsize", "17M", "-colorspace", "bt709",
+                              "-color_primaries", "bt709", "-color_trc", "bt709", dst]], stdin=subprocess.PIPE)
+    camera = Camcorder(ev=seg.get("ev", 0.0))
+    size = w * h * 6
+    for _ in range(seg["frames"]):
+        raw = read.stdout.read(size)
+        if len(raw) < size:
+            break
+        write.stdin.write(camera(np.frombuffer(raw, np.uint16).reshape(h, w, 3), hdr).tobytes())
+    write.stdin.close()
+    if read.wait() or write.wait():
+        raise RuntimeError(f"could not develop {seg['src']} at {seg['start']}")
 
 
 def segment_filter(seg, plan, lut, hdr=False):
     w, h, fps = plan["width"], plan["height"], plan["fps"]
     seconds, z = seg["frames"] / fps, seg["zoom_per_s"]
-    handicam = plan.get("look") == "handicam"
     chain = [f"fps={fps}", f"scale={w}:{h}:force_original_aspect_ratio=increase",
              f"crop={w}:{h}:(iw-ow)*{seg.get('x', 0.5)}:(ih-oh)*{seg.get('y', 0.5)}"]
-    if handicam:
-        chain.append("scale=720:480:flags=area")  # DV frame; stretched back to shape after the tape step
-        w, h = 720, 480
     if hdr:
         chain.append(sdr_filter(True).rstrip(","))
     if seg.get("gamma", 1) != 1:
@@ -92,9 +102,7 @@ def segment_filter(seg, plan, lut, hdr=False):
         chain += [f"scale=w='2*ceil({w}*({expr})/2)':h='2*ceil({h}*({expr})/2)':eval=frame", f"crop={w}:{h}"]
     if lut:
         chain.append(f"lut3d=file={lut}")
-    if handicam:
-        chain += HANDICAM
-    return ",".join([*chain, "setsar=1", "format=yuv420p" if not handicam else "format=yuv411p"])
+    return ",".join([*chain, "setsar=1", "format=yuv420p"])
 
 
 def render(plan, output):
@@ -109,10 +117,6 @@ def render(plan, output):
         tmp = Path(tmp)
 
         handicam = plan.get("look") == "handicam"
-        # Handicam shots really go through the MiniDV tape format. It only runs at 29.97 frames per second, so frames
-        # are relabelled going in and back to the edit's rate on joining; none are added or dropped.
-        codec = ["-c:v", "dvvideo", "-r", DV_RATE] if handicam else ["-c:v", "libx264", "-preset", "veryfast", "-crf", "16"]
-        retime = f",setpts=N/({DV_RATE}*TB)" if handicam else ""
 
         def one(job):
             i, s = job
@@ -125,10 +129,14 @@ def render(plan, output):
             cmd = ["ffmpeg", "-v", "error", "-y", "-ss", s["start"], "-i", s["src"]]
             if not has_audio[s["src"]]:
                 cmd += ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo"]
-            run([*cmd, "-map", "0:v:0",
-                 "-vf", segment_filter(s, plan, lut, info[s["src"]]["hdr"]) + ",tpad=stop_mode=clone:stop_duration=1" + retime,
-                 "-frames:v", s["frames"], *codec,
-                 dst, "-map", "0:a:0" if has_audio[s["src"]] else "1:a:0",
+            if handicam:
+                camcorder_shot(s, plan, info[s["src"]]["hdr"], dst)
+                picture = []
+            else:
+                picture = ["-map", "0:v:0", "-vf", segment_filter(s, plan, lut, info[s["src"]]["hdr"])
+                           + ",tpad=stop_mode=clone:stop_duration=1", "-frames:v", s["frames"], "-c:v", "libx264",
+                           "-preset", "veryfast", "-crf", "16", dst]
+            run([*cmd, *picture, "-map", "0:a:0" if has_audio[s["src"]] else "1:a:0",
                  "-af", f"aresample=48000,apad,atrim=end_sample={samples}", "-c:a", "pcm_s16le", "-ac", "2",
                  dst.with_suffix(".wav")])
             return dst
@@ -145,7 +153,7 @@ def render(plan, output):
             cmd += ["-f", "concat", "-safe", "0", "-i", tmp / "a.txt"]
         video = [f"setpts=N/({fps}*TB)"]
         if handicam:
-            video.append(f"scale={plan['width']}:{plan['height']}:flags=bicubic,setsar=1")
+            video.append("setfield=prog")  # the interlaced flag was only for the camera's recording
         if plan["words"] and plan["captions"]["enabled"]:
             write_captions(tmp / "c.ass", plan["words"], plan["captions"], plan["width"], plan["height"])
             video.append(f"ass={tmp / 'c.ass'}")

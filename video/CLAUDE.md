@@ -28,7 +28,7 @@ uv run pytest -n 3
 * For a finished edit, choose the shots by hand: look at every clip, then use `plan_shots` in `reelkit/plan.py` with
   `find_accents`. It cuts on real drum hits, which matters for syncopated songs where a beat grid misses the kicks.
 * Framing: `x` and `y` per segment in the plan (0 to 1, 0.5 is centre) move the crop. Set them so the subject is in frame.
-* `look: "handicam"` sends every shot through the MiniDV tape format (720x480) with a camcorder grade. No grain.
+* `look: "handicam"` runs every shot through `reelkit/camcorder.py`, a model of the Canon HF R200 family working on linear light. Compare changes against real HF R20 clips (Internet Archive, "8th Orphan Film Symposium"), not by eye alone.
 * `--size 9:16` or `4:5` overrides the style's size.
 * Without music, and with speech in the clips: pauses are removed and cuts only fall between words, with captions.
 * Colour is matched to the reference with a LUT. `colour_strength` sets how strongly (0 turns it off).

@@ -3,6 +3,7 @@ import numpy as np
 import pytest
 
 from reelkit.analyze import analyze, find_accents, find_beats, transcribe
+from reelkit.camcorder import Camcorder
 from reelkit.media import extract_audio, filmed_at, probe, run
 from reelkit.plan import cuts_on_hits, make_plan
 from reelkit.render import render
@@ -104,8 +105,11 @@ def test_cuts_land_on_the_planned_frame(tmp_path, look):
             "captions": {"enabled": False}, "words": [], "segments": segments, "look": look}
     cap, light = cv2.VideoCapture(str(render(plan, tmp_path / "o.mp4"))), []
     while (got := cap.read())[0]:
-        light.append(got[1].mean() > 128)
+        light.append(got[1].mean())
     assert len(light) == at
+    # The camcorder's auto exposure turns a blank white frame grey, so split halfway between dark and light.
+    assert max(light) - min(light) > 60
+    light = [x > (max(light) + min(light)) / 2 for x in light]
     assert [i for i in range(1, at) if light[i] != light[i - 1]] == [s["at"] for s in segments[1:]]
 
 
@@ -160,3 +164,15 @@ def test_cuts_follow_uneven_hits(tmp_path):
     cuts = cuts_on_hits(accents, [0.5], 6, last=0.8)
     assert len(cuts) == 7
     assert all(min(abs(c - h) for h in hits) < 0.03 for c in cuts[1:])
+
+
+def test_camcorder_keeps_white_neutral_and_does_not_wash_out():
+    camera = Camcorder()
+    ramp = np.repeat(np.linspace(0, 65535, 640)[None, :, None], 360, 0).repeat(3, 2).astype(np.uint16)
+    out = camera(ramp, hdr=True).astype(int)
+    assert np.ptp(out[180, 20:-20], axis=1).max() <= 4  # grey in, grey out
+    assert (np.diff(out[180, 20:-20:20, 1]) >= -2).all()  # brighter light never comes out darker
+    assert out.mean() < 0.45 * 255 and (out > 250).mean() < 0.12
+    gain = camera.gain
+    camera(ramp // 2, hdr=True)
+    assert camera.gain == gain  # exposure holds for the whole shot
